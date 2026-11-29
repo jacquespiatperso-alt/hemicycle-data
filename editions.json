@@ -85,7 +85,12 @@
               "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
               "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01311139_000001-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-11-29-senat-titres-sejour-detenus",
@@ -161,7 +166,12 @@
               "t": "Public Sénat – Le Sénat vote pour une contribution de cinq euros par jour par prisonnier",
               "u": "https://www.publicsenat.fr/actualites/politique/le-senat-vote-pour-une-contribution-de-cinq-euros-par-jour-par-prisonnier"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01318104_000106-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-11-29-sp-perspective-negative",
@@ -245,7 +255,12 @@
               "t": "Euronews – Dette : Fitch dégrade la perspective de la France à négative",
               "u": "https://fr.euronews.com/2026/10/31/dette-fitch-degrade-la-perspective-de-la-france-a-negative"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/4/5/e/45e1405ca13b19eb54a1a3a110b63436-1600x1194.jpg",
+            "credit": "Boursorama (Reuters)",
+            "alt": "Une vue du quartier financier et d'affaires de La Défense à Puteaux, près de Paris"
+          }
         },
         {
           "id": "2026-11-29-fuites-rn-rancourt",
@@ -325,7 +340,12 @@
               "t": "ici – Soupçons de fuites vers le RN : bureau et domicile du coordinateur du programme présidentiel du parti perquisitionnés",
               "u": "https://www.ici.fr/infos/faits-divers-justice/soupcons-de-fuites-vers-le-rn-bureau-et-domicile-du-coordinateur-du-programme-presidentiel-du-parti-perquisitionnes-4230002"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/01/23/37/1200x675_cmsv2_6b4da829-86e2-5fb4-921d-82899208bbae-10012337.jpg",
+            "credit": "Euronews",
+            "alt": "« Fuites » ministérielles au profit du RN : perquisition au domicile d’un proche de Marine Le Pen"
+          }
         },
         {
           "id": "2026-11-29-marches-violences-vie-chere",
@@ -404,7 +424,12 @@
               "t": "franceinfo – Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère",
               "u": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://static-content.rtbf.be/article/image/1920x1080/6/a/9/c2c286ba-c07d-4725-a26f-f5b2972626b9.jpg",
+            "credit": "RTBF",
+            "alt": "Près de 45.000 personnes ont défilé contre les violences faites aux femmes et la vie chère en France"
+          }
         },
         {
           "id": "2026-11-29-espagne-legislatives",
@@ -479,7 +504,12 @@
               "t": "Le Grand Continent – En Espagne, Vox est aux portes du pouvoir",
               "u": "https://legrandcontinent.eu/fr/2026/11/22/en-espagne-vox-est-aux-portes-du-pouvoir/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://entrevue.fr/wp-content/uploads/2026/11/35bbd863cc6b645dfcdba2c09a1df49b-1200x675.jpg?fmt=orig",
+            "credit": "Entrevue",
+            "alt": "Espagne : les électeurs aux urnes dimanche pour des législatives à l’issue incertaine"
+          }
         }
       ],
       "breves": [
