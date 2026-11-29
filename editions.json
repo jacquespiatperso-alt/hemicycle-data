@@ -1,6 +1,560 @@
 {
-  "updated": "2026-11-28T06:26:02+01:00",
+  "updated": "2026-11-29T06:32:26+01:00",
   "editions": [
+    {
+      "date": "2026-11-29",
+      "label": "Dimanche 29 novembre 2026",
+      "maj": "Mise à jour à 6 h 32",
+      "intro": "Le Sénat a réduit de moitié l'effort demandé aux collectivités et voté, à l'initiative de la droite, des titres de séjour plus chers et une contribution des détenus, avant le vote sur les recettes du budget ce dimanche. L'agence S&P place la note de la France sous perspective négative. L'enquête sur les fuites vers le RN atteint le coordinateur du programme de Marine Le Pen, et les marches contre les violences faites aux femmes ont réuni 44 500 personnes. En Europe, l'Espagne vote pour des législatives anticipées.",
+      "stories": [
+        {
+          "id": "2026-11-29-senat-collectivites",
+          "rubrique": "Budget",
+          "titre": "Budget : le Sénat ramène à 2,4 milliards l'effort demandé aux collectivités, avant le vote sur les recettes",
+          "chapo": "Samedi, les sénateurs ont réduit de plus de moitié la contribution que le gouvernement voulait imposer aux communes, départements et intercommunalités. Le vote sur l'ensemble de la partie recettes du budget de l'État est attendu ce dimanche.",
+          "faits": [
+            "Le Sénat a ramené samedi 28 novembre l'effort budgétaire demandé aux collectivités territoriales à 2,4 milliards d'euros, contre 5,5 milliards prévus par le projet du gouvernement. Gérard Larcher avait prévenu au Congrès des maires qu'il refuserait de prélever plus de 2,5 milliards.",
+            "Tous les groupes se sont accordés pour supprimer l'article 35, qui ramenait le taux de remboursement du FCTVA de 16,404 % à 11,404 %, pour environ 2,1 milliards d'économies.",
+            "La contribution progressive demandée aux collectivités (article 37), qui devait rapporter 2,5 milliards, a été ramenée à 1,5 milliard par un amendement de la rapporteure générale Christine Lavarde (LR). Les amendements LR indexant la dotation globale de fonctionnement sur l'inflation ont en revanche été rejetés.",
+            "Le ministre des Comptes publics David Amiel a défendu les mesures du gouvernement, en assurant que le fonds vert et la DETR seraient abondés. Ces votes devront être confirmés par l'Assemblée nationale pour s'appliquer.",
+            "Avant le vote final sur les recettes, le groupe LR a demandé un nouveau vote sur la fiscalisation intégrale des indemnités ALD et la suppression de la demi-part des mères isolées, deux mesures adoptées en début de semaine."
+          ],
+          "enjeu": "Le Sénat, chambre des territoires, protège les finances locales mais creuse d'autant l'écart avec l'objectif d'économies du gouvernement, qui réclame déjà 6 milliards supplémentaires. Le texte qui sortira du Sénat servira de base à la suite de la navette, sur fond de menace d'ordonnances si le Parlement ne conclut pas à temps.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les coupes dans les budgets publics locaux, qu'il relie à la dégradation des services publics, et réclame de faire contribuer les grandes entreprises.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Le sénateur communiste Pierre Barros (PCF) voit dans la réforme du FCTVA « une petite contre-révolution dans l'histoire de la décentralisation ».",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "La sénatrice socialiste Isabelle Briquet (PS) dénonce « une attaque contre la liberté d'administration des collectivités territoriales ».",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement les moyens des collectivités, notamment pour l'investissement dans la transition écologique, et s'oppose aux coupes dans le fonds vert.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Le ministre des Comptes publics David Amiel (Renaissance) a défendu l'effort demandé aux collectivités, en promettant d'abonder le fonds vert et la DETR pour soutenir l'investissement local.",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un effort partagé entre l'État et les collectivités, tout en restant attaché à l'autonomie financière des élus locaux.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Emmanuel Capus (Horizons) estime que « le FCTVA, ce n'est vraiment pas le dispositif qui doit être raboté », car il soutient l'investissement local.",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Christine Lavarde (LR), rapporteure générale, a qualifié la réforme du FCTVA d'« idée absurde », et le président du groupe LR Mathieu Darnaud a jugé les arguments du ministre « inentendables ».",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant s'oppose habituellement aux prélèvements sur les communes et les départements, et propose de chercher les économies dans l'immigration, la contribution française à l'Union européenne et les agences de l'État.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une forte baisse de la dépense publique, en ciblant l'immigration et la bureaucratie plutôt que les dotations des communes.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget : le Sénat diminue l'effort budgétaire des collectivités territoriales à 2,4 milliards d'euros au lieu de 5,5 milliards d'euros",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-diminue-leffort-budgetaire-des-collectivites-territoriales-a-24-milliards-deuros-au-lieu-de-55-milliards-deuros"
+            },
+            {
+              "t": "Public Sénat – Budget 2027 : après quelques couacs, le Sénat s'apprête à revoter sur la fiscalisation des ALD et la suppression de la demi-part fiscale des mères célibataires",
+              "u": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-apres-quelques-couacs-le-senat-sapprete-a-revoter-sur-la-fiscalisation-des-ald-et-la-suppression-de-la-demi-part-fiscale-des-meres-celibataires"
+            },
+            {
+              "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+              "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-senat-titres-sejour-detenus",
+          "rubrique": "Budget",
+          "titre": "Titres de séjour plus chers, contribution des détenus : la droite sénatoriale imprime sa marque sur le budget",
+          "chapo": "Samedi, le Sénat a adopté un amendement de Bruno Retailleau qui double le prix d'une première demande de titre de séjour et porte à 1 000 euros le timbre de naturalisation. Il a aussi voté une contribution de 5 euros par jour pour les détenus.",
+          "faits": [
+            "Samedi 28 novembre vers midi, le Sénat a adopté à main levée un amendement de Bruno Retailleau, sénateur de Vendée et candidat LR à la présidentielle : une première demande de titre de séjour passerait de 300 à 600 euros, et le droit de timbre pour une naturalisation de 255 à 1 000 euros.",
+            "Selon ses soutiens, la mesure pourrait rapporter 350 millions d'euros par an. Le gouvernement, par la voix du ministre des Comptes publics David Amiel, s'y est opposé en préférant conserver « l'équilibre » actuel.",
+            "Le même jour, les sénateurs ont adopté à main levée une « contribution forfaitaire aux frais d'incarcération » de 5 euros par jour, proposée par des sénateurs LR. Elle viserait les détenus condamnés définitivement qui travaillent ou disposent de ressources suffisantes ; une telle contribution avait existé jusqu'en 2003.",
+            "Une journée de détention coûtait en moyenne 129,33 euros en 2024, selon le ministère de la Justice. Le gouvernement s'en est remis à la « sagesse » du Sénat ; le garde des Sceaux Gérald Darmanin s'était dit favorable à l'idée au printemps 2025.",
+            "Ces deux mesures ne s'appliqueront que si elles figurent dans la version finale du budget, ce qui reste incertain."
+          ],
+          "enjeu": "La majorité sénatoriale utilise le budget pour porter des mesures de fermeté sur l'immigration et la prison, à quelques mois de la présidentielle. Leur sort dépendra de la navette avec l'Assemblée, où ces thèmes divisent profondément les groupes.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les mesures visant les étrangers comme discriminatoires, et défend la régularisation des sans-papiers et l'amélioration des conditions de détention.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant s'oppose habituellement à tout renchérissement de l'accès au séjour et à la nationalité, et juge que la prison doit d'abord préparer la réinsertion.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Grégory Blanc (Place publique) estime que durcir les conditions des prisonniers ne fonctionne pas au vu des chiffres de la récidive, et note que la quasi-totalité des détenus n'a pas de patrimoine.",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les mesures qui compliquent l'accès des étrangers au séjour et à la naturalisation, et plaide pour des alternatives à l'incarcération.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Au nom du gouvernement, le ministre des Comptes publics David Amiel (Renaissance) s'est opposé à la hausse des frais de séjour et de naturalisation, et s'en est remis à la sagesse du Sénat sur la contribution des détenus.",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une politique migratoire ferme mais humaine, attachée à l'intégration, et se montre réservé face aux mesures surtout symboliques.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement un contrôle plus strict de l'immigration et une responsabilisation des détenus, tout en restant attentif au coût et à l'efficacité des mesures.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "David Margueritte (LR) défend la contribution des détenus, qui permet selon lui « d'envoyer aussi un message positif pour les victimes » ; Bruno Retailleau (LR) a lui-même porté la hausse des frais de séjour et de naturalisation.",
+              "src": "Public Sénat, 28 novembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement un durcissement de l'accès au séjour et à la nationalité, et soutient depuis longtemps une participation des détenus aux frais de leur incarcération.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une réduction drastique de l'immigration et des naturalisations, et une politique pénale plus sévère.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget : un amendement de Bruno Retailleau double le prix des demandes de titres de séjour et de naturalisation",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-un-amendement-de-bruno-retailleau-double-le-prix-des-demandes-de-titres-de-sejour-et-de-naturalisation"
+            },
+            {
+              "t": "Public Sénat – Le Sénat vote pour une contribution de cinq euros par jour par prisonnier",
+              "u": "https://www.publicsenat.fr/actualites/politique/le-senat-vote-pour-une-contribution-de-cinq-euros-par-jour-par-prisonnier"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-sp-perspective-negative",
+          "rubrique": "Économie",
+          "titre": "Dette : S&P maintient la note de la France mais la place sous perspective négative",
+          "chapo": "Vendredi soir, l'agence de notation a confirmé le A+ de la France tout en ouvrant la porte à une dégradation. Le ministre de l'Économie y voit un « avertissement » et presse le Parlement d'adopter un budget.",
+          "faits": [
+            "Vendredi 27 novembre, S&P Global Ratings a confirmé la note A+ de la France, mais a fait passer sa perspective de « stable » à « négative », ce qui laisse planer la menace d'une nouvelle dégradation.",
+            "L'agence invoque la hausse de la dette publique dans un contexte de croissance modérée, la nécessité d'un assainissement budgétaire et le risque que la fragmentation politique persiste après la présidentielle de 2027.",
+            "S&P prévoit un déficit de 5,3 % du PIB en 2027 sans mesures supplémentaires, quand le gouvernement vise 5 %. L'Insee a fait état d'une baisse du PIB au troisième trimestre, synonyme selon l'institut de récession.",
+            "Fin octobre, l'agence Fitch avait déjà abaissé la perspective de la France à négative.",
+            "Samedi sur franceinfo, le ministre de l'Économie Roland Lescure a parlé d'« un avertissement » et d'un « signal très clair qu'il faut qu'on ait un budget »."
+          ],
+          "enjeu": "La décision de S&P accroît la pression sur des parlementaires qui peinent à trouver une majorité pour le budget 2027. Une dégradation future renchérirait le coût de la dette, déjà parmi les premiers postes de dépense de l'État.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement l'autorité des agences de notation, qu'il juge au service des marchés financiers, et refuse que la dette serve à justifier l'austérité.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant conteste habituellement le poids accordé aux agences de notation et impute la dégradation des comptes aux baisses d'impôts accordées aux entreprises et aux plus aisés.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un redressement des comptes passant par davantage de justice fiscale, notamment une contribution des plus hauts patrimoines.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à réduire le déficit par de nouvelles recettes sur les plus fortunés et les activités polluantes, sans sacrifier l'investissement climatique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Le ministre de l'Économie Roland Lescure (Renaissance) voit dans la décision « un avertissement » et appelle les députés à adopter « un budget responsable » ramenant le déficit à 5 % du PIB au plus.",
+              "src": "franceinfo et Reuters, 28 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant alerte habituellement sur le poids de la dette, qu'il présente comme un enjeu de souveraineté, et plaide pour un effort de redressement partagé.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement un redressement rapide des finances publiques par des économies importantes sur la dépense, y compris sociale.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant impute habituellement la situation à l'excès de dépenses publiques et réclame des économies structurelles plutôt que des hausses d'impôts.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant tient habituellement le bloc central pour responsable de l'endettement et propose des économies sur l'immigration, la contribution européenne et les agences de l'État.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une dérive des comptes publics et réclame une baisse massive de la dépense et des impôts.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (Reuters) – S&P assortit la note souveraine de la France d'une perspective négative",
+              "u": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88"
+            },
+            {
+              "t": "L'Express (via Orange) – La note de la France est maintenue à A+ par l'agence S&P, qui envisage une perspective négative",
+              "u": "https://actu.orange.fr/france/la-note-de-la-france-est-maintenue-a-a-par-l-agence-s-p-qui-envisage-une-perspective-negative-pour-le-pays-l-express-via-6medias-CNT000002u67qG.html"
+            },
+            {
+              "t": "Euronews – S&P abaisse la perspective de la France : un « avertissement » selon le ministre de l'Économie",
+              "u": "https://fr.finance.yahoo.com/actualites/s-p-abaisse-perspective-france-132323785.html"
+            },
+            {
+              "t": "Euronews – Dette : Fitch dégrade la perspective de la France à négative",
+              "u": "https://fr.euronews.com/2026/10/31/dette-fitch-degrade-la-perspective-de-la-france-a-negative"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-fuites-rn-rancourt",
+          "rubrique": "Justice",
+          "titre": "Fuites présumées vers le RN : le coordinateur du programme de Marine Le Pen perquisitionné",
+          "chapo": "L'enquête sur des fuites présumées du ministère de l'Intérieur au profit du RN se rapproche de l'équipe de campagne de Marine Le Pen. Ambroise de Rancourt, son ancien directeur de cabinet, a vu son domicile et son bureau perquisitionnés.",
+          "faits": [
+            "Le domicile d'Ambroise de Rancourt, 39 ans, ancien directeur de cabinet de Marine Le Pen et coordinateur de son programme présidentiel, ainsi que son bureau au siège du RN, ont été perquisitionnés, selon Euronews. Selon Le Monde, les enquêteurs le soupçonnent d'être le principal destinataire des fuites.",
+            "L'affaire est partie d'une perquisition en Italie chez Frédéric Chatillon, proche de Marine Le Pen, où a été retrouvée la copie d'un document du ministère de l'Intérieur portant sur des soupçons de financement illégal de campagnes du RN.",
+            "Le préfet Hugues Moutouh, ancien secrétaire général du ministère de l'Intérieur, soupçonné d'être à l'origine de fuites, a été démis de ses fonctions de préfet du Loiret mercredi 25 novembre en Conseil des ministres.",
+            "Le garde des Sceaux Gérald Darmanin a saisi l'inspection générale de la justice au sujet du procureur adjoint de Paris Christian de Rocquigny, présent au siège du RN lors d'une perquisition le 9 novembre.",
+            "Vendredi, Marine Le Pen a assuré que la perquisition « ne met pas du tout en cause le Rassemblement national », et a promis d'aggraver les peines pour recel de violation du secret de l'enquête si elle est élue."
+          ],
+          "enjeu": "À cinq mois de la présidentielle, l'enquête touche un pilier de l'équipe de campagne de la favorite des sondages, au moment où le RN fait déjà face aux révélations visant Jordan Bardella. Elle pose aussi la question de l'étanchéité de la haute administration à l'égard des partis.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les liens entre l'appareil d'État et l'extrême droite, et y voit un signe de la porosité de la haute administration envers le RN.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement la plus grande transparence sur les relations entre le RN et l'administration, et dénonce une banalisation de ce parti au sommet de l'État.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la neutralité de la fonction publique et appelle à ce que la justice puisse enquêter sans entrave sur ce type de soupçons.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant alerte habituellement sur les atteintes à l'État de droit et réclame des sanctions exemplaires en cas de fuites d'informations sensibles vers un parti.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Le garde des Sceaux Gérald Darmanin (Renaissance) a saisi l'inspection générale de la justice après la présence du procureur adjoint de Paris au siège du RN lors d'une perquisition.",
+              "src": "LCP, 27 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement le principe de neutralité des fonctionnaires et la présomption d'innocence, en laissant la justice établir les faits.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant le respect des institutions et de la neutralité de l'administration, tout en rappelant la présomption d'innocence.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à laisser la justice travailler, tout en exigeant une stricte loyauté des hauts fonctionnaires envers l'État.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) affirme que la perquisition « ne met pas du tout en cause le Rassemblement national » et accuse les médias de multiplier les recels de violation du secret de l'enquête.",
+              "src": "LCP et RTL, 27 novembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une instrumentalisation de la justice contre les partis de droite nationale, tout en rivalisant avec le RN sur le même électorat.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – « Fuites » ministérielles au profit du RN : perquisition au domicile d'un proche de Marine Le Pen",
+              "u": "https://fr.euronews.com/2026/11/28/fuites-ministerielles-au-profit-du-rn-perquisition-au-domicile-dun-proche-de-marine-le-pen"
+            },
+            {
+              "t": "LCP – Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
+              "u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l"
+            },
+            {
+              "t": "ici – Soupçons de fuites vers le RN : bureau et domicile du coordinateur du programme présidentiel du parti perquisitionnés",
+              "u": "https://www.ici.fr/infos/faits-divers-justice/soupcons-de-fuites-vers-le-rn-bureau-et-domicile-du-coordinateur-du-programme-presidentiel-du-parti-perquisitionnes-4230002"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-marches-violences-vie-chere",
+          "rubrique": "Société",
+          "titre": "Violences faites aux femmes et vie chère : 44 500 manifestants en France, selon l'Intérieur",
+          "chapo": "Associations féministes, syndicats et organisations de jeunesse ont défilé samedi dans une trentaine de villes. La mobilisation est en recul par rapport à la semaine précédente.",
+          "faits": [
+            "Samedi 28 novembre, 44 500 personnes ont manifesté en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur, contre 82 500 le samedi précédent.",
+            "À Paris, deux cortèges ont réuni 12 500 personnes selon les autorités, 55 000 selon les organisateurs. Des rassemblements ont eu lieu dans plus d'une trentaine de villes, dont Lille, Lyon et Marseille ; des incidents ont été signalés à Toulouse, Lyon et Marseille.",
+            "Les cortèges mêlaient associations féministes, organisations de jeunesse, syndicats et gilets jaunes, autour des violences sexistes, du pouvoir d'achat et des services publics.",
+            "Un rapport officiel publié le 25 novembre, Journée internationale contre les violences faites aux femmes, fait état de plus d'une centaine de féminicides l'an dernier, ainsi que de 272 000 femmes victimes de viol et 1,3 million de victimes de harcèlement sexuel en 2024."
+          ],
+          "enjeu": "La convergence entre revendications féministes et sociales prolonge un cycle de mobilisations entamé fin septembre, à quelques jours de la grève de la fonction publique du 1er décembre. Le recul de la participation pose la question de son essoufflement.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement ces mobilisations et appelle à faire converger luttes féministes et sociales, jusqu'à la grève générale.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement ces marches et réclame une loi-cadre contre les violences sexuelles dotée de plusieurs milliards d'euros, ainsi que des hausses de salaires.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement ces marches et plaide pour une loi intégrale contre les violences faites aux femmes et des moyens accrus pour la justice et les associations.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement ces mobilisations et réclame des moyens massifs pour l'accompagnement des victimes et la prévention des violences sexistes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les mesures prises depuis 2017 contre les violences conjugales, tout en reconnaissant que les moyens doivent encore progresser.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une approche transpartisane de la lutte contre les violences faites aux femmes et le renforcement de la prévention.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la réponse pénale et l'efficacité de la protection des victimes, en se tenant à distance des revendications sociales.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l'accent sur la fermeté pénale contre les auteurs de violences, et critique la dimension politique donnée à certains cortèges.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la sécurité des femmes dans l'espace public et sur la sévérité des peines, en liant souvent ce sujet à l'immigration.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant relie habituellement les violences faites aux femmes à l'immigration et à l'insécurité, et critique les associations féministes qu'il juge trop militantes.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "RTBF – Près de 45 000 personnes ont défilé contre les violences faites aux femmes et la vie chère en France",
+              "u": "https://www.rtbf.be/article/pres-de-45-000-personnes-ont-defile-contre-les-violences-faites-aux-femmes-et-la-vie-chere-en-france-11822694"
+            },
+            {
+              "t": "ici – Mobilisation du 28 novembre : 44 500 personnes ont défilé samedi contre les violences faites aux femmes et la vie chère",
+              "u": "https://www.ici.fr/infos/economie-social/mobilisation-du-28-novembre-44-500-personnes-ont-defile-samedi-contre-les-violences-faites-aux-femmes-et-la-vie-chere-1350363"
+            },
+            {
+              "t": "franceinfo – Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère",
+              "u": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-29-espagne-legislatives",
+          "rubrique": "Europe",
+          "titre": "Espagne : législatives anticipées à l'issue incertaine, Vox en position de faiseur de roi",
+          "chapo": "Les Espagnols votent ce dimanche, après la dissolution décidée par Pedro Sánchez. La droite du PP est donnée en tête, mais aurait besoin de l'extrême droite de Vox pour gouverner.",
+          "faits": [
+            "Quelque 37 millions d'électeurs sont appelés aux urnes ce dimanche 29 novembre pour des législatives anticipées. Pedro Sánchez, au pouvoir depuis 2018, a provoqué le scrutin après le rejet par les députés de deux décrets sur le logement.",
+            "La campagne s'est déroulée sur fond de crise du logement, d'inflation proche de 5 %, de jours de grève générale et d'affaires de corruption touchant l'entourage du chef du gouvernement.",
+            "Un sondage Cluster 17 publié par Le Grand Continent le 22 novembre donnait le PP d'Alberto Núñez Feijóo à 30,4 %, le PSOE à 29,9 % et Vox à 18,4 %, contre 12,4 % en 2023. Il projetait une majorité absolue pour une alliance PP-Vox.",
+            "Des sondages plus récents font état d'un resserrement entre le PP et le PSOE, parfois à égalité."
+          ],
+          "enjeu": "Une victoire de la droite avec Vox ferait entrer l'extrême droite au gouvernement de la quatrième économie de la zone euro, ce que la classe politique française suivra de près avant sa propre présidentielle. Un maintien de Sánchez prolongerait l'un des derniers gouvernements de gauche d'Europe.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans la montée de Vox le résultat des politiques libérales et appelle à une riposte des travailleurs plutôt qu'à un soutien aux socialistes.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant entretient habituellement des liens avec la gauche radicale espagnole, alerte sur la montée de Vox et défend les politiques sociales menées à Madrid.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Pedro Sánchez comme un modèle de social-démocratie au pouvoir, notamment sur les salaires et la croissance.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la coalition de gauche espagnole et s'inquiète du recul des politiques climatiques en cas d'alliance avec l'extrême droite.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant suit habituellement de près les élections européennes, attaché à des gouvernements pro-européens, et met en garde contre les alliances avec l'extrême droite.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un centre pro-européen et regrette la bipolarisation de la vie politique espagnole, favorable aux extrêmes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant observe habituellement ces scrutins sous l'angle de la stabilité européenne et du redressement économique, sans prendre parti publiquement.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant est habituellement proche du Parti populaire, membre comme LR du Parti populaire européen, et souhaite l'alternance à Madrid.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant entretient habituellement des liens avec Vox au sein des droites nationales européennes et voit dans sa progression un signe de la dynamique de son camp.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant revendique habituellement une proximité idéologique avec Vox sur l'immigration et l'identité, et salue sa progression.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Entrevue – Espagne : les électeurs aux urnes dimanche pour des législatives à l'issue incertaine",
+              "u": "https://entrevue.fr/monde/europe/espagne-les-electeurs-aux-urnes-dimanche-pour-des-legislatives-a-lissue/"
+            },
+            {
+              "t": "Le Grand Continent – En Espagne, Vox est aux portes du pouvoir",
+              "u": "https://legrandcontinent.eu/fr/2026/11/22/en-espagne-vox-est-aux-portes-du-pouvoir/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Chèques-vacances : le Sénat valide un prélèvement de 125 millions sur l'ANCV",
+          "texte": "Les sénateurs ont adopté l'article 50 du budget, qui prélève 125 millions d'euros sur la trésorerie de l'Agence nationale des chèques-vacances. L'écologiste Thomas Dossus dénonce « un choix politique que nous refusons ».",
+          "src": {
+            "t": "Public Sénat – Chèques vacances : le Sénat valide le prélèvement de 125 millions d'euros sur la trésorerie de l'ANCV",
+            "u": "https://www.publicsenat.fr/actualites/politique/cheques-vacances-le-senat-valide-le-prelevement-de-125-millions-deuros-sur-la-tresorerie-de-lancv"
+          }
+        },
+        {
+          "titre": "Budget : la piste des ordonnances refait surface",
+          "texte": "Si le Parlement ne s'est pas prononcé 70 jours après le dépôt du budget, l'article 47 de la Constitution permet au gouvernement de l'appliquer par ordonnance, dans sa version initiale. Sébastien Lecornu n'écarte pas cet « outil de grande urgence ».",
+          "src": {
+            "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+            "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
+          }
+        },
+        {
+          "titre": "Présidentielle : 15 à 20 sénateurs derrière David Lisnard",
+          "texte": "Après huit députés LR, le candidat de Nouvelle Énergie revendique le soutien de 15 à 20 sénateurs, selon la sénatrice Alexandra Borchio Fontimp. Une réunion de ses soutiens parlementaires est prévue le 8 décembre, avant un meeting à Lyon le 13 décembre.",
+          "src": {
+            "t": "Public Sénat – De 15 à 20 sénateurs derrière David Lisnard : qui sont les soutiens du candidat Nouvelle Énergie au Sénat ?",
+            "u": "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Dim. 29 nov.",
+          "t": "Vote du Sénat sur la partie recettes du budget de l'État"
+        },
+        {
+          "d": "Dim. 29 nov.",
+          "t": "Élections législatives anticipées en Espagne"
+        },
+        {
+          "d": "Lun. 30 nov.",
+          "t": "Nouvelle lecture du budget de la Sécu en commission des affaires sociales de l'Assemblée"
+        },
+        {
+          "d": "Lun. 30 nov.",
+          "t": "Le Sénat examine les crédits de l'écologie"
+        },
+        {
+          "d": "Sem. du 30 nov.",
+          "t": "Sébastien Lecornu reçoit les présidents de groupe parlementaire"
+        },
+        {
+          "d": "Mar. 1er déc.",
+          "t": "Journée de grève et de mobilisation dans la fonction publique"
+        },
+        {
+          "d": "Jeu. 3 déc.",
+          "t": "Niche écologiste à l'Assemblée"
+        },
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Budget de la Sécu en séance à l'Assemblée"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "Dim. 13 déc.",
+          "t": "Meeting de David Lisnard à Lyon"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "label": "Samedi 28 novembre 2026",
@@ -3191,512 +3745,6 @@
         {
           "d": "Mer. 25 nov.",
           "t": "Élection à la présidence de l'Association des maires de France ; audition au Sénat de la ministre déléguée Alice Rufo sur la présence de militaires français en Ukraine"
-        },
-        {
-          "d": "Jeu. 26 nov.",
-          "t": "Commission mixte paritaire sur le budget de la Sécu ; réunion des équipes Attal, Retailleau et Lisnard sur la primaire ; niche parlementaire LR à l'Assemblée"
-        },
-        {
-          "d": "Sam. 28 nov.",
-          "t": "Marches féministes de Nous Toutes, rejointes par les gilets jaunes"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "label": "Dimanche 22 novembre 2026",
-      "maj": "Mise à jour à 6 h 34",
-      "intro": "Pour le sixième samedi d'affilée, syndicats, jeunesse et gilets jaunes ont manifesté contre la vie chère, en nombre moindre, avant une grève de la fonction publique le 1er décembre. À gauche, François Ruffin renonce à la présidentielle. Au Parlement, le Sénat chiffre un déficit de l'État en hausse et l'Assemblée vote mardi la loi logement. À l'international, la COP31 joue les prolongations à Antalya.",
-      "stories": [
-        {
-          "id": "2026-11-22-acte-vi-mobilisation",
-          "rubrique": "Social",
-          "titre": "Sixième samedi de mobilisation : la participation recule, une grève de la fonction publique prévue le 1er décembre",
-          "chapo": "Syndicats, organisations de jeunesse et gilets jaunes ont de nouveau défilé samedi contre la vie chère. Les chiffres sont en baisse, mais l'intersyndicale prépare déjà la suite.",
-          "faits": [
-            "Le ministère de l'Intérieur a compté 82 500 manifestants en France samedi 21 novembre, dont 21 500 à Paris ; les organisations de jeunesse (Union étudiante, USL, Unef, Fage) en revendiquent 150 000, dont 45 000 à Paris.",
-            "Le samedi précédent, le ministère avait recensé 106 000 manifestants et les organisateurs 200 000. Le 17 octobre, au début du mouvement, le ministère en comptait 565 000.",
-            "Le ministère a annoncé 144 interpellations à 18 h (bilan provisoire). Des tensions ont été signalées à Lyon, Marseille et Lille, ainsi qu'à Grenoble, Tours, Nantes et Bordeaux ; à Paris, le cortège est allé de République à Nation. Environ 70 000 policiers et gendarmes étaient mobilisés.",
-            "La CGT, la CFDT, FO, la FSU et Solidaires appelaient à manifester pour les salaires, les pensions, les services publics et le logement. De nombreuses pancartes visaient aussi la loi sur la présomption d'usage légal des armes, adoptée la veille.",
-            "Prochaines étapes : les gilets jaunes rejoignent le 28 novembre les marches féministes de Nous Toutes, et une journée de grève dans la fonction publique est prévue le 1er décembre, que la CFDT, la CGT et l'Unsa appellent le privé à rejoindre."
-          ],
-          "enjeu": "Le reflux des cortèges du samedi pose la question du second souffle du mouvement, que les syndicats cherchent dans la grève du 1er décembre. Pour le gouvernement, l'enjeu reste de tenir l'ordre public sans raviver la contestation en pleine discussion budgétaire.",
-          "positions": {
-            "eg": {
-              "type": "declare",
-              "texte": "William Donaura, dans un éditorial du NPA-L'Anticapitaliste, estime que la mobilisation s'enracine et juge que « ce gouvernement n'a jamais été aussi minoritaire ».",
-              "src": "L'Anticapitaliste, 18 novembre 2026"
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) soutient le mouvement et prédit, à propos d'Emmanuel Macron, qu'« il devra céder ou partir ». Il avait auparavant mis en cause le commandement policier à Paris.",
-              "src": "Entrevue, 1er novembre 2026 ; LCP, 17 octobre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Venu défiler à Paris, Olivier Faure (PS) a regretté l'hostilité de militants envers les socialistes, estimant que cette intolérance crée « les conditions d'un divorce dont nous n'avons pas besoin ».",
-              "src": "AFP, 5 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) estime que « les appels au calme, c'est du gouvernement qu'ils doivent venir » et demande de revoir la doctrine de maintien de l'ordre.",
-              "src": "La Gazette France, 17 octobre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) a dénoncé des pillages « indignes » en marge des cortèges et une « provocation envers l'autorité de l'État ».",
-              "src": "LCP, 17 octobre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le dialogue social et la recherche de compromis avec les syndicats, tout en condamnant les violences et en appelant au respect de l'ordre républicain.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) a demandé que les auteurs de violences soient « tous pourchassés et punis avec une grande sévérité ».",
-              "src": "LCP, 17 octobre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) a appelé à « la force implacable de l'État » contre les violences et estime que les agresseurs de policiers ne méritent « rien d'autre que la prison ».",
-              "src": "LCP, 17 octobre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) juge que « l'ultra-gauche cherche à pourrir les revendications » et lance aux manifestants : « Manifester, c'est une chose, voter, c'est mieux. »",
-              "src": "Europe 1-CNews, 17 novembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Lors de son premier meeting de campagne à Toulon, Éric Zemmour (Reconquête) est revenu sur les violences du 17 octobre, qu'il a imputées à des jeunes issus de l'immigration, qualifiés par lui de « hordes ».",
-              "src": "La Gazette France, 21 novembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "L'Avenir – Syndicats, jeunesse et gilets jaunes un peu moins mobilisés pour le sixième samedi de manifestation",
-              "u": "https://www.lavenir.net/actu/monde/2026/11/21/syndicats-jeunesse-et-gilets-jaunes-un-peu-moins-mobilises-pour-le-sixieme-samedi-de-manifestation-OB7YUIBAKZHYHH2TGQDS22RKQM/"
-            },
-            {
-              "t": "La Gazette France – Syndicats, jeunesse et gilets jaunes dans la rue pour le sixième samedi consécutif",
-              "u": "https://www.lagazettefrance.fr/article/syndicats-jeunesse-et-gilets-jaunes-dans-la-rue-pour-le-sixieme-samedi-consecutif"
-            },
-            {
-              "t": "ICI – Mobilisation du 21 novembre : 150.000 manifestants dans la rue selon les syndicats, 82.500 selon le ministère",
-              "u": "https://www.ici.fr/infos/societe/mobilisation-du-21-novembre-syndicats-jeunesse-et-gilets-jaunes-a-nouveau-dans-la-rue-une-contestation-en-baisse-3040493"
-            },
-            {
-              "t": "La Libre – Sixième samedi de mobilisation en France pour la jeunesse et contre la vie chère",
-              "u": "https://www.lalibre.be/international/europe/2026/11/21/sixieme-samedi-de-mobilisation-en-france-pour-la-jeunesse-et-contre-la-vie-chere-JG53DZULENHEZMCQTYXUXQ52EQ/"
-            }
-          ],
-          "image": {
-            "u": "https://www.lavenir.net/resizer/v2/C4TJJIJGCBBFVCSTNRIQX3BHME.jpg?auth=aa656baf192f7941c0f4989512ba75b1cb27f66ae06edf04a37d21b8d8415a2d&width=1200&height=630&quality=85&focal=2520%2C1679",
-            "credit": "L'Avenir",
-            "alt": "Illustration de l'article de L'Avenir"
-          }
-        },
-        {
-          "id": "2026-11-22-ruffin-retrait",
-          "rubrique": "Présidentielle 2027",
-          "titre": "François Ruffin renonce à la présidentielle, faute de grande primaire à gauche",
-          "chapo": "Le député de la Somme a annoncé samedi le retrait de sa candidature, prenant « acte de l'impasse ». Il ne soutient aucun autre candidat.",
-          "faits": [
-            "Dans un communiqué publié samedi 21 novembre sur X, François Ruffin écrit : « Face au risque du pire, je retire ma candidature à l'élection présidentielle. »",
-            "Il explique que « les appareils ont rejeté cette grande primaire » qu'il appelait de ses vœux, et que « le duel des deux gauches irréconciliables est installé ». Il dit vouloir continuer à combattre le Rassemblement national avec son mouvement Debout !.",
-            "Candidat depuis janvier, il plafonnait entre 1 et 3 % dans les sondages, selon l'AFP. Il ne donne de consigne pour personne et souhaite « bonne campagne » aux autres candidats de gauche.",
-            "À gauche restent notamment en lice Jean-Luc Mélenchon (LFI), Raphaël Glucksmann (Place publique), vainqueur en octobre de la primaire sociale-démocrate avec 66 % des voix, et Fabien Roussel (PCF). Les militants écologistes doivent se prononcer du 10 au 13 décembre sur la proposition de Marine Tondelier d'une coalition autour de Jean-Luc Mélenchon."
-          ],
-          "enjeu": "Ce retrait simplifie l'offre à gauche autour de deux pôles, l'un autour de Jean-Luc Mélenchon, l'autre autour de Raphaël Glucksmann. Reste à savoir vers qui se tourneront ses soutiens, et si la pression pour une candidature unique s'accentue à cinq mois du premier tour, prévu le 18 avril 2027.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ses propres candidatures, en dehors des alliances de gauche, et juge que l'union des partis de gauche ne répond pas aux intérêts des travailleurs.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Fabien Roussel (PCF) salue « ses convergences nombreuses » avec François Ruffin et l'appelle à « travailler ensemble » pour une France qui respecte « la classe travailleuse ». LFI n'a pas réagi.",
-              "src": "Keystone-ATS, 21 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Pierre Jouvet (PS), chargé de la communication de la campagne de Raphaël Glucksmann, affirme que les combats de François Ruffin pour la dignité du travail et la réindustrialisation sont « au coeur » de ceux de son candidat.",
-              "src": "Keystone-ATS, 21 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) n'a pas commenté ce retrait ; elle a proposé quelques jours plus tôt une coalition de la gauche autour de Jean-Luc Mélenchon, soumise au vote des militants en décembre.",
-              "src": "AFP, 21 novembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos les divisions de la gauche et se présente comme l'alternative centrale face aux candidatures de LFI et du RN.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un rassemblement central et voit dans les recompositions à gauche la confirmation d'une offre politique fragmentée.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant estime habituellement que la gauche reste dominée par LFI et met en avant une candidature de centre droit pour l'emporter face au RN.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l'influence de LFI sur l'ensemble de la gauche et en tire argument pour une droite unie dès le premier tour.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement les divisions de la gauche comme le signe de son affaiblissement et se pose en principale force d'opposition.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant décrit habituellement la gauche comme un bloc dominé par LFI et met l'accent sur ses propres thèmes, l'immigration et l'identité.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio – Présidentielle : Ruffin renonce, le paysage se clarifie à gauche",
-              "u": "https://www.sudradio.fr/societe/presidentielle-ruffin-renonce-le-paysage-se-clarifie-a-gauche"
-            },
-            {
-              "t": "Ouest-France – Présidentielle : François Ruffin retire sa candidature et souhaite « bonne campagne » aux « candidats de gauche »",
-              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-ruffin-retire-sa-candidature-2e91a6fc-e5cd-11f1-bd4e-6f30b8f49e21"
-            },
-            {
-              "t": "Le Temps – Dans « l'impasse » faute d'une grande primaire à gauche, François Ruffin se retire de la course à l'Elysée",
-              "u": "https://www.letemps.ch/monde/france/dans-l-impasse-faute-d-une-grande-primaire-a-gauche-francois-ruffin-se-retire-de-la-course-a-l-elysee"
-            },
-            {
-              "t": "Boursorama – France : Le Pen et Mélenchon s'installent dans la course à l'Élysée, multiples candidatures à leur suite",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/france-le-pen-et-melenchon-s-installent-dans-la-course-a-l-elysee-multiples-candidatures-a-leur-suite-08e307be7146fe32f2223b8f18e0be7b"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/11/9d846f82693156bc50aa6514c5481d830ec3170c.jpg",
-            "credit": "Sud Radio",
-            "alt": "Illustration de l'article de Sud Radio"
-          }
-        },
-        {
-          "id": "2026-11-22-budget-senat-deficit",
-          "rubrique": "Budget",
-          "titre": "Budget de l'État : le Sénat chiffre à 156 milliards le déficit de 2027 et veut alléger l'effort des collectivités",
-          "chapo": "Le rapport de la commission des finances prévoit un déficit de l'État en hausse de 19,2 milliards. L'examen des recettes reprend lundi, à la veille du Congrès des maires.",
-          "faits": [
-            "Selon le rapport général de la commission des finances du Sénat, le déficit budgétaire de l'État atteindrait 156,4 milliards d'euros en 2027, contre 137,2 milliards en 2026 (prévision révisée), soit 19,2 milliards de plus.",
-            "Les recettes non fiscales reculent de 16,9 milliards, notamment avec la fin du plan de relance européen, tandis que les dépenses augmentent de 18,4 milliards, dont 9,6 milliards de charge de la dette et 6,7 milliards pour la défense.",
-            "Vendredi, le Sénat a rejeté par 249 voix contre 19 la question préalable des sénateurs communistes, ce qui a ouvert l'examen d'un texte que l'Assemblée avait rejeté par 458 voix contre 0. Près de 3 000 amendements restent à examiner.",
-            "La commission des finances veut ramener l'effort demandé aux collectivités, chiffré autour de 5,5 milliards, « entre 2 et 2,5 milliards », en supprimant notamment la baisse du FCTVA.",
-            "Le vote solennel du Sénat sur l'ensemble du budget est prévu le 9 décembre."
-          ],
-          "enjeu": "La droite sénatoriale veut à la fois davantage d'économies et un effort moindre pour les collectivités, un équilibre délicat. La suite dépendra du compromis avec le gouvernement, qui n'exclut pas de recourir aux ordonnances, une option que les socialistes menacent de sanctionner par la censure.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les budgets d'austérité et demande de financer salaires et services publics par la taxation des profits et des grandes fortunes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Le sénateur Pascal Savoldelli (PCF) accuse la droite de vouloir « amplifier les injustices fiscales et sociales » et soupçonne un accord de non-censure avec le RN et l'UDR.",
-              "src": "Public Sénat, 19 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Thierry Cozic (PS), président de la commission des finances du Sénat, qualifie le projet de « budget crépusculaire ».",
-              "src": "Public Sénat, 20 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Le sénateur Thomas Dossus (Les Écologistes) estime qu'« un accord » est « en train de se décider entre le gouvernement et la droite » sur le budget.",
-              "src": "Public Sénat, 19 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "David Amiel (Renaissance), ministre des Comptes publics, juge qu'un effort supplémentaire de 6 milliards serait un minimum et voit dans les économies proposées par la rapporteure « un point de départ ».",
-              "src": "Sud Radio, 20 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la réduction du déficit par un équilibre entre économies et recettes, avec un effort qui ménage les classes moyennes et les collectivités.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un redressement rapide des comptes publics par la baisse des dépenses, sans hausse générale des impôts.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR), rapporteure générale du budget au Sénat, juge le projet « suicidaire » et vise 6 à 7 milliards d'euros d'économies supplémentaires.",
-              "src": "Public Sénat, 20 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jean-Philippe Tanguy (RN) a jugé dès sa présentation que « cette copie est très mauvaise » et réclame des économies sur d'autres postes que ceux retenus par le gouvernement.",
-              "src": "MoneyVox, 2 octobre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies massives sur l'immigration et les aides sociales, ainsi qu'une baisse des prélèvements sur les entreprises et les ménages.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « Ce PLF est suicidaire ! » : début de l'examen du budget au Sénat, la droite veut accroître l'effort",
-              "u": "https://www.publicsenat.fr/actualites/politique/ce-plf-est-suicidaire-debut-de-lexamen-du-budget-au-senat-la-droite-veut-accroitre-leffort"
-            },
-            {
-              "t": "Banque des Territoires – Budget 2027 : le Sénat entend ramener l'effort des collectivités entre 2 et 2,5 milliards d'euros",
-              "u": "https://www.banquedesterritoires.fr/budget-2027-le-senat-entend-ramener-leffort-des-collectivites-entre-2-et-25-milliards-deuros"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : la droite veut amplifier les injustices fiscales et sociales, accusent les sénateurs communistes",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-la-droite-veut-amplifier-les-injustices-fiscales-et-sociales-accusent-les-senateurs-communistes"
-            },
-            {
-              "t": "Sénat – Rapport général sur le projet de loi de finances pour 2027",
-              "u": "https://www.senat.fr/rap/l26-156-1/l26-156-19.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/IMG_3056-scaled-e1795099815845-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-22-loi-logement-vote",
-          "rubrique": "Logement",
-          "titre": "Loi logement : vote solennel mardi à l'Assemblée, les passoires thermiques au cœur du débat",
-          "chapo": "Les députés ont fini vendredi l'examen du projet de loi de relance et de décentralisation du logement. Un amendement du RN a supprimé l'interdiction de louer les passoires thermiques, contre l'avis du gouvernement.",
-          "faits": [
-            "L'Assemblée nationale a achevé vendredi 20 novembre l'examen des articles du projet de loi porté par le ministre du Logement, Vincent Jeanbrun. Le vote solennel est prévu mardi 24 novembre, avant une commission mixte paritaire début décembre.",
-            "Le texte vise 2 millions de logements neufs ou rénovés d'ici 2030. Il crée des « opérations d'intérêt local » à l'initiative des maires, un statut fiscal du bailleur privé, renforce le rôle des maires dans l'attribution des logements sociaux et prévoit un nouveau programme de renouvellement urbain doté de 5 milliards d'euros.",
-            "Le 17 novembre, un amendement de Frédéric Falcon (RN) supprimant l'interdiction progressive de louer les logements classés G, F puis E a été adopté par 108 voix contre 102, avec les voix du RN, de l'UDR, de la Droite républicaine et de quelques députés d'autres groupes.",
-            "Quatre députés ont ensuite indiqué s'être trompés de vote, ce qui ne change pas le résultat officiel. Le Sénat avait adopté en juillet une version plus modérée du gouvernement : le point sera tranché en commission mixte paritaire."
-          ],
-          "enjeu": "Le texte doit relancer une construction en crise tout en conservant l'objectif de rénovation énergétique. Le sort des passoires thermiques, entre droit des locataires et contraintes des propriétaires, sera l'un des points durs du compromis entre les deux chambres.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le blocage des loyers, la réquisition des logements vides et un vaste programme public de logements sociaux.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "La députée Anaïs Belouassa-Cherifi (LFI) a dénoncé l'amendement sur les passoires thermiques : « Vous exonérez les bailleurs et vous faites payer la facture aux locataires ! »",
-              "src": "LCP, 17 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la production de logements sociaux, l'encadrement des loyers et le maintien du calendrier de rénovation énergétique, avec des aides aux propriétaires modestes.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "La députée Julie Laernoes (Les Écologistes) refuse que la crise du logement « serve de prétexte » à un recul sur l'interdiction de louer les passoires thermiques.",
-              "src": "NosParlementaires, 18 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le député Bastien Marchive (Renaissance) défendait un sursis de cinq ans pour réaliser les travaux, plutôt que la suppression de l'interdiction de louer.",
-              "src": "NosParlementaires, 18 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la relance de la construction et la décentralisation, avec un calendrier de rénovation énergétique assoupli mais maintenu.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour simplifier les normes et redonner la main aux maires afin de relancer la construction.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement moins de normes, plus de pouvoirs aux maires et un assouplissement des contraintes de rénovation pesant sur les propriétaires.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Frédéric Falcon (RN), auteur de l'amendement, s'est félicité : « Nous venons de supprimer les contraintes DPE, et ce n'est pas rien ! »",
-              "src": "LCP, 17 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les petits propriétaires contre les normes énergétiques et réclame la priorité aux Français dans l'accès au logement social.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Logement : passoires thermiques, relance de la construction... Ce que contient le projet de loi avant le vote prévu mardi à l'Assemblée",
-              "u": "https://lcp.fr/actualites/logement-passoires-thermiques-relance-de-la-construction-ce-que-contient-le-projet-de"
-            },
-            {
-              "t": "LCP – Logement : un amendement du RN visant à supprimer l'interdiction de louer des passoires thermiques voté à l'Assemblée",
-              "u": "https://lcp.fr/actualites/logement-un-amendement-du-rn-visant-a-supprimer-l-interdiction-de-louer-des-passoires"
-            },
-            {
-              "t": "Banque des Territoires – Logement : le projet de loi Jeanbrun entre dans sa dernière ligne droite à l'Assemblée",
-              "u": "https://www.banquedesterritoires.fr/logement-le-projet-de-loi-jeanbrun-entre-dans-sa-derniere-ligne-droite-lassemblee"
-            },
-            {
-              "t": "NosParlementaires – Passoires thermiques : l'interdiction de louer supprimée à l'Assemblée",
-              "u": "https://nosparlementaires.fr/actualites/passoires-thermiques-interdiction-louer-supprimee-assemblee-rn"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/Vincent%20Jeanbrun_0.jpg?itok=mNrT9zzB",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-22-cop31-prolongations",
-          "rubrique": "International",
-          "titre": "COP31 : à Antalya, un texte final soumis aux délégations après deux jours de prolongations",
-          "chapo": "La présidence turque a présenté samedi soir une nouvelle version de l'accord, qui ne mentionnait plus les énergies fossiles dans ses précédentes moutures. La France fait partie des pays qui réclament une sortie explicite des fossiles.",
-          "faits": [
-            "Prévue pour s'achever vendredi 20 novembre, la conférence de l'ONU sur le climat d'Antalya (Turquie) a été prolongée. Le président de la COP31, le ministre turc Murat Kurum, a présenté samedi soir un texte révisé qui, selon lui, peut recueillir l'accord de tous ; une séance plénière était prévue dimanche matin.",
-            "Le projet présenté jeudi ne mentionnait plus le pétrole, le gaz ni le charbon, mais appelait à accélérer le captage et le stockage du carbone. Il proposait de « discuter » d'un triplement du financement de l'adaptation, sans chiffre.",
-            "Le commissaire européen au Climat, Wopke Hoekstra, a estimé samedi qu'il n'y avait « pas encore de compromis » et qu'il valait mieux « pas d'accord qu'un mauvais accord ». Le Panama a menacé de bloquer un texte qui ne cite pas les fossiles.",
-            "La ministre française de la Transition écologique, Monique Barbut, a qualifié l'absence des fossiles de « point noir ». La France a co-animé avec le Panama une coalition d'une dizaine de pays réclamant une « transition claire et ordonnée » hors des énergies fossiles."
-          ],
-          "enjeu": "Deux ans après l'engagement de Dubaï à « s'éloigner » des énergies fossiles, la COP31 dira si cet objectif tient ou recule. Le résultat pèsera sur la crédibilité de la diplomatie climatique européenne et française.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant juge habituellement les COP impuissantes face aux intérêts des grandes entreprises et lie la lutte contre le réchauffement à une remise en cause du capitalisme.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l'influence des pays et des groupes pétroliers dans les COP et défend une planification écologique avec sortie rapide des fossiles.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'accord de Paris et une sortie programmée des énergies fossiles, accompagnée d'un financement accru pour les pays du Sud.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "La députée Julie Ozenne (Les Écologistes), de retour d'Antalya, accuse le gouvernement de figurer « sur le podium des diplomaties fossiles » et réclame une « loi d'urgence climatique ».",
-              "src": "Assemblée nationale, séance du 17 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Mathieu Lefèvre (Renaissance), ministre délégué à la Transition écologique, défend à l'Assemblée « la sortie progressive des énergies fossiles, qui est absolument indispensable ».",
-              "src": "Assemblée nationale, séance du 17 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le multilatéralisme climatique et une position européenne commune en faveur de la sortie des énergies fossiles.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une transition appuyée sur le nucléaire et l'innovation, tout en veillant à la compétitivité de l'industrie européenne.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la lutte contre le réchauffement, mais met en garde contre une écologie punitive et défend le nucléaire et la compétitivité.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les grandes conférences internationales sur le climat et privilégie une écologie de proximité appuyée sur le nucléaire et le localisme.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement critique envers les engagements climatiques internationaux, qu'il juge coûteux pour l'économie française.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "RTÉ – Summit president says COP31 talks close to final deal",
-              "u": "https://www.rte.ie/news/world/2026/1122/1600166-cop31-turkey/"
-            },
-            {
-              "t": "ONU Info – COP31 : le bras de fer sur les énergies fossiles menace l'accord final",
-              "u": "https://news.un.org/fr/story/2026/11/1159882"
-            },
-            {
-              "t": "Ouest-France – Cop31 : au bord de l'impasse, un nouveau texte final proposé mais sans mention des énergies fossiles",
-              "u": "https://www.ouest-france.fr/environnement/cop21/cop31-au-bord-de-limpasse-un-nouveau-texte-final-propose-mais-sans-mention-des-energies-fossiles-6c1643a6-e623-11f1-bd4e-6f30b8f49e21"
-            },
-            {
-              "t": "Le Petit Journal – COP31 sur le climat : les énergies fossiles disparaissent du projet de décision finale",
-              "u": "https://lepetitjournal.com/istanbul/actualites/cop31-sur-le-climat-les-energies-fossiles-disparaissent-du-projet-de-decision-finale-459327"
-            }
-          ],
-          "image": {
-            "u": "https://www.rte.ie/images/002561b9-1600.jpg",
-            "credit": "RTÉ",
-            "alt": "Illustration de l'article de RTÉ"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Crues dans le Pas-de-Calais",
-          "texte": "Après les pluies tombées depuis jeudi, environ 150 communes ont été touchées et près de 850 habitations inondées, selon la préfecture ; près de 800 personnes ont été évacuées, sans victime. La Canche et la Lys restaient en vigilance orange samedi, jour où le nettoyage a commencé.",
-          "src": {
-            "t": "AFP via Orange – Après les pluies, le Pas-de-Calais a encore des crues à gérer",
-            "u": "https://actu.orange.fr/france/apres-les-pluies-le-pas-de-calais-a-encore-des-crues-a-gerer-CNT000002tWfRf.html"
-          }
-        },
-        {
-          "titre": "Primaire de la droite et du centre : nouvelle réunion jeudi",
-          "texte": "Les équipes de Bruno Retailleau (LR), Gabriel Attal (Renaissance) et David Lisnard (Nouvelle Énergie) se retrouvent jeudi 26 novembre ; un scrutin fin janvier est évoqué. Édouard Philippe (Horizons) ne participe pas à ces discussions.",
-          "src": {
-            "t": "BFMTV via Yahoo – Primaire de la droite et du centre : nouvelle réunion",
-            "u": "https://fr.news.yahoo.com/primaire-droite-centre-nouvelle-r%C3%A9union-172138883.html"
-          }
-        },
-        {
-          "titre": "Prisons : le Sénat alerte sur la surpopulation",
-          "texte": "Malgré des crédits de la justice en hausse de 4 % dans le budget 2027, un rapport sénatorial juge « alarmante » l'augmentation de la surpopulation carcérale.",
-          "src": {
-            "t": "Public Sénat – Justice : malgré un budget en hausse, le Sénat alerte sur l'augmentation alarmante de la surpopulation carcérale",
-            "u": "https://www.publicsenat.fr/actualites/institutions/justice-malgre-un-budget-en-hausse-le-senat-alerte-sur-laugmentation-alarmante-de-la-surpopulation-carcerale"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Lun. 23 nov.",
-          "t": "Reprise au Sénat de l'examen de la partie recettes du budget de l'État"
-        },
-        {
-          "d": "Mar. 24 nov.",
-          "t": "Vote solennel de l'Assemblée sur le projet de loi logement ; ouverture du 108e Congrès des maires à Paris (jusqu'au 26)"
-        },
-        {
-          "d": "Mer. 25 nov.",
-          "t": "Audition au Sénat de la ministre déléguée Alice Rufo sur la présence de militaires français en Ukraine"
         },
         {
           "d": "Jeu. 26 nov.",
