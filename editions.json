@@ -97,7 +97,12 @@
               "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
               "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01313527_000002-1-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-11-30-fonction-publique-greve-1er-decembre",
@@ -176,7 +181,12 @@
               "t": "SNES-FSU – Le 1er décembre, dans l'action pour le dégel du point d'indice",
               "u": "https://snes.edu/agissons/campagnes/le-1er-decembre-dans-laction-pour-le-degel-du-point-dindice"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Farticles6medias%2Fa5a%2F962%2Fda17b7001dbc660965d8f58676%2Fmanifestation-salaires-cfdt.jpg?format=1200x630&facedetect=1&quality=85",
+            "credit": "Orange (6Médias avec L'Express)",
+            "alt": "Illustration de l'article de Orange (6Médias avec L'Express)"
+          }
         },
         {
           "id": "2026-11-30-presidentielle-gauche-union",
@@ -255,7 +265,12 @@
               "t": "Public Sénat – Sondage présidentielle 2027 : un second tour Le Pen-Mélenchon assuré, Lisnard confirme sa percée",
               "u": "https://www.publicsenat.fr/actualites/politique/sondage-presidentielle-2027-un-second-tour-le-pen-melenchon-assure-la-droite-et-le-bloc-central-peine-a-remonter-lisnard-confirme-sa-percee"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-07/simonnet%20directive%20pr%C3%A9somption%20%281%29.jpg?itok=HV7hQ1ga",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-11-30-espagne-pp-vox-majorite",
@@ -334,7 +349,12 @@
               "t": "France 24 – Élections en Espagne : la droite (PP) obtient la majorité absolue avec l'extrême droite de Vox",
               "u": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.dhnet.be/resizer/v2/3WN5TIBGNZFJFM3MT67EWMGJPA.jpg?auth=9f4026c4b6e755a8cf694b974ff3b17e9ace136b2d0775d0c118000ea7489ed0&width=1200&height=630&quality=85&focal=3000%2C2000",
+            "credit": "La DH",
+            "alt": "Illustration de l'article de La DH"
+          }
         }
       ],
       "breves": [
