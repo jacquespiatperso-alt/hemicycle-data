@@ -1,6 +1,419 @@
 {
-  "updated": "2026-11-29T06:32:26+01:00",
+  "updated": "2026-11-30T06:26:00+01:00",
   "editions": [
+    {
+      "date": "2026-11-30",
+      "label": "Lundi 30 novembre 2026",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Le Sénat a adopté dimanche la partie recettes du budget, et Sébastien Lecornu ouvre une semaine de tractations pour trouver un compromis à l'Assemblée. Les syndicats de la fonction publique appellent à la grève ce mardi pour le dégel du point d'indice. À gauche, LFI ferme la porte à ses anciens députés, qui réclament une trêve avant 2027. En Europe, la droite espagnole remporte les législatives et obtient la majorité absolue avec Vox.",
+      "stories": [
+        {
+          "id": "2026-11-30-budget-senat-recettes-adoptees",
+          "rubrique": "Budget",
+          "titre": "Budget : le Sénat adopte les recettes par 194 voix contre 119, Lecornu ouvre une semaine de tractations",
+          "chapo": "Après une semaine de débats, les sénateurs ont voté dimanche une partie recettes largement réécrite par la droite et le centre. Le Premier ministre doit maintenant trouver un compromis à l'Assemblée, où il n'a pas de majorité.",
+          "faits": [
+            "Le Sénat a adopté dimanche 29 novembre la première partie du projet de loi de finances pour 2027 par 194 voix contre 119, avec 32 abstentions. LR, les centristes de l'Union centriste et le groupe macroniste RDPI ont voté pour, la gauche contre, les Indépendants et la majorité du RDSE se sont abstenus.",
+            "Selon le ministre des Comptes publics David Amiel, la version sénatoriale porte le déficit à 5,1 % du PIB, soit 0,1 point au-dessus de l'objectif du gouvernement.",
+            "Les sénateurs ont maintenu l'abattement de 10 % sur les pensions en le plafonnant à 1 000 euros par foyer, renoncé à fiscaliser les indemnités des malades en affection de longue durée, rétabli la demi-part des parents isolés et ramené l'effort des collectivités de 5,5 à environ 2,4 milliards d'euros.",
+            "L'examen des dépenses commence ce lundi. Le vote ne rend pas ces mesures applicables : l'Assemblée avait rejeté le texte le 4 novembre, et la navette se poursuit.",
+            "Sébastien Lecornu a promis de recevoir cette semaine les présidents de groupe. Il vise un déficit de 5 % et n'exclut ni le 49.3 ni, en dernier recours, les ordonnances, qui imposeraient la copie initiale du gouvernement."
+          ],
+          "enjeu": "Le gouvernement doit réunir à l'Assemblée assez de soutiens, ou d'abstentions, pour faire passer un budget sans être censuré. Les concessions du Sénat sur les retraités, les malades et les collectivités creusent légèrement le déficit et compliquent la recherche d'économies.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement les budgets d'austérité, qu'il juge faits au détriment des salariés et des retraités, et refuse toute négociation avec le gouvernement.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Le groupe communiste du Sénat (CRCE-K) a voté contre en bloc la partie recettes, comme l'ensemble de la gauche sénatoriale.",
+              "src": "Sénat, scrutin n° 209, 29 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les 62 sénateurs du groupe socialiste ont voté contre. La gauche sénatoriale a dénoncé le prélèvement sur la trésorerie des chèques-vacances, jugé pénalisant pour les familles modestes.",
+              "src": "Sénat, scrutin n° 209 ; Public Sénat, 29 novembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Les 15 sénateurs écologistes, dont Yannick Jadot, ont voté contre. Le Sénat a néanmoins adopté le crédit d'impôt pour les haies proposé par l'écologiste Daniel Salmon.",
+              "src": "Sénat, scrutin n° 209 ; Public Sénat, 29 novembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) assure n'avoir « aucun tabou » ni « aucune ligne rouge », avec un impératif : un budget dans les temps et un déficit de 5 %. Il dit ne pas vouloir de « passage en force ».",
+              "src": "MoneyVox avec AFP, 25 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un compromis budgétaire entre les groupes et pour la réduction du déficit, tout en demandant une répartition juste de l'effort.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Les 14 sénateurs du groupe Les Indépendants, où siègent les élus Horizons, se sont tous abstenus sur la partie recettes.",
+              "src": "Sénat, scrutin n° 209, 29 novembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Christine Lavarde (LR), rapporteure générale, a fait rétablir la demi-part des parents isolés et renoncer à la fiscalisation des indemnités ALD : « nous ne sommes collectivement pas prêts » pour cette mesure. Le groupe LR a voté pour à 120 voix.",
+              "src": "Public Sénat, 29 novembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Sébastien Chenu (RN) annonce que son groupe ne votera pas le budget 2027 en l'état. Il s'oppose à la désindexation des pensions et à la remise en cause de l'abattement des retraités, et laisse ouverte la question d'une censure.",
+              "src": "BFMTV, 29 novembre 2026, via Politique Matin"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des économies sur l'immigration et la dépense publique plutôt que des hausses d'impôts, et se tient à distance des négociations budgétaires.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget : le Sénat adopte la partie recettes du projet de loi de finances",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances"
+            },
+            {
+              "t": "Public Sénat – Budget : que contient la partie recettes adoptée par le Sénat ?",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
+            },
+            {
+              "t": "Sénat – Scrutin n° 209, séance du 29 novembre 2026",
+              "u": "https://www.senat.fr/scrutin-public/2026/scr2026-209.html"
+            },
+            {
+              "t": "MoneyVox (AFP) – Budget 2027 : Lecornu affirme ne pas vouloir d'un « passage en force » et appelle au « compromis »",
+              "u": "https://www.moneyvox.fr/votre-argent/actualites/111416/budget-2027-lecornu-affirme-ne-pas-vouloir-un-passage-en-force-et-appelle-au-compromis"
+            },
+            {
+              "t": "Politique Matin – Interviews politiques du 29 novembre 2026 : Corbière, Agresti-Roubache, Chenu et Morin",
+              "u": "https://www.politiquematin.fr/interviews-politiques-29-novembre-2026"
+            },
+            {
+              "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+              "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-fonction-publique-greve-1er-decembre",
+          "rubrique": "Social",
+          "titre": "Point d'indice gelé : les huit syndicats de la fonction publique appellent à la grève ce mardi",
+          "chapo": "Quatrième journée de mobilisation depuis la rentrée pour les agents publics, qui réclament le dégel de leurs salaires avant la fin du débat budgétaire.",
+          "faits": [
+            "Les huit organisations de la fonction publique (CGT, CFDT, FO, FSU, UNSA, Solidaires, CFE-CGC et FA-FP) appellent à des grèves et rassemblements le mardi 1er décembre, après les journées du 29 septembre, du 5 et du 17 novembre.",
+            "Le 17 novembre, le ministère de l'Intérieur avait compté 146 000 manifestants, la CGT 500 000.",
+            "Les syndicats demandent le dégel et l'indexation du point d'indice, gelé en 2027 comme en 2024, 2025 et 2026, ainsi que l'abrogation du jour de carence. Selon eux, plus de 600 000 agents de catégorie C et B sont au niveau du Smic ou juste au-dessus.",
+            "Matignon a annoncé le 13 novembre une hausse de 8 points du minimum de traitement et des premiers échelons, pour suivre la hausse du Smic. Une réunion avec le cabinet du ministre de l'Action publique a tourné court le 27 novembre, selon le SNES-FSU. L'exécutif doit recevoir les syndicats le 11 décembre."
+          ],
+          "enjeu": "Les syndicats veulent obtenir une enveloppe salariale inscrite dans le budget 2027 avant son adoption. Le gouvernement, qui vise 5 % de déficit, fait de la masse salariale publique l'un de ses leviers d'économies.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les grèves des agents publics, réclame de fortes hausses de salaires et appelle à étendre le mouvement au-delà des journées ponctuelles.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le dégel et l'indexation du point d'indice sur l'inflation, et dénonce la smicardisation des agents publics.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement une revalorisation du point d'indice et voit dans le gel prolongé une dégradation de l'attractivité des services publics.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les revendications salariales des agents et lie la défense des services publics à la transition écologique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant des mesures ciblées sur les plus bas salaires et juge un dégel général du point incompatible avec la trajectoire de déficit.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant reconnaît habituellement le décrochage des rémunérations publiques, tout en plaidant pour des mesures soutenables pour les finances publiques.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une maîtrise de la masse salariale publique et une réforme de l'État plutôt qu'une hausse générale du point d'indice.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant prône habituellement une baisse du nombre de fonctionnaires et défend le jour de carence, en conditionnant les hausses de salaires à des économies.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant se dit habituellement attentif au pouvoir d'achat des agents de catégorie C et critique la gestion des finances publiques par le gouvernement.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une réduction des effectifs administratifs et une baisse de la dépense publique, et se montre réservé sur les grèves.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Orange (6Médias avec L'Express) – L'intersyndicale de la fonction publique lance un nouvel appel à la grève pour le mardi 1er décembre",
+              "u": "https://actu.orange.fr/france/l-intersyndicale-de-la-fonction-publique-lance-un-nouvel-appel-a-la-greve-pour-le-mardi-1er-decembre-l-express-via-6medias-CNT000002tPHEl.html"
+            },
+            {
+              "t": "Public Sénat – Smicardisation, tassement des salaires : les fonctionnaires appellent à la mobilisation",
+              "u": "https://www.publicsenat.fr/actualites/societe/smicardisation-tassement-des-salaires-les-fonctionnaires-appellent-a-la-mobilisation-ce-mardi-17-novembre"
+            },
+            {
+              "t": "SNES-FSU – Le 1er décembre, dans l'action pour le dégel du point d'indice",
+              "u": "https://snes.edu/agissons/campagnes/le-1er-decembre-dans-laction-pour-le-degel-du-point-dindice"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-presidentielle-gauche-union",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Présidentielle : LFI ferme la porte à L'Après, Corbière réclame une « trêve générale » à gauche",
+          "chapo": "Les insoumis refusent de rencontrer leurs anciens députés, qui plaident pour l'unité face au RN. Au centre, la question du candidat reste ouverte.",
+          "faits": [
+            "L'Après, mouvement fondé en 2024 par d'anciens insoumis exclus (Clémentine Autain, Alexis Corbière, Danielle Simonnet, Hendrik Davi, Raquel Garrido), avait demandé à LFI une rencontre bilatérale dans une lettre ouverte publiée le 24 novembre. Manuel Bompard l'a refusée, invoquant un manque de « confiance » et de « cohérence ».",
+            "Dimanche sur franceinfo, Alexis Corbière a appelé à une « trêve générale » à gauche pour préserver ses sièges aux législatives, et dit qu'il voterait Jean-Luc Mélenchon dans un duel face à Marine Le Pen. L'Après doit se prononcer sur sa stratégie les 12 et 13 décembre.",
+            "Jean-Luc Mélenchon est soutenu par Génération.s et par la moitié des députés communistes, et une coalition avec Les Écologistes est en discussion, selon LCP.",
+            "Au centre, la ministre Sabrina Agresti-Roubache a estimé sur Europe 1 qu'aucun prétendant du bloc central n'avait la capacité de rassemblement d'Emmanuel Macron. Hervé Morin (Les Centristes), soutien de David Lisnard, a défendu une primaire de la droite et du centre."
+          ],
+          "enjeu": "Les sondages placent Marine Le Pen et Jean-Luc Mélenchon au second tour, ce qui pousse chaque camp à chercher l'unité. À gauche, la rupture entre LFI et ses dissidents pèse sur les législatives qui suivront ; au centre et à droite, l'absence de candidat unique reste le principal obstacle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement ses propres candidats à la présidentielle et refuse les alliances électorales avec la gauche de gouvernement.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Manuel Bompard (LFI) refuse toute rencontre avec L'Après, faute de « confiance ». Alexis Corbière (L'Après) appelle au contraire à « arrêter le sectarisme » et à une « trêve générale » à gauche.",
+              "src": "LCP, 27 novembre 2026 ; franceinfo, 29 novembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une candidature de gauche capable de gagner au second tour et se tient à distance de Jean-Luc Mélenchon.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le rassemblement de la gauche et des écologistes, et cherche à peser dans les négociations sur le programme et les circonscriptions.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sabrina Agresti-Roubache (Renaissance), ministre déléguée, estime qu'Emmanuel Macron serait le meilleur candidat du camp central s'il pouvait se représenter, et qu'aucun prétendant n'a sa capacité de rassemblement.",
+              "src": "Europe 1, 29 novembre 2026, via Politique Matin"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à l'union du bloc central derrière un candidat unique pour éviter un second tour entre les extrêmes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la candidature d'Édouard Philippe comme la mieux placée pour le bloc central et reste réservé sur l'idée d'une primaire.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) juge nécessaire une primaire de la droite et du centre, « sans doute en début d'année », qu'Édouard Philippe serait selon lui contraint d'accepter.",
+              "src": "Public Sénat, 4 novembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans les divisions de ses adversaires la confirmation de sa position de favori et refuse toute alliance avec la droite parlementaire.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à l'union des droites et critique la stratégie solitaire du RN, tout en présentant son propre candidat.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – « Poursuivre l'esprit des purges » : Danielle Simonnet dénonce le refus de LFI de rencontrer ses anciens députés",
+              "u": "https://lcp.fr/actualites/poursuivre-l-esprit-des-purges-danielle-simonnet-denonce-le-refus-de-lfi-de-rencontrer"
+            },
+            {
+              "t": "Politique Matin – Interviews politiques du 29 novembre 2026 : Corbière, Agresti-Roubache, Chenu et Morin",
+              "u": "https://www.politiquematin.fr/interviews-politiques-29-novembre-2026"
+            },
+            {
+              "t": "Public Sénat – Sondage présidentielle 2027 : un second tour Le Pen-Mélenchon assuré, Lisnard confirme sa percée",
+              "u": "https://www.publicsenat.fr/actualites/politique/sondage-presidentielle-2027-un-second-tour-le-pen-melenchon-assure-la-droite-et-le-bloc-central-peine-a-remonter-lisnard-confirme-sa-percee"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-30-espagne-pp-vox-majorite",
+          "rubrique": "Europe",
+          "titre": "Espagne : la droite l'emporte et obtient la majorité absolue avec l'extrême droite de Vox",
+          "chapo": "Le Parti populaire d'Alberto Núñez Feijóo arrive en tête des législatives anticipées. Avec Vox, il dépasse les 176 sièges nécessaires, une première pour l'extrême droite depuis la fin du franquisme.",
+          "faits": [
+            "Selon des résultats quasi définitifs relayés par France 24, le PP obtient 132 sièges et Vox 52, soit 184 sur 350, au-delà de la majorité absolue de 176. Le PSOE de Pedro Sánchez, deuxième, est nettement battu.",
+            "La participation provisoire approche 80 %, hors vote des Espagnols de l'étranger, en nette hausse par rapport à 2023, selon Le Petit Journal.",
+            "Pedro Sánchez a reconnu une « triste nuit pour notre pays » et promis de revenir au pouvoir « plus tôt que nous ne le pensons ». Emmanuel Macron a félicité Alberto Núñez Feijóo et Giorgia Meloni a salué ses « amis » Feijóo et Abascal.",
+            "Les Cortes doivent se réunir le 23 décembre. Une majorité arithmétique ne vaut pas accord de gouvernement : PP et Vox doivent encore négocier l'investiture."
+          ],
+          "enjeu": "L'entrée de Vox au gouvernement, ou son soutien à un exécutif PP, ferait peser l'extrême droite sur la conduite de la quatrième économie de la zone euro. À dix-sept mois de la présidentielle, chaque camp français y lit un signal.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans la victoire de la droite et de l'extrême droite l'échec des politiques sociales-libérales et appelle à une riposte du mouvement ouvrier.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Manon Aubry (LFI), eurodéputée, dénonce la « déchéance des droites dites républicaines » en Europe, qu'elle juge « sidérante ».",
+              "src": "La DH avec AP, 29 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) estime que la coalition qui s'annonce serait « une catastrophe pour l'Espagne et une très mauvaise nouvelle pour l'Europe ».",
+              "src": "La DH avec AP, 29 novembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant s'inquiète habituellement d'un recul des politiques climatiques et des droits en cas d'alliance avec l'extrême droite, et soutient la gauche espagnole.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement des gouvernements pro-européens et met en garde contre les alliances avec l'extrême droite.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant regrette habituellement la bipolarisation de la vie politique espagnole et plaide pour des majorités pro-européennes sans les extrêmes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant observe habituellement ces scrutins sous l'angle de la stabilité européenne et du redressement économique, sans prendre parti publiquement.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) félicite le chef du PP : selon lui, « les Espagnols ont choisi l'alternance » après huit années marquées par l'immigration et les scandales de corruption.",
+              "src": "La DH avec AP, 29 novembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) estime que « le peuple espagnol a parlé » pour mettre fin au règne de Pedro Sánchez. Marine Le Pen y voit la confirmation d'une « vague patriote » en Europe.",
+              "src": "La DH avec AP, 29 novembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant revendique habituellement une proximité avec Vox sur l'immigration et l'identité, et voit dans sa progression un modèle d'union des droites.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Le Petit Journal – Élections en Espagne : le PP arrive en tête, majorité absolue avec Vox",
+              "u": "https://lepetitjournal.com/madrid/actualites/elections-legislatives-espagne-2026-resultats-460703"
+            },
+            {
+              "t": "La DH – « Super nouvelle », « Combattre les ténèbres », « Triste nuit » : les réactions se multiplient après les résultats en Espagne",
+              "u": "https://www.dhnet.be/actu/monde/2026/11/29/super-nouvelle-combattre-les-tenebres-triste-nuit-les-reactions-se-multiplient-apres-les-resultats-electoraux-en-espagne-K5RXJA7ZTVBRDJRI4GVE36LJ2E/"
+            },
+            {
+              "t": "France 24 – Élections en Espagne : la droite (PP) obtient la majorité absolue avec l'extrême droite de Vox",
+              "u": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Le Sénat refuse de doubler la TVA sur les chaînes payantes",
+          "texte": "Les sénateurs ont maintenu à 10 % la TVA sur les abonnements aux chaînes payantes, que le gouvernement voulait porter à 20 % pour 300 millions d'euros. Ils ont aussi supprimé la réduction d'impôt pour frais de scolarité, qui coûte 450 millions d'euros.",
+          "src": {
+            "t": "Public Sénat – Budget : que contient la partie recettes adoptée par le Sénat ?",
+            "u": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
+          }
+        },
+        {
+          "titre": "Prêt à taux zéro « natalité » : le Sénat élargit le dispositif",
+          "texte": "À l'initiative de Christine Lavarde (LR), le PTZ est ouvert, sous conditions de ressources, à tous les foyers attendant un enfant ou ayant un enfant de moins de trois ans, jusqu'à fin 2030 et dans la limite de 180 000 euros.",
+          "src": {
+            "t": "Public Sénat – Budget : que contient la partie recettes adoptée par le Sénat ?",
+            "u": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
+          }
+        },
+        {
+          "titre": "Ordonnances budgétaires : une arme jamais utilisée",
+          "texte": "Prévues par l'article 47 de la Constitution, les ordonnances permettraient d'appliquer le budget même en cas de censure, mais dans sa version initiale, sans amendements. Gérard Larcher prévient : « Si vous avez les ordonnances, vous aurez la copie initiale du gouvernement ».",
+          "src": {
+            "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+            "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Lun. 30 nov.",
+          "t": "Le Sénat entame l'examen des dépenses du budget de l'État"
+        },
+        {
+          "d": "Lun. 30 nov.",
+          "t": "Nouvelle lecture du budget de la Sécu en commission des affaires sociales de l'Assemblée"
+        },
+        {
+          "d": "Sem. du 30 nov.",
+          "t": "Sébastien Lecornu reçoit les présidents de groupe parlementaire"
+        },
+        {
+          "d": "Mar. 1er déc.",
+          "t": "Journée de grève et de mobilisation dans la fonction publique"
+        },
+        {
+          "d": "Jeu. 3 déc.",
+          "t": "Niche écologiste à l'Assemblée"
+        },
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Budget de la Sécu en séance à l'Assemblée"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "L'exécutif reçoit les syndicats de la fonction publique"
+        },
+        {
+          "d": "12-13 déc.",
+          "t": "L'Après se prononce sur sa stratégie pour 2027"
+        },
+        {
+          "d": "Dim. 13 déc.",
+          "t": "Meeting de David Lisnard à Lyon"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
+        },
+        {
+          "d": "Mer. 23 déc.",
+          "t": "Première réunion des nouvelles Cortes en Espagne"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "label": "Dimanche 29 novembre 2026",
@@ -3379,406 +3792,6 @@
         {
           "d": "Jeu. 26 nov.",
           "t": "Niche parlementaire LR à l'Assemblée ; commission mixte paritaire sur le budget de la Sécu ; débat Lecornu-Larcher en clôture du Congrès des maires ; réunion des équipes Attal, Retailleau et Lisnard sur la primaire"
-        },
-        {
-          "d": "Sam. 28 nov.",
-          "t": "Marches féministes de Nous Toutes, rejointes par les gilets jaunes"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "label": "Lundi 23 novembre 2026",
-      "maj": "Mise à jour à 6 h 31",
-      "intro": "Emmanuel Macron envisage de réunir le Congrès dès janvier pour inscrire une règle d'or budgétaire dans la Constitution, une idée que la droite et le RN se disent prêts à voter. Le préfet Hugues Moutouh, soupçonné de fuites vers le RN, a demandé à être relevé de ses fonctions, et Marine Le Pen dément avoir reçu la moindre information. À droite, David Lisnard essuie les tirs du RN et du centre sur sa conception de la primaire. À l'international, la COP31 s'est achevée sur un échec à Antalya.",
-      "stories": [
-        {
-          "id": "2026-11-23-regle-or-congres",
-          "rubrique": "Budget",
-          "titre": "Règle d'or budgétaire : Macron envisage un Congrès à Versailles dès janvier, la droite et le RN prêts à suivre",
-          "chapo": "Selon La Tribune Dimanche, le chef de l'État réfléchit à faire adopter une révision constitutionnelle votée en 2011 et jamais menée à terme. La gauche dénonce un carcan pour les prochains gouvernements.",
-          "faits": [
-            "Selon La Tribune Dimanche, Emmanuel Macron réfléchit à convoquer le Parlement en Congrès à Versailles pour inscrire une règle d'or budgétaire dans la Constitution, avec un vote possible dès janvier, à quatre mois de la fin du quinquennat. L'Élysée n'a pas commenté.",
-            "Le texte envisagé reprendrait un projet de loi constitutionnelle adopté dans les mêmes termes par l'Assemblée et le Sénat en 2011, sous le gouvernement Fillon, mais jamais soumis au Congrès. Il prévoyait des lois-cadres fixant des trajectoires pluriannuelles de retour à l'équilibre.",
-            "Une révision par le Congrès exige une majorité des trois cinquièmes des suffrages exprimés, atteignable avec le RN, la droite et le bloc central. Selon des sources concordantes citées par l'AFP, le Premier ministre Sébastien Lecornu a entamé des consultations.",
-            "Jordan Bardella avait réclamé le 5 novembre une réforme constitutionnelle d'urgence sur ce point ; Édouard Philippe et Gabriel Attal envisagent eux aussi une règle d'or sous une forme ou une autre."
-          ],
-          "enjeu": "Le projet pourrait réunir une majorité inhabituelle, du bloc central au RN, à cinq mois de la présidentielle. Il pose la question des marges budgétaires laissées au prochain exécutif, alors que l'examen du budget 2027 se poursuit au Sénat.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement toute règle d'équilibre budgétaire, qu'il voit comme une manière de graver l'austérité dans le marbre au détriment des services publics et des salaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI), président de la commission des finances de l'Assemblée, dénonce une « réforme majeure qui limiterait drastiquement la capacité des prochains gouvernements » et rappelle que l'Allemagne a assoupli son frein à l'endettement en 2025.",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le sérieux budgétaire tout en refusant qu'une règle constitutionnelle empêche l'investissement public et la justice fiscale.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux règles budgétaires rigides, qu'il juge incompatibles avec les investissements nécessaires à la transition écologique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance), candidat à la présidentielle, envisage lui aussi d'instaurer une règle d'or budgétaire sous une forme ou une autre, selon l'AFP.",
-              "src": "MoneyVox avec AFP, 22 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant, qui fait de la dette un sujet central, soutient habituellement les mécanismes contraignants de retour à l'équilibre, à condition qu'ils restent applicables.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons), candidat à la présidentielle, envisage lui aussi une règle d'or budgétaire sous une forme ou une autre, selon l'AFP.",
-              "src": "MoneyVox avec AFP, 22 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) juge qu'inscrire la règle d'or dans la Constitution « serait une bonne chose », tout en ironisant sur un président qui a attendu « le dixième budget ultradéficitaire » de son mandat ; il avait plaidé pour un référendum.",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) se dit « heureux » que le chef de l'État semble se rallier à la demande du RN et votera la mesure si elle interdit tout budget aggravant la dette ; Marine Le Pen juge toutefois le texte de 2011 moins abouti que le projet du RN.",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une baisse massive de la dépense publique, notamment sur l'immigration et les aides sociales, et se montre favorable aux règles qui contraignent les déficits.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Boursorama – Budget : Macron envisage d'inscrire une « règle d'or » dans la Constitution",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/budget-macron-envisage-d-inscrire-une-regle-d-or-dans-la-constitution-a358fd34d6d269be04d683313fddb9a5"
-            },
-            {
-              "t": "MoneyVox – Une règle d'or budgétaire dans la Constitution ? Macron réfléchirait à convoquer le Congrès",
-              "u": "https://www.moneyvox.fr/impot/actualites/111357/une-regle-or-budgetaire-dans-la-constitution-macron-reflechirait-a-convoquer-le-congres"
-            },
-            {
-              "t": "Orange Actu – Droite et RN prêts à soutenir un projet de règle d'or budgétaire",
-              "u": "https://actu.orange.fr/france/droite-et-rn-prets-a-soutenir-un-projet-de-regle-d-or-budgetaire-CNT000002tWWir.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.boursorama.com/static/i/content/images/2/0/5/205f7f731e4d65d8590e1ccdaa7bf5c7-1200x800.jpg",
-            "credit": "Boursorama",
-            "alt": "Le président Emmanuel Macron lors de l’inauguration de l’exposition \"Fabriqué en France\" au palais de l’Élysée, à Paris, le 20 novembre 2026 ( POOL / Aurelien Morissard )"
-          }
-        },
-        {
-          "id": "2026-11-23-prefet-moutouh-rn",
-          "rubrique": "Justice",
-          "titre": "Soupçons de fuites vers le RN : le préfet Moutouh demande à partir, Marine Le Pen dément",
-          "chapo": "Un courriel interne du ministère de l'Intérieur, retrouvé chez un proche de Marine Le Pen, est au cœur de l'enquête. Le préfet dénonce une « campagne de déstabilisation ».",
-          "faits": [
-            "Hugues Moutouh, préfet de la région Centre-Val de Loire et secrétaire général du ministère de l'Intérieur d'avril 2025 à mai 2026, est soupçonné d'avoir transmis au RN des informations sur des enquêtes visant le parti. Convoqué vendredi par le ministre Laurent Nuñez, il a demandé samedi à être relevé de ses fonctions.",
-            "Le parquet de Paris a ouvert le 27 juillet une information judiciaire pour violation du secret professionnel, violation du secret de l'enquête et recel. Des perquisitions ont visé début novembre le ministère, le domicile du préfet et le siège du RN. Personne n'a été mis en examen et le préfet est présumé innocent.",
-            "Selon l'AFP, les enquêteurs s'intéressent à un courriel d'une fonctionnaire relatant son audition dans une enquête sur le financement de campagnes du RN, retrouvé lors d'une perquisition chez Frédéric Chatillon, proche de Marine Le Pen. Trois personnes, dont le préfet, y avaient accès.",
-            "La fin de ses fonctions doit être actée par décret en Conseil des ministres."
-          ],
-          "enjeu": "L'affaire touche à la neutralité de la haute administration à quelques mois de la présidentielle, alors que Marine Le Pen est en tête des sondages. L'instruction devra établir si des informations ont bien circulé et par quel canal.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les liens entre l'appareil d'État, la police et l'extrême droite, qu'il juge structurels.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant, qui accuse régulièrement le ministère de l'Intérieur de partialité à son égard, réclame habituellement une transparence totale sur l'usage des informations sensibles de l'État.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la neutralité républicaine de la haute fonction publique et sur l'indépendance des enquêtes judiciaires.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à protéger l'indépendance de la justice et à garantir l'impartialité des hauts fonctionnaires face aux partis.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'exemplarité de l'administration et laisse la justice établir les faits, tout en soulignant la gravité de toute fuite au profit d'un parti.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la déontologie publique et le respect de la présomption d'innocence dans les affaires en cours d'instruction.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur l'autorité de l'État et la loyauté des hauts fonctionnaires, en laissant la justice se prononcer.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement la présomption d'innocence et le devoir de réserve des préfets, en appelant à ne pas instrumentaliser les enquêtes en période électorale.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) affirme n'avoir « jamais reçu d'informations confidentielles » ni en avoir demandé au préfet ; le député Jean-Philippe Tanguy (RN) parle de « rumeurs sans fondement en pleine campagne électorale ».",
-              "src": "Euronews avec AFP, 22 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement ce qu'il présente comme un acharnement judiciaire et médiatique contre la droite nationale.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Euronews – France : soupçonné de fuites au profit du RN, un préfet de région demande à être relevé de ses fonctions",
-              "u": "https://fr.euronews.com/2026/11/22/france-soupconne-de-fuites-au-profit-du-rn-un-prefet-de-region-demande-a-etre-releve-de-se"
-            },
-            {
-              "t": "Orange Actu – Enquête RN : un mail au cœur des soupçons pesant sur le préfet Moutouh",
-              "u": "https://actu.orange.fr/france/enquete-rn-un-mail-au-coeur-des-soupcons-pesant-sur-le-prefet-moutouh-CNT000002tXcZ9.html"
-            },
-            {
-              "t": "Acteurs publics – En pleine tourmente, le préfet Hugues Moutouh demande à être relevé de ses fonctions",
-              "u": "https://acteurspublics.fr/articles/en-pleine-tourmente-le-prefet-hugues-moutouh-demande-a-etre-releve-de-ses-fonctions/"
-            }
-          ],
-          "image": {
-            "u": "https://images.euronews.com/articles/stories/10/00/31/66/1200x675_cmsv2_ea819ef6-0aaf-521a-a29a-e738517b6ac4-10003166.jpg",
-            "credit": "Euronews",
-            "alt": "Soupçons de fuites : Marine Le Pen dit n'avoir \"jamais reçu d'informations confidentielles\" du préfet Moutouh"
-          }
-        },
-        {
-          "id": "2026-11-23-primaire-lisnard",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Primaire de la droite et du centre : Lisnard sous le feu du RN et du centre, Zemmour lance sa campagne",
-          "chapo": "Le maire de Cannes veut ouvrir la primaire à Éric Zemmour, contre l'avis de ses partenaires. Le candidat de Reconquête a tenu samedi son premier meeting à Toulon.",
-          "faits": [
-            "David Lisnard, maire de Cannes et ancien LR, défend une primaire ouverte à Éric Zemmour, qu'il présente comme un « pré-premier tour ». Bruno Retailleau, Gabriel Attal et le président du Sénat Gérard Larcher s'y opposent ; Édouard Philippe refuse toute primaire.",
-            "Selon un sondage Ifop pour Le Figaro, David Lisnard arriverait en tête d'une telle primaire avec 29 %, devant Édouard Philippe (28 %) si celui-ci y participait.",
-            "David Lisnard refuse de s'engager à soutenir le vainqueur et de dire qui il choisirait au second tour face à Marine Le Pen ou Jean-Luc Mélenchon. Il brigue aussi un troisième mandat à la tête de l'Association des maires de France, dont le résultat est attendu mercredi.",
-            "Samedi à Toulon, Éric Zemmour a tenu son premier meeting de campagne et promis de supprimer l'Arcom, qui a saisi la justice après certains de ses propos. Les sondages le créditent de 3 à 4 %."
-          ],
-          "enjeu": "La question du périmètre de la primaire, jusqu'à Reconquête ou non, divise la droite et le centre avant la réunion des équipes prévue jeudi. Elle dessine aussi la frontière entre droite et RN à cinq mois du premier tour.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les primaires comme des mécanismes de sélection internes aux partis de gouvernement et dénonce le rapprochement entre droite et extrême droite.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement la recomposition à droite comme une convergence des programmes libéraux et identitaires contre laquelle il se pose en alternative.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement toute porosité entre la droite républicaine et l'extrême droite et appelle à un cordon sanitaire clair.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les programmes de dérégulation, notamment sur les codes de l'environnement et de l'urbanisme, et l'ouverture de la droite à l'extrême droite.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) s'oppose, comme Bruno Retailleau, à l'intégration d'Éric Zemmour dans la primaire de la droite et du centre, selon l'AFP.",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Marc Fesneau, président du groupe MoDem à l'Assemblée, accuse David Lisnard de préparer « la grande alliance avec l'extrême droite ».",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) refuse de participer à toute primaire, selon l'AFP.",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "David Lisnard (Nouvelle Énergie, ex-LR) assure que la « porte est fermée » au RN et qu'il ne gouvernera pas avec lui ; Bruno Retailleau et Gérard Larcher (LR) refusent d'ouvrir la primaire à Éric Zemmour.",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) qualifie David Lisnard de « macroniste masqué » ; Marine Le Pen critique sa volonté de passer le code du travail « à la broyeuse », qui laisserait selon elle les travailleurs « totalement démunis ».",
-              "src": "AFP, 22 novembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Éric Zemmour (Reconquête) se présente en « candidat de la liberté, la liberté de penser, la liberté de parler » face à un « totalitarisme d'atmosphère » et promet de supprimer l'Arcom.",
-              "src": "AFP, 22 novembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Orange Actu – Attaqué par le RN et le centre, Lisnard ne lâche rien sur la primaire",
-              "u": "https://actu.orange.fr/politique/attaque-par-le-rn-et-le-centre-lisnard-ne-lache-rien-sur-la-primaire-CNT000002tZCNA.html"
-            },
-            {
-              "t": "Orange Actu – Le Pen attaque Lisnard et son projet de « broyer » le code du travail",
-              "u": "https://actu.orange.fr/france/le-pen-attaque-lisnard-et-son-projet-de-quot-broyer-quot-le-code-du-travail-CNT000002tY5An.html"
-            },
-            {
-              "t": "Orange Actu – Zemmour se pose en « candidat de la liberté de parler » face « au totalitarisme d'atmosphère »",
-              "u": "https://actu.orange.fr/politique/zemmour-se-pose-en-quot-candidat-de-la-liberte-de-parler-quot-face-quot-au-totalitarisme-d-atmosphere-quot-CNT000002tWgNs.html"
-            }
-          ],
-          "image": {
-            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Fafp-news%2F6eca56f0-9fb5-47fd-8bf0-18fdb4897771.jpg?format=1200x630&facedetect=1&quality=85",
-            "credit": "Orange Actu",
-            "alt": "Illustration de l'article de Orange Actu"
-          }
-        },
-        {
-          "id": "2026-11-23-cop31-echec",
-          "rubrique": "International",
-          "titre": "Climat : la COP31 s'achève sur un échec à Antalya, faute d'accord sur les énergies fossiles",
-          "chapo": "L'Union européenne et plusieurs pays ont rejeté un projet de déclaration qui ne mentionnait pas les énergies fossiles. Paris « regrette profondément » et donne rendez-vous à Addis-Abeba.",
-          "faits": [
-            "La COP31, réunie à Antalya (Turquie), s'est achevée dimanche sans déclaration politique après le rejet par l'Union européenne et d'autres pays, dont Panama, les îles Marshall, Vanuatu et le Belize, d'un projet de décision finale qui ne mentionnait pas les énergies fossiles.",
-            "Après deux semaines de négociations et 48 heures de prolongation, elle devient la plus longue conférence climat de l'ONU. Seuls des textes techniques ont été adoptés. L'Arabie saoudite s'opposait à toute mention explicite des fossiles ; les États-Unis étaient absents.",
-            "Le projet rejeté prévoyait notamment de porter la part de l'électricité à 35 % de la consommation finale d'énergie d'ici 2035. Le secrétaire général de l'ONU, António Guterres, s'est dit profondément frustré.",
-            "La ministre de la Transition écologique, Monique Barbut, « regrette profondément » l'absence d'accord, juge que le texte faisait une place disproportionnée au captage du carbone et appelle à « faire mieux à Addis-Abeba », lieu de la COP32."
-          ],
-          "enjeu": "L'échec fragilise le multilatéralisme climatique, déjà privé des États-Unis, et met l'Union européenne face au choix de bloquer plutôt que d'accepter un texte jugé en recul. La préparation de la COP32 en Éthiopie part d'un terrain affaibli.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans l'échec des COP la preuve que le capitalisme et les intérêts pétroliers sont incompatibles avec la lutte contre le réchauffement.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à une planification écologique et à une sortie rapide des énergies fossiles, et dénonce le poids des lobbys pétroliers dans les négociations.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un multilatéralisme climatique ambitieux et une Europe moteur de la sortie des énergies fossiles et de la solidarité avec les pays du Sud.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant fait habituellement de la sortie des énergies fossiles une ligne rouge et appelle l'Europe à accélérer sa propre transition, quel que soit le résultat des COP.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'Accord de Paris et le rôle moteur de l'Union européenne, en s'appuyant sur le nucléaire et l'électrification pour sortir des fossiles.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Accord de Paris et une diplomatie climatique européenne exigeante, attentive au financement de l'adaptation.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une écologie de la décarbonation fondée sur le nucléaire et l'innovation, dans le cadre européen et multilatéral.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la décarbonation par le nucléaire, en refusant que les engagements climatiques pèsent sur la compétitivité de l'industrie et de l'agriculture françaises.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les grandes conférences internationales sur le climat et privilégie une écologie de proximité, le nucléaire et le refus de normes jugées punitives.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement sceptique envers les COP et les objectifs climatiques internationaux, qu'il juge coûteux pour l'économie française.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Orange Actu – Climat : la COP31 échoue devant la division des pays sur les énergies fossiles",
-              "u": "https://actu.orange.fr/economie/climat-la-cop31-echoue-devant-la-division-des-pays-sur-les-energies-fossiles-CNT000002tWRJX.html"
-            },
-            {
-              "t": "Boursorama – La COP31 s'achève sur un échec, la sortie des énergies fossiles au cœur des désaccords",
-              "u": "https://www.boursorama.com/bourse/actualites/la-cop31-s-acheve-sur-un-echec-la-sortie-des-energies-fossiles-au-coeur-des-desaccords-7284d1ba0c5c781b9d3569a9133324a8"
-            },
-            {
-              "t": "Ministère de la Transition écologique – COP31 : la France déplore l'échec des négociations face à l'urgence climatique",
-              "u": "https://www.ecologie.gouv.fr/presse/cop31-france-deplore-lechec-negociations-face-lurgence-climatique"
-            }
-          ],
-          "image": {
-            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Fafp-news%2F4561d5cd-f88e-43d6-8c72-45eb181be40a.jpg?format=1200x630&facedetect=1&quality=85",
-            "credit": "Orange Actu",
-            "alt": "Illustration de l'article de Orange Actu"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Pologne : les engins tombés vendredi étaient des missiles russes",
-          "texte": "Le parquet de Lublin a annoncé dimanche que les trois objets tombés vendredi dans le sud-est de la Pologne étaient des missiles de croisière Kh-101 fabriqués en Russie, sans faire de blessés. Varsovie évoque une possible provocation, au moment d'exercices de la Coalition des volontaires.",
-          "src": {
-            "t": "Orange Actu – Les objets volants tombés en Pologne étaient des missiles de croisière fabriqués en Russie",
-            "u": "https://actu.orange.fr/monde/les-objets-volants-tombes-en-pologne-etaient-des-missiles-de-croisiere-fabriques-en-russie-CNT000002tZ0oi.html"
-          }
-        },
-        {
-          "titre": "Crues dans le Pas-de-Calais : une décrue très lente",
-          "texte": "La situation n'est « pas totalement stabilisée », selon le préfet. Depuis jeudi, 800 personnes ont été évacuées et 850 logements inondés ; la Canche restait dimanche en vigilance orange crues.",
-          "src": {
-            "t": "Orange Actu – Crues dans le Pas-de-Calais : la situation n'est « pas totalement stabilisée », annonce le préfet",
-            "u": "https://actu.orange.fr/france/crues-dans-le-pas-de-calais-la-situation-n-est-quot-pas-totalement-stabilisee-quot-annonce-le-prefet-CNT000002tXctm.html"
-          }
-        },
-        {
-          "titre": "Présidentielle : la CFDT veut déplacer le second tour",
-          "texte": "Marylise Léon, secrétaire générale de la CFDT, appelle à changer la date de la présidentielle pour éviter un second tour le 2 mai, au lendemain du 1er-Mai.",
-          "src": {
-            "t": "Orange Actu – Présidentielle : Marylise Léon appelle à changer la date pour éviter un second tour le 2 mai",
-            "u": "https://actu.orange.fr/france/presidentielle-marylise-leon-appelle-a-changer-la-date-pour-eviter-un-second-tour-le-2-mai-CNT000002tWi4q.html"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Lun. 23 nov.",
-          "t": "Reprise au Sénat de l'examen de la partie recettes du budget de l'État"
-        },
-        {
-          "d": "Mar. 24 nov.",
-          "t": "Vote solennel de l'Assemblée sur le projet de loi logement ; ouverture du 108e Congrès des maires à Paris (jusqu'au 26)"
-        },
-        {
-          "d": "Mer. 25 nov.",
-          "t": "Élection à la présidence de l'Association des maires de France ; audition au Sénat de la ministre déléguée Alice Rufo sur la présence de militaires français en Ukraine"
-        },
-        {
-          "d": "Jeu. 26 nov.",
-          "t": "Commission mixte paritaire sur le budget de la Sécu ; réunion des équipes Attal, Retailleau et Lisnard sur la primaire ; niche parlementaire LR à l'Assemblée"
         },
         {
           "d": "Sam. 28 nov.",
