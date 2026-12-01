@@ -88,7 +88,12 @@
               "t": "France 24 – La France entre en récession, le PIB continue de reculer",
               "u": "https://www.france24.com/fr/france/20261127-la-france-entre-en-r%C3%A9cession-le-pib-continue-de-reculer"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-08/AFP__20260722__HL_CSCHMITT_3240100__v1__HighRes__FrancePoliticsGovernmentMinistersEl.jpg?itok=xK6aKabf",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-01-greve-fonction-publique",
@@ -167,7 +172,12 @@
               "t": "Horizon Actu – Grève du 1er décembre : où auront lieu les manifestations dans le Nord-Pas-de-Calais",
               "u": "https://www.horizonactu.fr/actualite-50686-mobilisation-greve-du-1er-decembre-ou-auront-lieu-les-manifestations-et-quelles-perturbations-dans-le-nord-pas-de-calais"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/11/2c58c2556e7ad446793f5ead0141be01f3074009.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-01-sarkozy-appel-libye",
@@ -246,7 +256,12 @@
               "t": "Orange – Entre critiques et railleries, la classe politique réagit à la condamnation de Nicolas Sarkozy (septembre 2025)",
               "u": "https://actu.orange.fr/politique/entre-critiques-et-railleries-la-classe-politique-reagit-a-la-condamnation-de-nicolas-sarkozy-magic-CNT000002kTR7X.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.timefrance.fr/wp-content/uploads/2025/11/gettyimages-2237305765-e1796053696983.jpg",
+            "credit": "TIME France",
+            "alt": "Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme"
+          }
         },
         {
           "id": "2026-12-01-rima-hassan-condamnee",
@@ -324,7 +339,12 @@
               "t": "Planet.fr – Rima Hassan : l'eurodéputée LFI finalement condamnée pour apologie du terrorisme",
               "u": "https://www.planet.fr/rima-hassan-leurodeputee-lfi-finalement-condamnee-pour-apologie-du-terrorisme-a-minima.3000609.817022.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-04/rima%20hassan%20juin%202024.jpg?itok=qMQoSlZH",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-01-estonie-frontiere-russie",
@@ -402,7 +422,12 @@
               "t": "RTS – L'Estonie ferme sa frontière avec la Russie pour au moins 6 mois",
               "u": "https://www.rts.ch/info/monde/2026/article/l-estonie-ferme-sa-frontiere-avec-la-russie-pour-au-moins-6-mois-29433045.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/01/34/57/1200x675_cmsv2_78a5cb38-d06d-5e74-b180-63ddad3f4494-10013457.jpg",
+            "credit": "Euronews",
+            "alt": "Estonie : derniers passages vers la Russie avant la fermeture de la frontière après un sabotage présumé"
+          }
         }
       ],
       "breves": [
