@@ -1,6 +1,483 @@
 {
-  "updated": "2026-11-30T06:26:00+01:00",
+  "updated": "2026-12-01T06:28:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-01",
+      "label": "Mardi 1er décembre 2026",
+      "maj": "Mise à jour à 6 h 28",
+      "intro": "Sébastien Lecornu reçoit cette semaine les partis un par un pour sauver son budget, et le PS menace déjà de le censurer. Les fonctionnaires sont appelés à la grève ce mardi pour le dégel du point d'indice. Côté justice, Nicolas Sarkozy est condamné en appel à cinq ans ferme dans l'affaire libyenne et Rima Hassan à six mois avec sursis. À l'international, l'Estonie ferme sa frontière avec la Russie.",
+      "stories": [
+        {
+          "id": "2026-12-01-budget-consultations-matignon",
+          "rubrique": "Budget",
+          "titre": "Budget : Lecornu reçoit les partis un par un, le PS menace de censurer un budget « régressif »",
+          "chapo": "Après le vote des recettes au Sénat, le Premier ministre a ouvert lundi soir avec les socialistes une semaine de consultations à Matignon. Communistes et RN sont reçus ce mardi.",
+          "faits": [
+            "Sébastien Lecornu reçoit les forces politiques du lundi 30 novembre au jeudi 3 décembre : le PS lundi soir (Olivier Faure, Boris Vallaud, Patrick Kanner), le PCF puis le RN mardi, les Écologistes puis les groupes du bloc central mercredi, les groupes du socle commun au Sénat puis LFI jeudi.",
+            "Le Premier ministre a écrit aux parlementaires en proposant cinq thèmes de compromis (agriculture, lycéens et étudiants, pouvoir d'achat, collectivités, logement), à condition de ne pas dépasser 5 % de déficit public.",
+            "Le ministre des Comptes publics David Amiel prévoit désormais 5,1 % de déficit en 2027 et juge les hypothèses économiques de septembre dépassées. L'Insee a confirmé un nouveau recul du PIB au troisième trimestre, et S&P a placé vendredi la note de la France sous perspective négative.",
+            "Au Sénat, l'examen des dépenses a commencé lundi ; le vote sur l'ensemble du texte est prévu le 9 décembre. L'Assemblée avait rejeté la partie recettes début novembre."
+          ],
+          "enjeu": "Sans majorité, le gouvernement cherche au minimum une abstention des socialistes pour éviter une censure. La taxation des très hauts patrimoines reste le principal point de blocage avec le PS, à cinq mois de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement les budgets de rigueur, qu'il juge payés par les salariés, et refuse de négocier avec le gouvernement ; il appelle plutôt à la mobilisation sociale.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une hausse de la fiscalité sur les plus riches et les grandes entreprises, refuse les économies sur les services publics et défend la censure d'un gouvernement qu'il juge illégitime.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Olivier Faure (PS) prévient : « En l'état, je ne vois pas comment nous ne censurerions pas » ce « projet de budget régressif ». Il pose comme condition un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros.",
+              "src": "franceinfo, 30 novembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une fiscalité plus forte sur les hauts patrimoines et les activités polluantes, et s'oppose aux coupes dans les crédits de la transition écologique et des collectivités.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Mathieu Lefèvre (Renaissance), porte-parole du gouvernement, juge un compromis « indispensable » : « Une présidentielle sans budget n'arriverait pas à mettre en œuvre les promesses faites aux Français ».",
+              "src": "France 2, 30 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un compromis budgétaire avec les oppositions modérées et pour un effort partagé de réduction de la dette, y compris par une contribution des plus aisés.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une baisse des dépenses publiques plutôt qu'une hausse des impôts, et se montre réservé sur les concessions fiscales accordées à la gauche.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Philippe Juvin (LR), rapporteur général du budget à l'Assemblée, avertit : « Sans mesure de correction, le budget 2027 serait insincère ».",
+              "src": "LCP, 30 novembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Sébastien Chenu (RN) annonce que son groupe votera contre le budget et dit que le RN « ne s'interdit rien » sur la censure. Il veut un budget « qu'on puisse modifier immédiatement si Marine Le Pen est élue ».",
+              "src": "LCP, 30 novembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement de fortes baisses d'impôts financées par des économies sur l'immigration, les aides sociales et le fonctionnement de l'État, et s'oppose à tout compromis avec la gauche.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Budget 2027 : Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
+              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
+            },
+            {
+              "t": "franceinfo – Budget 2027 : « En l'état, je ne vois pas comment nous ne censurerions pas », déclare Olivier Faure",
+              "u": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html"
+            },
+            {
+              "t": "Touch Actu – Budget 2027 : le PS menace de censure, Faure à Matignon",
+              "u": "https://touch-actu.fr/actualites/portraits-politiques-9043-budget-2027-olivier-faure-menace-de-censurer-le-ps-recu-a-matignon-ce-lundi-soir"
+            },
+            {
+              "t": "France 24 – La France entre en récession, le PIB continue de reculer",
+              "u": "https://www.france24.com/fr/france/20261127-la-france-entre-en-r%C3%A9cession-le-pib-continue-de-reculer"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-greve-fonction-publique",
+          "rubrique": "Social",
+          "titre": "Point d'indice : journée de grève dans la fonction publique, des appels aussi dans le privé",
+          "chapo": "Les syndicats de la fonction publique appellent à la grève et à manifester ce mardi pour le dégel du point d'indice. Écoles, cantines et crèches pourraient être perturbées, peu de gêne attendue dans les trains.",
+          "faits": [
+            "L'intersyndicale de la fonction publique appelle à la grève ce mardi 1er décembre dans les trois versants (État, territoriale, hospitalière). La CGT, la CFDT et l'UNSA appellent aussi les salariés du privé à rejoindre les cortèges.",
+            "Les syndicats réclament le dégel et l'indexation du point d'indice : « Sans dégel de la valeur du point d'indice, les 5,8 millions d'agents publics continueront à perdre en pouvoir d'achat », écrivent-ils. Le gouvernement a annoncé le 13 novembre 8 points supplémentaires pour les agents les moins payés, mais refuse une hausse générale.",
+            "À la SNCF, seule la CGT Cheminots s'associe au mouvement et attend « peu de perturbations ». Dans les écoles, des fermetures de cantines et de garderies sont annoncées dans plusieurs communes. À Paris, le cortège doit relier République à Nation.",
+            "Le gouvernement doit recevoir les syndicats le 11 décembre. Les élections professionnelles de la fonction publique se tiennent du 3 au 10 décembre."
+          ],
+          "enjeu": "C'est la quatrième journée de mobilisation de l'automne dans la fonction publique, à la veille des élections professionnelles. Le dégel du point d'indice coûterait plusieurs milliards à un budget que le gouvernement veut tenir à 5 % de déficit.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les grèves des agents publics, appelle à les reconduire et réclame une hausse générale des salaires indexée sur les prix.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les mobilisations des fonctionnaires, réclame le dégel et l'indexation du point d'indice et l'abrogation du jour de carence.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une revalorisation du point d'indice et dénonce l'érosion du pouvoir d'achat des agents publics, tout en appelant à une négociation salariale.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les revendications salariales des agents, en particulier dans l'éducation, la santé et les collectivités, et défend le renforcement des services publics.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les mesures ciblées sur les bas salaires et juge une hausse générale du point d'indice incompatible avec le redressement des comptes publics.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement au dialogue social et à des revalorisations ciblées, tout en soulignant la contrainte budgétaire.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant privilégie habituellement la maîtrise de la masse salariale publique et une rémunération davantage liée au mérite plutôt qu'une hausse uniforme du point d'indice.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la réduction des effectifs et de la dépense publique, et s'oppose à une hausse générale du point d'indice sans réformes en contrepartie.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dit habituellement soutenir le pouvoir d'achat des agents de terrain, tout en promettant des économies sur l'administration et l'immigration ; il reste à distance des cortèges syndicaux.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant prône habituellement une réduction du nombre de fonctionnaires et de la dépense publique, et critique les grèves dans les services publics.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio – Grève du 1er décembre : le point d'indice au cœur des revendications des fonctionnaires",
+              "u": "https://www.sudradio.fr/sud-radio/greve-du-1er-decembre-le-degel-du-point-dindice-au-coeur-des-revendications-des-fonctionnaires"
+            },
+            {
+              "t": "24matins – Grève du 1er décembre, qui sera touché et à quoi s'attendre mardi",
+              "u": "https://www.24matins.fr/greve-du-1er-decembre-qui-sera-touche-et-a-quoi-sattendre-mardi-1424885"
+            },
+            {
+              "t": "Horizon Actu – Grève du 1er décembre : où auront lieu les manifestations dans le Nord-Pas-de-Calais",
+              "u": "https://www.horizonactu.fr/actualite-50686-mobilisation-greve-du-1er-decembre-ou-auront-lieu-les-manifestations-et-quelles-perturbations-dans-le-nord-pas-de-calais"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-sarkozy-appel-libye",
+          "rubrique": "Justice",
+          "titre": "Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme, sans retour en détention",
+          "chapo": "La cour d'appel de Paris a confirmé lundi la peine de première instance pour association de malfaiteurs. L'ancien président se pourvoit en cassation, ce qui suspend la prison.",
+          "faits": [
+            "La cour d'appel de Paris a condamné lundi 30 novembre Nicolas Sarkozy à cinq ans d'emprisonnement ferme pour association de malfaiteurs, comme en première instance en septembre 2025. Elle n'a prononcé aucun mandat de dépôt.",
+            "La cour a reconnu un « pacte corruptif » avec la Libye, mais l'a relaxé de corruption passive, couverte par l'immunité présidentielle, ainsi que de financement illégal de campagne et de recel de détournement de fonds publics. Le parquet général avait requis sept ans.",
+            "Elle a confirmé cinq ans d'inéligibilité et prononcé une interdiction de vote de cinq ans avec exécution provisoire. Son avocat, Christophe Ingrain, a annoncé un pourvoi en cassation, qui suspend la peine de prison.",
+            "Claude Guéant est condamné à cinq ans de prison, Brice Hortefeux à deux ans ferme aménageables à domicile, Alexandre Djouhri à cinq ans dont deux avec sursis probatoire."
+          ],
+          "enjeu": "La décision confirme pour la première fois en appel la culpabilité d'un ancien chef de l'État dans le dossier libyen. Le pourvoi reporte l'exécution de la peine de prison de plusieurs mois, et un autre volet de l'affaire doit être jugé en 2027.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans ces affaires la preuve des liens entre le pouvoir politique et l'argent, et dénonce une justice plus clémente pour les puissants que pour les classes populaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Après la condamnation de première instance, Manuel Bompard (LFI) reprochait à la droite son changement de discours sur le « soi-disant laxisme de la justice » quand « ce sont eux et leurs amis » qui sont condamnés.",
+              "src": "6Médias, 26 septembre 2025"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur le respect des décisions de justice et l'indépendance des magistrats, et défend un renforcement des règles sur le financement des campagnes.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant l'exigence d'exemplarité des responsables publics et dénonce les attaques contre les juges après la condamnation d'élus.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement le respect de l'autorité judiciaire et la présomption d'innocence jusqu'à une décision définitive, sans commenter le fond.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant, attaché à la moralisation de la vie publique, rappelle habituellement que la justice doit passer pour tous, et laisse les voies de recours s'exercer.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant s'en tient habituellement au respect des décisions de justice et des droits de la défense, sans prendre position sur le fond.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Après le jugement de première instance, Bruno Retailleau (LR) avait dit ne pas douter que Nicolas Sarkozy saurait « faire prévaloir son innocence » en appel ; plusieurs élus LR avaient dénoncé une peine excessive.",
+              "src": "6Médias, 26 septembre 2025"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Après la première instance, Marine Le Pen (RN) avait critiqué non la culpabilité mais « la généralisation de l'exécution provisoire », qu'elle juge contraire au double degré de juridiction.",
+              "src": "6Médias, 26 septembre 2025"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une justice politisée, tout en rappelant ses critiques envers la droite au pouvoir sous Nicolas Sarkozy.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "TIME France – Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
+              "u": "https://www.timefrance.fr/politique/financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme/"
+            },
+            {
+              "t": "France 24 – Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation",
+              "u": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012"
+            },
+            {
+              "t": "Orange – Entre critiques et railleries, la classe politique réagit à la condamnation de Nicolas Sarkozy (septembre 2025)",
+              "u": "https://actu.orange.fr/politique/entre-critiques-et-railleries-la-classe-politique-reagit-a-la-condamnation-de-nicolas-sarkozy-magic-CNT000002kTR7X.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-rima-hassan-condamnee",
+          "rubrique": "Justice",
+          "titre": "Rima Hassan condamnée à six mois avec sursis pour apologie du terrorisme, sans inéligibilité",
+          "chapo": "Le tribunal correctionnel de Paris a sanctionné lundi l'eurodéputée LFI pour un message publié en mars sur X. Sa défense conteste la culpabilité mais relève l'absence d'inéligibilité.",
+          "faits": [
+            "Le tribunal correctionnel de Paris a condamné lundi 30 novembre Rima Hassan, eurodéputée LFI, à six mois d'emprisonnement avec sursis pour apologie du terrorisme. Le parquet avait requis dix mois avec sursis et deux ans d'inéligibilité.",
+            "Les poursuites portaient sur un message publié sur X en mars 2026, faisant référence à Kōzō Okamoto, seul survivant du commando de l'attentat de l'aéroport de Lod (26 morts en 1972). Le message, vite supprimé, a été vu plus de 250 000 fois.",
+            "Son avocat, Vincent Brengarth, se dit « consterné » par la déclaration de culpabilité mais note qu'il n'y a « strictement aucune conséquence » sur son mandat. À l'audience, Rima Hassan avait dénoncé une « tentative d'intimidation »."
+          ],
+          "enjeu": "Le jugement relance le débat sur les limites de la liberté d'expression et l'usage du délit d'apologie du terrorisme contre des responsables politiques. Il touche une figure de LFI à l'approche de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les poursuites pour apologie du terrorisme visant les soutiens de la cause palestinienne, qu'il considère comme une criminalisation de l'opinion.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon et les dirigeants de LFI ont dénoncé un acharnement d'État visant, selon eux, à faire taire les voix contestataires.",
+              "src": "Planet.fr, 30 novembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement le respect des décisions de justice, tout en se montrant attentif à la liberté d'expression, et prend ses distances avec certaines prises de position de LFI sur le Proche-Orient.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté d'expression et s'inquiète d'un usage extensif du délit d'apologie du terrorisme, tout en condamnant toute justification d'attentats.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement le respect des décisions de justice et reproche à LFI une ambiguïté face au terrorisme.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement que la justice est indépendante et que la liberté d'expression a des limites fixées par la loi.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les prises de position de LFI sur le Proche-Orient et soutient une application ferme du délit d'apologie du terrorisme.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une plus grande fermeté contre l'apologie du terrorisme, y compris par des peines d'inéligibilité pour les élus condamnés.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant accuse habituellement LFI de complaisance envers l'islamisme et le terrorisme, et juge les peines prononcées dans ce type d'affaires trop légères.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement LFI comme un relais de l'islamisme et réclame des sanctions plus lourdes, dont l'inéligibilité.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Procès pour apologie du terrorisme : Rima Hassan condamnée à six mois de prison avec sursis",
+              "u": "https://lcp.fr/actualites/proces-pour-apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec"
+            },
+            {
+              "t": "Ouest-France – Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d'inéligibilité",
+              "u": "https://www.ouest-france.fr/politique/la-france-insoumise/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-dineligibilite-7879db08-ec95-11f1-8e4e-f44a9b15a834"
+            },
+            {
+              "t": "Planet.fr – Rima Hassan : l'eurodéputée LFI finalement condamnée pour apologie du terrorisme",
+              "u": "https://www.planet.fr/rima-hassan-leurodeputee-lfi-finalement-condamnee-pour-apologie-du-terrorisme-a-minima.3000609.817022.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-01-estonie-frontiere-russie",
+          "rubrique": "International",
+          "titre": "L'Estonie ferme sa frontière avec la Russie pour au moins six mois après un sabotage présumé",
+          "chapo": "Tallinn a fermé lundi soir ses points de passage routiers et piétons, après une tentative d'incendie d'une usine de drones attribuée à Moscou. La Russie dénonce un « nouveau rideau de fer ».",
+          "faits": [
+            "Les points de passage routiers et piétons entre l'Estonie et la Russie, dont celui de Narva, ont fermé lundi 30 novembre à 19 heures, heure locale, pour au moins six mois. Seule une liaison ferroviaire de marchandises reste ouverte.",
+            "Tallinn invoque une tentative d'incendie, déjouée début novembre, contre une usine de drones près de la capitale, qu'elle attribue à Moscou. Le Premier ministre Kristen Michal estime que « la Russie intensifie ses attaques en Estonie et partout en Europe ».",
+            "Moscou rejette les accusations, dénonce un « nouveau rideau de fer » et met en garde contre un risque de « guerre ouverte ». À Narva, ville de 50 000 habitants à plus de 95 % russophones, la mairie demande une dérogation pour ses habitants."
+          ],
+          "enjeu": "La fermeture illustre la montée des actions hybrides attribuées à la Russie sur le flanc est de l'OTAN, où la France déploie des soldats en Estonie. Les ministres des Affaires étrangères de l'Alliance se réunissent mercredi à Bruxelles.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos l'OTAN et la Russie, dénonce l'escalade militaire et s'oppose au réarmement européen.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les ingérences russes mais met en garde contre l'escalade, plaide pour la diplomatie et critique l'alignement sur l'OTAN.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant affiche habituellement sa solidarité avec les pays baltes face aux menaces russes et soutient le renforcement de la défense européenne.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement fermement les alliés baltes et l'Ukraine, et réclame des sanctions plus dures contre la Russie, notamment sur l'énergie.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la solidarité avec les alliés de l'OTAN, la présence militaire française sur le flanc est et une défense européenne renforcée face à la Russie.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la solidarité européenne avec les pays baltes et une réponse coordonnée de l'Union aux menaces hybrides russes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une hausse de l'effort de défense et une ligne ferme face à la Russie au sein de l'OTAN.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les engagements de la France dans l'OTAN et la fermeté face aux menaces russes, tout en insistant sur la souveraineté nationale en matière de défense.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les atteintes à la souveraineté des États mais met en garde contre toute escalade avec la Russie et contre l'envoi de troupes françaises dans un conflit.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à éviter l'escalade avec la Russie, critique l'OTAN et le soutien à l'Ukraine, et privilégie une diplomatie de puissance.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – Estonie : derniers passages vers la Russie avant la fermeture de la frontière après un sabotage présumé",
+              "u": "https://fr.euronews.com/2026/11/30/estonie-derniers-passages-vers-la-russie-avant-la-fermeture-de-la-frontiere-apres-un-sabot"
+            },
+            {
+              "t": "France 24 – L'Estonie a fermé sa frontière avec la Russie sur fond de tensions régionales",
+              "u": "https://www.france24.com/fr/europe/20261129-l-estonie-s-appr%C3%AAte-%C3%A0-fermer-sa-fronti%C3%A8re-avec-la-russie"
+            },
+            {
+              "t": "RTS – L'Estonie ferme sa frontière avec la Russie pour au moins 6 mois",
+              "u": "https://www.rts.ch/info/monde/2026/article/l-estonie-ferme-sa-frontiere-avec-la-russie-pour-au-moins-6-mois-29433045.html"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "RSF demande à l'Arcom de suspendre CNews un mois",
+          "texte": "Reporters sans frontières a saisi l'Arcom le 26 novembre pour réclamer la suspension de CNews pendant un mois, en invoquant un manque de pluralisme. La chaîne dénonce « l'acharnement » de RSF. Sébastien Chenu (RN) a pris lundi la défense de CNews.",
+          "src": {
+            "t": "The Media Leader – RSF demande à l'Arcom de suspendre CNews pendant un mois",
+            "u": "https://fr.themedialeader.com/rsf-demande-a-larcom-de-suspendre-cnews-pendant-un-mois/"
+          }
+        },
+        {
+          "titre": "« Viande dopée » : le Brésil accuse Macron de désinformation",
+          "texte": "Emmanuel Macron a qualifié de « dopée » la viande brésilienne le 25 novembre devant des représentants agricoles à l'Élysée. Le ministère brésilien de l'Agriculture dénonce une « désinformation » et des « pressions protectionnistes ». L'UE a suspendu en septembre plusieurs produits animaux brésiliens.",
+          "src": {
+            "t": "Orange – « Viande dopée » : le Brésil qualifie la déclaration d'Emmanuel Macron de « désinformation »",
+            "u": "https://actu.orange.fr/international/viande-dopee-le-bresil-qualifie-la-declaration-d-emmanuel-macron-de-desinformation-l-express-via-6medias-CNT000002u5kBV.html"
+          }
+        },
+        {
+          "titre": "Note de la France : S&P passe la perspective en négatif",
+          "texte": "S&P a maintenu vendredi la note A+ de la France mais l'a assortie d'une perspective négative. L'agence prévoit 5,3 % de déficit en 2027 sans nouvelles mesures. Roland Lescure y voit « un signal très clair qu'il faut qu'on ait un budget ».",
+          "src": {
+            "t": "Europe Business News – Note de la France : S&P conserve le A+ mais passe la perspective en négatif",
+            "u": "https://europe-business-news.com/30/11/2026/note-france-sp-perspective-negative-a-plus/"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Mar. 1er déc.",
+          "t": "Grève et manifestations dans la fonction publique"
+        },
+        {
+          "d": "Mar. 1er déc.",
+          "t": "Le PCF puis le RN reçus à Matignon sur le budget"
+        },
+        {
+          "d": "Mer. 2 déc.",
+          "t": "Les Écologistes puis les groupes du bloc central reçus à Matignon"
+        },
+        {
+          "d": "Mer. 2 déc.",
+          "t": "Réunion des ministres des Affaires étrangères de l'OTAN à Bruxelles"
+        },
+        {
+          "d": "Jeu. 3 déc.",
+          "t": "Socle commun du Sénat puis LFI reçus à Matignon ; niche écologiste à l'Assemblée"
+        },
+        {
+          "d": "3-10 déc.",
+          "t": "Élections professionnelles dans la fonction publique"
+        },
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Budget de la Sécu en séance à l'Assemblée"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "L'exécutif reçoit les syndicats de la fonction publique"
+        },
+        {
+          "d": "12-13 déc.",
+          "t": "L'Après se prononce sur sa stratégie pour 2027"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "label": "Lundi 30 novembre 2026",
@@ -3261,569 +3738,6 @@
         {
           "d": "Dim. 13 déc.",
           "t": "Vote des adhérents écologistes sur une alliance avec LFI pour la présidentielle"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "label": "Mardi 24 novembre 2026",
-      "maj": "Mise à jour à 6 h 32",
-      "intro": "Au Sénat, la droite a rendu imposables les indemnités maladie de longue durée et alourdi la fiscalité des indemnités de départ, tout en allégeant les donations familiales. La règle d'or voulue par Emmanuel Macron trouve des soutiens au RN et chez LR, mais le calendrier interroge. Les députés LR préparent une niche consacrée à la sécurité, le sommet Choose France affiche 42,5 milliards d'investissements, et un sondage Odoxa place David Lisnard devant Édouard Philippe. À l'international, Volodymyr Zelensky réclame une négociation à quatre avec l'Europe.",
-      "stories": [
-        {
-          "id": "2026-11-24-senat-fiscalite-ald-indemnites",
-          "rubrique": "Budget",
-          "titre": "Budget 2027 : le Sénat rend imposables les indemnités maladie de longue durée et taxe davantage les indemnités de départ",
-          "chapo": "En poursuivant l'examen de la partie recettes, la majorité sénatoriale a durci plusieurs mesures du gouvernement, tout en allégeant la fiscalité des donations familiales. La gauche dénonce un budget qui frappe les malades et les salariés.",
-          "faits": [
-            "Lundi, le Sénat a adopté par 194 voix contre 146 un amendement de la rapporteure générale Christine Lavarde (LR), aussi porté par des centristes, qui rend les indemnités journalières versées pour une affection de longue durée intégralement imposables, au lieu de la moitié prévue par le gouvernement. Les indemnités liées aux accidents du travail et maladies professionnelles sont aussi visées ; le gouvernement s'en est remis à la sagesse du Sénat.",
-            "Les sénateurs ont voté l'article 2, qui plafonne à 48 060 euros (un plafond annuel de la Sécurité sociale) l'exonération des indemnités de rupture, quel que soit le motif du départ. L'exonération coûtait 1,379 milliard d'euros en 2024 selon l'IGF et l'IGAS ; l'exécutif en attend 380 millions d'économies en 2027. L'application est fixée au 1er janvier 2027, sans rétroactivité.",
-            "Le Sénat a supprimé la réduction d'impôt pour frais de scolarité (61 euros par collégien, 153 par lycéen, 183 par étudiant, soit 450 millions d'euros au total) et la demi-part des parents ayant élevé seuls un enfant au moins cinq ans.",
-            "À l'inverse, il a étendu à toute l'année 2027 l'allègement des donations familiales : seuil d'exonération porté de 31 865 à 50 000 euros et taux de 6 % jusqu'à 100 000 euros pour les dons d'argent aux descendants majeurs, avec un plafond de 200 000 euros par bénéficiaire."
-          ],
-          "enjeu": "La droite sénatoriale veut réduire le déficit en rognant les niches fiscales, au risque d'alourdir la note de ménages fragiles. Ces choix devront survivre à la navette et à la commission mixte paritaire, avant le vote solennel du Sénat prévu le 9 décembre.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement toute imposition des revenus de remplacement des salariés malades ou licenciés et réclame à la place une taxation des grandes fortunes et des profits.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Pierre Barros (PCF) estime que la stabilité fiscale promise « s'arrête à la porte du cabinet médical ». Son collègue communiste Pascal Savoldelli a tenté, sans succès, de supprimer l'allègement des donations.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Patrick Kanner (PS) a lancé à la rapporteure : « Votre amendement est dégueulasse ». Thierry Cozic (PS) rappelle que 87 % des Français héritent de moins de 100 000 euros dans leur vie, pour contester l'allègement des donations.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Grégory Blanc (Les Écologistes) reproche à la droite d'« aller fiscaliser ceux qui sont en souffrance » et juge l'allègement des donations réservé à ceux qui sont « bien nés ».",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le ministre des Comptes publics David Amiel (Renaissance) défend le plafonnement des indemnités de départ : « Il faut vraiment percevoir des indemnités très importantes pour avoir un impact significatif ».",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la réduction des niches fiscales pour redresser les comptes, tout en demandant que l'effort épargne les ménages modestes et les malades.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Emmanuel Capus (Horizons) s'oppose à la hausse sur les indemnités de départ, « encore une augmentation d'impôt », et juge la suppression de la réduction pour frais de scolarité une « économie de bouts de chandelles ».",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "La rapporteure générale Christine Lavarde (LR) justifie ses amendements par l'état des comptes : « on a 3600 milliards de dettes ». Sa collègue Marie-Do Aeschlimann (LR) dit pourtant que le débat sur les indemnités de départ lui « donne la nausée ».",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Edwige Diaz (RN) voit dans l'imposition des indemnités maladie de longue durée « une sacrée mauvaise surprise » pour des personnes déjà « frappées par des malheurs de la vie ». Le groupe RN-UDR a voté contre l'amendement.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement des économies sur les dépenses publiques, l'immigration et les aides sociales plutôt que des hausses d'impôts sur les salariés, et défend l'allègement de la transmission familiale.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 : le Sénat vote la fiscalisation intégrale des indemnités pour affections de longue durée",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-la-fiscalisation-integrale-des-indemnites-pour-affections-de-longue-duree"
-            },
-            {
-              "t": "Public Sénat – « Ce débat me donne la nausée » : le Sénat alourdit la fiscalité des indemnités de départ des salariés",
-              "u": "https://www.publicsenat.fr/actualites/economie/ce-debat-me-donne-la-nausee-le-senat-alourdit-la-fiscalite-des-indemnites-de-depart-des-salaries"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : le Sénat supprime la réduction d'impôt sur le revenu pour frais de scolarité",
-              "u": "https://www.publicsenat.fr/actualites/education/budget-2027-le-senat-supprime-la-reduction-dimpot-sur-le-revenu-pour-frais-de-scolarite"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : le Sénat allège la fiscalité des donations familiales",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-allege-la-fiscalite-des-donations-familiales"
-            }
-          ]
-        },
-        {
-          "id": "2026-11-24-regle-or-reactions",
-          "rubrique": "Budget",
-          "titre": "Règle d'or : Le Pen et Retailleau prêts à voter, Larcher s'interroge sur le calendrier, la gauche ironise",
-          "chapo": "Au lendemain des révélations sur un possible Congrès à Versailles en janvier, Emmanuel Macron juge le débat « pas illégitime ». Le projet divise jusque dans les rangs de ceux qui en approuvent le principe.",
-          "faits": [
-            "Dans Le Figaro, Emmanuel Macron estime que la règle d'or « n'est pas illégitime » et qu'elle « peut être une idée à explorer » s'il reste de la volatilité sur les taux d'ici janvier. Selon l'exécutif, des préconsultations sont menées par le Premier ministre ; l'entourage de Gérard Larcher dit n'avoir eu « pas de contact à ce jour » avec l'Élysée.",
-            "Le texte de 2011 n'interdit pas les déficits : il crée des lois-cadres d'au moins trois ans fixant chaque année un plafond de dépenses et un minimum de mesures nouvelles en recettes. Sans loi-cadre applicable, aucun budget ne pourrait être adopté, et le Conseil constitutionnel contrôlerait les lois de finances.",
-            "Son adoption exige les trois cinquièmes des suffrages exprimés au Congrès. Selon Public Sénat, cette majorité serait atteinte de peu avec le RN, la droite et le centre, à une dizaine ou une vingtaine de voix près.",
-            "Le Parlement suspend ses travaux le 28 février en raison de la présidentielle. Pour s'appliquer avant, une première loi-cadre devrait être votée d'ici là, ce qui rend probable une première application après l'élection."
-          ],
-          "enjeu": "L'exécutif veut rassurer les marchés à quelques mois de la fin du quinquennat ; ses adversaires y voient un geste tardif d'un président qui n'a pas tenu l'équilibre. Le vote du RN serait décisif et donnerait au parti un rôle de faiseur de majorité constitutionnelle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant combat habituellement toute règle d'équilibre budgétaire, qu'il considère comme une inscription de l'austérité dans la Constitution au détriment des services publics.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Le sénateur communiste Pascal Savoldelli (PCF) juge « quand même osé », en plein débat budgétaire, de proposer de réfléchir à une règle d'or.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Patrick Kanner (PS) reproche au président de vouloir « agiter le débat politique » au lieu de « fermer le banc dans le calme » ; le vote des socialistes relèvera d'« une décision politique » des instances du parti.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux règles d'équilibre budgétaire rigides, jugées incompatibles avec les investissements nécessaires à la transition écologique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le ministre de l'Économie Roland Lescure (Renaissance) plaide pour « créer une forme de consensus » afin de « montrer aux investisseurs » l'engagement du Parlement, tout en notant que « plafonner le déficit, c'est un peu interdire la fièvre ».",
-              "src": "Franceinfo, cité par Public Sénat, 23 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant fait habituellement de la réduction de la dette un impératif et soutient le principe d'une règle de retour à l'équilibre, à condition qu'elle fasse l'objet d'un large accord.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) soutient le principe : son programme prévoit de « contraindre le gouvernement et le Parlement » à revenir à l'équilibre. Il n'a pas réagi directement au projet de Congrès.",
-              "src": "LCP, 23 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) juge qu'inscrire la règle d'or dans la Constitution « serait une bonne chose », tout en regrettant qu'on attende « le dixième budget ultra-déficitaire ». Gérard Larcher (LR) y est favorable sur le principe mais s'interroge sur le moment choisi, selon son entourage.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) affirme sur France 2 : « C'est nous qui l'avons demandée. Ce serait dommage qu'on ne la soutienne pas », tout en jugeant le texte de 2011 moins abouti que la proposition du RN.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une baisse drastique de la dépense publique et approuve le principe de budgets à l'équilibre, tout en se montrant méfiant envers les initiatives d'Emmanuel Macron.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « Il se fout de la gueule du monde » : la règle d'or budgétaire évoquée par Emmanuel Macron laisse dubitatif",
-              "u": "https://www.publicsenat.fr/actualites/politique/il-se-fout-de-la-gueule-du-monde-la-regle-dor-budgetaire-evoquee-par-emmanuel-macron-laisse-dubitatif"
-            },
-            {
-              "t": "LCP – Règle d'or : que prévoit vraiment le texte qu'Emmanuel Macron envisage de faire adopter ?",
-              "u": "https://lcp.fr/actualites/regle-d-or-que-prevoit-vraiment-le-texte-qu-emmanuel-macron-envisage-de-faire-adopter"
-            },
-            {
-              "t": "LCP – Finances publiques : pourquoi Emmanuel Macron rouvre le débat sur la règle d'or de 2011",
-              "u": "https://lcp.fr/actualites/finances-publiques-pourquoi-emmanuel-macron-rouvre-le-debat-sur-la-regle-d-or-de-2011"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/Macron-avion-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-24-niche-lr-securite",
-          "rubrique": "Sécurité",
-          "titre": "Peines planchers, responsabilité pénale à 16 ans : les députés LR consacrent leur niche de jeudi à la sécurité",
-          "chapo": "À moins de cinq mois de la présidentielle, le groupe Droite républicaine inscrit quatre textes répressifs sur neuf à sa journée réservée du 26 novembre. La gauche doute de leur constitutionnalité.",
-          "faits": [
-            "Le texte de Patrick Hetzel (LR), adopté en commission, rétablit des peines planchers dès la première condamnation pour violences volontaires : 5, 7 ou 10 ans selon que le crime est puni de 15, 20 ou 30 ans de réclusion. Des peines planchers avaient existé sous Nicolas Sarkozy avant d'être abrogées sous François Hollande.",
-            "Éric Pauget (LR) propose une responsabilité pénale complète dès 16 ans et jusqu'à 5 ans de prison et 75 000 euros d'amende pour les parents de mineurs récidivistes ; son texte a été adopté en commission mais amputé d'un de ses principaux articles.",
-            "Deux textes, rejetés en commission, visent à suspendre les prestations sociales : jusqu'à un an pour les auteurs d'exactions en manifestation (Corentin Le Fur), jusqu'à trois ans pour les fraudeurs multirécidivistes (Nicolas Ray), ce dernier issu d'une mission menée avec le député RN Jocelyn Dessigny.",
-            "Le groupe LR est présidé par Laurent Wauquiez. Le RN n'avait inscrit qu'un texte sécuritaire lors de sa propre niche, en octobre."
-          ],
-          "enjeu": "La droite cherche à reprendre l'initiative sur un terrain que le RN lui dispute avant 2027. L'issue dépendra du vote du bloc central et du RN, et du temps disponible dans une journée de niche souvent écourtée par l'obstruction.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les peines planchers et la baisse de l'âge de la responsabilité pénale, et dénonce la suspension des aides comme une punition collective des familles pauvres.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "François Piquemal (LFI) a lancé aux députés LR, lors de l'examen en commission : « Vous êtes en train de courir après le Rassemblement national ».",
-              "src": "LCP, 23 novembre 2026 (propos de la semaine précédente)"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux peines automatiques au nom de l'individualisation des peines et doute de la constitutionnalité de la suspension des prestations sociales.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant combat habituellement les peines planchers et la pénalisation accrue des mineurs, et privilégie la prévention et l'éducation.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la fermeté pénale, notamment sur les mineurs, mais se montre réservé sur les peines automatiques, que le Conseil constitutionnel encadre strictement.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant est habituellement attaché à l'individualisation des peines et réservé sur les peines planchers, tout en soutenant une réponse pénale plus rapide.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement une forte fermeté pénale et une réponse plus rapide aux violences des mineurs, et se montre ouvert à des peines minimales.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Patrick Hetzel (LR) défend ses peines planchers : « On ne devrait pas avoir besoin de frapper deux fois pour aller en prison une première fois ».",
-              "src": "LCP, 23 novembre 2026 (exposé des motifs)"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement le rétablissement des peines planchers, la majorité pénale à 16 ans et la suppression des aides aux fraudeurs, et vote en général ce type de textes.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des peines minimales obligatoires, l'abaissement de la majorité pénale et la suppression des aides sociales aux délinquants.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Suspension des prestations sociales, peines planchers, responsabilité pénale à 16 ans : les députés LR à l'offensive sur la sécurité",
-              "u": "https://lcp.fr/actualites/suspension-des-prestations-sociales-peines-planchers-responsabilite-penale-a-16-ans-les"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-06/Police-IMG_4105.jpg?itok=F7RQ2x1_",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-24-choose-france-airbus",
-          "rubrique": "Économie",
-          "titre": "Choose France : 42,5 milliards d'euros d'investissements annoncés, Macron promet 350 millions à la recherche aéronautique",
-          "chapo": "La deuxième édition française du sommet de l'attractivité a réuni 253 entreprises. Le matin, le chef de l'État était chez Airbus, près de Toulouse.",
-          "faits": [
-            "Le sommet « Choose France – Édition France », ouvert lundi à Paris par les ministres Roland Lescure et Sébastien Martin, recense 273 projets portés par 253 entreprises françaises, pour 42,5 milliards d'euros. 81 projets sont nouveaux (14,9 milliards) et environ 30 % bénéficient d'un soutien public.",
-            "ADP (9,5 milliards pour les aéroports parisiens) et RTE (8 milliards) représentent à eux seuls 41 % de l'enveloppe. Figurent aussi une usine de biocarburants pour l'aviation d'Elyse Energy (1,6 milliard) et près de 300 millions d'investissements de L'Oréal. Aucun chiffre d'emplois n'a été communiqué.",
-            "À l'usine Airbus de Blagnac, Emmanuel Macron a annoncé 350 millions d'euros « sanctuarisés » pour le Conseil pour la recherche aéronautique civile (Corac), consacrés à la décarbonation de l'aviation. L'Élysée avait promis 300 millions en 2023, une promesse non tenue en 2024 et 2025.",
-            "Le président a chiffré la filière à 230 000 emplois directs et 4 % du PIB ; l'aviation pèse 6 % des émissions de gaz à effet de serre du pays."
-          ],
-          "enjeu": "L'exécutif veut afficher une France attractive malgré l'instabilité politique et budgétaire. Ses adversaires interrogent la part de projets déjà connus et le coût public des soutiens accordés.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement ces sommets comme des vitrines pour grands groupes financées par l'argent public, sans garantie sur l'emploi ni sur les salaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement des annonces jugées recyclées et réclame que les aides publiques aux entreprises soient conditionnées à l'emploi et à la transition.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant salue habituellement les investissements industriels mais demande davantage de conditions sociales et environnementales aux aides publiques.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en doute la compatibilité des investissements aéroportuaires et aéronautiques avec les objectifs climatiques, tout en soutenant les projets de décarbonation.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le ministre de l'Économie Roland Lescure (Renaissance) se félicite d'une édition record : « On a à la fois plus de projets, plus de montants investis ».",
-              "src": "Franceinfo, cité par LCP, 23 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la politique d'attractivité et de réindustrialisation menée depuis 2017, en insistant sur l'irrigation des territoires.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant approuve habituellement la politique d'attractivité et plaide pour une simplification accrue des procédures d'implantation industrielle.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant reconnaît habituellement le succès de l'attractivité tout en estimant que la fiscalité et les normes pèsent encore trop sur les entreprises.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement des sommets jugés de communication et défend un patriotisme économique centré sur les PME et la préférence nationale dans la commande publique.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une baisse massive des impôts de production et des normes, qu'il juge plus efficace que les annonces d'investissement.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Emmanuel Macron annonce 350 millions d'investissement dans la recherche aéronautique à Toulouse",
-              "u": "https://www.publicsenat.fr/actualites/economie/emmanuel-macron-annonce-350-millions-dinvestissement-dans-la-recherche-aeronautique-a-toulouse"
-            },
-            {
-              "t": "LCP – Sommet « Choose France » : que recouvrent les 42,5 milliards d'euros d'investissements annoncés ?",
-              "u": "https://lcp.fr/actualites/sommet-choose-france-que-recouvrent-les-425-milliards-d-euros-d-investissements-annonces"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01318685_000091-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-24-presidentielle-odoxa-generations",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Présidentielle : Lisnard dépasse Philippe en popularité, Génération.s se range derrière Mélenchon",
-          "chapo": "Un sondage Odoxa montre qu'aucun candidat ne suscite plus d'adhésion que de rejet. À gauche, Génération.s rejoint la candidature insoumise.",
-          "faits": [
-            "Selon le baromètre Odoxa-Mascaret (1 005 personnes interrogées en ligne les 18 et 19 novembre), David Lisnard recueille 26 % d'adhésion (+4 points), devant Édouard Philippe (23 %), une première. Il est le seul, avec Édouard Philippe, à devancer Marine Le Pen dans un duel de second tour (5 points d'écart pour lui, 4 pour Édouard Philippe) ; entre 29 % et 42 % des sondés ne choisissent aucun des deux candidats selon les duels.",
-            "Pour la première fois, aucun candidat ne suscite plus de satisfaction que de mécontentement en cas de victoire : 51 % pour Marine Le Pen, 50 % pour Édouard Philippe, 68 % pour Jean-Luc Mélenchon.",
-            "Les adhérents de Génération.s ont voté à 85 % pour soutenir Jean-Luc Mélenchon, en échange d'un accord législatif ; selon Paul Vannier (LFI), 12 circonscriptions leur seraient réservées. La députée Sophie Taillé-Polian, ex-Génération.s, est exclue de l'accord.",
-            "Candidat et président sortant de l'AMF, David Lisnard dit trouver Sarah Knafo (Reconquête) « brillante » et son discours économique « très proche du mien », mais écarte tout rapprochement."
-          ],
-          "enjeu": "La recomposition se poursuit à droite autour de la question de la primaire, et à gauche autour de la candidature de Jean-Luc Mélenchon. Le niveau de rejet de tous les candidats annonce un second tour par défaut.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ses propres candidatures et refuse de se ranger derrière les candidats des partis de gauche institutionnels.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Paul Vannier (LFI) a indiqué que douze circonscriptions seraient réservées à Génération.s aux législatives, dans le cadre de l'accord autour de « l'Avenir en commun ».",
-              "src": "AFP, cité par LCP, 23 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une candidature sociale-démocrate distincte de LFI et refuse de se ranger derrière Jean-Luc Mélenchon.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) s'est dite prête à négocier une coalition avec LFI, selon LCP.",
-              "src": "LCP, 23 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) soutient l'organisation d'une primaire de la droite et du centre, avec Bruno Retailleau, selon Public Sénat.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un rassemblement du centre autour d'une candidature unique et reste réservé sur une primaire étendue à la droite dure.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) refuse le principe d'une primaire et a présenté le 18 novembre un programme prévoyant notamment 45 ans de cotisations pour la retraite.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) soutient une primaire de la droite et du centre mais s'oppose à l'inclusion d'Éric Zemmour souhaitée par David Lisnard.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant l'avance de Marine Le Pen au premier tour et présente les débats de primaire comme une recomposition de l'ancien système.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'union des droites et se dit favorable à une primaire ouverte qui inclurait Éric Zemmour.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Sondage : au deuxième tour, seuls David Lisnard et Édouard Philippe seraient préférés à Marine Le Pen",
-              "u": "https://www.publicsenat.fr/actualites/politique/sondage-au-deuxieme-tour-seuls-david-lisnard-et-edouard-philippe-seraient-preferes-a-marine-le-pen"
-            },
-            {
-              "t": "LCP – Présidentielle : Génération.s officialise son soutien à Jean-Luc Mélenchon",
-              "u": "https://lcp.fr/actualites/presidentielle-generations-officialise-son-soutien-a-jean-luc-melenchon-445502"
-            },
-            {
-              "t": "Public Sénat – Présidentielle 2027 : David Lisnard confirme sa dynamique et devance Édouard Philippe",
-              "u": "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-david-lisnard-confirme-sa-dynamique-et-devance-edouard-philippe"
-            },
-            {
-              "t": "Public Sénat – Sondage : le vainqueur de la présidentielle de 2027 devrait susciter plus de rejet que d'adhésion",
-              "u": "https://www.publicsenat.fr/actualites/politique/sondage-le-vainqueur-de-lelection-presidentielle-de-2027-devrait-susciter-plus-de-rejet-que-dadhesion"
-            },
-            {
-              "t": "Public Sénat – David Lisnard admet des convergences avec Sarah Knafo mais écarte tout rapprochement",
-              "u": "https://www.publicsenat.fr/actualites/politique/elle-a-un-discours-economique-tres-proche-du-mien-david-lisnard-admet-des-convergences-avec-sarah-knafo-mais-ecarte-tout-rapprochement"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01292547_000004-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-24-ukraine-europe-table",
-          "rubrique": "International",
-          "titre": "Ukraine : Zelensky veut une réunion à quatre avec l'Europe « dès demain » et relance le débat sur l'OTAN",
-          "chapo": "Devant l'assemblée parlementaire de l'OTAN réunie à Berlin, le président ukrainien a demandé que les Européens rejoignent sans attendre la table des négociations avec Washington et Moscou.",
-          "faits": [
-            "Lundi, par visioconférence, Volodymyr Zelensky a appelé à une réunion quadripartite Ukraine, Europe, États-Unis, Russie « dès que possible », se disant prêt « dès demain ». Selon lui, les partenaires souhaitent l'organiser avant Noël.",
-            "Jusqu'ici, l'Europe n'a été que consultée dans les pourparlers sous médiation américaine. Le 19 novembre à Berlin, les Européens ont désigné une équipe commune de sept représentants (France, Royaume-Uni, Allemagne, Pologne, Italie, institutions de l'UE et OTAN), et les émissaires américains ont appelé Moscou à accepter leur présence.",
-            "Zelensky a de nouveau plaidé pour l'adhésion à l'OTAN : « L'Otan est la solution ». Le secrétaire général Mark Rutte a répondu que tous les alliés n'y sont pas favorables pour le moment ; Moscou en fait une ligne rouge. Washington a évoqué la semaine dernière une protection équivalente à l'article 5 en cas de paix.",
-            "Le président ukrainien réclame des garanties précises : quels pays aideraient l'Ukraine en cas de nouvelle attaque, quelles troupes seraient déployées et à quel coût."
-          ],
-          "enjeu": "Pour Paris, l'enjeu est que la sécurité européenne ne se décide pas sans les Européens. Le sujet divise la classe politique française à cinq mois de la présidentielle, notamment sur l'aide à Kiev.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement l'invasion russe tout en rejetant l'OTAN et l'augmentation des dépenses militaires, et appelle à la solidarité avec les travailleurs ukrainiens et russes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) a défendu l'idée d'un référendum sur le statut du Donbass dans le cadre d'un règlement de paix, ce que le ministre Jean-Noël Barrot lui a vivement reproché.",
-              "src": "Euronews, 8 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement fermement l'Ukraine, la présence de l'Europe aux négociations et des garanties de sécurité solides contre toute nouvelle agression.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un soutien sans faille à l'Ukraine et refuse toute paix imposée qui récompenserait l'agression russe.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Emmanuel Macron (Renaissance) a réclamé à Berlin que l'Ukraine, l'Europe, les États-Unis et la Russie négocient à la même table : « L'Europe n'est pas un sujet sur un menu de discussions ».",
-              "src": "Euronews, 19 novembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Le ministre des Affaires étrangères Jean-Noël Barrot (MoDem) affirme qu'aucun accord touchant à « l'architecture de sécurité européenne » ne peut être conçu ou discuté sans les Européens.",
-              "src": "Euronews, 8 novembre 2026"
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine et plaide pour une défense européenne renforcée et des garanties de sécurité crédibles.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine et la participation de l'Europe aux négociations, tout en restant réservé sur une adhésion rapide de Kiev à l'OTAN ou à l'Union européenne.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) a déclaré mi-octobre qu'elle couperait l'aide financière française à l'Ukraine, estimée à 6 milliards d'euros par an, ce à quoi Volodymyr Zelensky a répondu qu'elle « ne maîtrise pas bien certains détails ».",
-              "src": "Euronews, 8 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à l'adhésion de l'Ukraine à l'OTAN et à l'UE, et prône une négociation rapide pour mettre fin à la guerre.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "La DH (AFP) – Paix en Ukraine : Zelensky veut l'Europe à la table des négociations et relance le débat sur l'Otan",
-              "u": "https://www.dhnet.be/actu/monde/2026/11/23/paix-en-ukraine-zelensky-veut-leurope-a-la-table-des-negociations-et-relance-le-debat-sur-lotan-XE5LKFSDMBESZF6XR3UX75TJU4/"
-            },
-            {
-              "t": "La Libre – Zelensky veut des négociations de paix incluant l'Europe « le plus tôt possible »",
-              "u": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/11/23/zelensky-veut-des-negociations-de-paix-incluant-leurope-le-plus-tot-possible-UXKWKL4WAFBPRM4VMOTOHE7EEA/"
-            },
-            {
-              "t": "Euronews – Les dirigeants européens rejettent tout « Yalta 2.0 » sur l'Ukraine",
-              "u": "https://fr.euronews.com/2026/11/19/les-dirigeants-europeens-rejettent-tout-yalta-20-sur-lukraine"
-            },
-            {
-              "t": "Euronews – Ukraine : les Européens s'invitent à la table des négociations à Abu Dhabi, annonce Barrot",
-              "u": "https://fr.euronews.com/2026/11/08/ukraine-les-europeens-sinvitent-a-la-table-des-negociations-a-abu-dhabi-annonce-barrot"
-            }
-          ],
-          "image": {
-            "u": "https://www.dhnet.be/resizer/v2/MIK7QIJ4VVD4TKGBBO7VLIQYIE.jpg?auth=0f48941d5f1e47610d1a553a60d38346ebceab498d20cb5c6602612a7459bf44&width=1200&height=630&quality=85&focal=2465%2C1640",
-            "credit": "La DH (AFP)",
-            "alt": "Illustration de l'article de La DH (AFP)"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Le 108e Congrès des maires s'ouvre à Paris",
-          "texte": "Le Congrès de l'AMF se tient jusqu'à jeudi à la Porte de Versailles sur le thème « Regagnons nos libertés ». Le vote pour la présidence de l'association, entre le sortant David Lisnard (106 parrainages) et Philippe Laurent, maire de Sceaux (13), se déroule en ligne jusqu'à mercredi 13 h. Jeudi, Sébastien Lecornu débattra avec Gérard Larcher et le président de l'AMF.",
-          "src": {
-            "t": "Maire-info – Le 108e Congrès des maires de France s'ouvre aujourd'hui",
-            "u": "https://www.maire-info.com/congra-s-de-lamf/le-108e-congra-s-des-maires-de-france-souvre-aujourdhui-art26-31312"
-          }
-        },
-        {
-          "titre": "Mairie de Limoges : dons défiscalisés à 75 %",
-          "texte": "Le Sénat a adopté un amendement du gouvernement portant à 75 % la réduction d'impôt sur les dons des particuliers pour reconstruire l'hôtel de ville de Limoges, incendié lors des violences du 17 octobre. Plusieurs sénateurs LR ont jugé qu'il revenait à l'État, et non aux contribuables, d'assumer la reconstruction.",
-          "src": {
-            "t": "Public Sénat – Incendie de la mairie de Limoges : le Sénat vote la défiscalisation majorée des dons",
-            "u": "https://www.publicsenat.fr/actualites/politique/incendie-de-la-mairie-de-limoges-le-senat-vote-la-defiscalisation-majoree-des-dons-des-particuliers"
-          }
-        },
-        {
-          "titre": "Sécurité des enseignants : Richard Malka plaide pour un « filtre »",
-          "texte": "Auditionné par la mission d'information de l'Assemblée sur la protection des personnels éducatifs, l'avocat de la famille de Dominique Bernard propose qu'un personnel formé s'interpose entre parents et professeurs. Les conclusions de la mission sont attendues en février.",
-          "src": {
-            "t": "LCP – Sécurité des enseignants : l'avocat Richard Malka plaide pour l'instauration d'un « filtre »",
-            "u": "https://lcp.fr/actualites/securite-des-enseignants-l-avocat-richard-malka-plaide-pour-l-instauration-d-un-filtre"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Mar. 24 nov.",
-          "t": "Ouverture du 108e Congrès des maires à Paris (jusqu'au 26) ; vote solennel de l'Assemblée sur le projet de loi logement ; suite de l'examen du budget au Sénat"
-        },
-        {
-          "d": "Mer. 25 nov.",
-          "t": "Proclamation de l'élection à la présidence de l'AMF ; audition au Sénat de la ministre déléguée Alice Rufo sur la présence de militaires français en Ukraine"
-        },
-        {
-          "d": "Jeu. 26 nov.",
-          "t": "Niche parlementaire LR à l'Assemblée ; commission mixte paritaire sur le budget de la Sécu ; débat Lecornu-Larcher en clôture du Congrès des maires ; réunion des équipes Attal, Retailleau et Lisnard sur la primaire"
-        },
-        {
-          "d": "Sam. 28 nov.",
-          "t": "Marches féministes de Nous Toutes, rejointes par les gilets jaunes"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
         }
       ]
     }
