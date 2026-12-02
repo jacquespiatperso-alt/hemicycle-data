@@ -1,6 +1,592 @@
 {
-  "updated": "2026-12-01T06:28:00+01:00",
+  "updated": "2026-12-02T06:32:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-02",
+      "label": "Mercredi 2 décembre 2026",
+      "maj": "Mise à jour à 6 h 32",
+      "intro": "Sébastien Lecornu demande ce mercredi au Conseil des ministres le feu vert pour un 49.3 et veut un budget avant Noël. Au Sénat, la droite fait voter trois jours de carence et le non-remplacement d'un fonctionnaire sur deux, au soir d'une grève moins suivie. Pour 2027, Les Écologistes s'allient à LFI derrière Mélenchon, tandis que le dîner de la droite et du centre chez Gérard Larcher n'a rien tranché. Robert Ménard est condamné pour un refus de mariage, et Kiev a subi de nouvelles frappes russes massives.",
+      "stories": [
+        {
+          "id": "2026-12-02-budget-49-3-lecornu",
+          "rubrique": "Budget",
+          "titre": "Budget : Lecornu demande ce mercredi le feu vert pour un 49.3 et vise une adoption « avant Noël »",
+          "chapo": "Dans un entretien au Figaro, le Premier ministre annonce qu'il sollicitera le Conseil des ministres pour pouvoir engager sa responsabilité sur les budgets de l'État et de la Sécurité sociale. Les consultations à Matignon se poursuivent.",
+          "faits": [
+            "Sébastien Lecornu demande ce mercredi au Conseil des ministres l'autorisation de recourir, si besoin, à l'article 49.3 pour faire adopter les budgets de l'État et de la Sécurité sociale, faute de majorité pour un vote.",
+            "Il veut un budget adopté « dans les temps, avant Noël », avec un déficit limité à 5 % en 2027 et la « stabilité fiscale ». Il qualifie les ordonnances d'« outil d'ultime recours » et dit avoir préparé tous les scénarios, y compris une loi spéciale.",
+            "Le Premier ministre estime que la croissance n'atteindra pas 1 % en 2027, la France étant entrée en récession. Le ministre de l'Économie, Roland Lescure, juge « probable » qu'il faille économiser plus que les 43 milliards d'euros prévus au départ.",
+            "Après le PS lundi, puis le PCF et le RN mardi, Matignon reçoit ce mercredi les Écologistes et les groupes du bloc central, avant LFI jeudi. Le Sénat doit voter l'ensemble du budget de l'État le 9 décembre ; le budget de la Sécu revient à l'Assemblée le 7 décembre."
+          ],
+          "enjeu": "Un 49.3 expose le gouvernement à une motion de censure : s'il tombe, le texte tombe avec lui. Pour passer, Sébastien Lecornu doit obtenir au minimum l'abstention des socialistes ou du RN, à cinq mois de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le recours au 49.3 comme un passage en force au service d'un budget d'austérité, et appelle à la mobilisation sociale plutôt qu'à la négociation parlementaire.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant répond habituellement à chaque 49.3 par le dépôt d'une motion de censure, réclame une fiscalité plus lourde sur les plus riches et refuse les économies sur les services publics.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Patrick Kanner (PS), président des sénateurs socialistes, estime que l'exécutif cherche « plutôt à essayer d'avoir un 49.3 comme l'année dernière, mais il faut avoir des choses à donner ».",
+              "src": "Sud Radio (AFP), 2 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le 49.3 et conditionne tout compromis à une fiscalité accrue sur les hauts patrimoines et au maintien des crédits de la transition écologique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, veut un budget « avant Noël » et prévient que les ordonnances sont « un outil d'ultime recours, qui ne peut pas être un outil de confort ».",
+              "src": "Le Figaro, 1er décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) a demandé aux députés de son groupe de « travailler sur le budget » et de continuer à discuter avec les autres forces politiques d'ici début 2027.",
+              "src": "LCP, 1er décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'adoption d'un budget, y compris par le 49.3, et plaide pour des économies sur la dépense publique plutôt que pour de nouveaux impôts.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant accepte habituellement le principe d'un budget pour éviter le blocage, mais réclame davantage d'économies sur la dépense publique et refuse les concessions fiscales faites à la gauche.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Sébastien Chenu (RN), qui préside les députés RN, a déclaré dimanche que son parti « ne s'interdit rien » sur la censure, tout en gardant « l'esprit de responsabilité » face à la récession.",
+              "src": "Sud Radio (AFP), 2 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement de fortes baisses d'impôts financées par des économies sur l'immigration et le fonctionnement de l'État, et se dit favorable à la censure d'un gouvernement issu du macronisme.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio – Lecornu prêt à engager sa responsabilité pour faire passer le budget",
+              "u": "https://www.sudradio.fr/societe/lecornu-pret-a-engager-sa-responsabilite-pour-faire-passer-le-budget"
+            },
+            {
+              "t": "Public Sénat – Budget 2027 : un « premier round » de négociations avec Sébastien Lecornu laisse les parlementaires socialistes sur leur faim",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-un-premier-round-de-negociations-avec-sebastien-lecornu-laisse-les-parlementaires-socialistes-sur-leur-faim"
+            },
+            {
+              "t": "franceinfo – Sébastien Lecornu souhaite une adoption du budget 2027 « avant Noël » et affirme ne pas exclure le recours au 49.3",
+              "u": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html"
+            },
+            {
+              "t": "LCP – Devant les députés du MoDem, François Bayrou esquisse le profil d'un candidat",
+              "u": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-esquisse-le-profil-d-un-candidat-qui"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-fonction-publique-greve-carence",
+          "rubrique": "Social",
+          "titre": "Fonctionnaires : mobilisation en baisse dans la rue, le Sénat vote trois jours de carence et le non-remplacement d'un départ sur deux",
+          "chapo": "La journée de grève de mardi pour le dégel du point d'indice a réuni moins de monde que les précédentes. Au même moment, la majorité sénatoriale durcissait le budget de la fonction publique.",
+          "faits": [
+            "Selon le ministère de l'Intérieur, 48 000 personnes ont manifesté en France mardi ; la CGT en revendique plus de 100 000. La mobilisation est en baisse par rapport aux journées de novembre.",
+            "Au Sénat, un amendement d'Albéric de Montgolfier (LR) porte le délai de carence des agents publics de un à trois jours, comme dans le privé, pour 112 millions d'euros d'économies attendues. Le gouvernement s'y est opposé.",
+            "Un second amendement du même sénateur instaure le non-remplacement d'un fonctionnaire sur deux partant à la retraite, hors Armées, Justice, Intérieur et Éducation nationale : 700 millions d'euros d'économies et environ 23 000 postes en moins, selon la commission des finances.",
+            "Le ministre des Comptes publics, David Amiel, juge ce second amendement inopérant : il estime à 15 800 les départs à la retraite prévus en 2027 dans les ministères concernés. Ces mesures ne s'appliqueront que si elles figurent dans le texte final."
+          ],
+          "enjeu": "Les syndicats réclament le dégel du point d'indice, que le budget ne prévoit pas, et doivent être reçus par l'exécutif le 11 décembre. Les élections professionnelles du 3 au 10 décembre mesureront l'audience de chaque organisation.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les grèves de la fonction publique, réclame une forte hausse des salaires et dénonce les suppressions de postes comme une attaque contre les services publics.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Cécile Cukierman (PCF), présidente du groupe communiste au Sénat, dénonce un amendement de « pur dogmatisme » et prévient : « Nous ne cautionnerons pas les mesquineries budgétaires sur les fonctionnaires malades ».",
+              "src": "Public Sénat, 1er décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Grégory Banc (Place publique), sénateur, s'est opposé au non-remplacement d'un fonctionnaire sur deux en lançant à la droite : « Vous êtes en train d'insécuriser le pays ».",
+              "src": "Public Sénat, 1er décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le dégel du point d'indice et le maintien des effectifs dans les services publics, et s'oppose à l'allongement du délai de carence.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "David Amiel (Renaissance), ministre des Comptes publics, s'oppose aux trois jours de carence : il n'y a pas « plus d'absences dans le secteur privé que dans le secteur public », et il voit dans ces votes « l'impasse d'une méthode ».",
+              "src": "Public Sénat, 1er décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant prône habituellement une maîtrise des dépenses de personnel négociée avec les agents, et se montre réservé sur les mesures générales de réduction des effectifs.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une réduction du nombre d'agents publics et un alignement progressif des règles de la fonction publique sur celles du privé.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Albéric de Montgolfier (LR), rapporteur spécial au Sénat, a fait adopter le passage à trois jours de carence et le non-remplacement d'un fonctionnaire sur deux partant à la retraite, au nom des économies.",
+              "src": "Public Sénat, 1er décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant s'oppose habituellement au gel des salaires des petits fonctionnaires et défend les effectifs de terrain, tout en réclamant des économies sur l'administration et les agences de l'État.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une forte baisse du nombre de fonctionnaires administratifs et un alignement du public sur le privé, en préservant police, justice et armées.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget 2027 : le Sénat vote le non-remplacement d'un fonctionnaire sur deux",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-le-non-remplacement-dun-fonctionnaire-sur-deux"
+            },
+            {
+              "t": "Public Sénat – « Mesquineries sur les fonctionnaires malades ! » : le Sénat allonge à trois jours le délai de carence dans la fonction publique",
+              "u": "https://www.publicsenat.fr/actualites/politique/mesquineries-sur-les-fonctionnaires-malades-le-senat-allonge-a-trois-jours-le-delai-de-carence-dans-la-fonction-publique-la-gauche-sinsurge"
+            },
+            {
+              "t": "franceinfo – Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000",
+              "u": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html"
+            },
+            {
+              "t": "Ouest-France – Grève du 1er décembre : 100 000 personnes mobilisées selon la CGT, 48 000 d'après le ministère de l'Intérieur",
+              "u": "https://www.ouest-france.fr/economie/greve/direct-greve-du-1er-decembre-la-mobilisation-orientee-a-la-baisse-a-la-mi-journee-le-cortege-parisien-vient-de-selancer-dans-le-calme-3f613496-d23a-45e2-9e4f-443b6324d348"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-accord-lfi-ecologistes",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Présidentielle : Les Écologistes concluent un accord avec LFI pour soutenir Mélenchon, Glucksmann dénonce une « compromission »",
+          "chapo": "Annoncé lundi soir par Marine Tondelier, l'accord de 13 pages engage les deux partis pour la présidentielle et les législatives. Il doit encore être ratifié par les adhérents écologistes.",
+          "faits": [
+            "Marine Tondelier a annoncé lundi soir sur France 2 un accord avec La France insoumise, conclu après douze jours de discussions. S'il est ratifié par les adhérents écologistes, consultés du 10 au 13 décembre, elle renoncera à sa candidature au profit de Jean-Luc Mélenchon.",
+            "Le texte réserve 95 circonscriptions aux Écologistes pour les législatives, sous une bannière commune « Union populaire pour la 6e République », et prévoit un Premier ministre insoumis avec des ministres écologistes en cas de victoire.",
+            "Il prévoit 100 % d'énergies renouvelables en 2060, donc la sortie du nucléaire, un Smic à 1 700 euros nets, le retour à la retraite à 60 ans, le maintien de l'aide financière et militaire à l'Ukraine et une sortie graduelle de l'OTAN, en commençant par le commandement intégré après un vote de l'Assemblée.",
+            "Plus de 70 élus et cadres écologistes ont signé un appel pour une candidature indépendante. Yannick Jadot a quitté le parti et fondé « Écologistes et Démocrates », qui soutient Raphaël Glucksmann."
+          ],
+          "enjeu": "L'accord renforce Jean-Luc Mélenchon dans la course au second tour et isole Raphaël Glucksmann à gauche. Le vote des adhérents écologistes, divisés, sera le premier test.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant se tient habituellement à l'écart des accords électoraux avec la gauche institutionnelle et présente ses propres candidats, jugeant ces alliances incapables de rompre avec le capitalisme.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) salue « une très bonne nouvelle pour notre pays et notre peuple ». Fabien Roussel (PCF) maintient pour sa part sa propre candidature.",
+              "src": "Sud Radio, 1er décembre 2026 ; Europe 1, 1er décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) parle d'une « clarification bienvenue » mais dénonce une « compromission » : « Il y a des dirigeants politiques qui manquent de colonne vertébrale sur les principes ».",
+              "src": "Sud Radio, 1er décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) promet de faire campagne « de toutes nos forces pour que Jean-Luc Mélenchon gagne », jugeant l'accord « fidèle à nos valeurs » sur l'Ukraine et l'Europe.",
+              "src": "Sud Radio, 1er décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos LFI et le RN et présente le bloc central comme seul rempart contre un second tour entre les deux, en critiquant le programme économique insoumis.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en garde contre une alliance de la gauche derrière LFI, qu'il juge incompatible avec l'engagement européen et la défense de l'Ukraine.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les programmes de dépenses de LFI comme irréalistes pour les finances publiques et appelle les électeurs modérés à se rassembler au centre et à droite.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les accords de la gauche avec LFI, qu'il accuse de complaisance envers le communautarisme, et rejette la sortie du nucléaire et de l'OTAN.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) dit prendre au sérieux la candidature de Jean-Luc Mélenchon, qu'il juge capable d'atteindre le second tour, et trouve le rapprochement cohérent sur le nucléaire.",
+              "src": "franceinfo, 1er décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement LFI et ses alliés comme une menace pour l'identité nationale et s'oppose fermement à la sortie du nucléaire.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Présidentielle, législatives, Ukraine, 6e République : ce que contient l'accord entre les insoumis et les écologistes",
+              "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+            },
+            {
+              "t": "Public Sénat – « La fracture, Raphaël Glucksmann l'a construite lui-même » : l'accord entre les Écologistes et LFI complique le pari du candidat PS-Place publique",
+              "u": "https://www.publicsenat.fr/actualites/politique/la-fracture-raphael-glucksmann-la-construite-lui-meme-laccord-entre-les-ecologistes-et-lfi-complique-le-pari-du-candidat-ps-place-publique"
+            },
+            {
+              "t": "Sud Radio – Présidentielle : accord entre LFI et les Écologistes, prêts à soutenir Mélenchon",
+              "u": "https://www.sudradio.fr/societe/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon"
+            },
+            {
+              "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
+              "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-diner-larcher-droite-centre",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Droite et centre : le dîner chez Gérard Larcher se termine sans accord sur un candidat unique",
+          "chapo": "Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau n'ont trouvé lundi soir aucune méthode commune pour se départager. Aucune nouvelle rencontre n'est fixée.",
+          "faits": [
+            "Le président du Sénat, Gérard Larcher (LR), a réuni lundi soir Gabriel Attal (Renaissance), David Lisnard (Nouvelle Énergie), Édouard Philippe (Horizons) et Bruno Retailleau (LR) pour tenter de dégager une candidature unique de la droite et du centre.",
+            "Attal, Lisnard et Retailleau sont favorables à une primaire ; Édouard Philippe s'y oppose et propose des débats entre les quatre, en fixant le mois de février comme moment où chacun devra prendre ses responsabilités. David Lisnard refuse des débats sans vote de départage.",
+            "Gérard Larcher reconnaît que des « divergences demeurent » et se dit « disponible pour une prochaine rencontre », en insistant sur la nécessité d'éviter un second tour « entre les extrêmes ».",
+            "Selon LCP, David Lisnard devance ses trois concurrents dans les sondages d'intention de vote. Aucune nouvelle date de rencontre n'a été fixée."
+          ],
+          "enjeu": "Faute d'accord, le bloc central et la droite risquent d'aller divisés au premier tour, alors que les sondages placent Marine Le Pen et Jean-Luc Mélenchon en tête. Chaque camp accuse l'autre de bloquer.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement ces tractations sans intérêt pour les travailleurs et renvoie la droite et le centre à leur bilan commun au pouvoir.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement la droite et le centre comme les deux visages d'une même politique libérale et se pose en seule alternative au RN.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les divisions de la droite et du centre tout en refusant toute alliance avec eux, et défend sa propre candidature sociale-démocrate.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement la droite et le centre à leur bilan écologique et social, et refuse tout rapprochement avec eux.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Prisca Thevenot (Renaissance), proche de Gabriel Attal, reproche au camp Philippe de tout refuser : « Arrêtez votre cinéma ! Vous refusez tout : comité de liaison, primaire, main tendue de JL Borloo ».",
+              "src": "LCP, 1er décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) estime qu'il y a « besoin de décantation » et voit se dégager une « piste d'atterrissage » pour une personnalité sans étiquette 100 % macroniste, capable de faire gouverner ensemble le bloc central.",
+              "src": "LCP, 1er décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Jérémie Patrier-Leitus (Horizons), porte-parole d'Édouard Philippe, renvoie la responsabilité de l'échec : « C'est David Lisnard qui refuse ces débats et toute forme de compromis ! »",
+              "src": "LCP, 1er décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) regrette « un dîner qui n'a débouché sur rien du tout » et s'inquiète d'une élimination de la droite au premier tour : « On cherche l'élimination ? »",
+              "src": "Public Sénat, 1er décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Éric Ciotti (UDR) critique la réunion des prétendants autour de Gérard Larcher et appelle à se rallier à Marine Le Pen, quelle que soit la progression de David Lisnard.",
+              "src": "BFMTV, 1er décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une union des droites incluant ses propres candidats et rejette toute alliance avec le centre macroniste.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Présidentielle : pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre",
+              "u": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la"
+            },
+            {
+              "t": "Public Sénat – « Malheureusement, c'est un dîner qui n'a débouché sur rien du tout » : Bruno Retailleau met en garde",
+              "u": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+            },
+            {
+              "t": "LCP – Devant les députés du MoDem, François Bayrou esquisse le profil d'un candidat",
+              "u": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-esquisse-le-profil-d-un-candidat-qui"
+            },
+            {
+              "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
+              "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-menard-condamne-mariage-oqtf",
+          "rubrique": "Justice",
+          "titre": "Refus de marier un étranger sous OQTF : Robert Ménard condamné à 10 000 euros d'amende et un an d'inéligibilité",
+          "chapo": "Le maire de Béziers fait appel. La droite et le RN dénoncent la décision et réclament un changement de la loi ; à gauche, on rappelle que le maire doit appliquer le droit.",
+          "faits": [
+            "Le tribunal correctionnel de Montpellier a condamné mardi Robert Ménard à 10 000 euros d'amende et un an d'inéligibilité, sans exécution provisoire : la peine d'inéligibilité est suspendue pendant l'appel. Le parquet avait requis 7 500 euros d'amende.",
+            "En juillet 2023, le maire de Béziers avait refusé de célébrer le mariage d'une Française et d'un Algérien en situation irrégulière, visé par une obligation de quitter le territoire (OQTF). Le droit actuel ne permet pas au maire de refuser un mariage pour ce motif.",
+            "Robert Ménard se dit « sidéré », dénonce « un règlement de comptes politique » et affirme qu'il referait « exactement la même chose ». David Lisnard, président de l'AMF, juge la décision « absurde » et « injuste ».",
+            "Une proposition de loi du sénateur centriste Stéphane Demilly interdisant le mariage d'un étranger en situation irrégulière a été adoptée au Sénat en février 2025 (227 voix contre 110), mais n'a jamais abouti à l'Assemblée. Son auteur demande au gouvernement de recourir au vote bloqué."
+          ],
+          "enjeu": "L'affaire relance, en pleine campagne présidentielle, le débat sur l'exécution des OQTF et sur le mariage des étrangers en situation irrégulière, alors que l'interdiction de ces mariages pose une question de constitutionnalité au regard de la liberté du mariage.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté de se marier pour tous, quelle que soit la situation administrative, et dénonce les OQTF comme une politique de répression des étrangers.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Fabien Roussel (PCF) a réagi d'une phrase : « Ça me fait sourire ce qui lui arrive à Robert Ménard ».",
+              "src": "BFMTV, 1er décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Romain Eskenazi (PS), député, rappelle que l'officier d'état civil applique la loi et distingue la liberté de se marier de l'exécution d'une obligation de quitter le territoire.",
+              "src": "BFMTV, 1er décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté du mariage comme un droit fondamental et rappelle que les élus doivent respecter les décisions de justice et la loi.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant se dit habituellement favorable à un meilleur contrôle des mariages de complaisance, tout en rappelant que les maires doivent appliquer la loi tant qu'elle n'est pas modifiée.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur le respect de l'État de droit et des décisions de justice, tout en se montrant ouvert à un débat sur l'encadrement des mariages.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une application plus ferme des OQTF, tout en rappelant que les élus ne peuvent se placer au-dessus de la loi.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) juge la loi « obsolète » et « absurde » et compare avec la condamnation de Rima Hassan, sans inéligibilité : « Si on voulait creuser le fossé entre les Français et la justice, on ne s'y prendrait pas autrement ».",
+              "src": "BFMTV, 1er décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) dénonce « une inversion des valeurs que les Français ne comprennent pas » et promet : « Nous changerons la loi et nous ferons enfin appliquer les OQTF ». Marine Le Pen accuse « la défaillance de l'État ».",
+              "src": "BFMTV, 1er décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les élus qui refusent de marier des étrangers en situation irrégulière et réclame l'interdiction de ces mariages ainsi qu'une forte baisse de l'immigration.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Condamnation de Robert Ménard : « Je suis très en colère contre le gouvernement », affirme Stéphane Demilly",
+              "u": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg"
+            },
+            {
+              "t": "HuffPost – Robert Ménard condamné pour avoir refusé de marier un homme sous OQTF à Béziers",
+              "u": "https://fr.news.yahoo.com/sport/robert-m%C3%A9nard-condamn%C3%A9-avoir-refus%C3%A9-152218512.html"
+            },
+            {
+              "t": "franceinfo – Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité",
+              "u": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html"
+            },
+            {
+              "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
+              "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-02-ukraine-frappes-kiev-otan",
+          "rubrique": "International",
+          "titre": "Ukraine : frappes russes massives sur Kiev au lendemain d'une visite américaine, l'OTAN réunit ses ministres à Bruxelles",
+          "chapo": "Au moins sept personnes ont été tuées dans une attaque de missiles et de drones, juste après le départ d'une délégation américaine venue parler garanties de sécurité. Les chefs de la diplomatie de l'Alliance se retrouvent ce mercredi.",
+          "faits": [
+            "Selon Volodymyr Zelensky, la Russie a tiré entre lundi soir et mardi 4 missiles balistiques, 36 missiles de croisière et une centaine de drones. À Kiev, le maire Vitali Klitchko fait état de 5 morts et d'au moins 58 blessés ; un mort est aussi signalé à Zaporijjia et un à Kherson.",
+            "Des immeubles, un hôpital et une école maternelle ont été touchés à Kiev ; l'électricité a été perturbée dans neuf régions. La résidence de l'ambassadeur britannique a été endommagée, et Londres a convoqué le chargé d'affaires russe.",
+            "L'attaque est intervenue juste après le départ d'une délégation américaine. Jared Kushner a évoqué des « discussions très positives » et un rapprochement entre Washington et Kiev sur les garanties de sécurité d'après-guerre.",
+            "Les ministres des Affaires étrangères de l'OTAN se réunissent ce mercredi à Bruxelles. Jean-Noël Barrot se rendra en Estonie en fin de semaine, après la fermeture de la frontière estonienne avec la Russie."
+          ],
+          "enjeu": "Les frappes pèsent sur les discussions de paix menées par Washington et relancent la question de la défense antiaérienne de l'Ukraine. En France, le soutien à Kiev et l'avenir dans l'OTAN sont devenus des lignes de partage de la campagne présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement l'invasion russe tout en s'opposant au réarmement et à l'OTAN, et appelle à la solidarité avec les travailleurs ukrainiens et russes contre la guerre.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Manuel Bompard (LFI) défend le soutien militaire à l'Ukraine, comme le prévoit l'accord avec Les Écologistes, et une sortie progressive de l'OTAN après un retrait du commandement intégré.",
+              "src": "France 2, 1er décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Arthur Delaporte (PS) oppose à l'accord LFI-Écologistes la candidature de Raphaël Glucksmann, présentée comme une autre voie à gauche, notamment sur l'Europe et le soutien à l'Ukraine.",
+              "src": "LCI, 1er décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) assure que l'accord avec LFI est « fidèle à nos valeurs » sur l'Ukraine et l'Union européenne, avec le maintien des livraisons d'armes tant que la guerre dure.",
+              "src": "Sud Radio, 1er décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien militaire et financier durable à l'Ukraine, des garanties de sécurité européennes et le renforcement de la défense européenne au sein de l'OTAN.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, défend la poursuite de l'aide à l'Ukraine, y compris par des missions ponctuelles de formation et de maintenance, et annonce un déplacement en Estonie.",
+              "src": "franceinfo, 1er décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien ferme à l'Ukraine, une hausse des dépenses militaires et un engagement plein de la France dans l'OTAN.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'Ukraine face à l'agression russe, tout en insistant sur la souveraineté française en matière de défense et sur le contrôle des engagements militaires.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement l'invasion russe mais s'oppose à l'envoi de troupes françaises et à certaines livraisons d'armes, et plaide pour la recherche d'une issue négociée.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à une issue négociée rapide, critique l'ampleur de l'aide européenne à l'Ukraine et refuse tout engagement militaire français.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – Guerre en Ukraine : frappes massives russes, des logements et des infrastructures touchés",
+              "u": "https://fr.euronews.com/2026/12/01/guerre-en-ukraine-frappes-massives-russes-des-logements-et-des-infrastructures-touches"
+            },
+            {
+              "t": "Ouest-France – Guerre en Ukraine : d'intenses frappes russes font cinq morts et plus de 50 blessés à Kiev",
+              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-dintenses-frappes-russes-font-cinq-morts-et-plus-de-50-blesses-a-kiev-volodymyr-zelensky-promet-une-riposte-5d91ef20-ed7f-11f1-abac-4b71c6510ef6"
+            },
+            {
+              "t": "LCP – Présidentielle, législatives, Ukraine, 6e République : ce que contient l'accord entre les insoumis et les écologistes",
+              "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les"
+            },
+            {
+              "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
+              "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "La pauvreté à son plus haut niveau depuis 1996",
+          "texte": "Selon le rapport de l'Observatoire des inégalités publié mardi, 5,6 millions de personnes vivaient sous le seuil de pauvreté en 2024 en métropole, soit 8,8 % de la population. Près de la moitié ont moins de 30 ans. « Un sujet majeur et pourtant peu abordé dans cette campagne », regrette sa directrice des études, Anne Brunner.",
+          "src": {
+            "t": "Public Sénat – « La pauvreté atteint un niveau record depuis 1996 », alerte Anne Brunner",
+            "u": "https://www.publicsenat.fr/actualites/societe/la-pauvrete-atteint-un-niveau-record-depuis-1996-alerte-anne-brunner-directrice-des-etudes-de-lobservatoire-des-inegalites"
+          }
+        },
+        {
+          "titre": "APL des étudiants : le Sénat tient compte des revenus des parents aisés",
+          "texte": "Dans la nuit de mardi à mercredi, le Sénat a adopté contre l'avis du gouvernement un amendement de Sophie Primas (LR) : l'APL des étudiants rattachés au foyer fiscal des 20 % de ménages les plus aisés baisserait avec le revenu des parents, à partir de septembre 2027. La gauche dénonce une mesure « injuste ».",
+          "src": {
+            "t": "Public Sénat – APL : le Sénat modifie les règles de calcul pour les étudiants rattachés au foyer fiscal de leurs parents",
+            "u": "https://www.publicsenat.fr/actualites/politique/apl-le-senat-modifie-les-regles-de-calcul-pour-les-etudiants-rattaches-au-foyer-fiscal-de-leurs-parents"
+          }
+        },
+        {
+          "titre": "Smic en hausse de 1,6 %, gaz en hausse de 5,8 %",
+          "texte": "Depuis le 1er décembre, le Smic net mensuel passe de 1 477,90 à 1 501,90 euros, une hausse anticipée par le gouvernement. Le prix repère du gaz augmente de 5,8 %, soit environ 16 euros de plus par mois pour les offres indexées. La prime de Noël sera versée le 15 décembre.",
+          "src": {
+            "t": "Public Sénat – Revalorisation du smic, augmentation du prix du gaz, prime de Noël : des changements au 1er décembre",
+            "u": "https://www.publicsenat.fr/actualites/economie/revalorisation-du-smic-augmentation-du-prix-du-gaz-prime-de-noel-des-changements-au-1er-decembre-sur-le-budget-des-menages"
+          }
+        },
+        {
+          "titre": "Départs en série dans l'équipe de Teddy Riner",
+          "texte": "Le responsable des parrainages, la directrice de la communication et la chargée des relations presse ont quitté la campagne du judoka. Plusieurs évoquent ses propos sur la guerre en Ukraine, qui ne serait pas « notre guerre ». Un maire des Yvelines lui a aussi retiré son parrainage.",
+          "src": {
+            "t": "LCP – Présidentielle : départs en série dans l'équipe de campagne de Teddy Riner",
+            "u": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Mer. 2 déc.",
+          "t": "Conseil des ministres : Sébastien Lecornu demande l'autorisation de recourir au 49.3"
+        },
+        {
+          "d": "Mer. 2 déc.",
+          "t": "Les Écologistes puis les groupes du bloc central reçus à Matignon"
+        },
+        {
+          "d": "Mer. 2 déc.",
+          "t": "Réunion des ministres des Affaires étrangères de l'OTAN à Bruxelles"
+        },
+        {
+          "d": "Jeu. 3 déc.",
+          "t": "Socle commun du Sénat puis LFI reçus à Matignon ; niche écologiste à l'Assemblée"
+        },
+        {
+          "d": "3-10 déc.",
+          "t": "Élections professionnelles dans la fonction publique"
+        },
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Budget de la Sécu en séance à l'Assemblée"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "10-13 déc.",
+          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "L'exécutif reçoit les syndicats de la fonction publique"
+        },
+        {
+          "d": "Mar. 15 déc.",
+          "t": "Versement de la prime de Noël"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "label": "Mardi 1er décembre 2026",
@@ -3205,556 +3791,6 @@
         {
           "d": "Jeu. 3 déc.",
           "t": "Niche écologiste à l'Assemblée, avec la proposition de loi sur les réparations de l'esclavage"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Vote des adhérents écologistes sur une alliance avec LFI pour la présidentielle"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "label": "Mercredi 25 novembre 2026",
-      "maj": "Mise à jour à 6 h 27",
-      "intro": "Au Sénat, la droite renonce à supprimer l'abattement fiscal des retraités mais le plafonne à 1 000 euros, et met le gouvernement en minorité sur les heures supplémentaires. L'Assemblée adopte la loi logement, sans trancher le sort des passoires thermiques. Le Congrès des maires s'ouvre sur la double candidature de David Lisnard, et un sondage Odoxa ne voit que Philippe et Lisnard battre Marine Le Pen. À l'international, l'OTAN s'alarme d'un projet russe d'arme nucléaire dans l'espace.",
-      "stories": [
-        {
-          "id": "2026-11-25-senat-retraites-zucman",
-          "rubrique": "Budget",
-          "titre": "Budget 2027 : le Sénat plafonne l'abattement de 10 % des retraités à 1 000 euros et écarte de nouveau la taxe Zucman",
-          "chapo": "Coup de théâtre mardi au Palais du Luxembourg : la suppression complète de l'abattement fiscal des retraités, portée par la commission des finances, a été rejetée. Les sénateurs ont adopté à la place un plafonnement à 1 000 euros, après avoir refusé dans la nuit la taxe Zucman et le retour de l'ISF.",
-          "faits": [
-            "La commission des finances voulait supprimer entièrement l'abattement de 10 % sur les pensions pour compenser l'indexation complète des retraites de base votée dans le budget de la Sécu. Porté par la rapporteure générale Christine Lavarde (LR) et soutenu par le gouvernement, cet amendement a été rejeté à main levée.",
-            "Le Sénat a finalement adopté, par 175 voix contre 161, un amendement de dernière minute de Jean-François Husson (LR) et Michel Canévet (Union centriste) qui plafonne l'abattement à 1 000 euros. Le projet initial du gouvernement prévoyait un plafond de 3 000 euros et le gel des pensions de base au-dessus de 1 260 euros par mois.",
-            "Selon la commission des finances, la suppression de l'abattement et l'indexation des pensions pèsent chacune environ 5,6 milliards d'euros pour les finances publiques.",
-            "Dans la nuit de lundi à mardi, la majorité de droite et du centre a rejeté les amendements de la gauche instaurant la taxe Zucman (impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros) et rétablissant l'ISF."
-          ],
-          "enjeu": "La majorité sénatoriale cherche des économies sans toucher aux pensions les plus modestes, à quelques mois d'une présidentielle où le vote des retraités pèse lourd. Le texte, qui sera voté le 9 décembre, devra ensuite être concilié avec l'Assemblée.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute mesure qui réduit le revenu des retraités et réclame une taxation lourde des grandes fortunes et des profits.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Pascal Savoldelli (PCF) met en garde contre l'effet sur la CSG : l'abattement réduit le revenu fiscal de référence qui en détermine le taux. Le sénateur Gabriel Amar (LFI) rappelle que 86 % des Français soutiennent la taxe Zucman, selon un sondage Ifop de 2025.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Florence Blatrix Contat (PS) refuse de faire des retraités la « variable d'ajustement des finances publiques » et plaide pour la taxe Zucman au nom de la « justice fiscale ». Grégory Blanc (Place publique) demande à la droite d'« arrêter de dire » qu'elle est contre toute hausse d'impôts.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Thomas Dossus (Les Écologistes) demande si l'on peut accepter que les plus riches « payent proportionnellement moins d'impôts que les autres », en défendant la taxe Zucman et un ISF modulé selon l'impact climatique du patrimoine.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le ministre des Comptes publics David Amiel (Renaissance) soutenait la suppression de l'abattement, jugée « beaucoup plus progressive » qu'une désindexation, et s'oppose à la taxe Zucman. Martin Lévrier (Renaissance) a voté l'amendement de la rapporteure « pas avec un enthousiasme fou ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une contribution accrue des plus aisés au redressement des comptes, tout en écartant les impôts sur le patrimoine jugés nuisibles à l'investissement.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Emmanuel Capus (Horizons) juge la taxe Zucman « anticonstitutionnelle » et accuse le PS et les écologistes de « courir derrière LFI ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR) estime plus juste d'indexer toutes les pensions et de supprimer un abattement datant de 1978 ; elle rejette la taxe Zucman au nom de l'attractivité. Jean-François Husson (LR) dénonce des avis dictés par « l'élection qui arrive au printemps ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "La sénatrice Sylvie Josserand (RN) dénonce une « voracité fiscale » qui, après les indemnités des malades de longue durée, « tombe sur nos aînés ». Le RN s'oppose à toute réduction de l'abattement.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute hausse d'impôt sur les retraités comme sur le patrimoine, et réclame des économies sur la dépense publique.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 : coup de théâtre, le Sénat renonce à supprimer l'abattement de 10 % des retraités, mais le plafonne à 1 000 euros",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-coup-de-theatre-le-senat-renonce-a-supprimer-labattement-de-10-des-retraites"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : le Sénat écarte à nouveau la taxe Zucman et le rétablissement de l'ISF",
-              "u": "https://www.publicsenat.fr/actualites/economie/budget-2027-le-senat-ecarte-a-nouveau-la-taxe-zucman-et-le-retablissement-de-lisf"
-            },
-            {
-              "t": "Sénat – Scrutin n° 163, séance du 24 novembre 2026",
-              "u": "https://www.senat.fr/scrutin-public/2026/scr2026-163.html"
-            }
-          ]
-        },
-        {
-          "id": "2026-11-25-heures-sup-senat",
-          "rubrique": "Budget",
-          "titre": "Heures supplémentaires défiscalisées : battu d'une voix au Sénat, le gouvernement réclame un nouveau vote",
-          "chapo": "L'amendement qui relevait le plafond d'exonération des heures supplémentaires, promis par Sébastien Lecornu à l'issue de la conférence sociale, a été rejeté lundi soir par une partie de la droite sénatoriale. Matignon demande une seconde délibération.",
-          "faits": [
-            "L'amendement du gouvernement portait le plafond annuel d'exonération d'impôt sur le revenu des heures supplémentaires de 7 500 à 10 000 euros, pour les heures effectuées en 2026 et 2027. Le Premier ministre s'y était engagé le 9 novembre.",
-            "Il a été rejeté par 22 voix contre 21 à main levée ; après un vote par assis-debout, ses soutiens n'étaient plus que 19. Plusieurs sénateurs LR, dont Jean-François Husson et Marie-Claire Carrère-Gee, ont voté contre.",
-            "Selon David Amiel, la mesure coûterait 28 millions d'euros à l'État et 150 millions à la Sécurité sociale ; l'exonération actuelle coûte déjà plus de 2 milliards d'euros par an.",
-            "Matignon a confirmé qu'il demanderait une seconde délibération d'ici la fin de l'examen des recettes, dimanche au plus tard."
-          ],
-          "enjeu": "Le vote met en lumière les tensions entre le gouvernement et la majorité sénatoriale de droite, plus attachée à la maîtrise des niches fiscales qu'aux engagements pris par l'exécutif. Pour Matignon, c'est un test de sa capacité à tenir les promesses de la conférence sociale.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la défiscalisation des heures supplémentaires, qu'il juge contraire à l'emploi et préfère des hausses générales de salaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Pascal Savoldelli (PCF) observe qu'une exonération d'impôt ne profite pas aux nombreux salariés modestes non imposables et juge le « travailler plus pour gagner plus » « très discutable ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Grégory Blanc (Place publique) relève les contradictions de la majorité sénatoriale, qui « donne d'un côté » et « reprend de l'autre », au point que « plus personne n'y comprend rien ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement réservé sur la défiscalisation des heures supplémentaires, qu'il juge coûteuse et défavorable au partage du travail.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Jean-Baptiste Lemoyne (Renaissance) défend l'exonération pour les soignants qui enchaînent les gardes ou les conducteurs de bus. Le ministre David Amiel (Renaissance) veut « prendre en compte l'impact de la crise du carburant ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les mesures de pouvoir d'achat liées au travail, en veillant à leur coût pour les finances publiques.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Emmanuel Capus (Horizons) se dit « un petit peu estomaqué » que la droite vote contre le fait de travailler plus pour gagner plus : il n'y a « pas 40 000 solutions pour que le travail paye plus ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR) se dit favorable au soutien du travail mais dénonce un « effet d'aubaine » pour des heures déjà effectuées en 2026. Jean-François Husson (LR) ne comprend pas ce « changement de pied » du gouvernement.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la défiscalisation des heures supplémentaires comme une mesure de pouvoir d'achat pour les classes populaires et moyennes.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les baisses d'impôts sur le travail, dont l'exonération des heures supplémentaires.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Heures supplémentaires défiscalisées : mis en minorité au Sénat, le gouvernement veut un nouveau vote",
-              "u": "https://www.publicsenat.fr/actualites/politique/heures-supplementaires-defiscalisees-mis-en-minorite-au-senat-le-gouvernement-veut-un-nouveau-vote"
-            }
-          ]
-        },
-        {
-          "id": "2026-11-25-loi-logement-adoptee",
-          "rubrique": "Logement",
-          "titre": "Loi logement : l'Assemblée adopte le texte, la fin de l'interdiction de louer les passoires thermiques renvoyée à la CMP",
-          "chapo": "Les députés ont adopté mardi en première lecture le projet de loi de relance du logement, par 362 voix contre 118. Le texte conserve à ce stade l'amendement RN qui supprime le calendrier d'interdiction de location des logements les plus énergivores.",
-          "faits": [
-            "Le projet de loi porté par Vincent Jeanbrun, ministre de la Ville et du Logement, a été adopté par 362 voix contre 118 et 50 abstentions. Le RN, le groupe présidentiel, la Droite républicaine, le MoDem, Horizons, LIOT et l'UDR ont voté pour ; LFI, les Écologistes et le groupe GDR contre ; la plupart des socialistes se sont abstenus.",
-            "Le texte vise 400 000 logements par an : procédure d'urbanisme simplifiée, avantage fiscal élargi pour l'investissement locatif, troisième programme de rénovation urbaine doté de 5 milliards d'euros, et possibilité pour le maire de s'opposer à une attribution de logement social.",
-            "Il contient l'amendement de Frédéric Falcon (RN), voté le 17 novembre par 108 voix contre 102 contre l'avis du gouvernement, qui supprime le calendrier de la loi Climat (classes G, F en 2028, E en 2034). Le gouvernement n'a pas demandé de seconde délibération et compte retirer la mesure en commission mixte paritaire.",
-            "Le même jour, le ministère a publié des chiffres montrant une baisse de 3,5 % des ventes de logements neufs aux particuliers au troisième trimestre, à un nouveau plus bas."
-          ],
-          "enjeu": "Le gouvernement veut une adoption définitive avant la fin de l'année. La CMP devra trancher le sort des passoires thermiques, sujet qui oppose la gauche et une partie du bloc central à la droite et au RN.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la réquisition des logements vacants et un grand plan de logement public, et s'oppose aux avantages fiscaux accordés aux propriétaires bailleurs.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement un encadrement strict des loyers, la rénovation obligatoire des passoires thermiques et la construction massive de logements sociaux, plutôt que des niches fiscales pour l'investissement privé.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Iñaki Echaniz (PS) explique l'abstention de son groupe et demande à la commission mixte paritaire de « supprimer les dispositions les plus problématiques », à commencer par celle sur les passoires thermiques.",
-              "src": "MySweetImmo avec AFP, 24 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Boris Tavernier (Les Écologistes) dénonce un texte qui permettra de louer « les pires passoires thermiques » et lance au gouvernement : « À vouloir jouer avec le feu, vous vous êtes brûlé ». Son groupe a voté contre.",
-              "src": "MySweetImmo avec AFP, 24 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Marie Lebec (Renaissance) apporte le soutien du groupe présidentiel au texte, tout en qualifiant la mesure sur les passoires thermiques de « point noir ».",
-              "src": "MySweetImmo avec AFP, 24 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la relance de la construction et la simplification de l'urbanisme, tout en restant attaché aux objectifs de rénovation énergétique.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Sylvain Berrios (Horizons) a défendu le droit de veto des maires sur les attributions de logements sociaux, qui sera un « droit de veto éclairé » s'il repose sur des faits.",
-              "src": "NosParlementaires, 22 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Le ministre Vincent Jeanbrun (LR) salue l'adoption d'un texte « très attendu par nos concitoyens », qui accélère aussi la reconstruction des zones touchées par les incendies de Gironde.",
-              "src": "LCP, 24 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Frédéric Falcon (RN), auteur de l'amendement, veut « revenir simplement à la situation de 2021 », juge les interdictions de louer comme une « folie » et accuse le gouvernement de jouer double jeu pour « plaire à la gauche ».",
-              "src": "LCP et MySweetImmo avec AFP, 24 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux contraintes du diagnostic de performance énergétique imposées aux propriétaires et défend la levée des normes pesant sur la construction.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Logement : les députés adoptent une version du projet de loi réautorisant, à ce stade, la location des passoires thermiques",
-              "u": "https://lcp.fr/actualites/logement-les-deputes-adoptent-une-version-du-projet-de-loi-reautorisant-a-ce-stade-la"
-            },
-            {
-              "t": "MySweetImmo – Les députés adoptent la loi logement, la bataille sur le DPE continue",
-              "u": "https://www.mysweetimmo.com/2026/11/24/loi-logement-adoptee-assemblee-dpe/"
-            },
-            {
-              "t": "NosParlementaires – Projet de loi logement : ce que les députés ont voté",
-              "u": "https://nosparlementaires.fr/actualites/projet-loi-logement-seance-assemblee-avant-vote-solennel"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/52909691774_d2ffb58754_k.jpg?itok=RLPEUJjc",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-25-congres-maires-amf",
-          "rubrique": "Collectivités",
-          "titre": "Congrès des maires : la double candidature de David Lisnard divise, Retailleau veut « remettre la mairie au milieu du village »",
-          "chapo": "Le 108e Congrès des maires s'est ouvert mardi à Paris sur fond de campagne présidentielle. Le résultat de l'élection à la présidence de l'AMF, qui oppose le maire de Cannes au maire de Sceaux, est attendu ce mercredi.",
-          "faits": [
-            "Le Congrès se tient jusqu'à jeudi au parc des expositions de la porte de Versailles. Le vote électronique pour la présidence de l'AMF, ouvert lundi à 17 h, se clôt ce mercredi à 13 h.",
-            "Le président sortant David Lisnard, maire de Cannes et candidat à la présidentielle sous l'étiquette de son mouvement Nouvelle Énergie, affronte Philippe Laurent (UDI), maire de Sceaux et ancien secrétaire général de l'AMF. Lisnard conduit une liste transpartisane avec le socialiste Jean-François Debat, appelé à devenir premier vice-président délégué.",
-            "Philippe Laurent juge que « l'AMF n'est pas un plan B » pour un candidat battu à la présidentielle et qualifie le projet de budget de « catastrophique pour les communes ». Plusieurs maires interrogés par Public Sénat jugent le cumul problématique, d'autres le disent sans effet sur leur vote.",
-            "Bruno Retailleau, candidat LR, est venu au Congrès avec Valérie Pécresse et Gérard Larcher, sans croiser David Lisnard."
-          ],
-          "enjeu": "L'élection dira si les maires acceptent qu'un candidat à l'Élysée conserve la tête de leur association. Le Congrès sert aussi de tribune aux candidats en quête des 500 parrainages, alors qu'un maire sur deux se dit réticent à en accorder un.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant se tient habituellement à l'écart des institutions d'élus locaux et défend surtout le maintien des services publics de proximité face aux restrictions budgétaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Bally Bagayoko (LFI), maire de Saint-Denis, estime que David Lisnard n'est « pas le candidat » qu'il attend pour présider l'AMF : « Le droit parle », et « pour ce qui relève de l'éthique, c'est à lui de décider ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Le Parti socialiste a annoncé le 10 novembre qu'il ne soutiendrait pas la candidature de David Lisnard à l'AMF, dénonçant un « mélange des genres », alors même que le socialiste Jean-François Debat figure sur sa liste.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une décentralisation renforcée et des moyens accrus pour les communes, en particulier pour la transition écologique, et s'oppose aux baisses de dotations.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le partenariat entre l'État et les collectivités, tout en demandant à celles-ci de participer à l'effort de redressement des comptes publics.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant est habituellement attaché à la décentralisation et à l'autonomie des collectivités, et plaide pour une meilleure association des élus locaux aux décisions.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant, issu en grande partie d'élus locaux, défend habituellement la liberté d'action des maires et la simplification des normes, tout en soutenant la maîtrise de la dépense.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) veut « remettre la mairie au milieu du village », fustige « l'État profond » et la « bureaucratie » et refuse que l'administration décide à la place des maires. Mathieu Darnaud (LR) minimise la rivalité avec Lisnard : « La présidentielle est une course de fond ».",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le rôle des maires face aux intercommunalités et à l'administration, et dénonce régulièrement la baisse des dotations aux communes.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le poids des normes et de l'administration sur les communes et réclame plus de pouvoirs pour les maires, notamment en matière de sécurité.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « Il aurait fallu qu'il fasse la part des choses » : les maires, premiers juges du cumul de candidatures de David Lisnard",
-              "u": "https://www.publicsenat.fr/actualites/politique/il-aurait-fallu-quil-fasse-la-part-des-choses-les-maires-premiers-juges-du-cumul-de-candidatures-de-david-lisnard"
-            },
-            {
-              "t": "Public Sénat – Fustigeant « l'État profond » et la « bureaucratie », Bruno Retailleau veut « remettre la mairie au milieu du village »",
-              "u": "https://www.publicsenat.fr/actualites/politique/fustigeant-letat-profond-et-la-bureaucratie-bruno-retailleau-veut-remettre-la-mairie-au-milieu-du-village"
-            },
-            {
-              "t": "Public Sénat – Congrès des maires : « L'AMF n'est pas un plan B », tacle Philippe Laurent visant David Lisnard",
-              "u": "https://www.publicsenat.fr/actualites/politique/congres-des-maires-lamf-nest-pas-un-plan-b-quon-reprend-une-fois-quon-na-pas-ete-elu-a-la-presidentielle-tacle-philippe-laurent-visan"
-            },
-            {
-              "t": "Maire-info – Deux candidats pour la présidence de l'AMF, et une liste transpartisane pour les instances",
-              "u": "https://www.maire-info.com/deux-candidats-pour-la-presidence-de-lamf-et-une-liste-transpartisane-pour-les-instances-article2-31062"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01313517_000057-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-25-presidentielle-odoxa-tondelier",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Présidentielle : seuls Lisnard et Philippe battraient Le Pen au second tour, Tondelier maintient sa candidature en attendant l'accord avec LFI",
-          "chapo": "Un sondage Odoxa pour Public Sénat teste sept duels face à Marine Le Pen. À gauche, la candidate écologiste reste en lice pendant les discussions avec La France insoumise, et LFI se dit confiante pour ses parrainages.",
-          "faits": [
-            "Selon le baromètre Odoxa-Mascaret (1 005 personnes interrogées en ligne les 18 et 19 novembre), Édouard Philippe l'emporterait sur Marine Le Pen par 35 % contre 31 % et David Lisnard par 32 % contre 27 %. Marine Le Pen devancerait Gabriel Attal et Raphaël Glucksmann de 2 points, Bruno Retailleau de 3 points, Teddy Riner de 5 points, et Jean-Luc Mélenchon par 40 % contre 24 %.",
-            "Dans ces sept configurations, la part des sondés qui ne choisissent aucun des deux candidats va de 29 % à 42 %.",
-            "Marine Tondelier reste candidate « jusqu'à ce qu'on en décide autrement » au sein des Écologistes, dont les adhérents se prononceront le 13 décembre sur une alliance avec LFI. Yannick Jadot et Jérémie Iordanoff ont annoncé lundi la création d'un nouveau parti, Écologistes et Démocrates.",
-            "Les candidats ont jusqu'au 12 mars 2027 pour réunir 500 parrainages d'élus."
-          ],
-          "enjeu": "Le sondage nourrit l'argument de « l'éligibilité » dans la bataille à droite et au centre, où plusieurs candidats se disputent le même électorat. À gauche, le rapprochement entre écologistes et insoumis provoque une scission et pose la question de la ligne sur l'Ukraine, l'Europe et l'OTAN.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ses propres candidats à la présidentielle sur une ligne de rupture anticapitaliste et refuse les alliances avec la gauche de gouvernement.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Bally Bagayoko (LFI) se dit confiant sur les 500 parrainages pour Jean-Luc Mélenchon : « Nous les aurons à date », LFI préférant les annoncer lors d'une séquence dédiée.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une candidature commune de la gauche sociale-démocrate et écologiste, distincte de La France insoumise, en mettant en avant sa capacité à battre l'extrême droite.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) assure que « l'union fait la force », souligne les « fortes convergences » avec LFI à l'Assemblée, mais reconnaît que l'Ukraine, l'Europe et l'OTAN « fâchent un peu ». Elle vise un accord de gouvernement, législatif et programmatique.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la nécessité d'un candidat unique du bloc central, capable de rassembler au second tour face au Rassemblement national.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour l'unité du bloc central derrière un candidat capable de l'emporter face aux extrêmes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant les sondages de second tour favorables à Édouard Philippe pour en faire le candidat naturel du centre et de la droite.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Mathieu Darnaud (LR), soutien de Bruno Retailleau, juge que « la présidentielle est une course de fond » et appelle à un débat sur ce que les candidats « proposent concrètement », en défendant le principe d'une primaire.",
-              "src": "Public Sénat, 24 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant sa première place dans les intentions de vote et présente l'élection comme un choix entre lui et les autres partis réunis.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'union des droites et met en avant sa propre candidature comme la plus ferme sur l'immigration et l'identité.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Sondage : au deuxième tour, seuls David Lisnard et Edouard Philippe seraient préférés à Marine Le Pen",
-              "u": "https://www.publicsenat.fr/actualites/politique/sondage-au-deuxieme-tour-seuls-david-lisnard-et-edouard-philippe-seraient-preferes-a-marine-le-pen"
-            },
-            {
-              "t": "Public Sénat – Main tendue des écologistes à Mélenchon : « Je suis candidate aujourd'hui, je serai candidate demain »",
-              "u": "https://www.publicsenat.fr/actualites/politique/main-tendue-des-ecologistes-a-melenchon-je-suis-candidate-aujourdhui-je-serai-candidate-demain-jusqua-ce-quon-en-decide-autrement-au-sein-du-mouvement"
-            },
-            {
-              "t": "Public Sénat – « Nous les aurons à date » : Bally Bagayoko (LFI) se montre confiant sur les 500 parrainages",
-              "u": "https://www.publicsenat.fr/actualites/politique/nous-les-aurons-a-date-bally-bagayoko-lfi-se-montre-confiant-sur-les-500-parrainages-pour-la-presidentielle"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01292547_000004-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-25-russie-arme-nucleaire-espace",
-          "rubrique": "International",
-          "titre": "Arme nucléaire dans l'espace : la Russie s'apprêterait à lancer un satellite armé, l'OTAN promet de défendre ses membres",
-          "chapo": "Selon plusieurs médias allemands, Moscou prévoit de mettre en orbite dans les prochaines semaines un satellite doté d'une ogive nucléaire. Le Kremlin dément tout sérieux à ces informations, Berlin et l'OTAN s'alarment.",
-          "faits": [
-            "D'après WDR, NDR et la Süddeutsche Zeitung, qui s'appuient sur des informations de la Bundeswehr et du renseignement allemand (BND), la Russie prévoit de lancer un satellite de type Spoutnik-S équipé d'une ogive nucléaire, capable de détruire d'autres satellites et de perturber communications, navigation et observation de la Terre.",
-            "Le secrétaire général de l'OTAN, Mark Rutte, a assuré lundi à Berlin que l'Alliance défendrait « chaque centimètre » de son territoire, y compris dans l'espace. Le chancelier Friedrich Merz juge ces informations « choquantes ».",
-            "Le ministre allemand de la Défense, Boris Pistorius, estime « trop tôt pour spéculer » sur la nature de l'arme. Le porte-parole du Kremlin, Dmitri Peskov, affirme que ces informations reposent sur des « sources inconnues » et ne méritent pas d'être prises au sérieux.",
-            "Le traité de l'espace de 1967, signé par la Russie, interdit de placer en orbite des armes nucléaires."
-          ],
-          "enjeu": "Une telle arme menacerait les satellites civils et militaires dont dépendent les armées et les économies européennes. Le sujet relance le débat sur la défense spatiale européenne au moment où Paris soutient l'Ukraine et où la présence de militaires français dans ce pays est examinée au Sénat.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la course aux armements des grandes puissances, Russie comme OTAN, et s'oppose à la hausse des budgets militaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à la désescalade et au désarmement nucléaire, et met en garde contre une logique de blocs alimentée par l'OTAN, tout en condamnant l'agression russe en Ukraine.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un soutien ferme à l'Ukraine, une défense européenne renforcée et le respect des traités de maîtrise des armements.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le désarmement nucléaire et une Europe de la défense autonome, et soutient l'Ukraine face à la Russie.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'autonomie stratégique européenne, y compris dans l'espace, et une ligne de fermeté face à la Russie.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement une défense européenne commune et la fermeté face aux menaces russes, dans le cadre de l'Alliance atlantique.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une hausse de l'effort de défense, notamment spatial, et une posture de fermeté face à la Russie.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la souveraineté militaire française, la dissuasion nucléaire nationale et un renforcement des capacités spatiales de défense.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la dissuasion nucléaire française et la souveraineté nationale, se montre réservé sur l'intégration européenne de défense et appelle à éviter l'escalade avec la Russie.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement la souveraineté nationale en matière de défense, critique l'OTAN et l'Union européenne, et appelle à éviter toute escalade avec la Russie.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Boursorama avec AFP – La Russie prévoit de déployer une arme nucléaire dans l'espace, selon la presse, l'Otan se dit prête à défendre ses membres",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/la-russie-prevoit-de-deployer-une-arme-nucleaire-dans-l-espace-selon-la-presse-l-otan-se-dit-prete-a-defendre-ses-membres-202826008f1a50c37d764ec92504b9dd"
-            },
-            {
-              "t": "La DH – Des projets inquiétants de la Russie dans l'espace dévoilés par des services de renseignement de l'OTAN",
-              "u": "https://dhnet.be/actu/monde/2026/11/23/des-projets-inquietants-de-la-russie-dans-lespace-devoiles-par-des-services-de-renseignement-de-lotan-HR26IFWOHVEMZPXM3FQD55KOJA"
-            }
-          ],
-          "image": {
-            "u": "https://www.boursorama.com/static/i/content/images/d/f/5/df5adcd4d2503c7f4159b0f3260eb24d-1200x800.jpg",
-            "credit": "Boursorama avec AFP",
-            "alt": "Mark Rutte à Berlin, en Allemagne, le 19 novembre 2026. ( AFP / KENZO TRIBOUILLARD )"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Soldats français en Ukraine : Alice Rufo entendue au Sénat",
-          "texte": "La ministre déléguée aux Armées est auditionnée ce mercredi à 8 h 30, à huis clos, par la commission des affaires étrangères et de la défense du Sénat, sur la mission « Volia ». Son président Cédric Perrin (LR) reproche au gouvernement de ne pas avoir informé le Parlement.",
-          "src": {
-            "t": "Public Sénat – Soldats français en Ukraine : la ministre déléguée auditionnée au Sénat le 25 novembre",
-            "u": "https://www.publicsenat.fr/actualites/politique/soldats-francais-en-ukraine-la-ministre-deleguee-aupres-de-la-ministre-des-armees-auditionnee-au-senat-le-25-novembre-prochain"
-          }
-        },
-        {
-          "titre": "Logements neufs : les ventes au plus bas",
-          "texte": "Les ventes de logements neufs aux particuliers ont reculé de 3,5 % au troisième trimestre par rapport au précédent, à un nouveau plus bas, selon les chiffres publiés mardi par le ministère du Logement.",
-          "src": {
-            "t": "LCP – Logement : les députés adoptent une version du projet de loi",
-            "u": "https://lcp.fr/actualites/logement-les-deputes-adoptent-une-version-du-projet-de-loi-reautorisant-a-ce-stade-la"
-          }
-        },
-        {
-          "titre": "Jadot et Iordanoff lancent leur parti",
-          "texte": "Le sénateur Yannick Jadot et le député Jérémie Iordanoff, qui ont quitté Les Écologistes après la main tendue de Marine Tondelier à Jean-Luc Mélenchon, ont annoncé lundi la création d'un nouveau parti, Écologistes et Démocrates.",
-          "src": {
-            "t": "Public Sénat – Main tendue des écologistes à Mélenchon",
-            "u": "https://www.publicsenat.fr/actualites/politique/main-tendue-des-ecologistes-a-melenchon-je-suis-candidate-aujourdhui-je-serai-candidate-demain-jusqua-ce-quon-en-decide-autrement-au-sein-du-mouvement"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Mer. 25 nov.",
-          "t": "Audition à huis clos d'Alice Rufo au Sénat sur les militaires français en Ukraine (8 h 30) ; clôture du vote à 13 h et proclamation du président de l'AMF ; suite du budget au Sénat"
-        },
-        {
-          "d": "Jeu. 26 nov.",
-          "t": "Niche parlementaire LR à l'Assemblée ; commission mixte paritaire sur le budget de la Sécu ; débat Lecornu-Larcher en clôture du Congrès des maires ; réunion des équipes Attal, Retailleau et Lisnard sur la primaire"
-        },
-        {
-          "d": "Sam. 28 nov.",
-          "t": "Marches féministes de Nous Toutes, rejointes par les gilets jaunes"
-        },
-        {
-          "d": "Dim. 29 nov.",
-          "t": "Au plus tard : seconde délibération au Sénat sur les heures supplémentaires défiscalisées"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
         },
         {
           "d": "Mer. 9 déc.",
