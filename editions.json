@@ -88,7 +88,12 @@
               "t": "LCP – Devant les députés du MoDem, François Bayrou esquisse le profil d'un candidat",
               "u": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-esquisse-le-profil-d-un-candidat-qui"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/aeb0eb1c1dd39d7b3cd3c4609b4682be5c0fabac.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-02-fonction-publique-greve-carence",
@@ -171,7 +176,12 @@
               "t": "Ouest-France – Grève du 1er décembre : 100 000 personnes mobilisées selon la CGT, 48 000 d'après le ministère de l'Intérieur",
               "u": "https://www.ouest-france.fr/economie/greve/direct-greve-du-1er-decembre-la-mobilisation-orientee-a-la-baisse-a-la-mi-journee-le-cortege-parisien-vient-de-selancer-dans-le-calme-3f613496-d23a-45e2-9e4f-443b6324d348"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.franceinfo.fr/pictures/tg9757HFYzJF32hRnLkv4z09bsw/0x0:1200x675/1500x843/2026/12/01/6b0ee62350ec2581394275.jpg",
+            "credit": "franceinfo",
+            "alt": "Des manifestants des secteurs public et privé à Paris, le 1er décembre 2026."
+          }
         },
         {
           "id": "2026-12-02-accord-lfi-ecologistes",
@@ -254,7 +264,12 @@
               "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
               "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-09/Capture%20d%27%C3%A9cran%202026-09-16%20090843.png?itok=0sokXfnh",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-02-diner-larcher-droite-centre",
@@ -337,7 +352,12 @@
               "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
               "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/FotoJet%20%283%29.jpg?itok=gXrv60x5",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-02-menard-condamne-mariage-oqtf",
@@ -420,7 +440,12 @@
               "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
               "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01302195_000030-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-02-ukraine-frappes-kiev-otan",
@@ -503,7 +528,12 @@
               "t": "PolitiqueMatin – Interviews politiques du 1er décembre 2026, les faits marquants",
               "u": "https://www.politiquematin.fr/interviews-politiques-1er-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/01/58/46/1200x675_cmsv2_ef60d4fd-d826-5e61-ab48-900c6f9e8e4d-10015846.jpg",
+            "credit": "Euronews",
+            "alt": "Guerre en Ukraine : frappes massives russes, des logements et des infrastructures touchés"
+          }
         }
       ],
       "breves": [
