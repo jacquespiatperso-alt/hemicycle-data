@@ -1,6 +1,552 @@
 {
-  "updated": "2026-12-02T06:32:00+01:00",
+  "updated": "2026-12-03T06:36:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-03",
+      "label": "Jeudi 3 décembre 2026",
+      "maj": "Mise à jour à 6 h 36",
+      "intro": "Le Conseil des ministres a donné son feu vert au 49.3 sur les budgets, et Sébastien Lecornu reçoit LFI ce jeudi pour clore ses consultations. Le projet de loi logement bute sur un désaccord entre députés et sénateurs, tandis que l'Assemblée vote le dépistage chromosomique des embryons en PMA. Édouard Philippe étrille le second quinquennat d'Emmanuel Macron, et une enquête pour faux est ouverte après la plainte de Jordan Bardella. En Ukraine, des frappes russes en plein jour font 24 morts.",
+      "stories": [
+        {
+          "id": "2026-12-03-budget-49-3-autorise",
+          "rubrique": "Budget",
+          "titre": "Budget : le Conseil des ministres autorise le 49.3, Lecornu termine ses consultations avec LFI",
+          "chapo": "Le gouvernement a délibéré mercredi sur un éventuel recours au 49.3 pour les budgets de l'État et de la Sécurité sociale. Aucun choix n'est arrêté, assure Matignon, qui reçoit ce jeudi les derniers groupes.",
+          "faits": [
+            "Le Conseil des ministres a autorisé mercredi le gouvernement à engager, s'il le décide, sa responsabilité par l'article 49.3 sur le budget de l'État et sur celui de la Sécurité sociale. « Aucun choix n'est fait, toute la boîte à outils constitutionnelle est sur la table », a déclaré le porte-parole Mathieu Lefèvre.",
+            "Les autres options restent ouvertes : un budget par ordonnances, présenté comme un « ultime recours », pour lequel un texte a été transmis au Conseil d'État, ou une loi spéciale, qui devrait être déposée avant le 19 décembre pour que les impôts puissent être perçus au 1er janvier.",
+            "Le délai de 70 jours d'examen du budget de l'État expire le 17 décembre à minuit. Le Sénat doit voter le texte le 9 décembre ; le budget de la Sécu, sans accord entre les deux chambres, revient à l'Assemblée le 7 décembre en nouvelle lecture.",
+            "Après le PS, le PCF, le RN, les Écologistes et le bloc central, Sébastien Lecornu reçoit ce jeudi les présidents des groupes du socle commun au Sénat, puis Manuel Bompard et Mathilde Panot pour LFI. Le gouvernement vise 43 milliards d'euros d'économies et un déficit de 5 % en 2027, dans une France entrée en récession."
+          ],
+          "enjeu": "Un 49.3 ouvre 24 heures pour déposer une motion de censure. Le sort du gouvernement dépend alors des socialistes et du RN, qui posent chacun leurs conditions à quatre mois et demi de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le 49.3 comme un passage en force au service d'un budget d'austérité et appelle à la mobilisation sociale plutôt qu'aux tractations parlementaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dépose habituellement une motion de censure à chaque 49.3, réclame une hausse des impôts sur les plus hauts revenus et patrimoines et refuse les économies sur les services publics.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Patrick Kanner (PS), président des sénateurs socialistes, juge le Premier ministre « dos au mur » et attend ses propositions avant de décider d'une censure : « nous ne sommes pas des censeurs compulsifs ».",
+              "src": "AFP et Public Sénat, 2 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le recours au 49.3 et conditionne tout compromis à une fiscalité accrue sur les hauts patrimoines et au maintien des crédits de la transition écologique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, estime que « le scénario préférable pour le pays reste un vote classique par les deux chambres », mais dit se préparer « à tous les autres scénarios ».",
+              "src": "Le Figaro, cité par Public Sénat, 2 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'adoption rapide d'un budget, y compris par le 49.3, et plaide pour un compromis avec les socialistes afin d'éviter la censure.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'adoption d'un budget pour éviter le blocage et défend des économies sur la dépense publique plutôt que de nouveaux impôts.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Philippe Juvin (LR), rapporteur général du budget à l'Assemblée, juge le budget 2027 « insincère » sans corrections et demande de revoir à la baisse la prévision de croissance de 1 %.",
+              "src": "LCP, 30 novembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Sébastien Chenu (RN), qui préside les députés RN, n'exclut pas la censure si le budget passe par ordonnances ou s'il maintient la désindexation des retraites, une ligne rouge jugée « infranchissable ».",
+              "src": "AFP, 2 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement de fortes baisses d'impôts financées par des économies sur l'immigration et le train de vie de l'État, et se dit favorable à la censure d'un gouvernement issu du macronisme.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget 2027 : 49.3, ordonnances, loi spéciale… Quelle serait l'option préférable pour Sébastien Lecornu ?",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu"
+            },
+            {
+              "t": "Boursorama (AFP) – Face à l'impasse budgétaire, Lecornu n'écarte plus un « 49.3 » et le risque d'une censure",
+              "u": "https://www.boursorama.com/impots/actualites/face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-f2ece02247375a587faad79686dba39c"
+            },
+            {
+              "t": "LCP – Budget 2027 : Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
+              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-logement-cmp-echec",
+          "rubrique": "Logement",
+          "titre": "Logement : députés et sénateurs échouent à s'entendre, le projet de loi Jeanbrun renvoyé après le budget",
+          "chapo": "La commission mixte paritaire sur le projet de loi de relance du logement s'est soldée par un échec dans la nuit de mercredi à jeudi. Le texte repartira en nouvelle lecture dans les deux chambres.",
+          "faits": [
+            "Réunis tard dans la nuit du 2 au 3 décembre, les sept députés et sept sénateurs de la commission mixte paritaire se sont partagés à 7 voix contre 7, faute de compromis sur le projet de loi de relance du logement et de décentralisation.",
+            "Le principal point de blocage portait sur un droit de veto encadré des maires sur l'attribution des logements sociaux, défendu par la droite sénatoriale et refusé par la gauche.",
+            "Les parlementaires s'étaient pourtant accordés pour supprimer l'interdiction progressive de louer les passoires thermiques, ajoutée à l'Assemblée par un amendement du RN.",
+            "Porté par le ministre du Logement, Vincent Jeanbrun, le texte vise la construction de 400 000 logements par an. Sébastien Lecornu a annoncé qu'il reviendrait en nouvelle lecture après les débats budgétaires, ce qui repousse son adoption au-delà de la fin d'année."
+          ],
+          "enjeu": "Le gouvernement espérait une adoption définitive avant la fin de l'année. Le report bouscule un calendrier parlementaire déjà chargé avant la suspension des travaux pour la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la réquisition des logements vacants, le blocage des loyers et un vaste programme public de logement social, et se méfie de tout pouvoir accru des maires sur les attributions.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement l'encadrement des loyers partout, la construction massive de logements sociaux et le maintien des obligations de rénovation thermique des logements loués.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Iñaki Echaniz (PS), député, reproche à la droite sénatoriale son intransigeance et juge la mesure sur le veto des maires « très probablement anticonstitutionnelle ».",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l'interdiction progressive de louer les passoires thermiques et la priorité aux logements sociaux, et s'oppose à tout recul sur la rénovation énergétique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, annonce que le texte reviendra en nouvelle lecture après le budget et assure que le gouvernement tiendra ses engagements, notamment pour la reconstruction après les incendies en Gironde et dans les Landes.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement une relance de la construction par la simplification des normes et un rôle accru des élus locaux, tout en cherchant un compromis avec la gauche modérée.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour davantage de pouvoirs aux maires en matière d'urbanisme et d'attribution des logements, et pour un allègement des normes qui freinent la construction.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Sophie Primas (LR), sénatrice, impute l'échec au RN, accusé de s'être allié à la gauche, et parle d'un « coup dur pour les collectivités ».",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la priorité nationale dans l'attribution des logements sociaux et l'assouplissement des contraintes de rénovation thermique imposées aux propriétaires bailleurs.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant prône habituellement la priorité aux Français pour le logement social, la baisse des normes et la défense des petits propriétaires face aux obligations énergétiques.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Logement : échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi ?",
+              "u": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour"
+            },
+            {
+              "t": "Lyon Pôle Immo – Loi relance logement : l'échec de la commission mixte paritaire",
+              "u": "https://www.lyonpoleimmo.com/2026/12/02/96385/loi-relance-logement-lechec-de-la-commission-mixte-paritaire/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-pma-dpi-a-assemblee",
+          "rubrique": "Santé",
+          "titre": "PMA : l'Assemblée vote le dépistage chromosomique des embryons pour éviter des fausses couches",
+          "chapo": "Les députés ont adopté en première lecture une proposition de loi qui autorise, dans certains cas, le diagnostic préimplantatoire des aneuploïdies (DPI-A). Le texte doit maintenant passer au Sénat.",
+          "faits": [
+            "L'Assemblée nationale a adopté mercredi, par 121 voix contre 26 et 8 abstentions, la proposition de loi de la députée Constance de Pélichy (Liot) autorisant le DPI-A, un test qui vérifie avant implantation qu'un embryon conçu par FIV n'a pas un nombre anormal de chromosomes.",
+            "Le test n'est pas généralisé : il est ouvert notamment en cas d'échecs d'implantation ou de fausses couches répétées. Le seuil d'âge des femmes concernées sera fixé par décret, sans pouvoir descendre sous 35 ans.",
+            "Selon la rapporteure, le test ne permet d'interdire aucun transfert et sert seulement à choisir l'ordre de transfert des embryons. Les opposants redoutent une dérive eugénique et l'élimination d'embryons viables.",
+            "La ministre de la Santé, Stéphanie Rist, se dit « ouverte au débat » mais aurait préféré une expérimentation encadrée et alerte sur le manque de centres capables de réaliser ces tests. Le DPI-A est déjà autorisé en Belgique."
+          ],
+          "enjeu": "Le texte doit encore être inscrit au Sénat, alors que la rapporteure espère une adoption définitive avant la suspension des travaux fin février. Plusieurs députés préféraient attendre l'avis du Comité consultatif national d'éthique et la prochaine loi de bioéthique.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l'égalité d'accès aux soins et à la PMA, pris en charge par la Sécurité sociale, et dénonce les écarts entre celles qui peuvent se soigner à l'étranger et les autres.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Ségolène Amiot (LFI) a témoigné de ses huit années de parcours de PMA, entre injections, traitements hormonaux et fausses couches. Les députés insoumis ont voté pour, selon le décompte de PoliGraph.",
+              "src": "AFP et PoliGraph, 2 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les députés socialistes ont très largement voté le texte, par 24 voix pour et une contre, selon le décompte de PoliGraph.",
+              "src": "PoliGraph, 2 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) a raconté avoir eu recours à ce test en Belgique et a porté le sujet dans la campagne présidentielle ; les députés écologistes ont voté pour.",
+              "src": "AFP, 2 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Stéphanie Rist (Renaissance), ministre de la Santé, se dit « ouverte au débat » mais plaidait pour une expérimentation limitée ; les députés EPR ont voté pour à 18 voix contre 2.",
+              "src": "AFP et PoliGraph, 2 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Les députés du groupe Les Démocrates ont soutenu le texte, avec 9 voix pour et une abstention, selon le décompte de PoliGraph.",
+              "src": "PoliGraph, 2 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Les députés Horizons ont soutenu le texte, avec 7 voix pour et une abstention, selon le décompte de PoliGraph.",
+              "src": "PoliGraph, 2 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Anne-Laure Blin (LR) accuse le texte d'avoir des visées eugéniques, des propos qui ont suscité l'indignation sur de nombreux bancs ; une majorité des députés LR présents a voté contre.",
+              "src": "AFP et PoliGraph, 2 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Les députés RN se sont divisés : 11 pour, 17 contre et 4 abstentions, selon le décompte de PoliGraph.",
+              "src": "PoliGraph, 2 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant s'oppose habituellement à l'extension des techniques de procréation et de sélection des embryons, au nom de la défense de la vie et de la famille.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (AFP) – PMA : pour éviter des fausses couches, l'Assemblée débat de l'autorisation de tests sur les embryons",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/pma-pour-eviter-des-fausses-couches-l-assemblee-debat-de-l-autorisation-de-tests-sur-les-embryons-8ec21c8e215a529007589b74f6fdf4a3"
+            },
+            {
+              "t": "franceinfo – L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
+              "u": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html"
+            },
+            {
+              "t": "PoliGraph – Scrutin n° 10285 : proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies",
+              "u": "https://poligraph.fr/parlement/votes/2026-12-02-scrutin-10285-l-ensemble-de-la-proposition-de-loi-visant-a-autoriser"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-philippe-attal-presidentielle",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Présidentielle : Philippe juge le second quinquennat Macron « le plus raté », Attal se donne jusqu'à Noël pour une primaire",
+          "chapo": "Au lendemain du dîner sans issue chez Gérard Larcher, les candidats du centre et de la droite affûtent leurs arguments. Édouard Philippe prend ses distances avec le chef de l'État, Gabriel Attal présente son programme.",
+          "faits": [
+            "Interrogé par le média Le Crayon, Édouard Philippe (Horizons) a déclaré : « Je pense que malheureusement, le deuxième quinquennat d'Emmanuel Macron sera le plus raté de la Ve République. » Il a été Premier ministre de 2017 à 2020.",
+            "Le même jour, Gabriel Attal (Renaissance) a présenté à Paris 74 engagements dans un livret de 70 pages tiré à 200 000 exemplaires. Il plaide toujours pour une primaire : « Je crois qu'on a jusqu'à Noël pour décider d'un mode de départage. »",
+            "Faute de primaire, Gabriel Attal proposera en janvier une réunion des candidats opposés au RN et à LFI, pour un rassemblement « des sociaux-démocrates jusqu'à la droite républicaine ». Édouard Philippe reste le seul à refuser une primaire.",
+            "Selon LCP, Gabriel Attal est loin derrière David Lisnard et Édouard Philippe dans les sondages, au niveau de Bruno Retailleau. Le dîner organisé lundi par Gérard Larcher n'a pas permis de départager ces candidats."
+          ],
+          "enjeu": "À cinq mois du premier tour, le centre et la droite comptent plusieurs candidats sans méthode commune pour en désigner un seul. La critique du bilan d'Emmanuel Macron devient un marqueur entre anciens alliés.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos les candidats issus du macronisme et de la droite, jugés comptables des mêmes politiques libérales, et défend une candidature indépendante des appareils.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement le bilan d'Emmanuel Macron comme un échec collectif de ceux qui l'ont servi, Édouard Philippe et Gabriel Attal compris, et se pose en alternative à ce bloc.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant estime habituellement que les candidats du bloc central ne proposent pas de rupture avec la politique menée depuis 2017 et défend une candidature sociale-démocrate distincte.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le bilan écologique et social des deux quinquennats d'Emmanuel Macron et renvoie ses anciens ministres à leur part de responsabilité.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) affirme que « les favoris d'hier ne sont plus les favoris d'aujourd'hui » et promet de défendre sa candidature « avec le même esprit de responsabilité et la même volonté de rassembler ».",
+              "src": "LCP, 2 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour l'union du centre et de la droite modérée derrière un candidat unique, et défend le bilan des réformes menées depuis 2017 auxquelles il a participé.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons), candidat à la présidentielle, estime que « le deuxième quinquennat d'Emmanuel Macron sera le plus raté de la Ve République » et refuse toujours une primaire.",
+              "src": "BFM TV et Le Crayon, 2 décembre 2026"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant revendique habituellement une candidature de droite indépendante du macronisme et souhaite que le candidat commun du centre et de la droite soit désigné sur un projet clairement à droite.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement les candidats du centre et de la droite comme les héritiers du bilan d'Emmanuel Macron et se pose en seule alternance crédible.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à l'union des droites, de LR jusqu'au RN, et rejette toute alliance avec les héritiers du macronisme.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Présidentielle : Gabriel Attal veut un rassemblement « des sociaux-démocrates jusqu'à la droite républicaine »",
+              "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+            },
+            {
+              "t": "Entrevue – « Le plus raté de la Ve République » : Édouard Philippe étrille le second quinquennat de Macron",
+              "u": "https://entrevue.fr/politique/le-plus-rate-de-la-ve-republique-edouard-philippe-etrille-le-second/"
+            },
+            {
+              "t": "Ouest-France – Présidentielle 2027 : le second quinquennat Macron « sera le plus raté de la Ve République », estime Édouard Philippe",
+              "u": "https://www.ouest-france.fr/politique/edouard-philippe/presidentielle-2027-le-second-quinquennat-macron-sera-le-plus-rate-de-la-ve-republique-estime-edouard-philippe-e4bc73d4-eea7-11f1-a017-cdc15e202018"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-bardella-enquete-faux",
+          "rubrique": "Justice",
+          "titre": "Écrits antisémites attribués à Bardella : le parquet de Paris ouvre une enquête pour faux après sa plainte",
+          "chapo": "Le président du RN conteste l'authenticité de messages de 2013 publiés par Mediapart et Le Monde. Sa plainte contre X a conduit le parquet à ouvrir une enquête pour faux et usage de faux.",
+          "faits": [
+            "Le parquet de Paris a ouvert une enquête pour faux et usage de faux après une plainte contre X de Jordan Bardella, reçue le 10 novembre. Elle est confiée à sa section des affaires économiques, financières et commerciales.",
+            "Le 28 septembre, Mediapart avait publié des messages tirés d'une conversation Facebook de 2013 attribués au président du RN, notamment « Les banques sont toutes détenues par des juifs », et des références répétées à Alain Soral.",
+            "Mediapart a publié début octobre une extraction des messages par Meta certifiée par huissier. Le 26 novembre, Le Monde a dit avoir obtenu la même conversation et l'avoir fait certifier « complet et non altéré ».",
+            "Jordan Bardella dénonce une « barbouzerie » et des « faux grossiers ». Une autre plainte, pour diffamation, vise Mediapart. Le site se « félicite » de l'enquête, qui permettra selon lui d'établir la « parfaite authenticité » des documents."
+          ],
+          "enjeu": "L'enquête doit trancher une question d'authenticité qui pèse sur le RN à quelques mois de la présidentielle. Chaque camp y voit une validation de sa version.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans ce type d'affaire la preuve de l'enracinement antisémite de l'extrême droite et appelle à la combattre dans la rue autant que dans les urnes.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement ce type de révélations comme la confirmation des racines idéologiques du RN, et estime que la normalisation du parti masque son histoire.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement que toute la lumière soit faite sur ce type d'accusations et rappelle les origines du Front national dans son opposition au RN.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à la vigilance face à l'antisémitisme et voit dans ce type d'affaire une raison de faire barrage au RN.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant laisse habituellement la justice se prononcer sur l'authenticité de documents contestés, tout en présentant le RN comme un danger pour la démocratie et la cohésion du pays.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant s'en remet habituellement à l'enquête judiciaire sur ce type de dossier et met en garde contre une banalisation de l'extrême droite.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant s'en remet habituellement à la justice sur ce type d'accusations et concentre ses critiques du RN sur son programme économique.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement toute forme d'antisémitisme et s'en remet à la justice sur l'authenticité des documents, tout en se démarquant du RN.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) conteste l'authenticité des messages, parle de « faux grossiers » et assure ne craindre « pas du tout » que l'enquête se retourne contre lui.",
+              "src": "BFM TV, cité par l'AFP, 2 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement ce type de révélations comme une campagne médiatique contre le camp national, tout en se posant en concurrent du RN sur sa droite.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (AFP) – Écrits antisémites attribués à Bardella : enquête ouverte pour faux, après une plainte du président du RN",
+              "u": "https://www.boursorama.com/bourse/actualites/ecrits-antisemites-attribues-a-bardella-enquete-ouverte-pour-faux-apres-une-plainte-du-president-du-rn-d8b08302ac3c5a8b09c541cae34e5cb7"
+            },
+            {
+              "t": "La Libre – Enquête ouverte pour faux et usage de faux après une plainte de Bardella visant Mediapart",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/02/enquete-ouverte-pour-faux-et-usage-de-faux-apres-une-plainte-de-bardella-visant-mediapart-UYACIFXYTFDLRKCZIVVACYFBXM/"
+            },
+            {
+              "t": "franceinfo – Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux",
+              "u": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-03-ukraine-frappes-24-morts",
+          "rubrique": "International",
+          "titre": "Ukraine : 24 morts dans des frappes russes en plein jour, l'ambassade d'Allemagne touchée à Kiev",
+          "chapo": "Pour le deuxième jour consécutif, Kiev a été frappée par des drones et des missiles russes, cette fois en pleine journée. Berlin accuse Vladimir Poutine de ne pas vouloir négocier.",
+          "faits": [
+            "Les autorités ukrainiennes font état d'au moins 24 morts et plus de 90 blessés mercredi dans tout le pays, dont au moins dix à Kiev, frappée en plein jour jusque dans son centre historique, près de l'Opéra national.",
+            "À Kharkiv, deuxième ville du pays, une frappe sur la gare routière a fait six morts et plus de dix blessés en fin de matinée.",
+            "À Kiev, la façade de l'ambassade d'Allemagne a été endommagée par un drone écrasé à proximité, sans faire de blessé parmi le personnel. La veille, la résidence de l'ambassadeur britannique avait été touchée, et des missiles balistiques avaient fait cinq morts dans la capitale.",
+            "Le ministre allemand des Affaires étrangères, Johann Wadephul, dénonce la « perfidie » de Vladimir Poutine, qui « ne veut pas négocier ». Volodymyr Zelensky accuse Moscou de viser délibérément des lieux très fréquentés."
+          ],
+          "enjeu": "Ces frappes surviennent alors que Washington pousse à un accord de paix et que les ministres de l'OTAN se sont réunis à Bruxelles. Elles relancent le débat en Europe sur le soutien militaire à Kiev et la pression sur Moscou.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement l'invasion russe tout en refusant l'escalade militaire et l'alignement sur l'OTAN, et appelle à la solidarité avec les travailleurs ukrainiens et russes.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement l'agression russe, appelle à un cessez-le-feu et à une solution négociée sous l'égide de l'ONU, et se montre réservé sur les livraisons d'armes à long terme.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien militaire et financier sans faille à l'Ukraine, des sanctions renforcées contre la Russie et l'utilisation des avoirs russes gelés.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement fermement l'Ukraine, réclame un durcissement des sanctions, notamment énergétiques, et une défense européenne plus intégrée.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement chaque frappe sur les civils ukrainiens, soutient l'aide militaire à Kiev et défend des garanties de sécurité européennes dans tout accord de paix.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'Ukraine et plaide pour une Europe plus unie et plus autonome en matière de défense face à la Russie.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien militaire résolu à l'Ukraine et une hausse de l'effort de défense français et européen.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les frappes russes, soutient l'Ukraine et insiste sur le réarmement de la France, tout en restant attentif au coût de l'aide.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement l'invasion russe mais s'oppose aux livraisons d'armes à longue portée et à l'envoi de troupes, et plaide pour une paix négociée rapidement.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une sortie rapide du conflit par la négociation et critique le coût du soutien à l'Ukraine pour les Français.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "HuffPost – Guerre en Ukraine : importants dégâts à Kiev, l'ambassade d'Allemagne endommagée",
+              "u": "https://fr.news.yahoo.com/sport/guerre-ukraine-importants-d%C3%A9g%C3%A2ts-%C3%A0-194746323.html"
+            },
+            {
+              "t": "France 24 – Ukraine : au moins 17 personnes tuées dans des frappes russes, l'ambassade d'Allemagne endommagée",
+              "u": "https://www.france24.com/fr/europe/20261202-ukraine-17-personnes-tu%C3%A9es-dans-des-frappes-russes-l-ambassade-d-allemagne-endommag%C3%A9e"
+            },
+            {
+              "t": "franceinfo – De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
+              "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Un ex-général syrien remis à la France",
+          "texte": "Bassam al-Hassan, ancien conseiller de Bachar al-Assad visé par un mandat d'arrêt français pour complicité de crimes contre l'humanité et de crimes de guerre lors des attaques chimiques d'août 2013 près de Damas, a été remis par le Liban et placé en rétention à son arrivée à Roissy mercredi.",
+          "src": {
+            "t": "Times of Israel – Assad-era Syrian general taken into custody in France over 2013 sarin gas attacks",
+            "u": "https://www.timesofisrael.com/assad-era-syrian-general-taken-into-custody-in-france-over-2013-sarin-gas-attacks/"
+          }
+        },
+        {
+          "titre": "Le Pen veut un référendum sur le principe de précaution",
+          "texte": "Devant la fédération France Industrie, Marine Le Pen a proposé de remplacer par référendum le principe de précaution, inscrit dans la Constitution depuis 2005, par un « principe de réparation ». Elle juge qu'« on est enfermés dans l'idéologie de l'écologie punitive ».",
+          "src": {
+            "t": "20 Minutes (Yahoo Actualités) – Présidentielle 2027 : sur l'environnement, Marine Le Pen veut un référendum pour supprimer le « principe de précaution »",
+            "u": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l-environnement-marine-142722650.html"
+          }
+        },
+        {
+          "titre": "Rue d'Aubagne : le procès en appel jusqu'au 19 décembre",
+          "texte": "Le procès en appel des effondrements de la rue d'Aubagne, qui ont fait huit morts à Marseille en 2018, se poursuit jusqu'au 19 décembre. Les audiences de cette semaine se penchent sur le rôle des services de l'ancien maire Jean-Claude Gaudin.",
+          "src": {
+            "t": "ici – Le procès en appel des effondrements de la rue d'Aubagne se tiendra du 2 novembre au 19 décembre 2026",
+            "u": "https://www.francebleu.fr/infos/faits-divers-justice/le-proces-en-appel-des-effondrements-de-la-rue-d-aubagne-se-tiendra-du-2-novembre-au-19-decembre-2026-4111674"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Jeu. 3 déc.",
+          "t": "Socle commun du Sénat puis LFI reçus à Matignon"
+        },
+        {
+          "d": "Jeu. 3 déc.",
+          "t": "Congrès des Régions de France"
+        },
+        {
+          "d": "3-10 déc.",
+          "t": "Élections professionnelles dans la fonction publique"
+        },
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Budget de la Sécu en nouvelle lecture à l'Assemblée"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "10-13 déc.",
+          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "L'exécutif reçoit les syndicats de la fonction publique"
+        },
+        {
+          "d": "Mar. 15 déc.",
+          "t": "Versement de la prime de Noël"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
+        },
+        {
+          "d": "Ven. 19 déc.",
+          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "label": "Mercredi 2 décembre 2026",
@@ -3171,664 +3717,6 @@
         {
           "d": "Jeu. 17 déc.",
           "t": "Conseil européen de deux jours à Bruxelles sur le budget 2028-2034"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "label": "Jeudi 26 novembre 2026",
-      "maj": "Mise à jour à 6 h 33",
-      "intro": "Au Sénat, la surtaxe sur les grandes entreprises est reconduite et la droite revient sur l'imposition des malades de longue durée. David Lisnard est réélu à 72 % à la tête des maires de France, la droite défend ce jeudi ses textes sur la sécurité à l'Assemblée et les soupçons de fuites vers le RN coûtent son poste au préfet Moutouh. Le « ni-ni » du centre face à un duel Le Pen-Mélenchon fait débat, et un premier texte sur les réparations de l'esclavage passe en commission. À l'international, l'Ukraine attend des pourparlers élargis aux Européens, tandis que la mission de militaires français à Kiev interroge les sénateurs.",
-      "stories": [
-        {
-          "id": "2026-11-26-senat-surtaxe-ald",
-          "rubrique": "Budget",
-          "titre": "Budget 2027 : le Sénat reconduit la surtaxe sur les grandes entreprises, la droite recule sur la taxation des malades de longue durée",
-          "chapo": "Le Sénat a prolongé pour une troisième année la contribution exceptionnelle des grands groupes, allégée de 2 milliards d'euros. Dans le même temps, le groupe LR fait machine arrière sur deux mesures votées lundi, qui touchaient les malades en affection de longue durée et les parents isolés.",
-          "faits": [
-            "Dans la nuit de mercredi à jeudi, le Sénat a adopté sans la modifier la reconduction de la contribution exceptionnelle sur les entreprises réalisant plus de 1,5 milliard d'euros de chiffre d'affaires, créée en 2024 sous le gouvernement Barnier. Les amendements visant à la supprimer ou à en réduire la portée ont été rejetés.",
-            "Le gouvernement l'a allégée de 2 milliards d'euros : elle doit rapporter 5 milliards en 2027, contre 7 milliards en 2026.",
-            "Mercredi soir, le groupe LR a annoncé qu'il demanderait une seconde délibération sur deux mesures votées lundi à l'initiative de la rapporteure générale Christine Lavarde (LR) : l'imposition intégrale des indemnités versées pour une affection de longue durée (cancers, sclérose en plaques, Parkinson…), que le gouvernement voulait exonérer pour moitié, et la suppression de la demi-part fiscale des parents ayant élevé seuls leurs enfants.",
-            "Mardi soir, la majorité sénatoriale, soutenue par le gouvernement, avait rejeté les amendements communistes et écologistes visant à supprimer ou relever la flat tax, le prélèvement forfaitaire de 31,4 % sur les revenus du capital."
-          ],
-          "enjeu": "La droite sénatoriale cherche des économies et des recettes sans heurter des publics jugés fragiles, ce qui la conduit à corriger ses propres votes. Le budget de l'État doit être voté par le Sénat le 9 décembre avant une commission mixte paritaire, tandis que celle sur le budget de la Sécu se réunit ce jeudi.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une taxation pérenne et nettement plus lourde des profits des grands groupes, et rejette toute mesure fiscale qui pèse sur les malades ou les familles modestes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la suppression de la flat tax, une imposition accrue des dividendes et une contribution permanente des grandes entreprises, plutôt que des économies sur les dépenses sociales.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Simon Uzenat (PS) refuse une « reconduction au rabais » de la surtaxe et Florence Blatrix Contat (PS) regrette « deux milliards de recettes de moins ». Patrick Kanner (PS) se félicite d'avoir voté contre des mesures « iniques » sur les malades de longue durée.",
-              "src": "Public Sénat, 25 et 26 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Le groupe écologiste du Sénat salue une « victoire de la mobilisation » après le recul de LR sur les indemnités de longue durée, estimant que la droite « semble avoir pris conscience de l'ignominie de ses mesures ».",
-              "src": "Public Sénat, 25 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le ministre de l'Économie Roland Lescure (Renaissance) défend la reconduction : « 99 % des entreprises françaises ne paient pas cette surtaxe », justifiée selon lui par une situation d'exception. David Amiel (Renaissance) estime que la flat tax n'a « pas coûté des milliards ».",
-              "src": "Public Sénat, 24 et 26 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le redressement des comptes publics en insistant sur la justice fiscale et sur une contribution plus forte des plus hauts revenus et des grands groupes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Emmanuel Capus (Horizons) rappelle que le ministre avait promis une taxe « ciblée, et surtout temporaire » et estime que le taux d'imposition des grandes entreprises atteint désormais un niveau record.",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR) juge prématuré de supprimer la surtaxe : « Il faut que tout le monde fasse un effort ». Le groupe LR revient sur deux mesures qui, selon lui, « impacteraient injustement » des personnes en situation de fragilité.",
-              "src": "Public Sénat, 25 et 26 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Gaëlle Frontoni (UDR) conteste la reconduction d'une taxe présentée comme temporaire : « Une contribution exceptionnelle, ça s'arrête quand ? », avant de conclure que « l'exception devient donc une règle ».",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une baisse générale des impôts sur les entreprises et pour des économies sur les dépenses publiques plutôt que pour de nouvelles taxes.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget : le Sénat reconduit la surtaxe sur les grandes entreprises, allégée de 2 milliards d'euros",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-reconduit-la-surtaxe-sur-les-grandes-entreprises-allegee-de-2-milliards-deuros"
-            },
-            {
-              "t": "Public Sénat – Taxation totale des indemnités pour affections de longue durée : les sénateurs LR font machine arrière",
-              "u": "https://www.publicsenat.fr/actualites/politique/taxation-totale-des-indemnites-pour-affections-de-longue-duree-les-senateurs-lr-font-machine-arriere-et-vont-demander-un-nouveau-vote"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : la gauche du Sénat échoue à supprimer la flat tax",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-la-gauche-du-senat-echoue-a-supprimer-la-flat-tax"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/07/SIPA_01249772_000079-1-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-26-lisnard-amf",
-          "rubrique": "Territoires",
-          "titre": "Congrès des maires : David Lisnard réélu avec 72 % à la tête de l'AMF, Sébastien Lecornu attendu ce jeudi",
-          "chapo": "Le maire de Cannes, candidat à la présidentielle, a été très largement reconduit pour un troisième mandat. Sa réélection relance la bataille à droite, alors que le gouvernement demande 5,5 milliards d'euros d'effort aux collectivités.",
-          "faits": [
-            "David Lisnard a été réélu mercredi président de l'Association des maires de France avec 9 505 voix (72,06 %), contre 3 686 (27,94 %) pour Philippe Laurent, maire UDI de Sceaux. Il avait obtenu environ 62 % en 2021.",
-            "Selon Maires de France, 13 826 élus ont voté, soit 40,43 % des inscrits, la plus forte participation depuis 1989. Jean-François Debat, maire PS de Bourg-en-Bresse, succède à André Laignel comme premier vice-président délégué.",
-            "Candidat à la présidentielle sous l'étiquette Nouvelle Énergie, David Lisnard a annoncé « une forme de déport » et une direction collégiale de l'association pendant sa campagne, à partir de février.",
-            "Le projet de budget 2027 demande 5,5 milliards d'euros d'effort aux collectivités. Le Premier ministre est attendu ce jeudi à la clôture du Congrès, où Jean-François Debat lira la résolution finale."
-          ],
-          "enjeu": "Ce score conforte David Lisnard dans la compétition du centre et de la droite, où Édouard Philippe le défie en débat. Selon Hervé Marseille (UDI), Gérard Larcher doit réunir Lisnard, Retailleau, Attal et Philippe en début de semaine prochaine pour tenter de dégager une candidature unique.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans les associations d'élus des relais institutionnels et dénonce les baisses de dotations qui fragilisent les services publics locaux et leurs agents.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Fabien Roussel (PCF), maire de Saint-Amand-les-Eaux, affirme que les communes ont perdu « 80 milliards de dotation » et appelle à « un choc d'investissement et de soutien auprès des communes ».",
-              "src": "Public Sénat, 25 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Michaël Delafosse (PS), maire de Montpellier, prête à David Lisnard « une vision ultralibérale » et juge que supprimer 700 000 postes de fonctionnaires serait un « massacre à la tronçonneuse dans les services publics ».",
-              "src": "Public Sénat, 25 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement des collectivités dotées de moyens pour la transition écologique et s'oppose aux programmes de forte réduction de l'emploi public.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) défend une primaire entre « le 15 janvier et le 15 février » et reproche à Édouard Philippe de refuser « toutes les modalités possibles sans proposer des alternatives ».",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la décentralisation et le dialogue avec les maires, et plaide pour le rassemblement du centre et de la droite autour d'une candidature crédible.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) propose un débat télévisé à David Lisnard, qu'il juge pas assez étanche vis-à-vis de l'extrême droite : « On peut aimer les tronçonneuses et ne pas savoir trancher ! »",
-              "src": "LCP et Public Sénat, 24 et 25 novembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant, dont David Lisnard s'est éloigné, défend habituellement les libertés locales et l'allègement des normes, et cherche à éviter la dispersion des candidatures à droite.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement l'effort financier demandé aux communes et l'empilement des normes, et se pose en défenseur des maires ruraux face à l'État.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les communes face aux intercommunalités et prône une union des droites face au bloc central.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – David Lisnard largement réélu à la tête de l'Association des maires de France",
-              "u": "https://www.publicsenat.fr/actualites/politique/david-lisnard-largement-reelu-a-la-tete-de-lassociation-des-maires-de-france"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : David Lisnard très largement réélu à la tête de l'Association des maires de France",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-tres-largement-reelu-a-la-tete-de-l-association-des"
-            },
-            {
-              "t": "Maires de France – David Lisnard réélu à la tête de l'Association des maires de France",
-              "u": "https://www.mairesdefrance.com/congres-maires-2026-david-lisnard-reelu-a-la-tete-de-lassociation-des-maires-de-france-article-29181-0"
-            },
-            {
-              "t": "Public Sénat – « David Lisnard, c'est massacre à la tronçonneuse dans les services publics », tacle Michaël Delafosse (PS)",
-              "u": "https://www.publicsenat.fr/actualites/politique/david-lisnard-cest-massacre-a-la-tronconneuse-dans-les-services-publics-tacle-michael-delafosse-ps"
-            },
-            {
-              "t": "Public Sénat – Congrès des maires : « J'appelle à un choc d'investissement et de soutien auprès des communes », déclare Fabien Roussel",
-              "u": "https://www.publicsenat.fr/actualites/politique/congres-des-maires-jappelle-a-un-choc-dinvestissement-et-de-soutien-aupres-des-communes-declare-fabien-roussel"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : Edouard Philippe défie David Lisnard et lui propose un débat télévisé",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-defie-david-lisnard-et-lui-propose-un-debat"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01319103_000011-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-26-niche-lr-securite",
-          "rubrique": "Justice",
-          "titre": "Peines planchers, responsabilité pénale à 16 ans, RSA limité à deux ans : la droite à l'offensive dans sa niche ce jeudi",
-          "chapo": "Le groupe Droite républicaine dispose ce jeudi de sa journée réservée à l'Assemblée. Neuf textes sont inscrits, dominés par la sécurité et la justice des mineurs, avec en dernière position la limitation du RSA voulue par Laurent Wauquiez.",
-          "faits": [
-            "La séance court de 9 h à minuit ; tout texte qui n'a pas été mis aux voix à minuit tombe.",
-            "La proposition de Patrick Hetzel rétablit des peines minimales dès la première condamnation pour violences volontaires, avec dérogation possible du juge par décision motivée ; elle a été adoptée en commission le 18 novembre. Celle d'Éric Pauget, qui rend la responsabilité pénale systématique dès 16 ans, a aussi été adoptée, mais amputée d'un de ses principaux articles.",
-            "Le texte de Nicolas Ray, qui suspend jusqu'à trois ans les prestations sociales des fraudeurs récidivistes, a été rejeté en commission. Celui de Corentin Le Fur prive d'aides publiques, jusqu'à un an, les auteurs d'exactions lors de manifestations.",
-            "La proposition de Laurent Wauquiez limitant à deux ans le RSA des personnes aptes au travail ne sera débattue que si les huit textes précédents sont votés à temps. La journée comprend aussi la suppression du « zéro artificialisation nette » et le maintien des pharmacies dans les communes rurales."
-          ],
-          "enjeu": "À cinq mois de la présidentielle, LR veut imposer ses thèmes régaliens et obliger le bloc central comme le RN à se positionner. La gauche doute de la constitutionnalité de plusieurs mesures et dénonce une surenchère.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement l'alourdissement des peines et la répression des mouvements sociaux, et dénonce la stigmatisation des allocataires du RSA.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "François Piquemal (LFI) a lancé aux députés LR en commission : « Vous êtes en train de courir après le Rassemblement national ».",
-              "src": "LCP, 23 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux peines planchers, abrogées en 2014 sous une majorité socialiste, et défend la spécificité de la justice des mineurs ainsi qu'un RSA sans limite de durée.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant conteste habituellement l'efficacité des peines automatiques et défend le zéro artificialisation nette, que l'un des textes veut supprimer.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance), auteur de la loi de juin 2025 sur la justice des mineurs, assumait de « mettre fin à l'excuse de minorité automatique et systématique ».",
-              "src": "Assemblée nationale, 13 février 2025"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'individualisation des peines par le juge et se montre réservé sur les automatismes, tout en soutenant la lutte contre la fraude sociale.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le durcissement de la réponse pénale et l'exécution rapide des peines, notamment pour les mineurs récidivistes.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Éric Pauget (LR) plaide pour « la suppression de l'excuse de minorité et l'abaissement de l'âge de la responsabilité pénale ». Patrick Hetzel (LR) défend une peine minimale effective dès la première condamnation pour violences.",
-              "src": "Assemblée nationale, 17 décembre 2025 ; LCP, 23 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les peines planchers, l'abaissement de la majorité pénale et la suppression des aides sociales pour les fraudeurs.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des peines plus lourdes, la fin de l'excuse de minorité et une conditionnalité stricte des prestations sociales.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Suspension des prestations sociales, peines planchers, responsabilité pénale à 16 ans... Les députés LR à l'offensive sur la sécurité",
-              "u": "https://lcp.fr/actualites/suspension-des-prestations-sociales-peines-planchers-responsabilite-penale-a-16-ans-les"
-            },
-            {
-              "t": "LCP – Violences dans les manifestations, responsabilité pénale des mineurs à 16 ans… Les textes de la niche parlementaire LR du 26 novembre",
-              "u": "https://lcp.fr/actualites/violences-dans-les-manifestations-responsabilite-penale-des-mineurs-a-16-ans-les-textes"
-            },
-            {
-              "t": "NosParlementaires – Niche LR du 26 novembre : le RSA limité à deux ans et la responsabilité pénale à 16 ans",
-              "u": "https://nosparlementaires.fr/actualites/niche-lr-26-novembre-2026-rsa-mineurs-textes"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-06/Police-IMG_4105.jpg?itok=F7RQ2x1_",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-26-fuites-rn-moutouh-procureur",
-          "rubrique": "Justice",
-          "titre": "Soupçons de fuites vers le RN : Hugues Moutouh démis de son poste de préfet, Darmanin saisit l'inspection sur un procureur présent au siège du parti",
-          "chapo": "L'ancien secrétaire général de Beauvau a été officiellement relevé de ses fonctions mercredi. Le garde des Sceaux a, lui, ordonné une enquête administrative sur un procureur adjoint de Paris trouvé au siège du RN lors d'une perquisition.",
-          "faits": [
-            "Hugues Moutouh, ancien secrétaire général du ministère de l'Intérieur, a été démis mercredi en Conseil des ministres de ses fonctions de préfet du Loiret ; il est remplacé par Pierre Ory, préfet de Seine-et-Marne. Il avait présenté sa démission après avoir été convoqué par Laurent Nuñez.",
-            "Le parquet de Paris a ouvert en juillet une information judiciaire pour violation du secret professionnel et du secret de l'enquête. Selon Le Monde, la copie d'un courriel confidentiel de Beauvau transmis à M. Moutouh a été retrouvée chez Frédéric Chatillon, proche de Marine Le Pen. Aucune mise en examen n'a été prononcée.",
-            "Gérald Darmanin a saisi l'Inspection générale de la justice après la présence, lors de la perquisition du siège du RN le 9 novembre, du procureur adjoint de Paris Christian de Rocquigny, qui dit y avoir pris un café avec le député européen RN Jean-Paul Garraud.",
-            "Dans Le Figaro, Hugues Moutouh dénonce une « opération de nature politique » et assure n'avoir « jamais été militant ni partisan »."
-          ],
-          "enjeu": "L'affaire pose la question de la loyauté de hauts fonctionnaires envers l'État, à cinq mois d'une présidentielle où le RN est en tête des sondages. Le Conseil supérieur de la magistrature pourrait avoir à se prononcer sur d'éventuelles sanctions contre le magistrat.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la proximité entre une partie de l'appareil d'État et l'extrême droite, et réclame une transparence complète sur ces liens.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des sanctions fermes contre les fonctionnaires soupçonnés de servir un parti et y voit le signe d'une porosité entre une partie de l'État et le RN.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la neutralité de la haute fonction publique et demande que la justice aille au bout de ses investigations.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une enquête approfondie et des garanties renforcées sur l'indépendance des administrations à l'égard des partis.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gérald Darmanin (Renaissance), garde des Sceaux, veut « lever une ambiguïté » et évoque un possible « défaut de loyauté », tout en disant n'avoir « aucun élément » montrant que le magistrat a transmis des informations.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la neutralité de l'administration et la présomption d'innocence, en demandant que les procédures internes et judiciaires suivent leur cours.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur le devoir de réserve des hauts fonctionnaires et sur le respect des procédures, sans préjuger de l'issue de l'enquête.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'autorité de l'État et la loyauté de ses serviteurs, tout en mettant en garde contre l'usage politique des enquêtes.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella et Marine Le Pen (RN) démentent que leur parti ait reçu des informations confidentielles du ministère de l'Intérieur.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement ce qu'il présente comme un acharnement politique et judiciaire contre la droite nationale.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Soupçons de fuites vers le RN : Hugues Moutouh officiellement débarqué de son poste de préfet du Loiret",
-              "u": "https://lcp.fr/actualites/soupcons-de-fuites-vers-le-rn-hugues-moutouh-officiellement-debarque-de-son-poste-de"
-            },
-            {
-              "t": "LCP – Procureur présent au siège du RN lors d'une perquisition : Gérald Darmanin saisit l'inspection générale de la justice",
-              "u": "https://lcp.fr/actualites/procureur-present-au-siege-du-rn-lors-d-une-perquisition-gerald-darmanin-saisit-l"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/AFP__20261122__D8AF763__v1__HighRes__FilesFrancePolicePartiesInvestigation.jpg?itok=wLttZCPO",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-26-presidentielle-ni-ni-date",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Présidentielle : Bayrou, Barrot et Philippe refusent de choisir entre Le Pen et Mélenchon, le second tour maintenu au 2 mai",
-          "chapo": "Face à l'hypothèse d'un duel RN-LFI, plusieurs figures du bloc central assument le « ni-ni ». Le gouvernement, lui, ne change pas à ce stade le calendrier, malgré les critiques sur un second tour au lendemain du 1er-Mai.",
-          "faits": [
-            "François Bayrou (MoDem) a déclaré mardi qu'il ne voterait « ni pour l'un ni pour l'autre » en cas de second tour entre Marine Le Pen et Jean-Luc Mélenchon. Édouard Philippe mardi soir, puis Jean-Noël Barrot mercredi matin, ont adopté la même position.",
-            "David Lisnard a indiqué dimanche qu'il voterait contre Jean-Luc Mélenchon dans ce cas de figure, tandis que Boris Vallaud (PS) dit qu'il votera toujours contre Marine Le Pen.",
-            "Le scrutin reste fixé aux 18 avril et 2 mai 2027, au lendemain du 1er-Mai, avec une fin de campagne le 30 avril à minuit. La CFDT et Gérard Larcher demandent un changement de date ; une alternative évoquée serait les 11 et 25 avril."
-          ],
-          "enjeu": "Le refus de choisir rompt avec la tradition du front républicain et pourrait peser sur les reports de voix si les sondages se confirment. Le débat sur la date touche à la place des syndicats et des défilés du 1er-Mai dans une fin de campagne.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos le bloc central et l'extrême droite, et tient à préserver le 1er-Mai comme journée de mobilisation syndicale, à l'écart de la campagne.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) a répondu au refus de choisir de François Bayrou : « Voilà le pire de l'esprit de défaite typiquement vichiste. »",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Boris Vallaud (PS) : « Je voterai toujours contre Marine Le Pen et pour le candidat d'en face ». Raphaël Glucksmann (Place publique) assure : « Nous éviterons le duel Rassemblement national/La France insoumise ».",
-              "src": "LCP et Public Sénat, 25 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à faire barrage à l'extrême droite au second tour et défend l'union de la gauche, dans une discussion en cours avec LFI pour la présidentielle.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Matthieu Lefèvre (Renaissance), porte-parole du gouvernement, justifie le 2 mai par « la maximisation de la participation des Français », en tenant compte des vacances scolaires.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "François Bayrou (MoDem) refuse de choisir : « Je ne dis pas qu'ils sont égaux, je dis qu'ils sont également mortels. » Jean-Noël Barrot (MoDem) parle de « deux poisons mortels pour la France et pour la démocratie ».",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) : « Entre LFI et le Rassemblement national, je ne choisis pas. » Il ne donnerait aucune consigne de vote et veut « créer une alternative ».",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Gérard Larcher (LR), président du Sénat, demande un changement de date, jugeant un second tour au lendemain du 1er-Mai difficilement compatible avec les défilés où s'expriment syndicalistes et responsables politiques.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant récuse habituellement la logique du front républicain et estime qu'une partie de la droite et du centre se ralliera à lui face à LFI.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'union des droites et à faire barrage à la gauche radicale au second tour.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Présidentielle 2027 : Bayrou, Philippe, Barrot... Ils choisiraient le « ni-ni » en cas de second tour Le Pen-Mélenchon",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-bayrou-philippe-barrot-ils-choisiraient-le-ni-ni-en-cas-de-second"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : malgré les critiques, le gouvernement maintient, à ce stade, le second tour au lendemain du 1er-Mai",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-malgre-les-critiques-le-gouvernement-maintient-a-ce-stade-le-second"
-            },
-            {
-              "t": "Public Sénat – « Nous éviterons le duel Rassemblement national/La France insoumise » au second tour, déclare Raphaël Glucksmann",
-              "u": "https://www.publicsenat.fr/actualites/politique/nous-eviterons-le-duel-rassemblement-national-la-france-insoumise-au-second-tour-declare-raphael-glucksmann"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-09/R6JU7410.jpg?itok=H5i-8Nl-",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-26-reparations-esclavage",
-          "rubrique": "Société",
-          "titre": "Esclavage et traite négrière : les députés adoptent en commission un premier texte sur des réparations",
-          "chapo": "La commission des lois de l'Assemblée a adopté mercredi une proposition de loi écologiste qui ouvre la voie à des réparations financières, vingt-cinq ans après la loi Taubira. Le RN et la Droite républicaine se sont abstenus.",
-          "faits": [
-            "La proposition de loi de Steevy Gustave (Écologiste et social) « visant à la réparation des préjudices résultant de la traite et de l'esclavage » a été adoptée mercredi en commission des lois.",
-            "Elle crée un comité chargé d'examiner les archives, de déterminer le préjudice et les conditions de sa réparation, ainsi qu'un second organe sur les sommes dues à Haïti au titre de l'indemnité de 150 millions de francs-or imposée en 1825.",
-            "Le texte sera débattu en séance le 3 décembre, lors de la journée réservée au groupe écologiste. La loi Taubira de 2001 a reconnu la traite et l'esclavage comme crimes contre l'humanité."
-          ],
-          "enjeu": "Le débat porte sur le passage de la reconnaissance mémorielle à une réparation matérielle, et sur son fondement juridique. Le vote en séance dira si une majorité existe pour aller au-delà du symbole.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant lie habituellement l'esclavage à l'histoire coloniale et soutient les revendications de réparation des peuples concernés, dont Haïti.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les démarches de reconnaissance et de réparation de l'esclavage, y compris financières, en lien avec les élus ultramarins.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant revendique habituellement l'héritage de la loi Taubira et soutient les politiques de mémoire et de reconnaissance de la traite.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Steevy Gustave (Les Écologistes), rapporteur, défend son texte : « Je ne demande à personne de porter la culpabilité de ses ancêtres, elle ne se transmet pas par le sang. »",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le travail de mémoire sur la traite et l'esclavage, tout en restant prudent sur l'idée de réparations financières.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la reconnaissance historique et le travail des historiens, en privilégiant le dialogue avec les territoires ultramarins et Haïti.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les politiques de mémoire mais se montre réservé sur la création de nouvelles obligations financières pour l'État.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Patrick Hetzel (LR) refuse de soutenir « un dispositif qui présuppose une dette de l'État sans définition du fondement juridique » ; son groupe s'est abstenu.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Cyril Tribuiani (RN) estime que si la France doit « regarder son histoire en face », il n'appartient pas aux générations présentes de payer pour ce passé ; son groupe s'est abstenu.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement toute idée de repentance ou de réparation au titre de l'histoire coloniale et de l'esclavage.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Esclavage et traite négrière : les députés font un premier pas vers des réparations financières",
-              "u": "https://lcp.fr/actualites/esclavage-et-traite-negriere-les-deputes-font-un-premier-pas-vers-des-reparations"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/Steevy%20Gustave.jpg?itok=sRphzOP4",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-26-ukraine-soldats-francais",
-          "rubrique": "International",
-          "titre": "Ukraine : Zelensky attend une date pour des pourparlers avec les Européens, la présence de militaires français fait débat à Paris",
-          "chapo": "Kiev attend que Washington fixe un nouveau cycle de négociations élargi aux Européens. À Paris, la ministre déléguée aux Armées a été entendue à huis clos par les sénateurs sur la mission discrète de militaires français en Ukraine.",
-          "faits": [
-            "Volodymyr Zelensky a indiqué mercredi attendre que les États-Unis fixent la date d'un nouveau cycle de pourparlers avec la Russie, cette fois avec les Européens. Le précédent s'était tenu à Abou Dhabi les 10 et 11 novembre.",
-            "Selon le conseiller du Kremlin Iouri Ouchakov, aucun accord n'existe encore sur une rencontre avec les Européens, que Vladimir Poutine invite à venir à Moscou. La veille, Zelensky avait accusé Washington de retarder les livraisons de missiles Patriot.",
-            "La ministre déléguée aux Armées Alice Rufo a été entendue mercredi à huis clos par la commission des affaires étrangères et de la défense du Sénat sur la mission « Volia », révélée par RFI le 16 novembre : de petits détachements français y forment des militaires ukrainiens et entretiennent du matériel, sans mission de combat selon le gouvernement.",
-            "En vertu de l'article 35 de la Constitution, le Parlement doit être informé de toute intervention des forces armées à l'étranger dans les trois jours, et l'autoriser au-delà de quatre mois."
-          ],
-          "enjeu": "Les Européens cherchent à peser dans des négociations largement pilotées par Washington et Moscou. En France, la mission relance le débat sur le contrôle parlementaire des engagements militaires et s'invite dans la campagne présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute implication militaire française et à l'OTAN, et dénonce une guerre dont les peuples paient le prix.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) estime que la France ne peut « en aucun cas devenir cobelligérant en Ukraine ».",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'aide militaire à l'Ukraine et une défense européenne renforcée, tout en demandant une information régulière du Parlement.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement fermement l'Ukraine et des sanctions accrues contre la Russie, et réclame un contrôle parlementaire des engagements militaires.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le soutien militaire à Kiev et la présence des Européens à la table des négociations, au nom de la sécurité du continent.",
-              "src": ""
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, a répondu aux députés : « aider un pays agressé à se défendre, ce n'est pas devenir une partie au conflit ».",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'aide à l'Ukraine et l'effort de défense, en insistant sur la crédibilité de la France face à la Russie.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Cédric Perrin (LR), président de la commission sénatoriale, dit n'avoir pas été informé et dénonce « beaucoup d'amateurisme » ainsi qu'« une certaine forme de mépris du Parlement ».",
-              "src": "Public Sénat, 18 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine sur le plan défensif mais s'oppose à tout envoi de troupes françaises et réclame un vote du Parlement sur tout engagement.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à l'engagement militaire de la France en Ukraine et plaide pour une négociation rapide avec la Russie.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Soldats français en Ukraine : la ministre déléguée auprès de la ministre des Armées auditionnée au Sénat",
-              "u": "https://www.publicsenat.fr/actualites/politique/soldats-francais-en-ukraine-la-ministre-deleguee-aupres-de-la-ministre-des-armees-auditionnee-au-senat-le-25-novembre-prochain"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : l'Ukraine « ce n'est pas notre guerre », déclare Teddy Riner",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-l-ukraine-ce-n-est-pas-notre-guerre-declare-teddy-riner-445612"
-            },
-            {
-              "t": "Anadolu (A News) – Zelenskyy says Ukraine waiting for US to set date for new round of peace talks with Russia",
-              "u": "https://www.anews.com.tr/world/2026/11/25/zelenskyy-says-ukraine-waiting-for-us-to-set-date-for-new-round-of-peace-talks-with-russia"
-            },
-            {
-              "t": "La Clé publique – Soldats français en Ukraine : quel contrôle du Parlement ?",
-              "u": "https://laclepublique.fr/national/articles/2026/2026-11-18-mission-volia-controle-parlementaire/"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/AFP__20250605__49ED3YV__v1__HighRes__FranceBrazilPoliticsDiplomacy.jpg?itok=OY8fuR_n",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Budget de la Sécu : la CMP se réunit ce jeudi",
-          "texte": "Sept députés et sept sénateurs tentent ce jeudi d'accorder leurs versions du budget de la Sécurité sociale 2027, rejeté par l'Assemblée le 23 octobre puis adopté par le Sénat le 18 novembre avec l'indexation de toutes les pensions et le retour symbolique de la retraite à 64 ans. Un compromis paraît peu probable ; en cas d'échec, le texte repart en nouvelle lecture.",
-          "src": {
-            "t": "L'Échiquier social – Budget de la Sécurité sociale 2027 : un improbable compromis ce jeudi en commission mixte paritaire",
-            "u": "https://www.lechiquiersocial.com/budget-de-la-securite-sociale-2027-un-improbable-compromis-ce-jeudi-en-commission-mixte-paritaire/"
-          }
-        },
-        {
-          "titre": "Chasse à courre : une pétition dépasse les 100 000 signatures",
-          "texte": "Déposée le 3 novembre par le militant Pierre Rigaux sur la plateforme de l'Assemblée nationale, la pétition pour l'interdiction de la chasse à courre a franchi mercredi le seuil des 100 000 signatures vérifiées. Elle sera mise en avant sur le site de l'Assemblée et pourra être débattue en commission du développement durable.",
-          "src": {
-            "t": "LCP – Interdiction de la chasse à courre : une pétition dépasse les 100.000 signatures vérifiées",
-            "u": "https://lcp.fr/actualites/interdiction-de-la-chasse-a-courre-une-petition-depasse-les-100000-signatures-verifiees"
-          }
-        },
-        {
-          "titre": "Plus-values immobilières : le Sénat vote un taux de 20 %",
-          "texte": "Contre l'avis du gouvernement, le Sénat a adopté un amendement centriste qui ramènerait l'imposition des plus-values immobilières à 20 % au-delà de deux ans de détention, contre 36,2 % aujourd'hui avant abattements, à partir des cessions de 2028. La mesure devra survivre à la suite de la navette.",
-          "src": {
-            "t": "MoneyVox – Budget 2027 : un amendement du Sénat fait évoluer l'imposition des plus-values immobilières",
-            "u": "https://www.moneyvox.fr/impot/actualites/111405/budget-2027-un-amendement-du-senat-fait-evoluer-imposition-des-plus-values-immobilieres"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Jeu. 26 nov.",
-          "t": "Niche parlementaire LR à l'Assemblée ; commission mixte paritaire sur le budget de la Sécu ; clôture du Congrès des maires avec Sébastien Lecornu"
-        },
-        {
-          "d": "Sam. 28 nov.",
-          "t": "Marches féministes de Nous Toutes"
-        },
-        {
-          "d": "Dim. 29 nov.",
-          "t": "Au plus tard : seconde délibération au Sénat sur les heures supplémentaires défiscalisées"
-        },
-        {
-          "d": "Sem. du 30 nov.",
-          "t": "Gérard Larcher doit réunir David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe sur la candidature de la droite et du centre"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
-        },
-        {
-          "d": "Jeu. 3 déc.",
-          "t": "Niche écologiste à l'Assemblée, avec la proposition de loi sur les réparations de l'esclavage"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Vote des adhérents écologistes sur une alliance avec LFI pour la présidentielle"
         }
       ]
     }
