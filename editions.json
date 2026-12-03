@@ -84,7 +84,12 @@
               "t": "LCP – Budget 2027 : Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
               "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01322497_000032-e1796230911264-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-03-logement-cmp-echec",
@@ -159,7 +164,12 @@
               "t": "Lyon Pôle Immo – Loi relance logement : l'échec de la commission mixte paritaire",
               "u": "https://www.lyonpoleimmo.com/2026/12/02/96385/loi-relance-logement-lechec-de-la-commission-mixte-paritaire/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/52909691774_d2ffb58754_k.jpg?itok=RLPEUJjc",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-03-pma-dpi-a-assemblee",
@@ -238,7 +248,12 @@
               "t": "PoliGraph – Scrutin n° 10285 : proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies",
               "u": "https://poligraph.fr/parlement/votes/2026-12-02-scrutin-10285-l-ensemble-de-la-proposition-de-loi-visant-a-autoriser"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/2/8/3/2830f75ccc914dc4cf06739c47225e71-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "Une proposition de loi doit être débattue à l'Assemblée nationale pour autoriser, dans certains cas, des tests d'anomalies chromosomiques sur les embryons, avant leur implantation dans le cadre d'une PMA ( AFP / LOIC VENANCE )"
+          }
         },
         {
           "id": "2026-12-03-philippe-attal-presidentielle",
@@ -317,7 +332,12 @@
               "t": "Ouest-France – Présidentielle 2027 : le second quinquennat Macron « sera le plus raté de la Ve République », estime Édouard Philippe",
               "u": "https://www.ouest-france.fr/politique/edouard-philippe/presidentielle-2027-le-second-quinquennat-macron-sera-le-plus-rate-de-la-ve-republique-estime-edouard-philippe-e4bc73d4-eea7-11f1-a017-cdc15e202018"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/AFP__20261202__D99B8PT__v1__HighRes__France2027PoliticsElection_0.jpg?itok=MzPb-qqu",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-03-bardella-enquete-faux",
@@ -396,7 +416,12 @@
               "t": "franceinfo – Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux",
               "u": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/d/9/9/d99ed082d1ae87d097c0e07bd223db78-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "Jordan Bardella, président du Rassemblement National (RN), s'adresse aux médias lors d’une visite au commissariat de Fort-de-France, en Martinique, le 1er décembre 2026 ( AFP / Fanny Fontan )"
+          }
         },
         {
           "id": "2026-12-03-ukraine-frappes-24-morts",
@@ -475,7 +500,12 @@
               "t": "franceinfo – De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
               "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/ae50aef0426681800a91587be5dac7b14eff3b88005bf6797ccc2087e026460f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F99954671f5260e57191b619bbf6bf716.jpg",
+            "credit": "HuffPost",
+            "alt": "Illustration de l'article de HuffPost"
+          }
         }
       ],
       "breves": [
