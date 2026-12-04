@@ -88,7 +88,12 @@
               "t": "Yahoo Actualités (20 Minutes) – Attentat raciste de Trappes : l'hommage national aux victimes aura lieu le 4 décembre",
               "u": "https://fr.news.yahoo.com/sport/attentat-raciste-trappes-l-hommage-164200405.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTgxYjk1MWM0OGU5NmUwM2UyZjJiNDI5NTVlNTg2ZWM?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1e1aeda2a342758de98ff267469373a5672583d7f9ba4fb581624f7a48944ef7",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-04-budget-consultations-lfi-censure",
@@ -179,7 +184,12 @@
               "t": "NosParlementaires – Vote du budget 2027 : toutes les dates jusqu'au 17 décembre",
               "u": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01321952_000073-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-04-presidentielle-bouamrane-panot",
@@ -262,7 +272,12 @@
               "t": "Public Sénat – Accord LFI-Écologistes : « C'est un renoncement de l'idéal européen pour les écologistes », juge Carole Delga",
               "u": "https://www.publicsenat.fr/actualites/politique/accord-lfi-ecologistes-cest-un-renoncement-de-lideal-europeen-pour-les-ecologistes-juge-carole-delga"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01313628_000043-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-04-esclavage-reparation-haiti",
@@ -345,7 +360,12 @@
               "t": "NosParlementaires – Niche écologiste du 3 décembre : les 10 textes au vote",
               "u": "https://nosparlementaires.fr/actualites/niche-ecologiste-3-decembre-2026-textes"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/steevy%20gustave%203%20dec%202026.jpg?itok=AnJLOggV",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-04-climat-2026-annee-record",
@@ -428,7 +448,12 @@
               "t": "LCP – Congé climatique : face à l'aggravation des canicules, les députés écologistes veulent adapter le droit du travail",
               "u": "https://lcp.fr/actualites/conge-climatique-face-a-l-aggravation-des-canicules-les-deputes-ecologistes-veulent"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/01/92/53/1200x675_cmsv2_6367a014-7691-5779-9dbe-5508dc6f635c-10019253.jpg",
+            "credit": "Euronews",
+            "alt": "France logs its hottest year on record in 2026, with fires and heatwaves"
+          }
         },
         {
           "id": "2026-12-04-dissuasion-avancee-danemark",
@@ -511,7 +536,12 @@
               "t": "Orange Actu (AFP) – Dissuasion nucléaire : les annonces d'Emmanuel Macron accueillies avec prudence par les oppositions",
               "u": "https://actu.orange.fr/politique/dissuasion-nucleaire-les-annonces-d-emmanuel-macron-accueillies-avec-prudence-par-les-oppositions-magic-CNT000002nEENe.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.france24.com/media/display/ff719454-ef13-11f1-8b2c-bb901a9e300d/w:1280/p:16x9/AFP-20261203-D9DB3Q6-v1-HighRes-FranceDenmarkPoliticsDiplomacy.jpg",
+            "credit": "France 24",
+            "alt": "Illustration de l'article de France 24"
+          }
         }
       ],
       "breves": [
