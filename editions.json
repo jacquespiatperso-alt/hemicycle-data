@@ -1,6 +1,592 @@
 {
-  "updated": "2026-12-03T06:36:00+01:00",
+  "updated": "2026-12-04T06:28:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-04",
+      "label": "Vendredi 4 décembre 2026",
+      "maj": "Mise à jour à 6 h 28",
+      "intro": "La Nation rend hommage ce matin aux Invalides aux victimes de l'attentat raciste de Trappes, sur fond de polémique autour de la présence du RN. Sébastien Lecornu achève ses consultations budgétaires, LFI promettant la censure en cas de 49.3. À gauche, Karim Bouamrane rallie Raphaël Glucksmann tandis que l'appel de Mathilde Panot aux jeunes fait polémique. L'Assemblée vote un texte sur la réparation de l'esclavage, 2026 s'impose comme l'année la plus chaude en France, et le Danemark rejoint la dissuasion avancée française.",
+      "stories": [
+        {
+          "id": "2026-12-04-trappes-hommage-national",
+          "rubrique": "Société",
+          "titre": "Attentat raciste de Trappes : hommage national aux Invalides, les victimes contestent la présence du RN",
+          "chapo": "Sébastien Lecornu préside ce vendredi à 10 heures l'hommage de la Nation aux victimes de l'attentat du 23 octobre dans les Yvelines. Des victimes et leurs proches demandent que le Rassemblement national n'y soit pas représenté ; le parti maintient sa venue.",
+          "faits": [
+            "Le 23 octobre, un homme a ouvert le feu depuis sa voiture à Trappes puis à La Verrière (Yvelines). Pengo Bossio Wangi, 26 ans, a été tué et sept personnes blessées, dont une enfant de 12 ans.",
+            "Le suspect, Kévin T., 39 ans, a été mis en examen le 29 octobre par un juge antiterroriste pour assassinat et tentatives d'assassinat en relation avec une entreprise terroriste, avec la circonstance aggravante de racisme. Il a reconnu avoir visé des personnes selon leur origine ou leur religion, d'après le parquet national antiterroriste.",
+            "La cérémonie a lieu dans la cour d'honneur des Invalides, à la demande d'Emmanuel Macron, et la date a été fixée avec la famille de la victime.",
+            "Jeudi, huit avocats représentant quinze victimes et proches ont demandé le « retrait de toute représentation » du RN, dénonçant une « récupération politique ». Certaines victimes ont annoncé qu'elles ne viendraient pas. Le RN sera représenté par la sénatrice Edwige Diaz et le député Kévin Mauvieux."
+          ],
+          "enjeu": "La cérémonie doit afficher l'unité nationale face à un attentat visant des personnes pour leur origine. La polémique sur la présence du RN, à quatre mois et demi de la présidentielle, oppose le respect de la volonté des victimes à la place des partis représentés au Parlement.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le racisme comme produit d'un climat politique qu'il attribue à l'extrême droite et appelle à la mobilisation antiraciste dans la rue plutôt qu'aux cérémonies officielles.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en cause la responsabilité de l'extrême droite dans la diffusion des discours de haine et soutient les familles de victimes qui refusent la présence du RN.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Karim Bouamrane (PS), maire de Saint-Ouen, juge « scandaleuse » l'invitation du RN à l'hommage national et dit se ranger derrière la demande des victimes.",
+              "src": "Ouest-France, 3 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une lutte renforcée contre le racisme et l'extrême droite violente, et appelle à respecter la parole des victimes dans l'organisation des hommages.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le caractère républicain des hommages nationaux, ouverts à l'ensemble des forces représentées au Parlement, tout en condamnant le racisme et l'antisémitisme.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur l'unité nationale lors des hommages aux victimes et appelle à éviter toute polémique partisane autour de ces cérémonies.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant l'autorité de l'État et l'unité de la Nation face au terrorisme, quelle qu'en soit la motivation, et refuse l'exploitation politique des drames.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement tout terrorisme et insiste sur la fermeté pénale, en défendant le caractère républicain et rassembleur des hommages nationaux.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) maintient la présence de son parti : « La République ne peut pas être à la carte ». Le député Philippe Ballard (RN) regrette une polémique quand « l'heure devrait être au recueillement ».",
+              "src": "BFMTV et Ouest-France, 3 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les violences tout en dénonçant leur utilisation contre la droite nationale, et rejette l'idée d'un lien entre ses discours et les passages à l'acte.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Hommage national aux victimes de l'attentat raciste de Trappes : le RN confirme sa présence, le maire de Saint-Ouen dénonce « un scandale »",
+              "u": "https://www.ouest-france.fr/faits-divers/attentat/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-le-rn-confirme-sa-presence-le-maire-de-saint-ouen-denonce-un-scandale-42910318-ef06-11f1-abac-4b71c6510ef6"
+            },
+            {
+              "t": "Ouest-France – « Le RN n'a pas sa place à l'hommage national », selon des victimes de l'attentat raciste de Trappes",
+              "u": "https://www.ouest-france.fr/faits-divers/attentat/le-rn-na-pas-sa-place-a-lhommage-national-ce-vendredi-selon-des-victimes-de-lattentat-raciste-de-trappes-a5949b60-ef6e-11f1-abac-4b71c6510ef6"
+            },
+            {
+              "t": "DH (AFP) – Attentat raciste dans les Yvelines : l'assaillant mis en examen à Paris et écroué",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/10/29/attentat-raciste-dans-les-yvelines-lassaillant-mis-en-examen-a-paris-et-ecroue-UBYVODLS4RD33ILKYQQBMOXV5M/"
+            },
+            {
+              "t": "Yahoo Actualités (20 Minutes) – Attentat raciste de Trappes : l'hommage national aux victimes aura lieu le 4 décembre",
+              "u": "https://fr.news.yahoo.com/sport/attentat-raciste-trappes-l-hommage-164200405.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-budget-consultations-lfi-censure",
+          "rubrique": "Budget",
+          "titre": "Budget : fin des consultations à Matignon, LFI promet la censure en cas de 49.3",
+          "chapo": "Attendue jeudi à Matignon pour le dernier rendez-vous, La France insoumise a fixé ses conditions : sans effort supplémentaire des grandes fortunes et des multinationales, elle censurera. Le gouvernement maintient la stabilité fiscale et l'objectif de 5 % de déficit.",
+          "faits": [
+            "Sébastien Lecornu devait achever jeudi sa semaine de consultations des forces politiques, en recevant les présidents des groupes du socle commun au Sénat puis La France insoumise, après le PS, le PCF, le RN, les Écologistes et le bloc central.",
+            "Avant ce rendez-vous, Mathilde Panot a prévenu sur franceinfo que la censure serait la seule option de son groupe si le gouvernement refusait de nouvelles recettes sur les plus grandes fortunes et les multinationales. LFI réclame aussi des hausses de salaires, le dégel du point d'indice et un blocage des prix.",
+            "Le porte-parole du gouvernement, Mathieu Lefèvre, a défendu sur franceinfo « la stabilité fiscale » et « un déficit public ramené à 5 % du produit intérieur brut » en 2027, et écarté toute négociation avec le RN.",
+            "Selon BFMTV, Matignon a écrit aux organisations agricoles : en cas de 49.3, les amendements du plan d'urgence agricole seraient intégrés au texte final. Le Sénat vote le budget de l'État le 9 décembre ; le délai d'examen expire le 17 décembre à minuit."
+          ],
+          "enjeu": "Avec LFI décidée à censurer, l'issue d'un éventuel 49.3 dépend surtout des socialistes et du RN. Le gouvernement doit choisir dans les prochains jours entre ce passage en force, une loi spéciale ou des ordonnances.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement tout budget d'austérité, dénonce le 49.3 comme un déni démocratique et appelle les salariés à se mobiliser plutôt qu'à attendre une censure parlementaire.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Mathilde Panot (LFI) prévient que la censure sera la seule option de son groupe si le gouvernement ne taxe pas davantage les grandes fortunes et les multinationales, et rappelle que LFI censure après chaque 49.3.",
+              "src": "franceinfo, 3 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Patrick Kanner (PS), président des sénateurs socialistes, attend les propositions du Premier ministre avant de trancher sur la censure : « nous ne sommes pas des censeurs compulsifs ».",
+              "src": "Public Sénat, 2 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le recours au 49.3 et conditionne tout compromis budgétaire à une fiscalité accrue sur les hauts patrimoines et au maintien des crédits de la transition écologique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Mathieu Lefèvre (Renaissance), porte-parole du gouvernement, défend « la stabilité fiscale » et un déficit ramené à 5 % du PIB, et exclut toute négociation avec le Rassemblement national.",
+              "src": "franceinfo, 3 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour l'adoption rapide d'un budget, y compris par le 49.3, et pour un compromis avec les socialistes sur la justice fiscale afin d'éviter la censure.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la réduction du déficit par la baisse des dépenses publiques, refuse les hausses d'impôts et soutient l'adoption du budget pour garantir la stabilité.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement un budget centré sur les économies de dépenses, s'oppose aux nouvelles taxes et refuse la censure tant que les hausses d'impôts sont écartées.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant conditionne habituellement son vote sur la censure au pouvoir d'achat et au refus des hausses d'impôts, et réclame des économies sur l'immigration et le train de vie de l'État.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement un budget jugé trop dépensier, réclame des baisses massives d'impôts et de dépenses sociales et soutient le principe d'une censure du gouvernement.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget 2027 : Sébastien Lecornu prêt à avoir recours au 49.3",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-pret-a-avoir-recours-au-49-3"
+            },
+            {
+              "t": "LCP – Budget 2027 : Sébastien Lecornu prêt à recourir au 49.3",
+              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182"
+            },
+            {
+              "t": "Public Sénat – Nouveau 49.3 pour le budget ? « Nous ne sommes pas des censeurs compulsifs », déclare Patrick Kanner",
+              "u": "https://www.publicsenat.fr/actualites/politique/nouveau-49-3-pour-le-budget-nous-ne-sommes-pas-des-censeurs-compulsifs-declare-patrick-kanner"
+            },
+            {
+              "t": "Politique Matin – Mathilde Panot sur franceinfo brandit la censure sur le budget",
+              "u": "https://www.politiquematin.fr/mathilde-panot-franceinfo-budget-2027-censure-3-decembre-2026"
+            },
+            {
+              "t": "Politique Matin – Mathieu Lefèvre sur franceinfo maintient le cap du budget 2027",
+              "u": "https://www.politiquematin.fr/mathieu-lefevre-franceinfo-budget-2027-stabilite-fiscale-deficit-3-decembre-2026"
+            },
+            {
+              "t": "NosParlementaires – Vote du budget 2027 : toutes les dates jusqu'au 17 décembre",
+              "u": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-presidentielle-bouamrane-panot",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Présidentielle : Bouamrane rallie Glucksmann, l'appel de Panot aux jeunes fait polémique",
+          "chapo": "À gauche, le maire PS de Saint-Ouen renonce à sa candidature et soutient le candidat PS-Place publique. Chez LFI, l'appel de Mathilde Panot à convaincre parents et grands-parents de voter Mélenchon déclenche une salve de critiques.",
+          "faits": [
+            "Karim Bouamrane, maire PS de Saint-Ouen, candidat déclaré depuis juin, a annoncé jeudi sur BFMTV qu'il retirait sa candidature pour soutenir Raphaël Glucksmann, qu'il juge « le meilleur candidat pour incarner la social-démocratie ». Un sondage OpinionWay le créditait de moins de 1 % des intentions de vote.",
+            "Il appelle François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre la campagne de Raphaël Glucksmann, qui tient un meeting dimanche à Paris.",
+            "En meeting à Besançon le 1er décembre, Mathilde Panot (LFI) a invité les militants à un « travail de conviction » auprès de leurs proches. Elle a confirmé jeudi sur franceinfo : « Oui, j'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents ».",
+            "Les adhérents des Écologistes voteront du 10 au 13 décembre sur l'accord de coalition conclu le 30 novembre avec LFI, qui réserve 95 circonscriptions législatives aux Écologistes."
+          ],
+          "enjeu": "La gauche reste partagée entre deux pôles, Glucksmann d'un côté, Mélenchon et les Écologistes de l'autre. La polémique autour de LFI alimente le débat sur les méthodes de campagne à quatre mois et demi du premier tour.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement ses propres candidatures, refuse les alliances avec la social-démocratie et appelle à construire un parti des travailleurs indépendant des partis de gouvernement.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Manuel Bompard (LFI) défend Mathilde Panot, assure qu'elle n'a jamais appelé à « rompre des liens familiaux » pour des désaccords politiques et dénonce une couverture médiatique partiale.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Karim Bouamrane (PS) retire sa candidature et soutient Raphaël Glucksmann, en souhaitant que « tout soit rassemblé » pour que la social-démocratie accède au pouvoir.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Benoît Biteau (Les Écologistes), député, défend l'accord avec LFI soumis aux adhérents : « On n'a pas d'autres choix que d'avancer vers une coalition de toute la gauche ».",
+              "src": "RFI, 3 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Mathieu Lefèvre (Renaissance), porte-parole du gouvernement, se dit choqué par les propos de Mathilde Panot et dénonce une « police de la pensée » et un « chantage affectif » chez LFI.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à un rassemblement du centre autour d'un candidat commun et met en garde contre la polarisation entre la gauche radicale et l'extrême droite.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la candidature d'Édouard Philippe comme seule alternative crédible aux extrêmes et refuse le principe d'une primaire avec la droite.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement LFI comme une force de division et appelle la droite et le centre à s'organiser pour offrir une alternative au duel annoncé entre les extrêmes.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) juge « humainement terrifiants » les propos de Mathilde Panot, dont elle a relayé un extrait.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "ed": {
+              "type": "declare",
+              "texte": "Sarah Knafo (Reconquête), eurodéputée, dénonce une « nouvelle méthode » de LFI et une « dérive sectaire ».",
+              "src": "LCP, 3 décembre 2026"
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann"
+            },
+            {
+              "t": "LCP – Présidentielle 2027 : Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature",
+              "u": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+            },
+            {
+              "t": "LCP – Malgré la polémique, Mathilde Panot appelle vraiment les enfants à convaincre leurs proches",
+              "u": "https://lcp.fr/actualites/malgre-la-polemique-mathilde-panot-appelle-vraiment-les-enfants-a-convaincre-leurs"
+            },
+            {
+              "t": "Public Sénat – Accord LFI-Écologistes : « C'est un renoncement de l'idéal européen pour les écologistes », juge Carole Delga",
+              "u": "https://www.publicsenat.fr/actualites/politique/accord-lfi-ecologistes-cest-un-renoncement-de-lideal-europeen-pour-les-ecologistes-juge-carole-delga"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-esclavage-reparation-haiti",
+          "rubrique": "Société",
+          "titre": "Esclavage : l'Assemblée vote un texte sur la réparation et la dette imposée à Haïti",
+          "chapo": "Adoptée sans voix contre lors de la journée réservée aux écologistes, la proposition de loi de Steevy Gustave crée deux comités, l'un sur les préjudices de la traite et de l'esclavage, l'autre sur la rançon imposée à Haïti en 1825.",
+          "faits": [
+            "Les députés ont adopté jeudi en première lecture la proposition de loi « visant à la réparation des préjudices résultant de la traite et de l'esclavage », par 134 voix pour et 49 abstentions. Le texte part au Sénat.",
+            "Un comité de personnalités qualifiées évaluera le préjudice subi et les conditions d'une réparation. Un second comité chiffrera les sommes liées à la rançon de 150 millions de francs-or imposée à Haïti en 1825 et étudiera les modalités d'une restitution.",
+            "Le texte ne crée aucun droit à indemnisation et ne prévoit aucun versement automatique. Il se place dans la continuité de la loi Taubira de 2001.",
+            "Le même jour, l'Assemblée a adopté à l'unanimité une résolution sur la reconnaissance du cancer du sein comme maladie professionnelle et, en deuxième lecture, un texte sur l'indemnisation des maisons fissurées par la sécheresse, malgré l'opposition du gouvernement."
+          ],
+          "enjeu": "Le vote rouvre le débat sur la portée concrète de la reconnaissance de l'esclavage comme crime contre l'humanité. La question de la dette haïtienne engage aussi la diplomatie française, alors qu'un groupe de travail international a été annoncé par l'Élysée avec le Ghana.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement des réparations pour les descendants d'esclaves et pour Haïti, et relie la question à la critique du colonialisme et de ses héritages économiques.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les démarches de réparation et la restitution à Haïti, et y voit une étape de la reconnaissance des crimes coloniaux de la France.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant revendique habituellement l'héritage de la loi Taubira de 2001 et soutient les initiatives de mémoire et de réparation, en privilégiant des mesures collectives.",
+              "src": ""
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Steevy Gustave (Les Écologistes), auteur du texte, assure : « Je ne demande ni humiliation, ni repentance, ni chèque automatique », et souligne que « personne n'a voté contre ».",
+              "src": "AFP via Orange Actu et LCP, 3 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Éléonore Caroit (Renaissance), ministre déléguée chargée de la Francophonie, s'est dite disponible pour travailler sur ces questions ; les députés macronistes ont soutenu le texte.",
+              "src": "LCP et AFP, 3 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Sophie Mette (Les Démocrates) a voté pour, tout en craignant qu'un nouveau comité n'anticipe les conclusions du groupe de travail international annoncé par le président de la République avec le Ghana.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Emmanuel Riotte (Horizons) s'est abstenu, pointant la difficulté d'une réparation matérielle alors que les victimes directes ont disparu et l'incertitude juridique d'un préjudice transgénérationnel.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant s'oppose habituellement à toute logique de repentance ou de réparation financière, tout en reconnaissant l'esclavage comme un crime, et met en garde contre la division mémorielle.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Cyril Tribuiani (RN) s'est abstenu en demandant « qui paierait », estimant que les Français d'aujourd'hui ne portent aucune responsabilité ; Hanane Mansouri (UDR) juge l'action prescrite depuis 1848.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement toute réparation liée à l'esclavage, qu'il assimile à une repentance, et défend une lecture fière de l'histoire nationale.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Esclavage : l'Assemblée nationale vote un texte visant à examiner les réparations",
+              "u": "https://lcp.fr/actualites/esclavage-l-assemblee-nationale-vote-a-l-unanimite-un-texte-visant-a-examiner-les"
+            },
+            {
+              "t": "Orange Actu (AFP) – Cancer, esclavage, dégâts de la sécheresse : des succès pour les écologistes à l'Assemblée",
+              "u": "https://actu.orange.fr/politique/cancer-esclavage-degats-de-la-secheresse-trois-succes-pour-les-ecologistes-a-l-assemblee-CNT000002ubm0o.html"
+            },
+            {
+              "t": "LCP – Cancer du sein : les députés demandent au gouvernement de l'inscrire parmi les maladies professionnelles",
+              "u": "https://lcp.fr/actualites/cancer-du-sein-les-deputes-demandent-au-gouvernement-de-l-inscrire-parmi-les-maladies"
+            },
+            {
+              "t": "NosParlementaires – Niche écologiste du 3 décembre : les 10 textes au vote",
+              "u": "https://nosparlementaires.fr/actualites/niche-ecologiste-3-decembre-2026-textes"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-climat-2026-annee-record",
+          "rubrique": "Environnement",
+          "titre": "Climat : 2026, année la plus chaude jamais mesurée en France, le congé climatique retiré à l'Assemblée",
+          "chapo": "Météo-France confirme un record absolu de chaleur, avec 15 °C de moyenne et un record de surfaces brûlées. Le même jour, les écologistes ont retiré leur texte sur le droit de retrait et le congé climatique, faute de pouvoir le faire voter.",
+          "faits": [
+            "Selon le bilan publié jeudi par Météo-France, la température moyenne a atteint 15,0 °C en 2026, soit 2,0 °C au-dessus de la normale 1991-2020 : c'est l'année la plus chaude depuis le début des mesures en 1900, devant 2022. L'été et les mois de juin et juillet sont aussi les plus chauds jamais relevés.",
+            "Près d'un tiers du pays a battu son record absolu de chaleur et 73 départements ont été placés au moins une fois en vigilance rouge canicule. Environ 100 700 hectares ont brûlé, un record depuis 1976, dont 42 000 dans l'incendie de Saumos (Gironde).",
+            "La ministre de la Transition écologique, Monique Barbut, a annoncé la présentation la semaine prochaine d'un plan d'adaptation au changement climatique renforcé.",
+            "À l'Assemblée, le groupe écologiste a retiré jeudi sa proposition de loi créant un droit de retrait en cas de canicule et cinq jours de congé climatique, invoquant les nombreux amendements du bloc central et le risque d'obstruction."
+          ],
+          "enjeu": "Le bilan pose la question du rythme de l'adaptation : écoles, hôpitaux, travail en extérieur, forêts et production nucléaire. Le plan attendu la semaine prochaine sera jugé à l'aune de ses moyens, en pleine bataille budgétaire.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant lie habituellement le dérèglement climatique au système capitaliste et réclame des protections immédiates pour les travailleurs exposés à la chaleur, financées par les grandes entreprises.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une planification écologique, la protection des salariés face aux canicules et un plan massif de rénovation des écoles et des logements.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement un renforcement des moyens de l'adaptation, notamment pour les collectivités, et des protections nouvelles pour les salariés exposés à la chaleur.",
+              "src": ""
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) défendait le congé climatique comme « une mesure de progrès social » face à l'aggravation des canicules.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant le plan national d'adaptation et la décarbonation par le nucléaire et les renouvelables, en privilégiant le dialogue social aux nouvelles obligations pour les entreprises.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'adaptation des territoires au réchauffement, avec un rôle accru des collectivités, et privilégie la concertation avec les partenaires sociaux sur le travail.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une écologie de la croissance et de l'innovation, et se montre réservé sur les nouvelles charges pour les entreprises comme un congé climatique.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant privilégie habituellement l'adaptation pragmatique, la défense du nucléaire et des agriculteurs, et s'oppose aux nouvelles contraintes et cotisations pour les entreprises.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Sébastien Chenu (RN) avait promis de « faire feu de tout bois » contre le texte écologiste sur le congé climatique.",
+              "src": "AFP via Orange Actu, 3 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l'écologie punitive et les nouvelles normes, et privilégie l'adaptation et la défense du nucléaire à des mesures sociales nouvelles.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – France logs its hottest year on record in 2026, with fires and heatwaves",
+              "u": "https://www.euronews.com/2026/12/03/france-logs-its-hottest-year-on-record-in-2026-with-fires-and-heatwaves"
+            },
+            {
+              "t": "Météo-France – Bilan climatique de l'année 2026, année la plus chaude jamais enregistrée en France",
+              "u": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
+            },
+            {
+              "t": "Ouest-France – Face aux risques d'obstructions, les Écologistes préfèrent retirer leur proposition de loi visant à créer un « congé climatique »",
+              "u": "https://www.ouest-france.fr/politique/eelv/face-aux-risques-dobstructions-les-ecologistes-preferent-retirer-leur-proposition-de-loi-visant-a-creer-un-conge-climatique-508047de-ef49-11f1-abac-4b71c6510ef6"
+            },
+            {
+              "t": "LCP – Congé climatique : face à l'aggravation des canicules, les députés écologistes veulent adapter le droit du travail",
+              "u": "https://lcp.fr/actualites/conge-climatique-face-a-l-aggravation-des-canicules-les-deputes-ecologistes-veulent"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-04-dissuasion-avancee-danemark",
+          "rubrique": "Europe",
+          "titre": "Dissuasion nucléaire : après les Pays-Bas, le Danemark signe avec la France",
+          "chapo": "Mette Frederiksen et Emmanuel Macron ont signé jeudi à Paris une déclaration d'intention sur la dissuasion nucléaire, au lendemain d'un accord similaire avec les Pays-Bas. L'initiative de « dissuasion avancée » lancée en mars s'étend en Europe.",
+          "faits": [
+            "La Première ministre danoise Mette Frederiksen a signé jeudi à Paris avec Emmanuel Macron une déclaration d'intention de coopération sur la dissuasion nucléaire, selon le gouvernement danois.",
+            "Elle invoque la guerre en Ukraine et des « cas toujours plus nombreux de sabotages, de cyberattaques et d'assassinats russes en Europe » : « Cette nouvelle réalité exige que nous renforcions nos capacités ».",
+            "La veille, Emmanuel Macron et le Premier ministre néerlandais Rob Jetten avaient conclu un « cadre de coopération bilatérale » du même type à l'Élysée.",
+            "Lancée le 2 mars depuis l'Île Longue, la « dissuasion avancée » est ouverte aux États européens volontaires, sans partage de la décision d'emploi de l'arme nucléaire, qui reste au seul président français. Elle prévoit notamment le déploiement ponctuel de Rafale des forces stratégiques chez un partenaire."
+          ],
+          "enjeu": "La France devient un pilier de la sécurité nucléaire européenne, en complément de l'Otan. L'avenir de cette doctrine sera un sujet de la présidentielle, les candidats étant partagés sur son principe et sur la place de la France dans l'Alliance atlantique.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l'arme nucléaire et la course aux armements, et réclame le désarmement et la sortie des alliances militaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) avait jugé « bonne » la nouvelle doctrine en mars, tant que « la France reste seule maître » des intérêts vitaux et de l'usage de l'arme, tout en demandant une analyse approfondie.",
+              "src": "AFP via Orange Actu, 2 mars 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Le Parti socialiste avait salué en mars l'ambition européenne de la doctrine, en demandant que ses grandes orientations puissent être débattues devant le Parlement.",
+              "src": "AFP via Orange Actu, 2 mars 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant se montre habituellement réservé sur l'extension du rôle de l'arme nucléaire et privilégie une défense européenne commune et le soutien à l'Ukraine.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la dissuasion avancée comme une contribution française à l'autonomie stratégique européenne, en complément de l'Otan.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une défense européenne renforcée et voit dans la coopération nucléaire avec les partenaires un moyen de consolider la sécurité du continent.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le renforcement de la défense européenne et de la dissuasion, et réclame une hausse durable de l'effort militaire français.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) s'était dit « rassuré » en mars par le maintien d'une prérogative souveraine intacte et souhaitait ajouter l'achat prioritaire de matériel français et européen à la doctrine.",
+              "src": "AFP via Orange Actu, 2 mars 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen et Jordan Bardella (RN) avaient pris acte du discours en mars, mais craignaient une dispersion des moyens nucléaires sur le territoire européen sans contrepartie.",
+              "src": "AFP via Orange Actu, 2 mars 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une dissuasion strictement nationale et s'oppose à toute forme d'européanisation de l'arme nucléaire française.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "France 24 – Le Danemark et la France signent un accord de coopération en matière de dissuasion nucléaire",
+              "u": "https://www.france24.com/fr/europe/20261203-danemark-france-signent-accord-coop%C3%A9ration-dissuasion-nucl%C3%A9aire-frederiksen-macron"
+            },
+            {
+              "t": "La Libre – Macron et Jetten concluent une coopération dans la dissuasion nucléaire avancée",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/02/macron-et-jetten-concluent-une-cooperation-dans-la-dissuasion-nucleaire-avancee-OMHJVPU4YNH3DOUHPLABAKGZCQ/"
+            },
+            {
+              "t": "Investing.com – Le Danemark et la France signent une déclaration sur la dissuasion nucléaire",
+              "u": "https://fr.investing.com/news/economy-news/le-danemark-et-la-france-signent-une-declaration-sur-la-dissuasion-nucleaire-93CH-3721153"
+            },
+            {
+              "t": "Orange Actu (AFP) – Dissuasion nucléaire : les annonces d'Emmanuel Macron accueillies avec prudence par les oppositions",
+              "u": "https://actu.orange.fr/politique/dissuasion-nucleaire-les-annonces-d-emmanuel-macron-accueillies-avec-prudence-par-les-oppositions-magic-CNT000002nEENe.html"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Le Pen veut revenir sur la reconnaissance de la Palestine",
+          "texte": "Devant la presse diplomatique, Marine Le Pen (RN) a annoncé jeudi qu'elle « dénoncera » la reconnaissance de l'État de Palestine par la France si elle est élue, tout en se disant favorable à deux États. Elle la reconnaîtra, dit-elle, quand la Palestine ne sera plus « à la main du Hamas ».",
+          "src": {
+            "t": "LCP – Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance de l'État de Palestine",
+            "u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
+          }
+        },
+        {
+          "titre": "Essais nucléaires : la loi sur les victimes définitivement adoptée",
+          "texte": "L'Assemblée a adopté mardi sans modification, par 203 voix et 99 abstentions, la proposition de loi qui facilite l'indemnisation des victimes des 193 essais nucléaires menés en Polynésie, malgré les amendements du gouvernement, tous rejetés.",
+          "src": {
+            "t": "LCP – Indemnisation des victimes d'essais nucléaires : les députés adoptent définitivement le texte",
+            "u": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le"
+          }
+        },
+        {
+          "titre": "Lycées : Delga juge « pas sérieuse » la réponse du gouvernement",
+          "texte": "Au congrès de Régions de France, Carole Delga a rejeté les 4 milliards d'euros de prêts à taux préférentiel proposés par Édouard Geffray pour rénover les lycées, estimant les régions déjà au maximum de leur endettement, alors que des blocages lycéens se poursuivent depuis septembre.",
+          "src": {
+            "t": "Public Sénat – « Ce n'est pas une mesure sérieuse » : Carole Delga fustige la réponse du gouvernement à la mobilisation lycéenne",
+            "u": "https://www.publicsenat.fr/actualites/politique/ce-nest-pas-une-mesure-serieuse-carole-delga-fustige-la-reponse-du-gouvernement-a-la-mobilisation-lyceenne"
+          }
+        },
+        {
+          "titre": "Ukraine : nouvelles frappes meurtrières à Kiev",
+          "texte": "Au lendemain des frappes qui ont fait 24 morts, une attaque russe sur un centre commercial de Kiev a tué au moins quatre personnes jeudi. Berlin a convoqué l'ambassadeur de Russie après les dégâts subis par son ambassade, et Kiev réclame davantage de défense antiaérienne.",
+          "src": {
+            "t": "Public Sénat – Guerre en Ukraine : la Russie intensifie ses frappes, l'ambassade d'Allemagne à Kiev endommagée",
+            "u": "https://www.publicsenat.fr/actualites/international/guerre-en-ukraine-la-russie-intensifie-ses-frappes-lambassade-dallemagne-a-kiev-endommagee"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Ven. 4 déc.",
+          "t": "Hommage national aux victimes de l'attentat de Trappes, aux Invalides (10 h)"
+        },
+        {
+          "d": "Dim. 6 déc.",
+          "t": "Meeting de Raphaël Glucksmann à Paris"
+        },
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Budget de la Sécu en nouvelle lecture à l'Assemblée"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "10-13 déc.",
+          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "L'exécutif reçoit les syndicats de la fonction publique"
+        },
+        {
+          "d": "Mar. 15 déc.",
+          "t": "Versement de la prime de Noël"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
+        },
+        {
+          "d": "Sam. 19 déc.",
+          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "label": "Jeudi 3 décembre 2026",
@@ -3183,570 +3769,6 @@
         {
           "d": "Jeu. 17 déc.",
           "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "label": "Vendredi 27 novembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Le budget de la Sécu repart à l'Assemblée après l'échec de la commission mixte paritaire, pendant que Sébastien Lecornu refroidit l'idée d'une règle d'or et que Gérard Larcher protège les collectivités. La niche de la droite tourne court, avec six textes retirés sur huit. Les propos de Teddy Riner sur l'Ukraine font réagir jusqu'à l'Élysée, et le code civil va tourner la page du « devoir conjugal ». En Europe, les Vingt-Sept se séparent sans accord sur leur budget 2028-2034.",
-      "stories": [
-        {
-          "id": "2026-11-27-secu-cmp-echec",
-          "rubrique": "Budget",
-          "titre": "Budget de la Sécu : députés et sénateurs échouent à s'entendre, le texte repart à l'Assemblée le 7 décembre",
-          "chapo": "La commission mixte paritaire sur le budget 2027 de la Sécurité sociale a tourné court jeudi matin. Le gouvernement doit désormais choisir entre une nouvelle lecture suivie d'un 49.3 et le recours aux ordonnances, que le Premier ministre ne semble pas privilégier.",
-          "faits": [
-            "Réunie jeudi 26 novembre à 8 h 15 à l'Assemblée, la commission mixte paritaire (sept députés, sept sénateurs) a constaté son désaccord au bout d'environ une heure et quart.",
-            "Les députés avaient rejeté en octobre la partie recettes du texte, tandis que le Sénat avait adopté une semaine plus tôt une version très remaniée, revenant notamment sur la suspension de la réforme des retraites de 2023.",
-            "Le rapporteur LR du Sénat Jean-François Rapin cite ce point comme principal obstacle ; le rapporteur général de l'Assemblée Thibault Bazin (Droite républicaine) évoque une dizaine d'articles de désaccord majeur.",
-            "Le texte revient en nouvelle lecture : examen en commission des affaires sociales dès lundi, puis en séance le 7 décembre. Le délai constitutionnel de 50 jours expirait jeudi à minuit, ce qui ouvre juridiquement la voie aux ordonnances.",
-            "Sébastien Lecornu a pris acte de l'échec et recevra la semaine prochaine les présidents de groupe pour chercher un compromis global sur les budgets de l'État et de la Sécu."
-          ],
-          "enjeu": "Faute d'accord, le gouvernement doit trouver une majorité de non-censure s'il veut recourir au 49.3, ou assumer des ordonnances que Gérard Larcher juge la pire des solutions. La question des retraites reste le principal point de friction entre le Sénat et une partie de l'Assemblée.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement tout budget de la Sécu qui réduit les dépenses de santé, et réclame l'abrogation pure et simple de la réforme des retraites plutôt que sa suspension.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'abrogation de la réforme des retraites et de nouvelles recettes sur le capital, et s'oppose par principe au recours au 49.3 comme aux ordonnances.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Annie Le Houérou (PS), membre de la CMP, voit « tellement d'irritants dans ce texte » qu'elle a du mal à imaginer une issue favorable pour la gauche, notamment après le retour en arrière du Sénat sur les retraites.",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux économies sur l'hôpital et les malades, et défend le maintien de la suspension de la réforme des retraites obtenue à l'automne 2025.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la recherche d'un compromis entre les deux chambres pour doter le pays d'un budget de la Sécu, en évitant une procédure par ordonnances.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un compromis budgétaire large et responsable entre les groupes, et pour un effort de redressement des comptes sociaux partagé.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une réduction plus nette du déficit de la Sécurité sociale et se montre réservé sur la suspension de la réforme des retraites.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Jean-François Rapin (LR), rapporteur au Sénat, explique que la « suspension de la suspension » de la réforme des retraites était « une ligne à tenir » pour la majorité sénatoriale, et prédit l'échec de la nouvelle lecture.",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'abrogation de la réforme des retraites et s'oppose aux économies touchant les retraités et les malades, tout en réclamant des coupes dans d'autres dépenses.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement une baisse des prélèvements et des économies ciblées sur l'immigration et la fraude sociale, plutôt que des hausses de cotisations.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 de la Sécurité sociale : échec de la tentative de compromis entre députés et sénateurs",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
-            },
-            {
-              "t": "LCP – Budget de la Sécu : échec de la réunion de conciliation entre députés et sénateurs",
-              "u": "https://lcp.fr/actualites/info-lcp-budget-de-la-secu-echec-de-la-reunion-de-conciliation-entre-deputes-et"
-            },
-            {
-              "t": "LCP – Budget de la Sécu : députés et sénateurs vont tenter de se mettre d'accord ce jeudi",
-              "u": "https://lcp.fr/actualites/budget-de-la-secu-deputes-et-senateurs-vont-tenter-de-se-mettre-d-accord-ce-jeudi"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01166393_000004-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-27-regle-dor-collectivites",
-          "rubrique": "Budget",
-          "titre": "Règle d'or : Lecornu assure qu'« aucune décision n'est prise », Larcher refuse de prélever plus de 2,5 milliards sur les collectivités",
-          "chapo": "À la clôture du Congrès des maires, le Premier ministre a tempéré l'idée d'un Congrès à Versailles pour inscrire une règle d'or budgétaire dans la Constitution. Le président du Sénat a, lui, fixé une limite à l'effort demandé aux communes.",
-          "faits": [
-            "Jeudi, lors d'un débat avec David Lisnard et Gérard Larcher au Congrès des maires, Sébastien Lecornu a affirmé qu'« aucune décision n'est prise » sur une réunion du Congrès consacrée à une règle d'or, évoquée lundi par Emmanuel Macron dans Le Figaro.",
-            "Le Premier ministre consulte les formations politiques pendant trois semaines, se dit « intellectuellement » favorable à l'idée, et rappelle que la charge des intérêts de la dette doit atteindre 75 milliards d'euros l'an prochain.",
-            "Il exclut tout dispositif qui « lierait les mains » de ses successeurs et estime qu'une telle règle ne pourrait s'appliquer qu'à partir de 2029 ou 2030.",
-            "Gérard Larcher a prévenu qu'il n'était « pas question » de prélever plus de 2,5 milliards d'euros sur les collectivités, alors que le projet de budget prévoit selon lui au moins 5,5 milliards d'économies à leur charge."
-          ],
-          "enjeu": "L'idée d'une règle d'or, à cinq mois de la présidentielle, pose la question des marges laissées au prochain exécutif. Pour le budget 2027, l'effort demandé aux collectivités reste un point de négociation clé avec le Sénat avant son vote du 9 décembre.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement toute règle d'or budgétaire, qu'il considère comme une austérité gravée dans le marbre au détriment des services publics.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à une règle d'or constitutionnelle, jugée contraire à la souveraineté budgétaire du Parlement, et dénonce les ponctions sur les collectivités.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant a habituellement combattu la règle d'or proposée en 2011, et défend des moyens stables pour les collectivités face aux économies demandées par l'État.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à une règle d'or qui freinerait l'investissement dans la transition écologique, et défend les budgets des collectivités.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, se dit « intellectuellement » favorable à une règle d'or tout en répétant qu'« aucune décision n'est prise » et qu'il ne veut pas lier les mains de ses successeurs.",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la maîtrise de la dette comme priorité nationale, et voit d'un œil favorable une règle de discipline budgétaire partagée.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une stricte maîtrise de la dépense publique et soutient l'idée d'inscrire une règle d'équilibre dans les textes.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Gérard Larcher (LR), président du Sénat, refuse de prélever plus de 2,5 milliards d'euros sur les collectivités et prévient que « rien ne serait pire » qu'un budget adopté par ordonnances.",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux contraintes budgétaires venues de Bruxelles et défend les communes face aux baisses de dotations de l'État.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une forte baisse de la dépense publique, ciblée notamment sur l'immigration, et une décentralisation favorable aux élus locaux.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 : il n'est pas question de prélever plus de 2,5 milliards d'euros sur les collectivités, prévient Gérard Larcher",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-il-nest-pas-question-de-prelever-plus-de-25-milliards-deuros-sur-les-collectivites-previent-gerard-larcher"
-            },
-            {
-              "t": "Public Sénat – Réunion du Congrès pour la règle d'or : aucune décision n'est prise, insiste Sébastien Lecornu",
-              "u": "https://www.publicsenat.fr/actualites/politique/reunion-du-congres-pour-la-regle-dor-aucune-decision-nest-prise-insiste-sebastien-lecornu"
-            }
-          ]
-        },
-        {
-          "id": "2026-11-27-niche-lr-retraits",
-          "rubrique": "Justice",
-          "titre": "Niche LR : six textes retirés, dont la limitation du RSA, la droite dénonce l'obstruction de la gauche",
-          "chapo": "La journée réservée au groupe de Laurent Wauquiez, centrée sur la sécurité, s'est soldée par deux textes adoptés seulement. Les élus LR accusent LFI d'avoir bloqué les débats à coups d'amendements et de suspensions de séance.",
-          "faits": [
-            "Sur les huit textes inscrits jeudi, seuls deux ont été adoptés : une résolution non contraignante sur l'égalité entre les territoires et une proposition de loi facilitant le maintien des pharmacies en zone rurale, votée par 180 voix contre 0.",
-            "Six textes ont été retirés, dont ceux de Nicolas Ray sur la fraude sociale en récidive, de Corentin Le Fur sur les prestations des casseurs et la limitation à deux ans du RSA pour les personnes aptes à travailler.",
-            "Les propositions sur les peines planchers dès la première condamnation (Patrick Hetzel) et sur les mineurs récidivistes (Éric Pauget) n'ont pas été adoptées ; ce dernier a dénoncé plus de 150 amendements et sous-amendements.",
-            "Le ministre délégué à l'Intérieur Jean-Didier Berger a assuré que le projet de loi « casseurs-payeurs », adopté par le Sénat fin octobre, viendrait « le plus rapidement possible » à l'Assemblée."
-          ],
-          "enjeu": "À cinq mois de la présidentielle, LR voulait imposer ses thèmes régaliens ; la journée illustre surtout la difficulté des petits groupes à faire aboutir leurs textes. Elle met aussi en lumière la concurrence entre la droite et le RN sur la sécurité.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant combat habituellement le durcissement pénal et les conditions posées au RSA, qu'il assimile à une stigmatisation des plus pauvres et des quartiers populaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Anaïs Belouassa-Cherifi (LFI) estime que les élus LR « sont en train de se faire doubler par leur droite », par le Rassemblement national.",
-              "src": "AFP, 27 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Colette Capdevielle (PS) juge « inutile » le texte sur la fraude sociale, en rappelant qu'une loi renforçant contrôles et sanctions a été promulguée en juin.",
-              "src": "AFP, 27 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Benjamin Lucas-Lundy (groupe Écologiste et social) se réjouit d'une « victoire par forfait » après les retraits, et avait qualifié la niche de « tract de la droite radicalisée ».",
-              "src": "AFP, 26 et 27 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le groupe Ensemble pour la République s'était opposé en commission à la proposition de Patrick Hetzel sur les peines planchers, adoptée malgré son vote.",
-              "src": "AFP (Sud Radio), 26 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement réservé sur les peines automatiques, au nom de l'individualisation des peines, tout en soutenant une exécution plus rapide des sanctions.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Le groupe Horizons avait annoncé son soutien au texte de Nicolas Ray sur la fraude aux prestations sociales en récidive, rejeté en commission puis retiré en séance.",
-              "src": "AFP (Sud Radio), 26 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Laurent Wauquiez (LR) a lancé aux élus LFI « Vous humiliez l'Assemblée nationale » ; Nicolas Ray (LR) dit regretter « cette obstruction » qui l'a contraint à retirer son texte.",
-              "src": "AFP, 27 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Sébastien Chenu (RN) revendique la paternité de plusieurs mesures de la niche, que son groupe surnomme la « sous-niche RN », et propose de porter à cinq ans la suspension des aides des fraudeurs.",
-              "src": "AFP, 26 et 27 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement des peines planchers systématiques, l'abaissement de la majorité pénale et la suppression des aides sociales pour les fraudeurs et les délinquants.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Les députés LR veulent rétablir et renforcer les peines planchers",
-              "u": "https://lcp.fr/actualites/on-ne-devrait-pas-avoir-besoin-de-frapper-deux-fois-pour-aller-en-prison-les-deputes-lr"
-            },
-            {
-              "t": "AFP (Boursorama) – Six textes retirés, débats houleux : la journée mouvementée de LR à l'Assemblée",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/six-textes-retires-debats-houleux-la-journee-mouvementee-de-lr-a-l-assemblee-2460d2fe335ec3d5b329e1238e3aa58c"
-            },
-            {
-              "t": "LCP – Pharmacies : les députés adoptent un texte pour assouplir les règles d'installation en milieu rural",
-              "u": "https://lcp.fr/actualites/pharmacies-les-deputes-adoptent-un-texte-pour-assouplir-les-regles-d-installation-en"
-            },
-            {
-              "t": "Sud Radio – À l'Assemblée, LR veut sévir mais se heurte aux batailles parlementaires",
-              "u": "https://www.sudradio.fr/societe/a-lassemblee-lr-veut-sevir-mais-se-heurte-aux-batailles-parlementaires"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-09/Prison%20france_frame_8462%20LCP.jpeg?itok=4svFmowF",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-27-riner-ukraine",
-          "rubrique": "Présidentielle 2027",
-          "titre": "« Ce n'est pas notre guerre » : les propos de Teddy Riner sur l'Ukraine font réagir jusqu'à Emmanuel Macron",
-          "chapo": "Le judoka, candidat déclaré à l'Élysée, a contesté l'aide française à Kiev en marge du Congrès des maires. Le chef de l'État et le ministre des Affaires étrangères lui ont répondu, tandis que ses concurrents s'en emparent.",
-          "faits": [
-            "Mercredi, interrogé au Salon des maires, Teddy Riner a déclaré ne pas comprendre « qu'on envoie des troupes en Ukraine alors que ce n'est pas notre guerre », avant de nuancer : « Non, je ne dis pas ça ».",
-            "Il a ensuite précisé à l'AFP que la France n'avait « plus les moyens » de « donner de l'argent que nous n'avons pas », et s'est dit prêt à s'asseoir avec la Russie et Volodymyr Zelensky pour mettre fin à la guerre.",
-            "Les militaires français présents en Ukraine forment des soldats ukrainiens et entretiennent du matériel, sans participer aux combats, selon l'AFP.",
-            "Jeudi soir à Bruxelles, Emmanuel Macron a appelé à ne pas « créer de doute et de trouble », estimant qu'abandonner l'Ukraine mettrait « en péril notre sécurité »."
-          ],
-          "enjeu": "La séquence fait entrer la politique étrangère dans la campagne et teste la crédibilité d'un candidat venu du sport. Elle relance aussi le débat sur le coût de l'aide à Kiev en pleine discussion budgétaire.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la guerre menée par la Russie comme les livraisons d'armes et la hausse des budgets militaires, et appelle à une solidarité ouvrière par-delà les frontières.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) a de son côté critiqué le déploiement de militaires en Ukraine, en affirmant que la France ne peut « en aucun cas devenir cobelligérant ».",
-              "src": "AFP (Paris Match), 26 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Luc Broussy (PS), soutien de Raphaël Glucksmann, demande « à quel moment cette guignolade va-t-elle cesser ? » après les propos du candidat.",
-              "src": "TIME France, 26 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un soutien ferme à l'Ukraine face à l'agression russe, y compris financier, et une Europe de la défense plus autonome.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) répond que le soutien à l'Ukraine « c'est pas un soutien humanitaire » mais la défense des intérêts de la France et de l'Europe.",
-              "src": "AFP (Paris Match), 26 novembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, juge que « tout est faux » dans les propos de Teddy Riner et assure que la France n'est pas cobelligérante.",
-              "src": "LCP, 26 novembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Jérémie Patrier-Leitus (Horizons), soutien d'Édouard Philippe, qualifie Teddy Riner de « nouvel ambassadeur de la Russie en France ».",
-              "src": "TIME France, 26 novembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'aide à l'Ukraine et la fermeté face à Moscou, tout en réclamant un meilleur contrôle de son coût pour les finances publiques.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine dans sa défense, mais refuse tout envoi de troupes françaises et se montre critique sur le coût de l'aide pour la France.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute implication militaire française en Ukraine et plaide pour une négociation rapide avec la Russie.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – « Pas créer de doute et de trouble » : Emmanuel Macron recadre Teddy Riner sur l'aide à l'Ukraine",
-              "u": "https://lcp.fr/actualites/pas-creer-de-doute-et-de-trouble-emmanuel-macron-recadre-teddy-riner-sur-l-aide-a-l"
-            },
-            {
-              "t": "Paris Match – « Ce n'est pas notre guerre » : Teddy Riner divise avec ses propos sur l'Ukraine",
-              "u": "https://www.parismatch.be/actualites/monde/2026/11/26/ce-nest-pas-notre-guerre-teddy-riner-candidat-a-la-presidentielle-francaise-divise-avec-ses-propos-sur-lukraine-D23DQVPS2RBRXCNBSRLTSZTSZA/"
-            },
-            {
-              "t": "TIME France – Teddy Riner sur l'Ukraine : une petite phrase, des nuances et des critiques",
-              "u": "https://www.timefrance.fr/politique/teddy-riner-sur-lukraine-une-petite-phrase-des-nuances-et-des-critiques/"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-09/Macron%202.jpg?itok=ZikaBhjE",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-27-devoir-conjugal",
-          "rubrique": "Société",
-          "titre": "Fin du « devoir conjugal » : députés et sénateurs trouvent un accord, le code civil bientôt modifié",
-          "chapo": "La commission mixte paritaire s'est entendue jeudi sur la proposition de loi qui inscrit dans le code civil que le mariage n'oblige pas à des relations sexuelles. Le texte doit encore être validé par les deux chambres d'ici la fin de l'année.",
-          "faits": [
-            "Jeudi 26 novembre, sept députés et sept sénateurs se sont mis d'accord sur un texte commun pour la proposition de loi « visant à mettre fin au devoir conjugal ».",
-            "L'article 1er prévoit que « la communauté de vie ne crée aucune obligation pour les époux d'avoir des relations sexuelles », dans la rédaction de l'Assemblée et non avec les termes « relations intimes » voulus par le Sénat. Cet article est lu lors des mariages civils.",
-            "L'article 2, qui interdisait de fonder un divorce sur l'absence de relations sexuelles, est supprimé, comme l'avait voulu le Sénat.",
-            "Le texte fait suite à la condamnation de la France par la Cour européenne des droits de l'homme en 2025. Le vote de l'Assemblée est prévu le 7 décembre, avant celui du Sénat."
-          ],
-          "enjeu": "Le législateur entend clore une jurisprudence qui permettait de reprocher à un époux le refus de relations sexuelles. Reste à savoir si la suppression de l'article 2 suffira à empêcher les juges d'en tenir compte dans les divorces pour faute.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les avancées des droits des femmes, tout en estimant que la lutte contre les violences sexuelles exige surtout des moyens bien supérieurs.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'inscription explicite du consentement dans la loi et soutient les textes qui renforcent les droits des femmes dans le couple.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la suppression de toute notion d'obligation sexuelle dans le mariage et l'inscription du consentement dans le droit.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marie-Charlotte Garin (Écologiste), rapporteure à l'Assemblée, souligne que « même dans le mariage, le consentement n'est jamais acquis ».",
-              "src": "LCP, 26 novembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les textes transpartisans sur le consentement, dans la ligne de la loi de 2025 qui l'a inscrit dans la définition pénale du viol.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les textes transpartisans sur l'égalité entre les femmes et les hommes et la clarification du droit de la famille.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Le texte a été initialement porté par Paul Christophe (Horizons), qui a depuis quitté son mandat de député pour se consacrer à sa mairie.",
-              "src": "LCP, 26 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Jean-Baptiste Blanc (LR), rapporteur au Sénat, a défendu la suppression de l'article 2, qui n'avait selon lui « pas d'utilité juridique ».",
-              "src": "LCP, 26 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant se dit habituellement attaché à la lutte contre les violences faites aux femmes, tout en se montrant prudent sur les modifications du droit du mariage.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une conception traditionnelle de la famille et se montre réservé sur les réformes du droit du mariage.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Vers la fin de la notion de « devoir conjugal » dans le mariage : pourquoi le code civil sera bientôt modifié",
-              "u": "https://lcp.fr/actualites/vers-la-fin-de-la-notion-de-devoir-conjugal-dans-le-mariage-pourquoi-le-code-civil-sera"
-            },
-            {
-              "t": "Sénat – Proposition de loi visant à mettre fin au devoir conjugal",
-              "u": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-mettre-fin-au-devoir-conjugal.html"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-01/Marie-Charlotte%20Garin%20plaide%20pour%20mettre%20fin%20au%20devoir%20conjugal.jpg?itok=dBv6owpa",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-27-sommet-ue-budget",
-          "rubrique": "Europe",
-          "titre": "Budget européen 2028-2034 : les Vingt-Sept écourtent leur sommet, Macron dénonce une « erreur stratégique »",
-          "chapo": "Réunis jeudi à Bruxelles, les dirigeants de l'UE n'ont pas trouvé d'accord sur le prochain cadre financier pluriannuel. Paris refuse les coupes proposées et défend la PAC, tandis qu'un prêt de 45 milliards à l'Ukraine reste en discussion.",
-          "faits": [
-            "La Commission a proposé un budget d'environ 2 000 milliards d'euros pour 2028-2034 ; le président du Conseil européen António Costa a proposé de le réduire d'environ 200 milliards, soit autour de 10 %.",
-            "Le chancelier allemand Friedrich Merz, qui veut des coupes plus fortes, a annoncé jeudi soir que le sommet ne se poursuivrait pas vendredi. Un accord est espéré au Conseil européen des 17 et 18 décembre.",
-            "Emmanuel Macron a qualifié les coupes d'« erreur stratégique » et prévenu qu'il ne signerait pas d'accord déséquilibré, fixant le 31 décembre comme limite. L'Élysée exige qu'aucun euro de la PAC versé à la France ne soit perdu.",
-            "La Commission propose aussi un prêt de 45 milliards d'euros, financé par une dette commune, pour le budget de guerre ukrainien de 2027 ; la Hongrie, la Slovaquie et la Tchéquie y sont opposées, selon Euronews."
-          ],
-          "enjeu": "Pour la France, l'enjeu est double : préserver les aides agricoles et éviter que la négociation ne déborde sur la présidentielle. Le montant de la contribution française au budget européen devient aussi un thème de campagne.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement l'Union européenne telle qu'elle fonctionne, qu'il juge au service des grandes entreprises, et s'oppose aux hausses des dépenses militaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les politiques d'austérité européennes et défend une PAC réorientée vers les petits producteurs, tout en refusant une Europe de la défense intégrée.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un budget européen ambitieux, financé par de nouvelles ressources propres, et le maintien de la PAC et de la cohésion.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un budget européen en hausse, des ressources propres comme une taxe sur les grandes fortunes, et une PAC conditionnée à la transition écologique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un budget européen à la hauteur des défis de compétitivité face à la Chine et aux États-Unis, ainsi que le soutien financier à l'Ukraine.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une Europe plus intégrée, dotée de moyens budgétaires accrus et de ressources propres, ainsi qu'un soutien constant à l'Ukraine.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'aide à l'Ukraine et une Europe de la défense, tout en demandant une gestion rigoureuse des dépenses européennes.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la PAC comme priorité absolue de la France à Bruxelles et se montre réservé sur un nouvel endettement commun européen.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) réclame une réduction de 10 milliards d'euros de la contribution française au budget de l'Union européenne.",
-              "src": "Euronews, 26 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement une forte baisse de la contribution française au budget européen et rejette tout emprunt commun, y compris pour l'Ukraine.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "RTBF – Budget européen 2028-2034 : les dirigeants des Vingt-Sept écourtent leur sommet, un accord espéré en décembre",
-              "u": "https://www.rtbf.be/article/budget-europeen-2028-2034-les-dirigeants-des-vingt-sept-ecourtent-leur-sommet-un-accord-espere-en-decembre-11821909"
-            },
-            {
-              "t": "Euronews – EU summit: leaders spar over new budget and Ukraine aid",
-              "u": "https://www.euronews.com/2026/11/26/eu-summit-leaders-ready-to-spar-over-new-budget-and-ukraine-aid"
-            }
-          ],
-          "image": {
-            "u": "https://static-content.rtbf.be/article/image/1920x1080/a/1/2/1837d381a66198385bf42a254df7ef1e.jpg",
-            "credit": "RTBF",
-            "alt": "Budget européen 2028-2034 : les dirigeants des Vingt-Sept écourtent leur sommet, un accord espéré en décembre"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Le Sénat supprime l'abattement fiscal des plateformes vidéo",
-          "texte": "Lors de l'examen du budget 2027, les sénateurs ont supprimé l'abattement dont bénéficient les plateformes de vidéo gratuites comme YouTube, TikTok ou Facebook.",
-          "src": {
-            "t": "Public Sénat – YouTube, TikTok, Facebook : le Sénat supprime l'abattement fiscal dont bénéficient les plateformes",
-            "u": "https://www.publicsenat.fr/actualites/politique/youtube-tiktok-facebook-le-senat-supprime-labattement-fiscal-dont-beneficient-les-plateformes"
-          }
-        },
-        {
-          "titre": "Incendies : 200 millions d'euros de plus pour les pompiers",
-          "texte": "Le Sénat a allégé la fiscalité locale des PME touchées par les incendies de cet été et augmenté de 200 millions d'euros les moyens des services départementaux d'incendie et de secours.",
-          "src": {
-            "t": "Public Sénat – Incendies : le Sénat allège la fiscalité des PME frappées cet été et augmente de 200 millions le budget des SDIS",
-            "u": "https://www.publicsenat.fr/actualites/economie/incendies-le-senat-allege-la-fiscalite-des-pme-frappees-cet-ete-et-augmente-de-200-millions-le-budget-des-sdis"
-          }
-        },
-        {
-          "titre": "Un crédit d'impôt pour préserver les haies",
-          "texte": "Les sénateurs ont voté un crédit d'impôt destiné à inciter les agriculteurs à entretenir et préserver les haies, dans le cadre du budget 2027.",
-          "src": {
-            "t": "Public Sénat – Budget 2027 : le Sénat vote un crédit d'impôt pour inciter les agriculteurs à préserver les haies",
-            "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-un-credit-dimpot-pour-inciter-les-agriculteurs-a-preserver-les-haies"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Sam. 28 nov.",
-          "t": "Marches féministes de Nous Toutes"
-        },
-        {
-          "d": "Lun. 30 nov.",
-          "t": "Nouvelle lecture du budget de la Sécu en commission des affaires sociales de l'Assemblée"
-        },
-        {
-          "d": "Sem. du 30 nov.",
-          "t": "Sébastien Lecornu reçoit les présidents de groupe parlementaire ; Gérard Larcher réunit les prétendants de la droite et du centre"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
-        },
-        {
-          "d": "Jeu. 3 déc.",
-          "t": "Niche écologiste à l'Assemblée, avec la proposition de loi sur les réparations de l'esclavage"
-        },
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Budget de la Sécu en séance à l'Assemblée ; vote sur le texte mettant fin au devoir conjugal"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Vote des adhérents écologistes sur une alliance avec LFI pour la présidentielle"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen de deux jours à Bruxelles sur le budget 2028-2034"
         }
       ]
     }
