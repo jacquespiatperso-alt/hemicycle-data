@@ -1,6 +1,560 @@
 {
-  "updated": "2026-12-04T06:28:00+01:00",
+  "updated": "2026-12-05T06:31:58+01:00",
   "editions": [
+    {
+      "date": "2026-12-05",
+      "label": "Samedi 5 décembre 2026",
+      "maj": "Mise à jour à 6 h 31",
+      "intro": "Au lendemain de l'hommage national aux victimes de l'attentat raciste de Trappes, où Sébastien Lecornu a appelé à « regarder en face le racisme qui tue », la campagne se tend : Jordan Bardella a été bloqué par des manifestants en Guadeloupe et Vannes accueille sous haute sécurité un banquet du Canon français. Le Premier ministre promet des annonces lundi aux lycéens et étudiants, tandis que l'expulsion de l'universitaire Andreas Malm fait réagir la gauche. À l'international, Paris et Londres dénoncent une fausse conversation Macron-Burnham relayée par Moscou.",
+      "stories": [
+        {
+          "id": "2026-12-05-trappes-hommage-invalides",
+          "rubrique": "Société",
+          "titre": "Hommage aux victimes de Trappes : Lecornu appelle à « regarder en face le racisme qui tue »",
+          "chapo": "La Nation a rendu hommage vendredi aux Invalides aux victimes de l'attentat raciste du 23 octobre dans les Yvelines. Le discours du Premier ministre et celui de la mère de Pengo Bossio Wangi ont marqué une cérémonie précédée d'une polémique sur la présence du RN.",
+          "faits": [
+            "La cérémonie, d'une quarantaine de minutes, s'est tenue vendredi matin dans la cour d'honneur des Invalides, six semaines après l'attaque de Trappes et La Verrière qui a tué Pengo Bossio Wangi, 26 ans, et blessé sept personnes.",
+            "Sébastien Lecornu a déclaré qu'« aimer la France oblige à regarder en face le racisme qui tue en France » et que « la couleur de peau a suffi à désigner les victimes comme des cibles ». Il a ajouté : « Pengo était Français. Il était chez lui. »",
+            "Pengo Bossio Wangi a reçu à titre posthume la médaille de reconnaissance aux victimes du terrorisme. Sa mère, Valérie Brouziza, a dit refuser « que la haine raciale devienne une réalité que nous finirions par accepter comme une fatalité ».",
+            "Le RN était représenté par la sénatrice Edwige Diaz et le député Kévin Mauvieux, malgré la demande de plusieurs victimes et proches. Le père de la victime et au moins un blessé n'ont pas assisté à la cérémonie."
+          ],
+          "enjeu": "Le gouvernement a voulu faire de cette cérémonie un moment d'unité nationale contre le racisme. La présence du RN, maintenue au nom des usages protocolaires, montre que l'attentat reste un sujet de confrontation politique à quatre mois et demi de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le racisme comme le produit d'un climat politique qu'il impute à l'extrême droite et privilégie la mobilisation antiraciste dans la rue aux cérémonies officielles.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en cause la responsabilité de l'extrême droite dans la banalisation des discours de haine et soutient les familles qui refusaient la présence du RN.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Karim Bouamrane (PS), maire de Saint-Ouen, a jugé « scandaleuse » l'invitation du RN à l'hommage national et dit se ranger derrière la demande des victimes.",
+              "src": "Ouest-France, 3 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une lutte renforcée contre le racisme et les violences d'extrême droite, et demande que la parole des victimes guide l'organisation des hommages.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, a appelé à « regarder en face le racisme qui tue en France » et invoqué Jaurès, Zola et Clemenceau pour faire de la lutte contre les discriminations un combat sans relâche.",
+              "src": "Public Sénat, 4 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l'unité nationale lors des hommages et une politique de lutte contre le racisme fondée sur l'universalisme républicain.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le caractère républicain des cérémonies nationales et la fermeté de l'État contre toutes les formes de terrorisme, quelle qu'en soit l'inspiration.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement le terrorisme sous toutes ses formes et défend les usages protocolaires, qui associent l'ensemble des groupes parlementaires aux hommages nationaux.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) estime qu'un hommage national proposé par le président de la République et accepté par la famille doit être accepté « dans son intégralité », et rappelle que son parti a condamné l'attentat.",
+              "src": "BFMTV, 4 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les violences tout en contestant que le racisme visant les minorités soit un phénomène structurel en France, et dénonce ce qu'il présente comme une instrumentalisation politique.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Hommage national aux victimes de l'attentat raciste de Trappes et La Verrière : Sébastien Lecornu appelle à « regarder en face le racisme qui tue en France »",
+              "u": "https://www.publicsenat.fr/actualites/politique/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-sebastien-lecornu-appelle-a-regarder-en-face-le-racisme-qui-tue-en-france"
+            },
+            {
+              "t": "ici – Attentat raciste de Trappes : l'hommage national pour les victimes rendu aux Invalides",
+              "u": "https://www.ici.fr/infos/societe/attentat-raciste-de-trappes-l-hommage-national-pour-les-victimes-rendu-aux-invalides-3264141"
+            },
+            {
+              "t": "franceinfo – Quatre moments marquants de l'hommage aux victimes de l'attentat raciste de Trappes et La Verrière",
+              "u": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html"
+            },
+            {
+              "t": "Le Tribunal du Net – Le discours de Sébastien Lecornu et les mots de la mère de Pengo Bossio Wangi aux Invalides",
+              "u": "https://www.letribunaldunet.fr/actualites/hommage-trappes-invalides-discours-lecornu-mere-pengo-bossio-wangi.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-bardella-guadeloupe",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Bardella bloqué par des manifestants en Guadeloupe, le RN accuse LFI et l'État",
+          "chapo": "Le convoi du président du RN a été encerclé jeudi soir à Pointe-à-Pitre par des militants autonomistes et insoumis. Jordan Bardella dénonce un « guet-apens » et annonce des plaintes ; Marine Le Pen parle d'une « stratégie de la tension de LFI ».",
+          "faits": [
+            "Jeudi 3 décembre vers 18 heures (23 heures à Paris), une cinquantaine de personnes ont bloqué le convoi de Jordan Bardella devant les locaux de Guadeloupe La 1ère, à Pointe-à-Pitre, où il était attendu pour une interview.",
+            "Selon franceinfo et l'AFP, les manifestants étaient des militants de l'Alyans Nasyonal Gwadloup (ANG), un parti autonomiste, et de La France insoumise. Les gendarmes ont dégagé la voie au bout d'environ 45 minutes en utilisant des gaz lacrymogènes.",
+            "Le député RN du Gard Yoann Gillet a été visé par des jets d'eau et des projectiles, et a lui-même repoussé une manifestante contre une grille, selon les images. Jordan Bardella a pu participer au journal télévisé avant de repartir sous escorte.",
+            "La porte-parole de l'ANG, Florence Naprix, a déclaré que Jordan Bardella « n'est pas le bienvenu » en Guadeloupe. Le président du RN a mis en cause des « manquements de la préfecture et de l'État »."
+          ],
+          "enjeu": "L'incident relance le débat sur la sécurité des candidats et la tension de la campagne présidentielle. Il pose aussi la question de l'accueil du RN dans les territoires ultramarins, où le parti cherche à s'implanter sur la vie chère et l'accès à l'eau.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la mobilisation de rue contre l'extrême droite et soutient les mouvements anticolonialistes et syndicaux des Antilles.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit de manifester contre le RN et rejette l'accusation d'organiser des violences, tout en dénonçant ce qu'il présente comme une stratégie de victimisation.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement toute violence contre des responsables politiques, tout en rappelant son opposition de fond au projet du RN.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit de manifester pacifiquement et condamne les violences, d'où qu'elles viennent, dans le débat démocratique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les entraves à la liberté de circulation et d'expression des candidats, et renvoie dos à dos ce qu'il appelle les extrêmes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à l'apaisement du débat public et condamne toute violence visant des élus, quel que soit leur parti.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l'autorité de l'État et la sécurité des candidats pendant la campagne, et condamne les violences politiques.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les violences de l'ultragauche et réclame une réponse ferme de l'État pour garantir le bon déroulement de la campagne.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) dénonce un « guet-apens » attribué à des militants d'extrême gauche et des « manquements » de l'État. Marine Le Pen (RN) accuse LFI de vouloir « pourrir cette campagne » par l'intimidation.",
+              "src": "franceinfo et AFP, 4 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les violences de l'extrême gauche contre la droite et accuse LFI d'entretenir un climat d'intimidation politique.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – « Pas le bienvenu » : accueilli par des manifestants hostiles en Guadeloupe, Jordan Bardella porte plainte",
+              "u": "https://fr.euronews.com/2026/12/04/pas-le-bienvenu-chahute-en-guadeloupe-jordan-bardella-porte-plainte"
+            },
+            {
+              "t": "franceinfo – Le convoi de Jordan Bardella bloqué en Guadeloupe, le patron du RN dénonce un « guet-apens »",
+              "u": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html"
+            },
+            {
+              "t": "Ouest-France – Marine Le Pen dénonce une stratégie de la tension de LFI après le chahutage de Jordan Bardella en Guadeloupe",
+              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-denonce-une-strategie-de-la-tension-de-lfi-apres-le-chahutage-de-jordan-bardella-en-guadeloupe-22964246-efc7-11f1-92a4-d1a3d49e8576"
+            },
+            {
+              "t": "L'Express – Pris à partie en Guadeloupe, Jordan Bardella évoque des « manquements de l'État »",
+              "u": "https://actu.orange.fr/politique/pris-a-partie-en-guadeloupe-jordan-bardella-evoque-des-manquements-de-l-etat-et-pointe-du-doigt-la-france-insoumise-l-express-via-6medias-CNT000002ucG01.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-canon-francais-vannes",
+          "rubrique": "Sécurité",
+          "titre": "Banquet du Canon français : Vannes sous haute sécurité, une contre-manifestation autorisée en statique",
+          "chapo": "Environ 3 000 convives sont attendus ce samedi midi à Vannes pour un banquet du Canon français, au moment où la gauche, des syndicats et des associations organisent une « fête des solidarités ». 650 policiers et gendarmes sont mobilisés.",
+          "faits": [
+            "Le Canon français organise des banquets festifs, présentés comme apolitiques par leurs organisateurs ; le milliardaire Pierre-Édouard Stérin figure à son capital. Ses détracteurs y voient un projet visant à porter l'extrême droite au pouvoir.",
+            "Le préfet du Morbihan, Michaël Galy, n'a autorisé qu'un rassemblement statique des opposants, à une vingtaine de minutes à pied du banquet, en invoquant le risque de « groupes violents ». Les autorités attendent entre 2 000 et 3 000 manifestants à partir de 10 h 30.",
+            "Le 28 novembre à Biarritz, environ 2 000 manifestants avaient tenté d'empêcher un banquet ; sept policiers et cinq participants avaient été blessés, selon le parquet.",
+            "Le parquet de Caen enquête depuis mai sur des saluts nazis signalés lors d'un banquet en avril ; un cofondateur évoque un bras levé pendant La Marseillaise. Le ministre de l'Intérieur, Laurent Nuñez, estime que « ce qui se joue demain, c'est le vivre ensemble »."
+          ],
+          "enjeu": "L'État doit concilier liberté de réunion et liberté de manifester après les violences de Biarritz. Le Canon français est devenu un marqueur de la campagne, entre ceux qui y voient une fête populaire et ceux qui dénoncent une vitrine de l'extrême droite.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à s'opposer dans la rue aux initiatives qu'il rattache à l'extrême droite et dénonce les restrictions préfectorales au droit de manifester.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Mathilde Panot (LFI), présidente du groupe à l'Assemblée, réclame l'interdiction des banquets du Canon français, qu'elle accuse de « valorisation du nazisme ».",
+              "src": "AFP, 4 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit de manifester pacifiquement contre l'extrême droite et met en garde contre l'influence des financements de Pierre-Édouard Stérin dans le débat public.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les mobilisations antifascistes pacifiques et dénonce les réseaux conservateurs financés par de grandes fortunes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement à la fois la liberté de réunion et celle de manifester, et soutient les mesures d'ordre public prises par l'État pour éviter les affrontements.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement au calme et au respect des libertés publiques de chacun, en renvoyant à la justice les éventuels débordements.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la fermeté de l'État face aux violences, d'où qu'elles viennent, et le droit de tenir des réunions autorisées.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté de réunion des organisateurs et dénonce les violences de l'ultragauche contre des événements autorisés.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) a apporté son soutien aux organisateurs du Canon français, dénonçant un « climat insupportable » imposé selon lui par l'extrême gauche.",
+              "src": "BFMTV, 4 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement ces banquets comme des fêtes de la tradition française et dénonce leur assimilation à l'extrême droite comme une intimidation.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Gazette France – Entre banquet du Canon français et manifestation, Vannes sous haute sécurité samedi",
+              "u": "https://www.lagazettefrance.fr/article/entre-banquet-du-canon-francais-et-manifestation-vannes-sous-haute-securite-samedi"
+            },
+            {
+              "t": "Watson – Canon français : cette fête du cochon est devenue très politique",
+              "u": "https://www.watson.ch/fr/international/politique/296786274-canon-francais-cette-fete-du-cochon-est-devenue-tres-politique"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-lyceens-etudiants-annonces",
+          "rubrique": "Éducation",
+          "titre": "Lycéens et étudiants : Lecornu promet des « annonces importantes » lundi, la mobilisation persiste par endroits",
+          "chapo": "Après près de trois mois de mobilisation de la jeunesse, le Premier ministre tiendra lundi 7 décembre une conférence de presse sur les places dans le supérieur, Parcoursup et les bourses. Les mesures seront intégrées au budget 2027.",
+          "faits": [
+            "Lancé mi-septembre, le mouvement a culminé début octobre : plus de 1 000 lycées et jusqu'à 40 % des établissements publics du supérieur ont été perturbés, selon le gouvernement. Il a nettement reflué, mais des blocages persistent, notamment à Lille et Bordeaux.",
+            "Les organisations de jeunesse réclament 250 000 places supplémentaires dans le supérieur et la suppression de Parcoursup ; fin octobre, le gouvernement a annoncé de nouvelles places, le remplacement de Parcoursup et des créations de postes dans le second degré.",
+            "À Paris, la LDH demande « l'arrêt de l'escalade répressive » après des interventions policières devant plusieurs lycées cette semaine. L'UNEF prévient qu'elle appellera à poursuivre la mobilisation si les mesures de lundi sont « des miettes ».",
+            "Mardi, Sébastien Lecornu a jugé « noble » le débat sur le droit de vote à 16 ans, revendication des lycéens, mais l'a écarté avant la présidentielle de 2027. LFI annonce une proposition de loi."
+          ],
+          "enjeu": "Le gouvernement cherche à éteindre un mouvement qui dure depuis la rentrée sans alourdir un budget visant 5 % de déficit. Les annonces de lundi font aussi partie des gages qu'il donne aux oppositions pour éviter la censure après un 49.3.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les blocages lycéens et étudiants, réclame des moyens massifs pour l'enseignement public et dénonce la répression policière des mobilisations.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Mathilde Panot (LFI) demande au gouvernement de « soumettre au Parlement une loi permettant le droit de vote à 16 ans », qui concernerait selon elle près de 2 millions de jeunes ; son groupe déposera une proposition de loi.",
+              "src": "Assemblée nationale, 1er décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les sénateurs PS proposent de rétablir 1 250 postes d'enseignants, d'augmenter les enseignants de 5 %, d'ouvrir 120 000 places à l'université et de remplacer Parcoursup. Raphaël Glucksmann (Place publique) défend le vote à 16 ans dès 2027.",
+              "src": "Journal du Net et BFMTV, 3 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) défend l'ouverture du droit de vote à 16 ans dès la présidentielle de 2027, en écho à la mobilisation lycéenne.",
+              "src": "BFMTV, 3 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, se dit prêt à « aller plus loin » sur des revendications « légitimes », cite « le chantier des bourses » pour les classes moyennes, mais refuse le vote à 16 ans avant 2027.",
+              "src": "Le Figaro et Assemblée nationale, 1er décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un investissement dans l'éducation et la jeunesse, dans le cadre d'une trajectoire de redressement des finances publiques.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la sélection et l'orientation à l'entrée du supérieur, la maîtrise de la dépense et le rétablissement de l'ordre dans les établissements bloqués.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant s'oppose habituellement aux blocages d'établissements, défend une orientation sélective et rejette l'abaissement de l'âge du droit de vote.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la dégradation de l'enseignement public, s'oppose aux blocages et rejette le droit de vote à 16 ans.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les blocages comme une politisation de la jeunesse par l'extrême gauche et défend une école centrée sur les savoirs fondamentaux.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Colère des lycéens et des étudiants : Sébastien Lecornu fera des « annonces importantes » lundi 7 décembre",
+              "u": "https://www.ouest-france.fr/education/ecole/colere-des-lyceens-et-des-etudiants-le-premier-ministre-sebastien-lecornu-fera-des-annonces-importantes-lundi-220af716-efb5-11f1-92a4-d1a3d49e8576"
+            },
+            {
+              "t": "Sud Radio – Mouvement de la jeunesse : des annonces attendues lundi, la situation très tendue dans certains lycées",
+              "u": "https://www.sudradio.fr/societe/mouvement-de-la-jeunesse-des-annonces-attendues-lundi-la-situation-tres-tendue-dans-certains-lycees"
+            },
+            {
+              "t": "Journal du Net – Sébastien Lecornu promet des annonces pour les lycéens et les étudiants",
+              "u": "https://www.journaldunet.com/business/action-publique/1559729-sebastien-lecornu-promet-des-annonces-pour-les-lyceens-et-les-etudiants/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-andreas-malm-expulse",
+          "rubrique": "Justice",
+          "titre": "L'universitaire suédois Andreas Malm interpellé à Paris et expulsé, LFI dénonce une atteinte aux libertés",
+          "chapo": "Le militant écologiste et propalestinien, frappé d'une interdiction de territoire, a été arrêté jeudi soir en marge d'une conférence puis renvoyé vendredi en Suède. Laurent Nuñez invoque ses propos sur le 7 octobre.",
+          "faits": [
+            "Andreas Malm, 49 ans, maître de conférences à l'université de Lund et auteur de Comment saboter un pipeline, a été interpellé jeudi 3 décembre au soir par des policiers en civil, lors d'une conférence dans le XIe arrondissement de Paris.",
+            "Il devait intervenir vendredi à l'université Paris 1 Panthéon-Sorbonne. Il a été expulsé vendredi après-midi vers Stockholm ; le ministre de l'Intérieur Laurent Nuñez a indiqué qu'il faisait l'objet d'une interdiction de séjour et pouvait troubler l'ordre public.",
+            "Laurent Nuñez a jugé « inacceptables » ses propos sur l'attaque du Hamas du 7 octobre 2023, qu'il avait dit avoir accueillie avec « jubilation » en y voyant un acte de résistance. Le Royaume-Uni lui avait refusé l'entrée fin octobre.",
+            "Des syndicats de l'enseignement supérieur (CGT FERC Sup, SUD, FSU SNESup) ont dénoncé une atteinte aux libertés académiques."
+          ],
+          "enjeu": "L'affaire oppose la lutte contre l'apologie du terrorisme et la protection de l'ordre public à la liberté d'expression et aux libertés académiques. Elle prolonge les débats sur le conflit au Proche-Orient dans la campagne présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les interdictions visant des militants propalestiniens comme une criminalisation du soutien à la Palestine et une dérive autoritaire.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) a réclamé « Relâchez Malm », Manuel Bompard (LFI) a jugé l'arrestation « glaçante » et Sophia Chikirou (LFI) dénonce une « dérive du pouvoir macroniste » visant à empêcher sa conférence.",
+              "src": "Euronews, 4 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement les libertés académiques tout en condamnant fermement toute complaisance envers les attaques du 7 octobre.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté d'expression des chercheurs et des militants climatiques, tout en se démarquant des appels au sabotage et des propos sur le 7 octobre.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "La députée Caroline Yadan (Renaissance) avait dénoncé sa venue à Paris en l'accusant d'« apologie du terrorisme ».",
+              "src": "Euronews, 4 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l'équilibre entre liberté d'expression et lutte contre l'apologie du terrorisme, sous le contrôle du juge.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la fermeté de l'État contre l'apologie du terrorisme et les mesures d'éloignement des étrangers jugés menaçants pour l'ordre public.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'expulsion des étrangers tenant des propos jugés favorables au terrorisme et dénonce la complaisance de l'extrême gauche.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant approuve habituellement l'expulsion d'étrangers accusés d'apologie du terrorisme et reproche à LFI de soutenir ces militants.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des expulsions systématiques d'étrangers jugés dangereux et dénonce l'influence de l'islamo-gauchisme à l'université.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – Le militant pro-palestinien suédois Andreas Malm interpellé en marge d'une conférence à Paris",
+              "u": "https://fr.euronews.com/2026/12/04/le-militant-pro-palestinien-suedois-andreas-malm-interpelle-en-marge-dune-conference-a-par"
+            },
+            {
+              "t": "La Gazette France – Le militant suédois Andreas Malm expulsé vers Stockholm",
+              "u": "https://www.lagazettefrance.fr/article/le-militant-suedois-andreas-malm-expulse-vers-stockholm"
+            },
+            {
+              "t": "Ouest-France – Le militant suédois Andreas Malm expulsé de France vers Stockholm",
+              "u": "https://www.ouest-france.fr/europe/france/le-militant-suedois-andreas-malm-expulse-de-france-vers-stockholm-5d90d2ea-f034-11f1-bc2f-c3f38f7e51a5"
+            },
+            {
+              "t": "Reporterre – Qui est Andreas Malm, l'intellectuel suédois expulsé de France ?",
+              "u": "https://reporterre.net/Ecologie-radicale-Palestine-qui-est-Andreas-Malm-l-intellectuel-suedois-expulse-de-France"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-05-fausse-conversation-macron-burnham",
+          "rubrique": "International",
+          "titre": "Fausse conversation Macron-Burnham : Paris et Londres dénoncent une « manœuvre » de Moscou",
+          "chapo": "Le Kremlin dit croire à l'authenticité d'un prétendu échange entre Emmanuel Macron et le Premier ministre britannique, qui prêterait au président français le souhait de prolonger la guerre en Ukraine. Paris et Londres parlent d'un faux et d'une tentative d'écarter l'Europe des négociations.",
+          "faits": [
+            "Une « transcription », publiée début décembre sur la plateforme Medium en japonais avec une traduction anglaise fautive, prête à Emmanuel Macron le souhait que la guerre dure « au moins jusqu'en 2029 » et à Andy Burnham l'idée que la Russie perde la Crimée et Kaliningrad.",
+            "Le porte-parole du Kremlin, Dmitri Peskov, juge désormais « très problématique » la participation des Européens aux pourparlers de paix. Moscou a convoqué vendredi les ambassadeurs britannique et français ; Paris a convoqué le chargé d'affaires russe.",
+            "Dans une déclaration commune, l'Élysée et Downing Street dénoncent « une manœuvre visant à détourner l'attention de nos efforts pour parvenir à une paix juste et durable ». La Commission européenne y voit de la propagande russe ; selon le média russe indépendant Meduza, le document aurait été fabriqué par des proches de l'administration présidentielle russe.",
+            "La France, le Royaume-Uni, l'Allemagne, l'Italie, la Pologne, l'Ukraine, l'UE et l'OTAN ont appelé Moscou à négocier « sans délai ». De nouvelles frappes russes sur Kiev ont fait au moins deux morts vendredi soir, selon l'AFP."
+          ],
+          "enjeu": "La place des Européens à la table des négociations, sous médiation américaine, est au cœur de la bataille diplomatique. L'affaire illustre aussi l'exposition de la France aux opérations d'ingérence numérique russes à quelques mois de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement à la fois l'invasion russe et la politique militaire des puissances occidentales, et s'oppose à l'augmentation des budgets de défense.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une solution diplomatique négociée sous l'égide de l'ONU, critique l'alignement sur l'OTAN et condamne les ingérences étrangères.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'Ukraine et la présence des Européens dans les négociations, et appelle à une riposte ferme contre la désinformation russe.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement fermement l'Ukraine, réclame des sanctions renforcées contre la Russie et une meilleure protection contre les ingérences numériques.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la ligne de l'exécutif : soutien à Kiev, place des Européens à la table des négociations et dénonciation des campagnes de manipulation russes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Jean-Noël Barrot (MoDem), ministre de l'Europe et des Affaires étrangères, a qualifié l'affaire de « comédie », dénoncé une manœuvre grossière et convoqué le chargé d'affaires russe pour exprimer une « vive condamnation ».",
+              "src": "AFP, 4 décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le soutien à l'Ukraine, le réarmement européen et la fermeté face aux opérations d'influence russes.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'Ukraine et la souveraineté européenne en matière de défense, tout en appelant à la vigilance contre les ingérences étrangères.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'Ukraine en refusant l'escalade et l'envoi de troupes, et privilégie la défense des intérêts nationaux dans les négociations.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l'engagement français en Ukraine, juge prioritaire une paix négociée et se montre réservé sur les sanctions contre la Russie.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama – « Fausse » conversation Macron-Burnham : Paris et Londres dénoncent une « manœuvre » de Moscou",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/fausse-conversation-macron-burnham-paris-et-londres-denoncent-une-manoeuvre-de-moscou-7c2219048c2fc1ac4dd1e94db98b68cd"
+            },
+            {
+              "t": "La Presse – « Fausse » conversation Macron-Burnham : Paris et Londres dénoncent une manœuvre de Moscou",
+              "u": "https://www.lapresse.ca/international/europe/2026-12-04/fausse-conversation-macron-burnham/paris-et-londres-denoncent-une-manoeuvre-de-moscou.php"
+            },
+            {
+              "t": "Yahoo Actualités – Prétendue conversation Macron-Burnham : ce que l'on sait des accusations portées par la Russie",
+              "u": "https://fr.news.yahoo.com/pr%C3%A9tendue-conversation-macron-burnham-lon-180308134.html"
+            },
+            {
+              "t": "La Libre – L'UE, le Royaume-Uni et l'Otan appellent la Russie à engager des négociations sans tarder",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/04/invasion-de-lukraine-lue-le-royaume-uni-et-lotan-appellent-la-russie-a-engager-des-negociations-sans-tarder-RQFWYDUTPRFTTDIK7UV6TADASM/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Christine Lagarde choisie pour présider le Forum de Davos",
+          "texte": "Le conseil de fondation du Forum économique mondial a choisi vendredi Christine Lagarde pour le présider, avec une prise de fonctions envisagée fin mars 2027, sous réserve de l'examen déontologique de la BCE. Elle quittera la présidence de la Banque centrale européenne le 7 février ; l'Espagnol Pablo Hernández de Cos est proposé pour lui succéder.",
+          "src": {
+            "t": "Libnanews – Davos : Christine Lagarde choisie pour présider le Forum économique mondial",
+            "u": "https://libnanews.com/davos-christine-lagarde-choisie-pour-presider-le-forum-economique-mondial/"
+          }
+        },
+        {
+          "titre": "Présidentielle : cinq candidats débattent de l'intelligence artificielle",
+          "texte": "Gabriel Attal, Raphaël Glucksmann, Édouard Philippe, Marine Le Pen et Bruno Retailleau ont confronté vendredi leurs visions de l'intelligence artificielle, entre souveraineté technologique, emploi et régulation.",
+          "src": {
+            "t": "Ouest-France – Présidentielle 2027 : cinq candidats ont opposé leur vision sur l'intelligence artificielle",
+            "u": "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-gabriel-attal-raphael-glucksmann-edouard-philippe-marine-le-pen-et-bruno-retailleau-debattent-sur-lia-77c9d7d8-b585-4b59-a47e-d3f6c880ee38"
+          }
+        },
+        {
+          "titre": "Lyon : grève dans les transports pendant la Fête des lumières",
+          "texte": "Une intersyndicale CGT, UNSA et CFDT appelle à la grève sur le réseau TCL du samedi 5 au mardi 8 décembre, en pleine Fête des lumières, avec de fortes perturbations annoncées sur le métro et les bus.",
+          "src": {
+            "t": "Ma vigilance – Grève et manifestations du samedi 5 décembre 2026",
+            "u": "https://mavigilance.fr/jour/2026-12-05"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Sam. 5 déc.",
+          "t": "Banquet du Canon français et « fête des solidarités » à Vannes"
+        },
+        {
+          "d": "Dim. 6 déc.",
+          "t": "Meeting de Raphaël Glucksmann à Paris"
+        },
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Conférence de presse de Sébastien Lecornu pour les lycéens et étudiants ; budget de la Sécu en nouvelle lecture à l'Assemblée"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "10-13 déc.",
+          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "L'exécutif reçoit les syndicats de la fonction publique"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
+        },
+        {
+          "d": "Sam. 19 déc.",
+          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "label": "Vendredi 4 décembre 2026",
@@ -3321,480 +3875,6 @@
         {
           "d": "Dim. 13 déc.",
           "t": "Meeting de David Lisnard à Lyon"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "label": "Samedi 28 novembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Au Sénat, la droite fait marche arrière sur la fiscalisation des indemnités des malades en ALD et sur la demi-part des mères isolées, avant le vote de la partie recettes du budget dimanche. Marine Le Pen promet de durcir les sanctions contre la presse pour les fuites d'enquêtes, au lendemain de nouvelles révélations visant Jordan Bardella. Le bloc central assume le « ni-ni » en cas de duel Le Pen-Mélenchon, tandis que huit députés LR se rangent derrière David Lisnard. Enfin, une convention citoyenne sur les finances publiques s'ouvre au CESE, et un décret modifie le calcul de l'allocation autonomie des personnes âgées.",
-      "stories": [
-        {
-          "id": "2026-11-28-senat-ald-demi-part",
-          "rubrique": "Budget",
-          "titre": "Budget : la droite sénatoriale fait revoter la fiscalisation des ALD et la fin de la demi-part des mères isolées",
-          "chapo": "Après une semaine de couacs, le groupe LR a demandé au Sénat de se prononcer à nouveau sur deux mesures d'économies qu'il avait lui-même fait adopter. Le vote sur l'ensemble de la partie recettes du budget de l'État est attendu dimanche.",
-          "faits": [
-            "En début de semaine, le Sénat avait adopté par 194 voix contre 146 un amendement de la rapporteure générale Christine Lavarde (LR) soumettant intégralement à l'impôt sur le revenu les indemnités journalières des personnes en affection de longue durée (ALD), là où le gouvernement proposait d'en imposer la moitié.",
-            "Lundi, les sénateurs avaient aussi supprimé la demi-part fiscale conservée à vie par les mères ayant élevé seules leurs enfants pendant au moins cinq ans, un dispositif né en 1945 pour les veuves de guerre.",
-            "Le groupe LR a demandé une seconde délibération sur ces deux mesures, au titre de l'article 43 du règlement du Sénat, avant le vote sur l'ensemble de la partie recettes prévu dimanche.",
-            "Le contexte reste tendu : le Premier ministre a demandé en début de semaine aux parlementaires 6 milliards d'euros d'économies supplémentaires, en plus des 43 milliards du projet initial, après la révision à la baisse des prévisions de croissance.",
-            "Le gouvernement réclame par ailleurs un nouveau vote sur le relèvement de 7 500 à 10 000 euros du plafond d'exonération des heures supplémentaires, rejeté de justesse lundi."
-          ],
-          "enjeu": "Le recul de la droite sénatoriale montre la difficulté de trouver des économies sans toucher des publics jugés fragiles. Il complique aussi l'équation budgétaire, à l'heure où le gouvernement cherche des milliards supplémentaires et prépare la suite de la navette sur le budget de l'État.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute hausse d'impôt sur les malades ou les familles modestes, et réclame que l'effort budgétaire porte sur les grandes fortunes et les profits.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Le sénateur communiste Pierre Barros (PCF) a ironisé sur une « stabilité fiscale » qui, selon lui, « s'arrête à la porte du cabinet médical ».",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Patrick Kanner, président du groupe socialiste au Sénat, avait qualifié l'amendement sur les ALD de « dégueulasse » en séance, puis a raillé sur X « la cacophonie » au sein de la majorité sénatoriale.",
-              "src": "Public Sénat, 27 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la protection des malades et des familles monoparentales, et préfère des recettes nouvelles sur les plus hauts revenus et les activités polluantes.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la stabilité fiscale et la maîtrise des dépenses, et s'en remet souvent à la sagesse des parlementaires sur ce type d'ajustement.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un effort budgétaire partagé et juste, et se montre réservé face aux mesures qui pèsent sur les ménages vulnérables.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Emmanuel Capus (Horizons) estime que « les LR se sont rendu compte qu'ils ont fait une bêtise » et juge les deux mesures disproportionnées, plaidant pour un regard « humain plutôt que budgétaire ».",
-              "src": "Public Sénat, 27 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Le groupe LR, à l'origine des deux mesures, estime désormais qu'elles « impacteraient injustement deux catégories de personnes en situation de fragilité », d'où sa demande de nouveau vote.",
-              "src": "Public Sénat, 27 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Edwige Diaz (RN) avait jugé la fiscalisation intégrale des indemnités ALD « une sacrée mauvaise surprise » pour des personnes déjà frappées par les malheurs de la vie.",
-              "src": "Public Sénat, 23 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les hausses d'impôts sur les ménages et réclame des économies sur l'immigration, les aides publiques et le train de vie de l'État.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 : après quelques couacs, le Sénat s'apprête à revoter sur la fiscalisation des ALD et la suppression de la demi-part fiscale des mères célibataires",
-              "u": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-apres-quelques-couacs-le-senat-sapprete-a-revoter-sur-la-fiscalisation-des-ald-et-la-suppression-de-la-demi-part-fiscale-des-meres-celibataires"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : le Sénat vote la fiscalisation intégrale des indemnités pour affections de longue durée",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-la-fiscalisation-integrale-des-indemnites-pour-affections-de-longue-duree"
-            },
-            {
-              "t": "Public Sénat – Heures supplémentaires défiscalisées : mis en minorité au Sénat, le gouvernement veut un nouveau vote",
-              "u": "https://www.publicsenat.fr/actualites/politique/heures-supplementaires-defiscalisees-mis-en-minorite-au-senat-le-gouvernement-veut-un-nouveau-vote"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01311139_000001-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-28-le-pen-presse-secret",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Marine Le Pen veut alourdir les peines contre la presse pour les fuites d'enquêtes, sur fond d'affaires Bardella et Moutouh",
-          "chapo": "En pleine conférence de presse consacrée aux outre-mer, la candidate du RN a promis, si elle est élue, de mettre fin à ce qu'elle appelle l'impunité des journalistes qui publient des éléments couverts par le secret de l'enquête. La veille, Le Monde et Mediapart avaient publié de nouveaux éléments sur des écrits antisémites attribués à Jordan Bardella.",
-          "faits": [
-            "Vendredi 27 novembre, au siège du RN à Paris, Marine Le Pen a annoncé vouloir « aggraver les peines » pour recel de violation du secret de l'enquête et de l'instruction, aujourd'hui punies de cinq ans de prison et 375 000 euros d'amende. Elle assure ne pas remettre en cause la protection des sources.",
-            "Les journalistes ne sont pas tenus au secret de l'enquête, mais peuvent être poursuivis pour recel lorsqu'ils publient des documents issus d'une fuite.",
-            "Jeudi, Le Monde et Mediapart ont publié de nouveaux éléments sur des écrits antisémites attribués à Jordan Bardella, qui continue de nier en être l'auteur. Il a déjà porté plainte contre Mediapart pour diffamation et faux ; son avocat envisage d'étendre la plainte au Monde.",
-            "Dans un autre dossier, des enquêtes sur des fuites au ministère de l'Intérieur qui auraient profité au RN ont conduit au remplacement du préfet du Loiret, Hugues Moutouh. Marine Le Pen affirme qu'« il n'y a aucune mise en cause » de son parti.",
-            "Interrogée sur sa confiance envers Jordan Bardella et son intention d'en faire son Premier ministre, elle a répondu « oui »."
-          ],
-          "enjeu": "La proposition ouvre un débat sur l'équilibre entre secret de l'enquête et liberté d'informer, à cinq mois de la présidentielle. Elle intervient alors que le RN, en tête des sondages, est directement concerné par plusieurs révélations de presse.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l'extrême droite comme une menace pour les libertés publiques et défend le droit des journalistes à révéler des informations d'intérêt général.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté de la presse face au RN, tout en critiquant régulièrement la concentration des médias entre les mains de grands groupes privés.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la protection du secret des sources et la liberté d'informer, et y voit un pilier de l'État de droit face au RN.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le journalisme d'investigation et le renforcement de la protection des sources et des lanceurs d'alerte.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté de la presse et l'indépendance de la justice, et présente le RN comme une menace pour les contre-pouvoirs.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'indépendance de la presse et de la justice, et appelle au respect de la présomption d'innocence dans les affaires en cours.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'État de droit et la liberté de la presse, tout en se montrant attentif au respect du secret de l'enquête.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté de la presse, mais critique régulièrement les fuites d'enquêtes qui fragilisent la présomption d'innocence.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) affirme que les journaux « sont bourrés de recel » de violation du secret de l'enquête ; Jordan Bardella (RN) dénonce des méthodes « particulièrement malsaines » et assure ne pas être l'auteur des écrits.",
-              "src": "AFP, 27 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les grands médias, qu'il accuse de partialité, et dénonce les fuites judiciaires visant les responsables de la droite nationale.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
-              "u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l"
-            },
-            {
-              "t": "AFP (La DH) – Bardella, Moutouh : face aux révélations, Le Pen attaque la presse",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/Capture%20d%27%C3%A9cran%202026-11-27%20123239.png?itok=weYuHRuc",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-28-ni-ni-lisnard",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Duel Le Pen-Mélenchon : le bloc central assume le « ni-ni », huit députés LR rallient David Lisnard",
-          "chapo": "François Bayrou, Édouard Philippe et Jean-Noël Barrot refusent de choisir entre le RN et LFI en cas de second tour entre les deux favoris des sondages. À droite, une tribune de huit députés LR en faveur du maire de Cannes affaiblit Bruno Retailleau.",
-          "faits": [
-            "Sur franceinfo mardi, François Bayrou (MoDem) a dit qu'il ne voterait ni pour Marine Le Pen ni pour Jean-Luc Mélenchon, les jugeant « également mortels ». Édouard Philippe (Horizons) a dit sur LCI qu'il ne choisirait pas et ne donnerait « aucune consigne de vote ».",
-            "Le ministre des Affaires étrangères Jean-Noël Barrot, vice-président du MoDem, a parlé mercredi sur TF1 de « deux poisons mortels pour la France et pour la démocratie ».",
-            "Huit députés du groupe Droite républicaine ont signé dans Paris Match une tribune de soutien à David Lisnard, président réélu de l'Association des maires de France et fondateur de Nouvelle Énergie.",
-            "Un sondage OpinionWay pour CNews publié jeudi crédite David Lisnard de 12 % des intentions de vote, contre 4 % pour Bruno Retailleau, candidat officiel des Républicains."
-          ],
-          "enjeu": "Le positionnement du bloc central sur un éventuel duel RN-LFI divise jusqu'à la gauche, qui défend le front républicain. À droite, la tribune pro-Lisnard illustre l'échec d'une primaire et la crainte d'une élimination dès le premier tour.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant refuse habituellement toute consigne de vote en faveur des candidats du bloc central et appelle à combattre l'extrême droite par la mobilisation sociale.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) voit dans ce « ni-ni » « le pire de l'esprit de défaite typiquement vichiste » et une « capitulation sans condition devant le RN ».",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Boris Vallaud, président du groupe PS à l'Assemblée, assure qu'il votera « toujours contre Marine Le Pen et pour le candidat d'en face », dans la logique du front républicain.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le front républicain contre l'extrême droite et l'union de la gauche pour accéder au second tour.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement le bloc central comme la seule alternative aux extrêmes et cherche avant tout à éviter un second tour RN-LFI.",
-              "src": ""
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "François Bayrou (MoDem) ne votera pour aucun des deux : « Je ne dis pas qu'ils sont égaux, je dis qu'ils sont également mortels. »",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) dit ne pas choisir entre LFI et le RN, ne donnera aucune consigne et penche pour le vote blanc, en se posant en alternative aux deux.",
-              "src": "LCP, 25 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Huit députés LR estiment dans Paris Match que David Lisnard « a su construire une force politique » et que la droite et le centre seront exclus du second tour s'ils partent divisés.",
-              "src": "LCP, 27 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant se présente habituellement comme le seul rempart contre LFI et invite les électeurs de droite à le rejoindre plutôt qu'à se disperser.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'union des droites et considère LFI comme l'adversaire principal, refusant toute équivalence avec le RN.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Présidentielle 2027 : Bayrou, Philippe, Barrot... ils choisiraient le ni-ni en cas de second tour Le Pen-Mélenchon",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-bayrou-philippe-barrot-ils-choisiraient-le-ni-ni-en-cas-de-second"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : huit députés LR soutiennent David Lisnard",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-huit-deputes-lr-soutiennent-david-lisnard-446012"
-            },
-            {
-              "t": "Public Sénat – Présidentielle : « J'ai mon plan qui est prévu depuis le départ, de façon minutieuse », défend David Lisnard",
-              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-jai-mon-plan-qui-est-prevu-depuis-le-depart-de-facon-minutieuse-defend-david-lisnard"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-09/R6JU7410.jpg?itok=H5i-8Nl-",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-28-convention-citoyenne-finances",
-          "rubrique": "Budget",
-          "titre": "Finances publiques : 158 citoyens tirés au sort au CESE pour proposer des pistes avant la présidentielle",
-          "chapo": "Le Conseil économique, social et environnemental a lancé vendredi sa quatrième convention citoyenne, consacrée aux finances publiques. Ses conclusions sont attendues en mars, en pleine campagne présidentielle.",
-          "faits": [
-            "La convention réunit 158 personnes tirées au sort, recrutées à partir d'environ 300 000 numéros de téléphone composés au hasard ; dix personnes en situation de précarité ont été approchées par des associations.",
-            "Les travaux se dérouleront en sept sessions et trois phases : appropriation en novembre-décembre, délibération en janvier-février, puis harmonisation et restitution en mars.",
-            "Un comité de gouvernance de 14 membres, dont les économistes Xavier Jaravel et Jean-Luc Tavernier, encadre les débats. L'objectif affiché n'est pas un contre-budget mais des pistes pour le prochain gouvernement.",
-            "La présidente du CESE, Claire Thoury, estime que les débats budgétaires « s'enlisent, faute de majorité » depuis trois ans et veut « réconcilier des normes budgétaires et des aspirations populaires »."
-          ],
-          "enjeu": "L'exercice teste la capacité de la démocratie participative à éclairer un sujet devenu bloquant au Parlement. Il intervient alors que plusieurs candidats à la présidentielle contestent l'utilité même du CESE.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement sceptique envers les dispositifs consultatifs, qu'il juge sans pouvoir réel, et réclame un contrôle populaire direct sur les choix budgétaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la participation citoyenne et défend le recours au référendum, mais reproche aux gouvernements de ne pas suivre les conventions précédentes.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la démocratie participative et le rôle du CESE, à condition que ses propositions soient réellement prises en compte.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les conventions citoyennes, dont celle sur le climat, et demande que leurs conclusions soient reprises sans filtre.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant a habituellement soutenu les conventions citoyennes lancées sous Emmanuel Macron, comme outil de dialogue entre citoyens et décideurs.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la participation citoyenne et la recherche de consensus, notamment sur les finances publiques et la dette.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) fait partie des candidats qui veulent supprimer le CESE, rappelle Public Sénat à l'ouverture de la convention.",
-              "src": "Public Sénat, 27 novembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement réservé envers les conventions citoyennes, qu'il juge concurrentes de la légitimité des élus, et défend le rôle du Parlement.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) prévoit elle aussi la suppression du CESE, rappelle Public Sénat à l'ouverture de la convention.",
-              "src": "Public Sénat, 27 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les instances consultatives comme le CESE, qu'il juge coûteuses, et leur préfère le référendum.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « Réconcilier des normes budgétaires et des aspirations populaires » : ouverture d'une convention citoyenne sur les finances publiques",
-              "u": "https://www.publicsenat.fr/actualites/politique/reconcilier-des-normes-budgetaires-et-des-aspirations-populaires-ouverture-dune-convention-citoyenne-sur-les-finances-publiques"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01087045_000028-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-28-apa-decret",
-          "rubrique": "Social",
-          "titre": "Allocation autonomie : un décret alourdit le reste à charge des seniors aidés à domicile à partir de janvier",
-          "chapo": "Le gouvernement modifie le mode de calcul de l'allocation personnalisée d'autonomie pour faire économiser 250 millions d'euros aux départements. Le ministère parle d'une hausse limitée, les acteurs du grand âge sont vent debout.",
-          "faits": [
-            "Un décret publié vendredi 27 novembre au Journal officiel change le calcul de l'APA à partir du 1er janvier 2027, pour les nouveaux droits et pour les droits existants lors de la révision annuelle de la participation du bénéficiaire.",
-            "L'APA est versée par les départements à environ 830 000 personnes âgées vivant à domicile, pour un coût estimé à 4,5 milliards d'euros.",
-            "Selon le ministère de l'Autonomie, cité par l'AFP, le reste à charge augmentera en moyenne de 12 euros par mois, avec un maximum de 36 euros après crédit d'impôt ; les personnes gagnant moins de 940 euros par mois restent exonérées.",
-            "La commission des affaires sociales du Sénat avait appelé à la vigilance sur un risque de non-recours, alors qu'environ 20 % des heures d'aide proposées ne sont déjà pas utilisées, selon le Haut conseil de l'âge."
-          ],
-          "enjeu": "La mesure touche une population en forte croissance, avec un nombre de 75-84 ans attendu en hausse de 50 % entre 2020 et 2030. Elle relance le débat sur le financement de la perte d'autonomie, jamais tranché par une loi grand âge.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les économies sur les personnes âgées et réclame un grand service public de l'autonomie financé par les cotisations patronales.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute hausse du reste à charge des familles et défend une prise en charge intégrale de la perte d'autonomie par la Sécurité sociale.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une loi grand âge et s'oppose aux mesures qui font porter l'effort sur les retraités modestes et les départements.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le maintien à domicile et la revalorisation des métiers de l'aide, et critique les économies sur l'accompagnement des aînés.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la cinquième branche de la Sécurité sociale créée en 2020 et une maîtrise des dépenses ciblée, épargnant les plus modestes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un financement durable de la dépendance et une attention particulière aux départements qui versent l'APA.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la réduction des dépenses publiques tout en appelant à une réforme d'ensemble du financement du grand âge.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les départements, dont il dirige une majorité, et réclame que l'État compense le coût croissant des allocations qu'ils versent.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant se pose habituellement en défenseur des retraités et s'oppose aux mesures qui réduisent leur pouvoir d'achat, préférant des économies sur d'autres postes.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pouvoir d'achat des retraités et met en avant la solidarité familiale et nationale envers les aînés.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Seniors : le gouvernement modifie le mode de calcul de l'Allocation personnalisée d'autonomie",
-              "u": "https://www.publicsenat.fr/actualites/economie/seniors-le-gouvernement-modifie-le-mode-de-calcul-de-lallocation-personnalisee-dautonomie"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01253827_000006-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Le Sénat baisse la TVA pour relancer l'investissement locatif",
-          "texte": "Jeudi soir, contre l'avis du gouvernement qui proposait un taux de 10 %, les sénateurs ont voté une TVA à 5,5 % sur les logements neufs achetés pour être loués à loyer intermédiaire, et l'ont étendue à l'ancien. Le ministre David Amiel chiffrait la version du gouvernement à 190 millions d'euros.",
-          "src": {
-            "t": "Public Sénat – Budget : le Sénat vote une baisse de la TVA pour relancer l'investissement locatif",
-            "u": "https://www.publicsenat.fr/actualites/parlementaire/budget-le-senat-vote-une-baisse-de-la-tva-pour-relancer-linvestissement-locatif"
-          }
-        },
-        {
-          "titre": "Pharmacies rurales : les députés assouplissent les règles d'installation",
-          "texte": "L'Assemblée a adopté une proposition de loi qui assouplit les conditions d'installation des officines dans les territoires ruraux, où la fermeture de pharmacies inquiète de nombreux élus.",
-          "src": {
-            "t": "LCP – Pharmacies : les députés adoptent un texte pour assouplir les règles d'installation en milieu rural",
-            "u": "https://lcp.fr/actualites/pharmacies-les-deputes-adoptent-un-texte-pour-assouplir-les-regles-d-installation-en"
-          }
-        },
-        {
-          "titre": "Violences faites aux femmes : marches dans toute la France ce samedi",
-          "texte": "Plus de 200 organisations, dont NousToutes, la Fondation des femmes et des syndicats, appellent à manifester ce samedi. À Paris, deux cortèges partent à 14 h, du Panthéon et de la place de la République. Les organisatrices réclament une loi-cadre intégrale contre les violences.",
-          "src": {
-            "t": "Sortiraparis – November 28 demonstration in Paris against gender-based violence: the routes",
-            "u": "https://www.sortiraparis.com/en/news/in-paris/articles/359003-november-28-demonstration-in-paris-against-gender-based-violence-the-routes"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Sam. 28 nov.",
-          "t": "Marches contre les violences sexistes et sexuelles dans toute la France"
-        },
-        {
-          "d": "Dim. 29 nov.",
-          "t": "Vote du Sénat sur la partie recettes du budget de l'État"
-        },
-        {
-          "d": "Lun. 30 nov.",
-          "t": "Nouvelle lecture du budget de la Sécu en commission des affaires sociales de l'Assemblée"
-        },
-        {
-          "d": "Sem. du 30 nov.",
-          "t": "Sébastien Lecornu reçoit les présidents de groupe parlementaire"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
-        },
-        {
-          "d": "Jeu. 3 déc.",
-          "t": "Niche écologiste à l'Assemblée"
-        },
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Budget de la Sécu en séance à l'Assemblée"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
         },
         {
           "d": "Jeu. 17 déc.",
