@@ -88,7 +88,12 @@
               "t": "Le Tribunal du Net – Le discours de Sébastien Lecornu et les mots de la mère de Pengo Bossio Wangi aux Invalides",
               "u": "https://www.letribunaldunet.fr/actualites/hommage-trappes-invalides-discours-lecornu-mere-pengo-bossio-wangi.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.ici.fr/pikapi/images/cc236952-0c48-424c-b862-3f10b2b8b909/1200x630?webp=false",
+            "credit": "ici",
+            "alt": "Illustration de l'article de ici"
+          }
         },
         {
           "id": "2026-12-05-bardella-guadeloupe",
@@ -171,7 +176,12 @@
               "t": "L'Express – Pris à partie en Guadeloupe, Jordan Bardella évoque des « manquements de l'État »",
               "u": "https://actu.orange.fr/politique/pris-a-partie-en-guadeloupe-jordan-bardella-evoque-des-manquements-de-l-etat-et-pointe-du-doigt-la-france-insoumise-l-express-via-6medias-CNT000002ucG01.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/01/99/39/1200x675_cmsv2_cc5193cc-9364-54db-9c1b-b57b68eefa86-10019939.jpg",
+            "credit": "Euronews",
+            "alt": "\"Pas le bienvenu\" : accueilli par des manifestants hostiles en Guadeloupe, Jordan Bardella porte plainte"
+          }
         },
         {
           "id": "2026-12-05-canon-francais-vannes",
@@ -246,7 +256,12 @@
               "t": "Watson – Canon français : cette fête du cochon est devenue très politique",
               "u": "https://www.watson.ch/fr/international/politique/296786274-canon-francais-cette-fete-du-cochon-est-devenue-tres-politique"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lagazettefrance.fr/cache/thumb_discover_1200/media/2026/12/D9GK4T3.jpg",
+            "credit": "La Gazette France",
+            "alt": "Entre banquet du Canon français et manifestation, Vannes sous haute sé ..."
+          }
         },
         {
           "id": "2026-12-05-lyceens-etudiants-annonces",
@@ -325,7 +340,12 @@
               "t": "Journal du Net – Sébastien Lecornu promet des annonces pour les lycéens et les étudiants",
               "u": "https://www.journaldunet.com/business/action-publique/1559729-sebastien-lecornu-promet-des-annonces-pour-les-lyceens-et-les-etudiants/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNzExMDBiMmE0OGNiN2JhNmI1NjZiMGVmMzA2MGVhOWM?width=1260&height=708&focuspoint=50%2C33&cropresize=1&client_id=bpeditorial&sign=dd92932d4dade86383c9b9bd1c115406642a5f30947da5803c4566f8d53e90ab",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-05-andreas-malm-expulse",
@@ -408,7 +428,12 @@
               "t": "Reporterre – Qui est Andreas Malm, l'intellectuel suédois expulsé de France ?",
               "u": "https://reporterre.net/Ecologie-radicale-Palestine-qui-est-Andreas-Malm-l-intellectuel-suedois-expulse-de-France"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/02/00/77/1200x675_cmsv2_9b17a861-a136-5592-ab82-3c8988efa018-10020077.jpg",
+            "credit": "Euronews",
+            "alt": "Le militant pro-palestinien suédois Andreas Malm interpellé en marge d'une conférence à Paris"
+          }
         },
         {
           "id": "2026-12-05-fausse-conversation-macron-burnham",
@@ -491,7 +516,12 @@
               "t": "La Libre – L'UE, le Royaume-Uni et l'Otan appellent la Russie à engager des négociations sans tarder",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/04/invasion-de-lukraine-lue-le-royaume-uni-et-lotan-appellent-la-russie-a-engager-des-negociations-sans-tarder-RQFWYDUTPRFTTDIK7UV6TADASM/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/a/6/d/a6d841d9f776fc5f1953b8643c8c129e-1200x800.jpg",
+            "credit": "Boursorama",
+            "alt": "Les chefs de la diplomatie britannique Ed Miliband (d) et français Jean-Noël Barrot à Paris, le 4 décembre 2026 ( POOL / Teresa SUAREZ )"
+          }
         }
       ],
       "breves": [
