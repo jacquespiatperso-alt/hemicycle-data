@@ -84,7 +84,12 @@
               "t": "Le JDD – À Vannes, le Canon français ripaille sous bonne garde",
               "u": "https://www.lejdd.fr/Societe/a-vannes-le-canon-francais-ripaille-sous-bonne-garde-190602"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZmU1OWEzZWM5ZDJiNzZmZWM4ZWFjMzA1MjkwMjRmZDc?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f6680c0e74e76658cead6db08bd28b8529924f5df8529e7d1a5738536aac874e",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-06-gauche-meetings-week-end",
@@ -171,7 +176,12 @@
               "t": "LCP – Présidentielle 2027 : Marine Tondelier annonce un accord avec LFI",
               "u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://france3-regions.franceinfo.fr/image/gUaJ8DF9FvR5i3xKIzcD8KshZtc/930x620/regions/2026/12/05/6b144556166ea734968306.jpg",
+            "credit": "France 3 Normandie",
+            "alt": "Illustration de l'article de France 3 Normandie"
+          }
         },
         {
           "id": "2026-12-06-senat-budget-asile-agriculture",
@@ -254,7 +264,12 @@
               "t": "Destimed – Budget de la Sécurité sociale : retour du texte à l'Assemblée nationale lundi",
               "u": "https://www.destimed.fr/budget-de-la-securite-sociale-retour-du-texte-a-lassemblee-nationale-lundi/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01166393_000004-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-06-greve-remorqueurs-pavillon",
@@ -337,7 +352,12 @@
               "t": "Assemblée nationale – Question n°672 : pavillon remorquage",
               "u": "https://questions.assemblee-nationale.fr/q17/17-672QOSD.htm"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.franceinfo.fr/pictures/bhB3La8ZQRIT2xdoHVlDcZSQKDQ/0x147:5780x3398/1500x843/2026/12/05/6b144f2196122937879867.jpg",
+            "credit": "franceinfo",
+            "alt": "Une vue du port de Marseille-Fos (Bouches-du-Rhône), le 30 octobre 2026."
+          }
         },
         {
           "id": "2026-12-06-ormuz-petroliers",
@@ -420,7 +440,12 @@
               "t": "Atlasinfo – La France réaffirme que les sanctions contre l'Iran resteront en vigueur tant que le détroit d'Ormuz est bloqué",
               "u": "https://atlasinfo.fr/la-france-reaffirme-que-les-sanctions-contre-liran-resteront-en-vigueur-tant-que-le-detroit-dormuz-est-bloque.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTFhMDdkMTY4NTZiOGEwZGRhZDU5NzA1MWJlYWFjZmQ?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bab6b2fd1f24a6e5c88283bcc502804bb768115ba0b3aa215fb889eca03f00da",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         }
       ],
       "breves": [
