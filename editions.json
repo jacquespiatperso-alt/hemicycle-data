@@ -1,6 +1,533 @@
 {
-  "updated": "2026-12-06T06:27:00+01:00",
+  "updated": "2026-12-07T06:30:01+01:00",
   "editions": [
+    {
+      "date": "2026-12-07",
+      "label": "Lundi 7 décembre 2026",
+      "maj": "Mise à jour à 6 h 30",
+      "intro": "Raphaël Glucksmann a tenu dimanche à Paris son premier grand meeting et refuse un « second tour suicidaire » entre Marine Le Pen et Jean-Luc Mélenchon. Ce lundi, Sébastien Lecornu présente de nouvelles mesures pour les lycéens et étudiants, tandis que le budget de la Sécu revient à l'Assemblée en nouvelle lecture. Viginum fait état de plus de 150 opérations d'ingérence visant la présidentielle, et la grève des remorqueurs se prolonge dans les ports. À l'international, l'Iran annonce deux nouveaux pétroliers en feu dans le détroit d'Ormuz.",
+      "stories": [
+        {
+          "id": "2026-12-07-glucksmann-meeting-paris",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Premier grand meeting de Glucksmann à Paris : il refuse un « second tour suicidaire » Le Pen-Mélenchon",
+          "chapo": "Au lendemain du meeting de Jean-Luc Mélenchon au Havre, le candidat de Place publique et du PS a rassemblé ses soutiens dimanche à La Villette. Il se pose en recours face à l'affiche que dessinent les sondages.",
+          "faits": [
+            "Raphaël Glucksmann a tenu dimanche 6 décembre son premier grand meeting de campagne au Paris Event Center, devant 12 000 personnes selon son équipe, qui en annonçait 10 000. LFI revendique 10 000 personnes la veille au Havre pour Jean-Luc Mélenchon.",
+            "Il a rejeté « un second tour suicidaire » entre le RN et LFI et s'est décrit en « président démocrate. Ni Dieu, ni César, ni tribun », lançant : « Jupiter, c'est fini, place au collectif ».",
+            "Il promet la proportionnelle aux législatives avant une dissolution de l'Assemblée, la suppression du 49.3 et une hausse de 80 à 150 euros par mois des salaires inférieurs à 4 000 euros nets. Son programme complet est attendu début 2027.",
+            "Olivier Faure, Martine Aubry, Jean-Marc Ayrault, Bertrand Delanoë, Anne Hidalgo, Emmanuel Maurel et le sénateur écologiste Yannick Jadot étaient présents. Fabien Roussel (PCF) tenait le même jour un meeting à Avion (Pas-de-Calais).",
+            "Les sondages placent à ce stade Jean-Luc Mélenchon, crédité de 17 à 22 %, et Marine Le Pen au second tour ; Raphaël Glucksmann, monté jusqu'à 16,5 % après la primaire du 11 octobre, passe parfois sous les 10 %, selon Public Sénat."
+          ],
+          "enjeu": "La gauche non insoumise cherche à enrayer la dynamique de Jean-Luc Mélenchon avant la cristallisation des intentions de vote, attendue en février par l'équipe Glucksmann. Le vote des adhérents écologistes sur un accord avec LFI, du 10 au 13 décembre, pèsera sur ce rapport de force.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos les candidatures de la gauche de gouvernement, qu'il juge acquises à l'économie de marché, et présente ses propres candidats comme ceux du camp des travailleurs.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Manuel Bompard (LFI) reproche à Raphaël Glucksmann « d'insulter les militants de gauche et leur candidat ». Fabien Roussel (PCF), en meeting à Avion, maintient de son côté sa propre candidature.",
+              "src": "AFP, 6 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) se présente comme le recours face à un duel RN-LFI. Olivier Faure (PS) estime que « jamais l'extrême droite n'a été aussi proche du pouvoir » et appelle au rassemblement derrière lui.",
+              "src": "LCP, 6 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Le sénateur Yannick Jadot (Les Écologistes), présent au meeting, salue « une force apaisée » et juge que « la campagne populaire est lancée ». Le parti, lui, consulte ses adhérents sur un accord avec LFI.",
+              "src": "AFP, 6 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement le bloc central comme seul rempart face aux deux extrêmes et conteste à la gauche sociale-démocrate sa capacité à financer ses promesses salariales.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un rassemblement des forces modérées, de la gauche réformiste au centre droit, afin d'éviter un second tour entre le RN et LFI.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant, mobilisé derrière Édouard Philippe, met habituellement en avant le sérieux budgétaire et critique les hausses de salaires financées par la dépense publique.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement à la gauche sociale-démocrate ses alliances passées avec LFI et juge ses propositions fiscales et salariales coûteuses pour les entreprises.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement Raphaël Glucksmann au bilan de la gauche au pouvoir et à son engagement européen, et se présente comme la seule alternative au bloc central.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une gauche qu'il juge unie sur le fond malgré ses divisions affichées et rejette son programme européen et migratoire.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un « second tour suicidaire » entre Mélenchon et Le Pen",
+              "u": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
+            },
+            {
+              "t": "Public Sénat – « Jupiter c'est fini, place au collectif ! » : Raphaël Glucksmann réussit son premier grand meeting de campagne",
+              "u": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+            },
+            {
+              "t": "AFP via Bluewin – « Un second tour suicidaire » : en meeting à Paris, Raphaël Glucksmann renvoie dos à dos Le Pen et Mélenchon",
+              "u": "https://www.bluewin.ch/fr/infos/monde/un-second-tour-suicidaire-en-meeting-a-paris-raphael-glucksmann-renvoie-dos-a-dos-le-pen-et-melenchon-li.3701236"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-lecornu-annonces-jeunesse",
+          "rubrique": "Éducation",
+          "titre": "Lycéens et étudiants : Lecornu présente ce lundi de nouvelles mesures, l'Unef prévient contre des « miettes »",
+          "chapo": "Le Premier ministre tient une conférence de presse consacrée à la jeunesse, après près de trois mois de mobilisation. Les mesures doivent être intégrées au budget 2027.",
+          "faits": [
+            "Matignon a annoncé le 4 décembre des « annonces importantes » pour les lycéens et les étudiants, présentées ce lundi 7 décembre en conférence de presse. Sébastien Lecornu a cité dans Le Figaro les bourses pour les classes moyennes et le nombre de places dans le supérieur.",
+            "Fin octobre, le gouvernement avait déjà annoncé le remplacement de Parcoursup, des places supplémentaires dans le supérieur, des classes de seconde limitées à 28 élèves dans les lycées les moins favorisés et l'indexation des bourses sur l'inflation.",
+            "Au pic de la mobilisation, début et mi-octobre, plus de 1 000 lycées et jusqu'à 40 % des établissements du supérieur ont été perturbés, selon le gouvernement. Le mouvement a reflué, mais des blocages se poursuivent à Bordeaux, Lille, Montpellier ou Paris, parfois avec des heurts.",
+            "Le Sénat a adopté vendredi le volet Éducation nationale du budget, avec environ 1 800 postes d'enseignants et l'annulation de 836 suppressions de postes dans le second degré, selon l'AFP."
+          ],
+          "enjeu": "Le gouvernement doit convaincre une jeunesse mobilisée sans alourdir un budget 2027 qui pourrait passer par le 49.3, avec le risque d'une censure. Les organisations de jeunesse réclament 250 000 places dans le supérieur et la suppression de Parcoursup.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les blocages et les assemblées générales de la jeunesse et juge les annonces gouvernementales insuffisantes face aux suppressions de moyens.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement la suppression de Parcoursup, une allocation d'autonomie pour les étudiants et dénonce les interventions policières devant les lycées.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les sénateurs socialistes, menés par Patrick Kanner (PS), jugent que la colère lycéenne appelle « une réponse politique à la hauteur » et demandent 1 250 postes d'enseignants et 5 % de hausse des salaires.",
+              "src": "Lettre ouverte, 3 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un plan d'investissement dans l'école et l'université, une hausse des bourses et le dialogue avec les organisations de jeunesse.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) juge certaines revendications légitimes et se dit prêt à « aller plus loin », en citant les bourses des classes moyennes et les places dans le supérieur.",
+              "src": "Le Figaro, cité par l'AFP, 4 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l'accent sur l'orientation, la transparence de l'accès au supérieur et la concertation avec les enseignants.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement des réponses ciblées sur l'orientation, tout en demandant qu'elles soient financées sans dérapage budgétaire.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement le retour de l'ordre dans les établissements et des sanctions contre les dégradations, tout en jugeant légitime une réforme de l'orientation.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la gestion gouvernementale de la crise et réclame la fin des blocages, sans s'associer aux revendications de la gauche.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l'influence de l'extrême gauche dans les mobilisations et demande l'évacuation des établissements bloqués.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio – Mouvement de la jeunesse : des annonces attendues lundi, la situation très tendue dans certains lycées",
+              "u": "https://www.sudradio.fr/societe/mouvement-de-la-jeunesse-des-annonces-attendues-lundi-la-situation-tres-tendue-dans-certains-lycees"
+            },
+            {
+              "t": "Info du jour – Jeunesse en colère : Sébastien Lecornu attendu au tournant ce lundi",
+              "u": "https://infodujour.fr/education/college-lycee/88420-jeunesse-en-colere-sebastien-lecornu-attendu-au-tournant-ce-lundi"
+            },
+            {
+              "t": "Le Tribunal du Net – Lycéens et étudiants : Lecornu promet des annonces importantes lundi",
+              "u": "https://www.letribunaldunet.fr/actualites/lecornu-annonces-lyceens-etudiants-lundi-7-decembre.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-plfss-nouvelle-lecture",
+          "rubrique": "Budget",
+          "titre": "Budget de la Sécu : retour à l'Assemblée en nouvelle lecture, la réforme des retraites au cœur du désaccord",
+          "chapo": "Après l'échec de la commission mixte paritaire le 26 novembre, les députés reprennent ce lundi l'examen du budget de la Sécurité sociale pour 2027. Aucune date de vote n'est encore fixée.",
+          "faits": [
+            "La nouvelle lecture du projet de loi de financement de la Sécurité sociale (PLFSS) s'ouvre ce lundi 7 décembre en séance, avant de se poursuivre mercredi 9 et vendredi 11 décembre, selon le calendrier publié par NosParlementaires.",
+            "Députés et sénateurs ont échoué le 26 novembre à s'accorder en commission mixte paritaire. Le principal désaccord porte sur la réforme des retraites de 2023 : le Sénat a annulé le 16 novembre la suspension votée fin 2025, ce qui ferait reprendre la marche vers 64 ans pour les pensions prenant effet à partir du 1er juillet 2027.",
+            "Le texte initial visait un déficit de 12,7 milliards d'euros en 2027, contre 21,8 milliards attendus en 2026. Après le vote du Sénat, le ministre des Comptes publics David Amiel l'évalue à 14 milliards.",
+            "Le délai de 50 jours étant expiré, le gouvernement pourrait mettre le texte en œuvre par ordonnance, une option qu'il n'a pas retenue à ce stade."
+          ],
+          "enjeu": "Le gouvernement doit trouver une majorité alors que la question des retraites divise l'Assemblée et le Sénat. Après la nouvelle lecture, le Sénat se prononcera à nouveau, puis l'Assemblée aura le dernier mot en lecture définitive.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement l'abrogation pure et simple de la réforme des retraites et le refus de toute économie sur la Sécurité sociale.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l'abrogation de la réforme de 2023 et le financement de la Sécurité sociale par une taxation accrue du capital et des hauts revenus.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "La sénatrice Annie Le Houérou (PS) ne voit pas d'issue positive pour son groupe, faute de signes d'ouverture sur des recettes supplémentaires.",
+              "src": "Public Sénat, 26 novembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le maintien de la suspension de la réforme des retraites et de nouvelles recettes pour l'hôpital et la prévention.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "David Amiel (Renaissance), ministre des Comptes publics, indique qu'après le passage au Sénat le déficit de la Sécurité sociale passerait de 12,7 à 14 milliards d'euros en 2027.",
+              "src": "NosParlementaires, 2 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un compromis transpartisan sur les retraites et pour la maîtrise des dépenses de santé.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la réduction du déficit social et s'oppose aux mesures qui l'aggravent sans financement.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Le sénateur Jean-François Rapin (LR) observe que « tout le monde sait qu'il faut équilibrer les comptes, mais personne ne dit comment faire » et juge probable l'échec de la nouvelle lecture.",
+              "src": "Public Sénat, 26 novembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement l'abrogation de la réforme des retraites et s'oppose aux mesures touchant le pouvoir d'achat des retraités.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le poids des dépenses sociales liées à l'immigration et réclame des économies sur ce poste.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget 2027 de la Sécurité sociale : députés et sénateurs échouent à trouver un compromis",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
+            },
+            {
+              "t": "NosParlementaires – Calendrier PLFSS 2027 : échec de la CMP, retour à l'Assemblée",
+              "u": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-viginum-ingerences-presidentielle",
+          "rubrique": "Sécurité",
+          "titre": "Ingérences étrangères : plus de 150 opérations visant des candidats à la présidentielle détectées par Viginum",
+          "chapo": "Le service de l'État chargé de la vigilance numérique désigne la Russie comme l'acteur le plus agressif, à cinq mois du scrutin.",
+          "faits": [
+            "Viginum a détecté « un peu plus de 150 opérations » visant des candidats à la présidentielle de 2027 depuis l'été, a indiqué son chef, Marc-Antoine Brillant, dans un podcast de LCP publié le 4 décembre.",
+            "Il désigne la Russie comme « l'acteur le plus agressif ». La campagne russe « Matriochka » a notamment visé Raphaël Glucksmann et Édouard Philippe avec de faux comptes les accusant de crimes et délits.",
+            "D'autres opérations cherchent à jeter le doute sur la sincérité du scrutin ou s'appuient sur de faux sites usurpant l'identité de médias établis, en exploitant l'immigration, le pouvoir d'achat ou l'insécurité.",
+            "Marc-Antoine Brillant juge ces opérations « très grossières et maladroites », d'une portée souvent limitée. Les équipes visées sont prévenues lorsqu'une opération est attribuée à un acteur étranger."
+          ],
+          "enjeu": "La protection du débat électoral devient un enjeu de campagne, quelques jours après la diffusion d'une fausse conversation entre Emmanuel Macron et Andy Burnham, que Paris et Londres attribuent à Moscou. La surveillance doit se poursuivre jusqu'au silence électoral.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant se méfie habituellement des dispositifs de surveillance de l'État et y voit un risque de contrôle de l'expression politique.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les ingérences de toutes les puissances, y compris américaines, et met en garde contre un usage politique de la lutte contre la désinformation.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement une fermeté accrue face aux ingérences russes et une meilleure régulation des plateformes.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une régulation européenne des réseaux sociaux et la protection des médias d'information.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le renforcement de Viginum et dénonce la guerre informationnelle menée par la Russie.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la protection de la sincérité du scrutin et sur l'éducation aux médias.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement des moyens renforcés pour contrer les opérations étrangères et une réponse européenne coordonnée.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à la fermeté face aux ingérences étrangères, qu'elles viennent de Russie ou d'ailleurs.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant récuse habituellement les accusations de proximité avec Moscou et met en garde contre un usage de la lutte anti-désinformation contre l'opposition.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une censure des opinions dissidentes au nom de la lutte contre la désinformation.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Ingérences étrangères : à cinq mois de la présidentielle, la France a déjà détecté plus de 150 opérations de déstabilisation",
+              "u": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-remorqueurs-greve-ports",
+          "rubrique": "Social",
+          "titre": "Ports : la grève des remorqueurs se poursuit jusqu'à mardi, des réquisitions à Saint-Nazaire",
+          "chapo": "Les marins remorqueurs défendent l'obligation du pavillon français, contestée par Bruxelles. Le Havre, Dunkerque et Marseille-Fos restent perturbés.",
+          "faits": [
+            "Engagée le 2 décembre, la grève des remorqueurs a été reconduite pour 72 heures, jusqu'à mardi 8 décembre à 7 h, selon la CGT à Marseille. Le Havre, Dunkerque et Marseille-Fos sont touchés, avec des perturbations signalées à Dieppe.",
+            "À Saint-Nazaire, deux remorqueurs ont été réquisitionnés samedi et trois mouvements de pétroliers ont pu avoir lieu malgré la grève, selon Ouest-France.",
+            "Les grévistes défendent l'obligation de battre pavillon français pour le remorquage portuaire. La Commission européenne conteste cette réservation nationale et a adressé un avis motivé à la France, à l'Espagne et à l'Italie le 1er octobre.",
+            "La CGT craint qu'une ouverture à d'autres pavillons européens mette en concurrence les salaires, le temps de travail et la protection sociale des marins."
+          ],
+          "enjeu": "Le conflit oppose une règle nationale de souveraineté portuaire au droit européen de la libre prestation de services. Une prolongation pèserait sur l'approvisionnement des dépôts pétroliers et sur l'activité des ports.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les grèves des travailleurs portuaires et dénonce le dumping social organisé par la concurrence européenne.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le pavillon français et les statuts protecteurs des marins contre les règles européennes de concurrence.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le pavillon français et demande des garanties sociales dans toute ouverture à la concurrence.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les droits sociaux des marins tout en appelant à des solutions négociées au niveau européen.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant cherche habituellement à concilier droit européen et souveraineté portuaire, tout en veillant à la continuité de l'activité des ports.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour le dialogue social et une négociation avec Bruxelles préservant l'emploi maritime français.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la compétitivité des ports français et la continuité du service.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la souveraineté maritime française tout en critiquant les grèves qui pénalisent l'économie portuaire.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les injonctions de Bruxelles et défend le pavillon français au nom de la souveraineté nationale.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement les règles européennes de concurrence et défend la préférence nationale dans l'emploi maritime.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Au port de Saint-Nazaire, deux remorqueurs réquisitionnés ce samedi et trois mouvements de pétroliers, malgré la grève",
+              "u": "https://www.ouest-france.fr/mer/au-port-de-saint-nazaire-deux-remorqueurs-requisitionnes-ce-samedi-et-trois-mouvements-de-petroliers-malgre-la-greve-6b4c0c7a-f0ce-11f1-92a4-d1a3d49e8576"
+            },
+            {
+              "t": "Libnanews – Grève des remorqueurs : plusieurs grands ports français restent perturbés jusqu'à mardi",
+              "u": "https://libnanews.com/greve-des-remorqueurs-plusieurs-grands-ports-francais-restent-perturbes-jusqua-mardi/"
+            },
+            {
+              "t": "France 3 Normandie – Pourquoi les remorqueurs du port du Havre font grève dès ce mercredi 2 décembre ?",
+              "u": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/pourquoi-les-remorqueurs-du-port-du-havre-font-greve-des-ce-mercredi-2-decembre-3458897.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-07-ormuz-mines-petroliers",
+          "rubrique": "International",
+          "titre": "Détroit d'Ormuz : deux nouveaux pétroliers en feu après avoir heurté des mines, selon l'Iran",
+          "chapo": "Au lendemain de l'annonce de cinq navires touchés, Téhéran fait état de deux nouveaux incidents. Washington affirme avoir déminé les principales routes du détroit.",
+          "faits": [
+            "Les Gardiens de la Révolution et l'armée iraniennes ont annoncé dimanche 6 décembre que deux pétroliers avaient pris feu après avoir heurté des mines, l'un dans la partie orientale du détroit, l'autre dans l'ouest de la mer d'Oman, selon des communiqués relayés par l'AFP.",
+            "Téhéran qualifie ces navires d'« en infraction » : il revendique le contrôle du détroit depuis le début de la guerre au Moyen-Orient et vise régulièrement les navires qui passent sans son autorisation.",
+            "Les États-Unis maintiennent un blocus naval des ports iraniens, escortent des pétroliers le long des côtes omanaises et affirment avoir déminé les principales routes.",
+            "La veille, l'Iran avait annoncé cinq pétroliers en feu près du détroit, par lequel transite une part majeure du pétrole exporté par les pays du Golfe."
+          ],
+          "enjeu": "La multiplication des incidents menace la sécurité de la navigation et les prix de l'énergie, alors que la médiation piétine. La France, présente militairement dans la région, plaide pour la liberté de navigation.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les guerres impérialistes au Moyen-Orient et la présence militaire occidentale dans le Golfe.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à la désescalade, à une solution diplomatique et à l'indépendance de la France vis-à-vis de Washington.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté de navigation, la fermeté face au régime iranien et une initiative diplomatique européenne.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour la désescalade et souligne la nécessité de réduire la dépendance de l'Europe aux hydrocarbures.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté de navigation, la sécurité des approvisionnements et la voie diplomatique portée par la France.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement une approche multilatérale et une médiation pour sécuriser le détroit.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la sécurité maritime et sur la solidarité avec les partenaires du Golfe.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à la fermeté face à Téhéran et à la protection des intérêts énergétiques français.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant l'impact sur le prix des carburants pour les Français et réclame une diplomatie centrée sur l'intérêt national.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le régime iranien et met en avant les conséquences énergétiques pour la France.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Marine & Océans – Détroit d'Ormuz : deux pétroliers en feu après avoir heurté des mines (Gardiens et armée iranienne)",
+              "u": "https://marine-oceans.com/actualites/detroit-dormuz-deux-petroliers-en-feu-apres-avoir-heurte-des-mines-gardiens-et-armee-iranienne/"
+            },
+            {
+              "t": "Libnanews – Ormuz et golfe d'Oman : l'Iran dit que deux pétroliers ont pris feu après avoir heurté des mines",
+              "u": "https://libnanews.com/ormuz-et-golfe-doman-liran-dit-que-deux-petroliers-ont-pris-feu-apres-avoir-heurte-des-mines/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Fabien Roussel relance sa campagne à Avion",
+          "texte": "Crédité d'environ 2 % dans les sondages, le candidat communiste a tenu dimanche à Avion (Pas-de-Calais) un meeting de relance. Il assure que ceux qui voteront pour lui « ne voteront pas Jean-Luc Mélenchon » et mise sur 2,2 millions de tracts distribués en porte-à-porte.",
+          "src": {
+            "t": "La Gazette France – Présidentielle : en manque de dynamique, Fabien Roussel ne veut rien lâcher",
+            "u": "https://www.lagazettefrance.fr/article/presidentielle-en-manque-de-dynamique-fabien-roussel-ne-veut-rien-lacher"
+          }
+        },
+        {
+          "titre": "BCE : Laurence Boone auditionnée au Parlement européen",
+          "texte": "Le Parlement européen auditionne ce lundi à Bruxelles Pablo Hernández de Cos, candidat à la présidence de la BCE, ainsi que la Française Laurence Boone et Markus Brunnermeier, candidats au directoire.",
+          "src": {
+            "t": "Boursorama – Agenda France & International, semaine du 7 décembre",
+            "u": "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-7-decembre-348331ec863ffb454f807e6cea6d6e96"
+          }
+        },
+        {
+          "titre": "Taxe sur les petits colis : l'aéroport de Vatry menacé de fermeture",
+          "texte": "La taxe sur les petits colis précipite le déclin de l'aéroport de Vatry (Marne), spécialisé dans le fret, jusqu'à sa fermeture annoncée, une mesure jugée « contre-productive et suicidaire » pour le site.",
+          "src": {
+            "t": "Public Sénat – Pour Vatry, la taxe sur les petits colis précipite le déclin de l'aéroport jusqu'à sa fermeture",
+            "u": "https://www.publicsenat.fr/actualites/politique/contre-productive-et-suicidaire-pour-vatry-la-taxe-sur-les-petits-colis-precipite-le-declin-de-laeroport-jusqua-sa-fermeture"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Lun. 7 déc.",
+          "t": "Conférence de presse de Sébastien Lecornu pour les lycéens et étudiants ; budget de la Sécu en nouvelle lecture à l'Assemblée ; les candidats face à la presse présidentielle sur LCP"
+        },
+        {
+          "d": "Mar. 8 déc.",
+          "t": "Fin du préavis de grève des remorqueurs (7 h), reconductible"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Conseil des ministres ; vote solennel du Sénat sur le budget de l'État ; suite du budget de la Sécu à l'Assemblée"
+        },
+        {
+          "d": "10-13 déc.",
+          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "L'exécutif reçoit les syndicats de la fonction publique ; suite du budget de la Sécu à l'Assemblée"
+        },
+        {
+          "d": "Sam. 12 déc.",
+          "t": "Appel à manifester à Paris contre la chaîne CNews"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
+        },
+        {
+          "d": "Sam. 19 déc.",
+          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "label": "Dimanche 6 décembre 2026",
@@ -3400,439 +3927,6 @@
         {
           "d": "Jeu. 17 déc.",
           "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "label": "Lundi 30 novembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Le Sénat a adopté dimanche la partie recettes du budget, et Sébastien Lecornu ouvre une semaine de tractations pour trouver un compromis à l'Assemblée. Les syndicats de la fonction publique appellent à la grève ce mardi pour le dégel du point d'indice. À gauche, LFI ferme la porte à ses anciens députés, qui réclament une trêve avant 2027. En Europe, la droite espagnole remporte les législatives et obtient la majorité absolue avec Vox.",
-      "stories": [
-        {
-          "id": "2026-11-30-budget-senat-recettes-adoptees",
-          "rubrique": "Budget",
-          "titre": "Budget : le Sénat adopte les recettes par 194 voix contre 119, Lecornu ouvre une semaine de tractations",
-          "chapo": "Après une semaine de débats, les sénateurs ont voté dimanche une partie recettes largement réécrite par la droite et le centre. Le Premier ministre doit maintenant trouver un compromis à l'Assemblée, où il n'a pas de majorité.",
-          "faits": [
-            "Le Sénat a adopté dimanche 29 novembre la première partie du projet de loi de finances pour 2027 par 194 voix contre 119, avec 32 abstentions. LR, les centristes de l'Union centriste et le groupe macroniste RDPI ont voté pour, la gauche contre, les Indépendants et la majorité du RDSE se sont abstenus.",
-            "Selon le ministre des Comptes publics David Amiel, la version sénatoriale porte le déficit à 5,1 % du PIB, soit 0,1 point au-dessus de l'objectif du gouvernement.",
-            "Les sénateurs ont maintenu l'abattement de 10 % sur les pensions en le plafonnant à 1 000 euros par foyer, renoncé à fiscaliser les indemnités des malades en affection de longue durée, rétabli la demi-part des parents isolés et ramené l'effort des collectivités de 5,5 à environ 2,4 milliards d'euros.",
-            "L'examen des dépenses commence ce lundi. Le vote ne rend pas ces mesures applicables : l'Assemblée avait rejeté le texte le 4 novembre, et la navette se poursuit.",
-            "Sébastien Lecornu a promis de recevoir cette semaine les présidents de groupe. Il vise un déficit de 5 % et n'exclut ni le 49.3 ni, en dernier recours, les ordonnances, qui imposeraient la copie initiale du gouvernement."
-          ],
-          "enjeu": "Le gouvernement doit réunir à l'Assemblée assez de soutiens, ou d'abstentions, pour faire passer un budget sans être censuré. Les concessions du Sénat sur les retraités, les malades et les collectivités creusent légèrement le déficit et compliquent la recherche d'économies.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les budgets d'austérité, qu'il juge faits au détriment des salariés et des retraités, et refuse toute négociation avec le gouvernement.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Le groupe communiste du Sénat (CRCE-K) a voté contre en bloc la partie recettes, comme l'ensemble de la gauche sénatoriale.",
-              "src": "Sénat, scrutin n° 209, 29 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Les 62 sénateurs du groupe socialiste ont voté contre. La gauche sénatoriale a dénoncé le prélèvement sur la trésorerie des chèques-vacances, jugé pénalisant pour les familles modestes.",
-              "src": "Sénat, scrutin n° 209 ; Public Sénat, 29 novembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Les 15 sénateurs écologistes, dont Yannick Jadot, ont voté contre. Le Sénat a néanmoins adopté le crédit d'impôt pour les haies proposé par l'écologiste Daniel Salmon.",
-              "src": "Sénat, scrutin n° 209 ; Public Sénat, 29 novembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) assure n'avoir « aucun tabou » ni « aucune ligne rouge », avec un impératif : un budget dans les temps et un déficit de 5 %. Il dit ne pas vouloir de « passage en force ».",
-              "src": "MoneyVox avec AFP, 25 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un compromis budgétaire entre les groupes et pour la réduction du déficit, tout en demandant une répartition juste de l'effort.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Les 14 sénateurs du groupe Les Indépendants, où siègent les élus Horizons, se sont tous abstenus sur la partie recettes.",
-              "src": "Sénat, scrutin n° 209, 29 novembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR), rapporteure générale, a fait rétablir la demi-part des parents isolés et renoncer à la fiscalisation des indemnités ALD : « nous ne sommes collectivement pas prêts » pour cette mesure. Le groupe LR a voté pour à 120 voix.",
-              "src": "Public Sénat, 29 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Sébastien Chenu (RN) annonce que son groupe ne votera pas le budget 2027 en l'état. Il s'oppose à la désindexation des pensions et à la remise en cause de l'abattement des retraités, et laisse ouverte la question d'une censure.",
-              "src": "BFMTV, 29 novembre 2026, via Politique Matin"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies sur l'immigration et la dépense publique plutôt que des hausses d'impôts, et se tient à distance des négociations budgétaires.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget : le Sénat adopte la partie recettes du projet de loi de finances",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances"
-            },
-            {
-              "t": "Public Sénat – Budget : que contient la partie recettes adoptée par le Sénat ?",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
-            },
-            {
-              "t": "Sénat – Scrutin n° 209, séance du 29 novembre 2026",
-              "u": "https://www.senat.fr/scrutin-public/2026/scr2026-209.html"
-            },
-            {
-              "t": "MoneyVox (AFP) – Budget 2027 : Lecornu affirme ne pas vouloir d'un « passage en force » et appelle au « compromis »",
-              "u": "https://www.moneyvox.fr/votre-argent/actualites/111416/budget-2027-lecornu-affirme-ne-pas-vouloir-un-passage-en-force-et-appelle-au-compromis"
-            },
-            {
-              "t": "Politique Matin – Interviews politiques du 29 novembre 2026 : Corbière, Agresti-Roubache, Chenu et Morin",
-              "u": "https://www.politiquematin.fr/interviews-politiques-29-novembre-2026"
-            },
-            {
-              "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
-              "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01313527_000002-1-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-11-30-fonction-publique-greve-1er-decembre",
-          "rubrique": "Social",
-          "titre": "Point d'indice gelé : les huit syndicats de la fonction publique appellent à la grève ce mardi",
-          "chapo": "Quatrième journée de mobilisation depuis la rentrée pour les agents publics, qui réclament le dégel de leurs salaires avant la fin du débat budgétaire.",
-          "faits": [
-            "Les huit organisations de la fonction publique (CGT, CFDT, FO, FSU, UNSA, Solidaires, CFE-CGC et FA-FP) appellent à des grèves et rassemblements le mardi 1er décembre, après les journées du 29 septembre, du 5 et du 17 novembre.",
-            "Le 17 novembre, le ministère de l'Intérieur avait compté 146 000 manifestants, la CGT 500 000.",
-            "Les syndicats demandent le dégel et l'indexation du point d'indice, gelé en 2027 comme en 2024, 2025 et 2026, ainsi que l'abrogation du jour de carence. Selon eux, plus de 600 000 agents de catégorie C et B sont au niveau du Smic ou juste au-dessus.",
-            "Matignon a annoncé le 13 novembre une hausse de 8 points du minimum de traitement et des premiers échelons, pour suivre la hausse du Smic. Une réunion avec le cabinet du ministre de l'Action publique a tourné court le 27 novembre, selon le SNES-FSU. L'exécutif doit recevoir les syndicats le 11 décembre."
-          ],
-          "enjeu": "Les syndicats veulent obtenir une enveloppe salariale inscrite dans le budget 2027 avant son adoption. Le gouvernement, qui vise 5 % de déficit, fait de la masse salariale publique l'un de ses leviers d'économies.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les grèves des agents publics, réclame de fortes hausses de salaires et appelle à étendre le mouvement au-delà des journées ponctuelles.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le dégel et l'indexation du point d'indice sur l'inflation, et dénonce la smicardisation des agents publics.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement une revalorisation du point d'indice et voit dans le gel prolongé une dégradation de l'attractivité des services publics.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les revendications salariales des agents et lie la défense des services publics à la transition écologique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant des mesures ciblées sur les plus bas salaires et juge un dégel général du point incompatible avec la trajectoire de déficit.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant reconnaît habituellement le décrochage des rémunérations publiques, tout en plaidant pour des mesures soutenables pour les finances publiques.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une maîtrise de la masse salariale publique et une réforme de l'État plutôt qu'une hausse générale du point d'indice.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement une baisse du nombre de fonctionnaires et défend le jour de carence, en conditionnant les hausses de salaires à des économies.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant se dit habituellement attentif au pouvoir d'achat des agents de catégorie C et critique la gestion des finances publiques par le gouvernement.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une réduction des effectifs administratifs et une baisse de la dépense publique, et se montre réservé sur les grèves.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Orange (6Médias avec L'Express) – L'intersyndicale de la fonction publique lance un nouvel appel à la grève pour le mardi 1er décembre",
-              "u": "https://actu.orange.fr/france/l-intersyndicale-de-la-fonction-publique-lance-un-nouvel-appel-a-la-greve-pour-le-mardi-1er-decembre-l-express-via-6medias-CNT000002tPHEl.html"
-            },
-            {
-              "t": "Public Sénat – Smicardisation, tassement des salaires : les fonctionnaires appellent à la mobilisation",
-              "u": "https://www.publicsenat.fr/actualites/societe/smicardisation-tassement-des-salaires-les-fonctionnaires-appellent-a-la-mobilisation-ce-mardi-17-novembre"
-            },
-            {
-              "t": "SNES-FSU – Le 1er décembre, dans l'action pour le dégel du point d'indice",
-              "u": "https://snes.edu/agissons/campagnes/le-1er-decembre-dans-laction-pour-le-degel-du-point-dindice"
-            }
-          ],
-          "image": {
-            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Farticles6medias%2Fa5a%2F962%2Fda17b7001dbc660965d8f58676%2Fmanifestation-salaires-cfdt.jpg?format=1200x630&facedetect=1&quality=85",
-            "credit": "Orange (6Médias avec L'Express)",
-            "alt": "Illustration de l'article de Orange (6Médias avec L'Express)"
-          }
-        },
-        {
-          "id": "2026-11-30-presidentielle-gauche-union",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Présidentielle : LFI ferme la porte à L'Après, Corbière réclame une « trêve générale » à gauche",
-          "chapo": "Les insoumis refusent de rencontrer leurs anciens députés, qui plaident pour l'unité face au RN. Au centre, la question du candidat reste ouverte.",
-          "faits": [
-            "L'Après, mouvement fondé en 2024 par d'anciens insoumis exclus (Clémentine Autain, Alexis Corbière, Danielle Simonnet, Hendrik Davi, Raquel Garrido), avait demandé à LFI une rencontre bilatérale dans une lettre ouverte publiée le 24 novembre. Manuel Bompard l'a refusée, invoquant un manque de « confiance » et de « cohérence ».",
-            "Dimanche sur franceinfo, Alexis Corbière a appelé à une « trêve générale » à gauche pour préserver ses sièges aux législatives, et dit qu'il voterait Jean-Luc Mélenchon dans un duel face à Marine Le Pen. L'Après doit se prononcer sur sa stratégie les 12 et 13 décembre.",
-            "Jean-Luc Mélenchon est soutenu par Génération.s et par la moitié des députés communistes, et une coalition avec Les Écologistes est en discussion, selon LCP.",
-            "Au centre, la ministre Sabrina Agresti-Roubache a estimé sur Europe 1 qu'aucun prétendant du bloc central n'avait la capacité de rassemblement d'Emmanuel Macron. Hervé Morin (Les Centristes), soutien de David Lisnard, a défendu une primaire de la droite et du centre."
-          ],
-          "enjeu": "Les sondages placent Marine Le Pen et Jean-Luc Mélenchon au second tour, ce qui pousse chaque camp à chercher l'unité. À gauche, la rupture entre LFI et ses dissidents pèse sur les législatives qui suivront ; au centre et à droite, l'absence de candidat unique reste le principal obstacle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ses propres candidats à la présidentielle et refuse les alliances électorales avec la gauche de gouvernement.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Manuel Bompard (LFI) refuse toute rencontre avec L'Après, faute de « confiance ». Alexis Corbière (L'Après) appelle au contraire à « arrêter le sectarisme » et à une « trêve générale » à gauche.",
-              "src": "LCP, 27 novembre 2026 ; franceinfo, 29 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une candidature de gauche capable de gagner au second tour et se tient à distance de Jean-Luc Mélenchon.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le rassemblement de la gauche et des écologistes, et cherche à peser dans les négociations sur le programme et les circonscriptions.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sabrina Agresti-Roubache (Renaissance), ministre déléguée, estime qu'Emmanuel Macron serait le meilleur candidat du camp central s'il pouvait se représenter, et qu'aucun prétendant n'a sa capacité de rassemblement.",
-              "src": "Europe 1, 29 novembre 2026, via Politique Matin"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'union du bloc central derrière un candidat unique pour éviter un second tour entre les extrêmes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la candidature d'Édouard Philippe comme la mieux placée pour le bloc central et reste réservé sur l'idée d'une primaire.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) juge nécessaire une primaire de la droite et du centre, « sans doute en début d'année », qu'Édouard Philippe serait selon lui contraint d'accepter.",
-              "src": "Public Sénat, 4 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans les divisions de ses adversaires la confirmation de sa position de favori et refuse toute alliance avec la droite parlementaire.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'union des droites et critique la stratégie solitaire du RN, tout en présentant son propre candidat.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – « Poursuivre l'esprit des purges » : Danielle Simonnet dénonce le refus de LFI de rencontrer ses anciens députés",
-              "u": "https://lcp.fr/actualites/poursuivre-l-esprit-des-purges-danielle-simonnet-denonce-le-refus-de-lfi-de-rencontrer"
-            },
-            {
-              "t": "Politique Matin – Interviews politiques du 29 novembre 2026 : Corbière, Agresti-Roubache, Chenu et Morin",
-              "u": "https://www.politiquematin.fr/interviews-politiques-29-novembre-2026"
-            },
-            {
-              "t": "Public Sénat – Sondage présidentielle 2027 : un second tour Le Pen-Mélenchon assuré, Lisnard confirme sa percée",
-              "u": "https://www.publicsenat.fr/actualites/politique/sondage-presidentielle-2027-un-second-tour-le-pen-melenchon-assure-la-droite-et-le-bloc-central-peine-a-remonter-lisnard-confirme-sa-percee"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-07/simonnet%20directive%20pr%C3%A9somption%20%281%29.jpg?itok=HV7hQ1ga",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-11-30-espagne-pp-vox-majorite",
-          "rubrique": "Europe",
-          "titre": "Espagne : la droite l'emporte et obtient la majorité absolue avec l'extrême droite de Vox",
-          "chapo": "Le Parti populaire d'Alberto Núñez Feijóo arrive en tête des législatives anticipées. Avec Vox, il dépasse les 176 sièges nécessaires, une première pour l'extrême droite depuis la fin du franquisme.",
-          "faits": [
-            "Selon des résultats quasi définitifs relayés par France 24, le PP obtient 132 sièges et Vox 52, soit 184 sur 350, au-delà de la majorité absolue de 176. Le PSOE de Pedro Sánchez, deuxième, est nettement battu.",
-            "La participation provisoire approche 80 %, hors vote des Espagnols de l'étranger, en nette hausse par rapport à 2023, selon Le Petit Journal.",
-            "Pedro Sánchez a reconnu une « triste nuit pour notre pays » et promis de revenir au pouvoir « plus tôt que nous ne le pensons ». Emmanuel Macron a félicité Alberto Núñez Feijóo et Giorgia Meloni a salué ses « amis » Feijóo et Abascal.",
-            "Les Cortes doivent se réunir le 23 décembre. Une majorité arithmétique ne vaut pas accord de gouvernement : PP et Vox doivent encore négocier l'investiture."
-          ],
-          "enjeu": "L'entrée de Vox au gouvernement, ou son soutien à un exécutif PP, ferait peser l'extrême droite sur la conduite de la quatrième économie de la zone euro. À dix-sept mois de la présidentielle, chaque camp français y lit un signal.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans la victoire de la droite et de l'extrême droite l'échec des politiques sociales-libérales et appelle à une riposte du mouvement ouvrier.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Manon Aubry (LFI), eurodéputée, dénonce la « déchéance des droites dites républicaines » en Europe, qu'elle juge « sidérante ».",
-              "src": "La DH avec AP, 29 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) estime que la coalition qui s'annonce serait « une catastrophe pour l'Espagne et une très mauvaise nouvelle pour l'Europe ».",
-              "src": "La DH avec AP, 29 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'inquiète habituellement d'un recul des politiques climatiques et des droits en cas d'alliance avec l'extrême droite, et soutient la gauche espagnole.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement des gouvernements pro-européens et met en garde contre les alliances avec l'extrême droite.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant regrette habituellement la bipolarisation de la vie politique espagnole et plaide pour des majorités pro-européennes sans les extrêmes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant observe habituellement ces scrutins sous l'angle de la stabilité européenne et du redressement économique, sans prendre parti publiquement.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) félicite le chef du PP : selon lui, « les Espagnols ont choisi l'alternance » après huit années marquées par l'immigration et les scandales de corruption.",
-              "src": "La DH avec AP, 29 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) estime que « le peuple espagnol a parlé » pour mettre fin au règne de Pedro Sánchez. Marine Le Pen y voit la confirmation d'une « vague patriote » en Europe.",
-              "src": "La DH avec AP, 29 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant revendique habituellement une proximité avec Vox sur l'immigration et l'identité, et voit dans sa progression un modèle d'union des droites.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Le Petit Journal – Élections en Espagne : le PP arrive en tête, majorité absolue avec Vox",
-              "u": "https://lepetitjournal.com/madrid/actualites/elections-legislatives-espagne-2026-resultats-460703"
-            },
-            {
-              "t": "La DH – « Super nouvelle », « Combattre les ténèbres », « Triste nuit » : les réactions se multiplient après les résultats en Espagne",
-              "u": "https://www.dhnet.be/actu/monde/2026/11/29/super-nouvelle-combattre-les-tenebres-triste-nuit-les-reactions-se-multiplient-apres-les-resultats-electoraux-en-espagne-K5RXJA7ZTVBRDJRI4GVE36LJ2E/"
-            },
-            {
-              "t": "France 24 – Élections en Espagne : la droite (PP) obtient la majorité absolue avec l'extrême droite de Vox",
-              "u": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal"
-            }
-          ],
-          "image": {
-            "u": "https://www.dhnet.be/resizer/v2/3WN5TIBGNZFJFM3MT67EWMGJPA.jpg?auth=9f4026c4b6e755a8cf694b974ff3b17e9ace136b2d0775d0c118000ea7489ed0&width=1200&height=630&quality=85&focal=3000%2C2000",
-            "credit": "La DH",
-            "alt": "Illustration de l'article de La DH"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Le Sénat refuse de doubler la TVA sur les chaînes payantes",
-          "texte": "Les sénateurs ont maintenu à 10 % la TVA sur les abonnements aux chaînes payantes, que le gouvernement voulait porter à 20 % pour 300 millions d'euros. Ils ont aussi supprimé la réduction d'impôt pour frais de scolarité, qui coûte 450 millions d'euros.",
-          "src": {
-            "t": "Public Sénat – Budget : que contient la partie recettes adoptée par le Sénat ?",
-            "u": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
-          }
-        },
-        {
-          "titre": "Prêt à taux zéro « natalité » : le Sénat élargit le dispositif",
-          "texte": "À l'initiative de Christine Lavarde (LR), le PTZ est ouvert, sous conditions de ressources, à tous les foyers attendant un enfant ou ayant un enfant de moins de trois ans, jusqu'à fin 2030 et dans la limite de 180 000 euros.",
-          "src": {
-            "t": "Public Sénat – Budget : que contient la partie recettes adoptée par le Sénat ?",
-            "u": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
-          }
-        },
-        {
-          "titre": "Ordonnances budgétaires : une arme jamais utilisée",
-          "texte": "Prévues par l'article 47 de la Constitution, les ordonnances permettraient d'appliquer le budget même en cas de censure, mais dans sa version initiale, sans amendements. Gérard Larcher prévient : « Si vous avez les ordonnances, vous aurez la copie initiale du gouvernement ».",
-          "src": {
-            "t": "LCP – Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
-            "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Lun. 30 nov.",
-          "t": "Le Sénat entame l'examen des dépenses du budget de l'État"
-        },
-        {
-          "d": "Lun. 30 nov.",
-          "t": "Nouvelle lecture du budget de la Sécu en commission des affaires sociales de l'Assemblée"
-        },
-        {
-          "d": "Sem. du 30 nov.",
-          "t": "Sébastien Lecornu reçoit les présidents de groupe parlementaire"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Journée de grève et de mobilisation dans la fonction publique"
-        },
-        {
-          "d": "Jeu. 3 déc.",
-          "t": "Niche écologiste à l'Assemblée"
-        },
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Budget de la Sécu en séance à l'Assemblée"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "Ven. 11 déc.",
-          "t": "L'exécutif reçoit les syndicats de la fonction publique"
-        },
-        {
-          "d": "12-13 déc.",
-          "t": "L'Après se prononce sur sa stratégie pour 2027"
-        },
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Meeting de David Lisnard à Lyon"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
-        },
-        {
-          "d": "Mer. 23 déc.",
-          "t": "Première réunion des nouvelles Cortes en Espagne"
         }
       ]
     }
