@@ -85,7 +85,12 @@
               "t": "AFP via Bluewin – « Un second tour suicidaire » : en meeting à Paris, Raphaël Glucksmann renvoie dos à dos Le Pen et Mélenchon",
               "u": "https://www.bluewin.ch/fr/infos/monde/un-second-tour-suicidaire-en-meeting-a-paris-raphael-glucksmann-renvoie-dos-a-dos-le-pen-et-melenchon-li.3701236"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Meeting%20de%20R.Glucksmann%20au%20Paris%20Event%20Center%2C%20le%206%20d%C3%A9cembre%202026.jpeg?itok=SSnO-1HR",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-07-lecornu-annonces-jeunesse",
@@ -164,7 +169,12 @@
               "t": "Le Tribunal du Net – Lycéens et étudiants : Lecornu promet des annonces importantes lundi",
               "u": "https://www.letribunaldunet.fr/actualites/lecornu-annonces-lyceens-etudiants-lundi-7-decembre.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/cedc41546589b5f0a3f88882e6de73f506a246aa.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-07-plfss-nouvelle-lecture",
@@ -239,7 +249,12 @@
               "t": "NosParlementaires – Calendrier PLFSS 2027 : échec de la CMP, retour à l'Assemblée",
               "u": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01166393_000004-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-07-viginum-ingerences-presidentielle",
@@ -310,7 +325,12 @@
               "t": "LCP – Ingérences étrangères : à cinq mois de la présidentielle, la France a déjà détecté plus de 150 opérations de déstabilisation",
               "u": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Miniature%20YouTube%20du%20podcast%20LCP%20%281%29.jpg?itok=9alY7qeN",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-07-remorqueurs-greve-ports",
@@ -389,7 +409,12 @@
               "t": "France 3 Normandie – Pourquoi les remorqueurs du port du Havre font grève dès ce mercredi 2 décembre ?",
               "u": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/pourquoi-les-remorqueurs-du-port-du-havre-font-greve-des-ce-mercredi-2-decembre-3458897.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWI0OTRjM2Y3YzA1ZjdjZDg1YmJiMDI5OWJhZDRmZTQ?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ddf88e5f55873ee78fae166de01f6c61accc6a02b443887c7025d8f47b96c218",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-07-ormuz-mines-petroliers",
@@ -464,7 +489,12 @@
               "t": "Libnanews – Ormuz et golfe d'Oman : l'Iran dit que deux pétroliers ont pris feu après avoir heurté des mines",
               "u": "https://libnanews.com/ormuz-et-golfe-doman-liran-dit-que-deux-petroliers-ont-pris-feu-apres-avoir-heurte-des-mines/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://libnanews.com/wp-content/uploads/2026/12/2020-12-02-detroit-ormuz-terra-deux-petroliers-iran.png",
+            "credit": "Libnanews",
+            "alt": "Le détroit d’Ormuz vu par satellite le 2 décembre 2020"
+          }
         }
       ],
       "breves": [
