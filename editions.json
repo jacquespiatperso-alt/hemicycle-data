@@ -92,7 +92,12 @@
               "t": "Lutte ouvrière – Lecornu rend sa copie : très insuffisant",
               "u": "https://lutte-ouvriere.org/journal/article/lecornu-rend-copie-tres-insuffisant-209330.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/02/37/71/1200x675_cmsv2_1f3738fc-3020-5023-98e1-6a7fd5cb849f-10023771.jpg",
+            "credit": "Euronews",
+            "alt": "Plus de places à l'université et de bourses : le plan de Sébastien Lecornu face à la colère des jeunes"
+          }
         },
         {
           "id": "2026-12-08-budget-secu-49-3",
@@ -175,7 +180,12 @@
               "t": "Yahoo Actualités – Pour avoir un budget à Noël, Lecornu est prêt à recourir au 49.3 et à risquer la censure",
               "u": "https://fr.news.yahoo.com/sport/avoir-budget-a-noel-lecornu-075937633.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2025-10/lecornu%204%20%20image%20LCP%2015%2010%202025%20mk.jpeg?itok=Fz8QAXu_",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-08-sondage-lisnard",
@@ -258,7 +268,12 @@
               "t": "Public Sénat – David Lisnard réunit discrètement ses soutiens ce mardi",
               "u": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01301965_000054-e1796394458390-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-08-proces-bollore-togo",
@@ -341,7 +356,12 @@
               "t": "Tavu radio – Vincent Bolloré giflé au tribunal de Paris avant son procès",
               "u": "https://www.tavuradio.fr/infos-vincent-bollore-gifle-tribunal-de-paris-proces-togo-cnews-medias"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.france24.com/media/display/56a3f792-f23b-11f1-bec9-39135063a4e7/w:1280/p:16x9/AP26341435592052.jpg",
+            "credit": "France 24",
+            "alt": "Illustration de l'article de France 24"
+          }
         },
         {
           "id": "2026-12-08-ormuz-quatre-petroliers",
@@ -416,7 +436,12 @@
               "t": "La DH – Ormuz : quatre pétroliers en feu après avoir heurté des mines",
               "u": "https://www.dhnet.be/dernieres-depeches/2026/12/07/guerre-au-moyen-orient-ormuz-quatre-petroliers-en-feu-apres-avoir-heurte-des-mines-ZJCG3MB4UND2JP4X4SQEUINYK4/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
+            "credit": "La DH",
+            "alt": "Illustration de l'article de La DH"
+          }
         }
       ],
       "breves": [
