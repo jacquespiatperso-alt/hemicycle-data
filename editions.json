@@ -1,6 +1,481 @@
 {
-  "updated": "2026-12-07T06:30:01+01:00",
+  "updated": "2026-12-08T06:30:38+01:00",
   "editions": [
+    {
+      "date": "2026-12-08",
+      "label": "Mardi 8 décembre 2026",
+      "maj": "Mise à jour à 6 h 30",
+      "intro": "Sébastien Lecornu a dévoilé lundi son plan pour les lycéens et étudiants : 100 000 boursiers de plus et 60 000 places supplémentaires dans le supérieur, mais l'Unef et l'Union étudiante veulent poursuivre la mobilisation. Le gouvernement peut engager dès ce mardi sa responsabilité sur le budget de la Sécu, et Marine Le Pen laisse planer le doute sur une censure du RN. Un sondage Odoxa bouscule la droite en plaçant David Lisnard devant Édouard Philippe, tandis que Vincent Bolloré a été giflé à l'ouverture de son procès pour corruption au Togo. À l'international, l'Iran annonce quatre nouveaux pétroliers en feu dans le détroit d'Ormuz.",
+      "stories": [
+        {
+          "id": "2026-12-08-plan-jeunesse-lecornu",
+          "rubrique": "Éducation",
+          "titre": "100 000 boursiers et 60 000 places dans le supérieur : le plan Lecornu ne met pas fin au mouvement étudiant",
+          "chapo": "Après plusieurs semaines de mobilisation dans les lycées et les universités, le Premier ministre a présenté lundi une série de mesures qui doivent passer par le budget 2027. La Fage appelle à lever la mobilisation, l'Unef et l'Union étudiante veulent la poursuivre.",
+          "faits": [
+            "Sébastien Lecornu a annoncé lundi 7 décembre 100 000 boursiers supplémentaires à la rentrée 2027, soit 750 000 bénéficiaires et 39 % des étudiants, avec une indexation des barèmes et des montants sur l'inflation à partir de 2027.",
+            "Il promet 60 000 places supplémentaires dans le supérieur, dont 30 000 dès 2027 en BTS, IUT et licences, et une mission chargée de réattribuer une partie des places non pourvues. Un projet de loi doit remplacer Parcoursup à partir de la rentrée 2028.",
+            "Le ministre de l'Éducation nationale, Édouard Geffray, plafonne les classes de seconde à 28 élèves dès 2027 dans les lycées les plus défavorisés, puis partout en 2028. S'y ajoutent 800 postes de psychologues, infirmiers et assistants sociaux, 400 000 heures de rattrapage et un contrôle continu allégé en première.",
+            "Les crédits de l'Éducation nationale et de l'Enseignement supérieur augmenteraient de 2 milliards d'euros entre 2026 et 2027. Les mesures passent par une quinzaine d'amendements au projet de loi de finances 2027, dont l'adoption reste incertaine, selon Reuters."
+          ],
+          "enjeu": "Le gouvernement cherche à éteindre un mouvement qui dure depuis des semaines, au moment où il s'apprête à faire passer ses budgets, peut-être par le 49.3. Les organisations de jeunesse divisées et l'incertitude sur le vote du budget pèseront sur la suite de la mobilisation.",
+          "positions": {
+            "eg": {
+              "type": "declare",
+              "texte": "Lutte ouvrière jugeait déjà « très insuffisantes » les premières annonces du gouvernement fin octobre, pointant des mesures lointaines ou partielles, et appelait à étendre la mobilisation de la jeunesse aux salariés.",
+              "src": "Lutte ouvrière, 28 octobre 2026"
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement la suppression de Parcoursup, une allocation d'autonomie pour tous les étudiants et des recrutements massifs d'enseignants, et soutient la poursuite des mobilisations.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les sénateurs socialistes, menés par Patrick Kanner (PS), demandaient avant ces annonces « une réponse politique à la hauteur », dont 1 250 postes d'enseignants et une hausse de 5 % des salaires.",
+              "src": "Lettre ouverte, 3 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un plan d'investissement pluriannuel pour l'école et l'université, une revalorisation des bourses et l'association des organisations de jeunesse aux décisions.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) présente un plan « solide » et assure que « ces 100 000 boursiers concernent une part de la classe moyenne qui n'était pas concernée par les bourses ».",
+              "src": "Public Sénat et Euronews, 7 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l'accent sur l'orientation des lycéens, la transparence de l'accès au supérieur et la concertation avec les enseignants.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement des mesures ciblées sur l'orientation et l'accès au supérieur, à condition qu'elles soient financées sans creuser le déficit.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement le retour au calme dans les établissements et des sanctions contre les dégradations, tout en jugeant nécessaire une réforme de l'orientation.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la gestion gouvernementale de la crise, réclame la fin des blocages et met en avant le mérite et la sélection par les résultats scolaires.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l'influence de l'extrême gauche dans les mobilisations lycéennes et étudiantes et réclame l'évacuation des établissements bloqués.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Refonte de Parcoursup, 60 000 places supplémentaires, 100 000 nouveaux boursiers : les réponses de Sébastien Lecornu",
+              "u": "https://www.publicsenat.fr/actualites/education/refonte-de-parcoursup-60-000-places-supplementaires-dans-le-superieur-100-000-nouveaux-boursiers-les-reponses-de-sebastien-lecornu-au-mouvement-lyceen"
+            },
+            {
+              "t": "Euronews – Plus de places à l'université et de bourses : le plan de Sébastien Lecornu face à la colère des jeunes",
+              "u": "https://fr.euronews.com/2026/12/07/plus-de-places-a-luniversite-et-de-bourses-le-plan-de-sebastien-lecornu-face-a-la-colere-d"
+            },
+            {
+              "t": "Boursorama (Reuters) – Lecornu annonce 60 000 places supplémentaires dans l'enseignement supérieur",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/lecornu-annonce-60-000-places-supplementaires-dans-l-enseignement-superieur-50609929c76c09a627a162fc470e00bd"
+            },
+            {
+              "t": "franceinfo – « Des annonces encourageantes » mais « insuffisantes », juge l'Union étudiante",
+              "u": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-annonces-encourageantes-mais-insuffisantes-juge-l-union-etudiante-apres-la-conference-de-presse-de-sebastien-lecornu_8318550.html"
+            },
+            {
+              "t": "Lutte ouvrière – Lecornu rend sa copie : très insuffisant",
+              "u": "https://lutte-ouvriere.org/journal/article/lecornu-rend-copie-tres-insuffisant-209330.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-budget-secu-49-3",
+          "rubrique": "Budget",
+          "titre": "Budget de la Sécu : un premier 49.3 possible dès ce mardi, le RN laisse planer le doute sur la censure",
+          "chapo": "Le projet de budget de la Sécurité sociale pour 2027 est revenu lundi à l'Assemblée en nouvelle lecture. Le gouvernement, sans majorité, peut engager sa responsabilité dès ce mardi, ce qui ouvrirait la voie à une motion de censure en fin de semaine.",
+          "faits": [
+            "Rejeté en première lecture à l'Assemblée le 23 octobre, adopté dans une autre version par le Sénat le 18 novembre, le budget de la Sécu n'a pas trouvé de compromis en commission mixte paritaire le 26 novembre. Le Conseil des ministres a délibéré le 2 décembre sur un recours éventuel au 49.3 pour ce texte et pour le budget de l'État.",
+            "Selon Le Figaro, Sébastien Lecornu pourrait utiliser le 49.3 dès ce mardi 8 décembre sur la Sécu ; une éventuelle motion de censure serait alors examinée vendredi. Les députés ont 24 heures pour en déposer une.",
+            "Marine Le Pen (RN) a déclaré lundi qu'« il vaut mieux un mauvais budget qu'on peut changer à notre arrivée au pouvoir » plutôt qu'une loi spéciale, tout en précisant que « la seule question est celle de la censure ». Sébastien Chenu (RN) pose comme lignes rouges l'indexation des retraites sur l'inflation et une aide aux agriculteurs.",
+            "L'exécutif doit trouver jusqu'à 6 milliards d'euros supplémentaires en raison de la dégradation de la conjoncture, tout en visant un déficit public de 5 % du PIB en 2027."
+          ],
+          "enjeu": "Le sort du gouvernement dépend désormais de l'attitude du PS et du RN face à un 49.3. Une censure ferait tomber le gouvernement à cinq mois de la présidentielle et pourrait imposer une loi spéciale avant la fin de l'année.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement tout budget d'économies sur la Sécurité sociale, dénonce le 49.3 comme un passage en force et appelle à la mobilisation des salariés plutôt qu'à la seule censure parlementaire.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Mathilde Panot (LFI) prévient que la censure sera la seule option de son groupe sans nouvelles recettes sur les grandes fortunes et les multinationales, et rappelle que LFI dépose une motion après chaque 49.3.",
+              "src": "franceinfo, 3 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Patrick Kanner (PS), président des sénateurs socialistes, juge le Premier ministre « dos au mur » et estime qu'en cas de 49.3, « il faut avoir des choses à donner » aux socialistes.",
+              "src": "Reuters et AFP, 2 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le recours au 49.3 et conditionne tout compromis à de nouvelles recettes sur les hauts patrimoines et au maintien des moyens de l'hôpital.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) veut faire adopter les budgets de l'État et de la Sécurité sociale avant la fin de l'année et ne s'interdit pas le 49.3, en gardant les ordonnances comme « outil d'ultime recours ».",
+              "src": "Le Figaro, 1er décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour l'adoption rapide d'un budget, au besoin par le 49.3, et pour un compromis avec les socialistes afin d'éviter la censure.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la réduction du déficit social par la maîtrise des dépenses et soutient l'adoption d'un budget pour préserver la stabilité financière.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Le sénateur Jean-François Rapin (LR) observe que « tout le monde sait qu'il faut équilibrer les comptes, mais personne ne dit comment faire » et jugeait probable l'échec de la nouvelle lecture.",
+              "src": "Public Sénat, 26 novembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) estime qu'« il vaut mieux un mauvais budget qu'on peut changer à notre arrivée au pouvoir » qu'une loi spéciale, sans exclure la censure. Sébastien Chenu (RN) fait de l'indexation des retraites une ligne rouge.",
+              "src": "Public Sénat, 7 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement un budget jugé trop dépensier, réclame des économies sur les dépenses sociales liées à l'immigration et soutient le principe d'une censure du gouvernement.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Censure du RN sur le budget ? « Il vaut mieux un mauvais budget qu'on peut changer à notre arrivée au pouvoir », affirme Marine Le Pen",
+              "u": "https://www.publicsenat.fr/actualites/politique/censure-du-rn-sur-le-budget-on-se-dit-quil-vaut-mieux-un-mauvais-budget-quon-peut-changer-a-notre-arrivee-au-pouvoir-plutot-quune-loi-speciale-affirme"
+            },
+            {
+              "t": "LCP – Budget 2027 : le premier 49.3 d'une longue série déclenché ce mardi ?",
+              "u": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472"
+            },
+            {
+              "t": "Boursorama (Reuters) – Face à l'impasse budgétaire, Lecornu n'écarte plus un 49.3 et le risque d'une censure",
+              "u": "https://www.boursorama.com/impots/actualites/france-face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-d13c62e9fdf2a65d9e4bba890965b368"
+            },
+            {
+              "t": "Yahoo Actualités – Pour avoir un budget à Noël, Lecornu est prêt à recourir au 49.3 et à risquer la censure",
+              "u": "https://fr.news.yahoo.com/sport/avoir-budget-a-noel-lecornu-075937633.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-sondage-lisnard",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Sondage Odoxa : David Lisnard passe devant Édouard Philippe et battrait Marine Le Pen au second tour",
+          "chapo": "Le maire de Cannes recueille 17,5 % des intentions de vote au premier tour contre 9 % pour le candidat d'Horizons. La droite et le centre restent divisés sur l'idée d'une primaire ou d'un candidat unique.",
+          "faits": [
+            "Selon un sondage Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs, réalisé en ligne les 2 et 3 décembre auprès de 1 302 personnes, Marine Le Pen obtient 30,5 % au premier tour, Jean-Luc Mélenchon 19,5 %, David Lisnard 17,5 % et Édouard Philippe 9 % lorsque les deux hommes sont candidats.",
+            "Au second tour, David Lisnard l'emporterait par 53 % contre 47 % face à Marine Le Pen, qui battrait en revanche Édouard Philippe (53,5 %), Raphaël Glucksmann (54 %) et Jean-Luc Mélenchon (64 %).",
+            "Gaël Sliman, président d'Odoxa, parle d'un « retournement inédit » en un mois et demi et juge que la qualification pour le second tour pourrait se jouer entre Jean-Luc Mélenchon et David Lisnard.",
+            "Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard sont invités à un débat le 12 janvier, proposé par Gabriel Attal et 187 parlementaires LR, Horizons, Liot et MoDem. David Lisnard réunit ce mardi ses soutiens parlementaires, selon Public Sénat."
+          ],
+          "enjeu": "Ce sondage relance la bataille pour le leadership à droite et au centre, où quatre candidats se disputent un même électorat. La question d'un candidat unique dès le premier tour, et de ses modalités, devient pressante à cinq mois du scrutin.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos les candidats de droite et du centre, qu'il juge porteurs des mêmes politiques favorables au patronat, et présente ses propres candidatures comme celles des travailleurs.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Jean-Luc Mélenchon comme le seul candidat capable d'affronter l'extrême droite au second tour et accorde peu de crédit aux sondages réalisés loin du scrutin.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en garde contre la dispersion des voix et présente Raphaël Glucksmann comme l'alternative à un duel entre le RN et LFI.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement aux candidats de la droite libérale leur programme de baisse des dépenses publiques et leur faible ambition climatique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) dénonce une « situation bloquée » à droite et au centre, juge une primaire « assez compliquée » et espère que les quatre candidats accepteront le débat du 12 janvier.",
+              "src": "Public Sénat, 7 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour le rassemblement des modérés autour d'une candidature commune capable de battre le RN au second tour.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) refuse le principe d'une primaire mais se dit ouvert à des débats avec les autres candidats de la droite et du centre.",
+              "src": "Public Sénat, 7 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "David Lisnard (Nouvelle Énergie) se dit favorable au principe d'une primaire à condition qu'elle inclue Éric Zemmour, et refuse les débats en l'absence de primaire.",
+              "src": "Public Sénat, 7 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Marine Le Pen comme la favorite de l'élection et renvoie les candidats de la droite et du centre au bilan d'Emmanuel Macron.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à l'union des droites, de Reconquête aux Républicains, et réclame une primaire ouverte à Éric Zemmour.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Sondage : la « fusée Lisnard » bouscule le jeu à droite et fait chuter Édouard Philippe",
+              "u": "https://www.publicsenat.fr/actualites/politique/sondage-la-fusee-lisnard-bouscule-le-jeu-a-droite-et-fait-chuter-edouard-philippe"
+            },
+            {
+              "t": "Public Sénat – Sondage exclusif : David Lisnard donné gagnant au second tour à 53 % contre 47 % pour Marine Le Pen",
+              "u": "https://www.publicsenat.fr/actualites/politique/sondage-exclusif-david-lisnard-donne-gagnant-au-second-tour-a-53-des-voix-contre-47-pour-marine-le-pen"
+            },
+            {
+              "t": "Public Sénat – Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
+              "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
+            },
+            {
+              "t": "Public Sénat – David Lisnard réunit discrètement ses soutiens ce mardi",
+              "u": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-proces-bollore-togo",
+          "rubrique": "Justice",
+          "titre": "Procès Bolloré pour corruption au Togo : le milliardaire giflé à son arrivée au tribunal",
+          "chapo": "Vincent Bolloré est jugé depuis lundi à Paris pour corruption d'agent public étranger, après le refus en 2021 d'un plaider-coupable. Juste avant l'audience, un ancien partenaire d'affaires l'a giflé.",
+          "faits": [
+            "Vincent Bolloré comparaît devant le tribunal correctionnel de Paris pour corruption d'agent public étranger au Togo et complicité d'abus de confiance au Togo et en Guinée, pour des faits de 2009 à 2011. Le directeur général du groupe, Gilles Alix, et un cadre de Havas, Jean-Philippe Dorent, sont aussi jugés.",
+            "Selon l'accusation, le groupe aurait fourni à prix réduit des prestations de communication à la campagne présidentielle de Faure Gnassingbé en 2010, en échange de contrats au port de Lomé : sur 400 000 euros de prestations, 100 000 auraient été facturés au candidat.",
+            "En 2021, les trois prévenus avaient accepté un plaider-coupable avec le Parquet national financier et le groupe avait payé 12 millions d'euros, mais la juge l'avait refusé en estimant qu'un procès public était « nécessaire ». Vincent Bolloré et Gilles Alix encourent 10 ans de prison et 375 000 euros d'amende ; la défense dénonce un procès « inéquitable et partisan ».",
+            "Vers 13 h, Michel Bosio, ancien partenaire d'un projet ferroviaire en Afrique de l'Ouest, a giflé Vincent Bolloré devant le tribunal en l'accusant d'avoir « volé Michel Rocard ». Il a été interpellé et une enquête a été ouverte."
+          ],
+          "enjeu": "Ce procès public, longtemps évité, porte sur les pratiques d'un grand groupe français en Afrique. Il intervient alors que l'influence médiatique de Vincent Bolloré, propriétaire de CNews, est au cœur du débat politique avant la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le pillage de l'Afrique par les grands groupes français et voit dans cette affaire l'illustration des liens entre capital et pouvoirs politiques.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la concentration des médias entre les mains de Vincent Bolloré et réclame des sanctions fermes contre la corruption des multinationales.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l'indépendance de la justice, la lutte contre la corruption internationale et une loi anti-concentration dans les médias.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l'influence des milliardaires sur les médias et réclame une transparence accrue des activités des groupes français en Afrique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gérald Darmanin (Renaissance), ministre de la Justice, a réagi à l'agression du prévenu : « La violence n'a sa place nulle part dans notre société. »",
+              "src": "X, 7 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur le respect de la présomption d'innocence et le bon fonctionnement de la justice, ainsi que sur la condamnation de toute violence.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement le principe de la présomption d'innocence et la nécessité de laisser la justice travailler sereinement.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la présomption d'innocence et condamne toute violence contre un justiciable, sans commenter une procédure en cours.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement la présomption d'innocence et dénonce ce qu'il présente comme un acharnement contre les médias de Vincent Bolloré.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement Vincent Bolloré et ses médias face à ce qu'il présente comme une campagne politique et judiciaire contre eux.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "France 24 – Vincent Bolloré giflé au tribunal, à l'ouverture de son procès",
+              "u": "https://www.france24.com/fr/france/20261207-le-milliardaire-fran%C3%A7ais-vincent-bollor%C3%A9-jug%C3%A9-%C3%A0-paris-pour-corruption-au-togo"
+            },
+            {
+              "t": "Public Sénat – Affaires africaines : tout savoir sur l'ouverture du procès de Vincent Bolloré",
+              "u": "https://www.publicsenat.fr/actualites/societe/affaires-africaines-tout-savoir-sur-louverture-du-proces-de-vincent-bollore"
+            },
+            {
+              "t": "franceinfo – Vincent Bolloré giflé au tribunal de Paris à l'ouverture de son procès pour corruption au Togo",
+              "u": "https://www.franceinfo.fr/economie/vincent-bollore/vincent-bollore-gifle-au-tribunal-de-paris-a-l-ouverture-de-son-proces-pour-corruption-au-togo_8318481.html"
+            },
+            {
+              "t": "Tavu radio – Vincent Bolloré giflé au tribunal de Paris avant son procès",
+              "u": "https://www.tavuradio.fr/infos-vincent-bollore-gifle-tribunal-de-paris-proces-togo-cnews-medias"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-08-ormuz-quatre-petroliers",
+          "rubrique": "International",
+          "titre": "Détroit d'Ormuz : l'Iran annonce quatre nouveaux pétroliers en feu après avoir heurté des mines",
+          "chapo": "Pour le troisième jour consécutif, Téhéran fait état de navires touchés dans le détroit, qu'il dit contrôler. Ces annonces n'ont pas pu être vérifiées de façon indépendante.",
+          "faits": [
+            "La marine des Gardiens de la révolution a affirmé lundi que trois pétroliers avaient explosé et pris feu après avoir heurté des mines en naviguant dans des « chenaux non autorisés » ; l'armée iranienne a fait état d'un quatrième navire touché dans la partie orientale du détroit.",
+            "Selon Téhéran, ce dernier naviguait dans une zone restreinte sans tenir compte des avertissements et avait coupé son système d'identification. Reuters indique n'avoir pas pu vérifier ces informations.",
+            "Les États-Unis imposent un blocus naval aux ports iraniens, escortent des pétroliers le long des côtes omanaises et affirment avoir déminé les principales routes de navigation ; le Centcom dit avoir aidé les pays du Golfe à exporter 1,5 milliard de barils via Ormuz depuis l'été.",
+            "Lundi soir, le Brent s'échangeait autour de 89,7 dollars le baril."
+          ],
+          "enjeu": "Le détroit d'Ormuz est un passage clé pour le pétrole et le gaz mondiaux, et chaque incident pèse sur les prix de l'énergie en France. La multiplication des annonces iraniennes vise à affirmer le contrôle de Téhéran sur cette voie face à la pression américaine.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement à la fois le régime iranien et la présence militaire américaine dans le Golfe, et s'oppose à toute implication française dans le conflit.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à la désescalade et à une solution négociée sous l'égide de l'ONU, et refuse l'alignement de la France sur Washington.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté de navigation et les sanctions contre le régime iranien, tout en plaidant pour une initiative diplomatique européenne.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour la désescalade et voit dans ces tensions un argument pour accélérer la sortie des énergies fossiles en Europe.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté de navigation, la sécurité des approvisionnements et les efforts diplomatiques de la France et de ses partenaires européens.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect du droit de la mer, une diplomatie européenne active et le maintien de la pression sur Téhéran.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la protection des routes maritimes, au besoin par des moyens militaires européens, et la fermeté face à l'Iran.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à la fermeté face au régime iranien et à la protection des intérêts énergétiques et des ressortissants français dans la région.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les conséquences sur le prix des carburants en France et refuse tout engagement militaire jugé contraire à l'intérêt national.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le régime iranien et insiste sur l'impact de la crise sur le pouvoir d'achat et la sécurité énergétique des Français.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (Reuters) – Trois pétroliers explosent dans le détroit d'Ormuz, selon Téhéran",
+              "u": "https://www.boursorama.com/bourse/actualites/trois-petroliers-explosent-dans-le-detroit-d-ormuz-selon-teheran-4342ae68d5f53109694a94efc88b6e3b"
+            },
+            {
+              "t": "La DH – Ormuz : quatre pétroliers en feu après avoir heurté des mines",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/07/guerre-au-moyen-orient-ormuz-quatre-petroliers-en-feu-apres-avoir-heurte-des-mines-ZJCG3MB4UND2JP4X4SQEUINYK4/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Défense : le Sénat vote un budget en hausse de 6,4 milliards",
+          "texte": "Les sénateurs ont adopté les crédits de la mission Défense pour 2027, en hausse de 6,4 milliards d'euros, avec une DGSE renforcée, des munitions, des A400M et de l'intelligence artificielle. Le vote solennel sur l'ensemble du budget de l'État est prévu mercredi.",
+          "src": {
+            "t": "Public Sénat – Le Sénat adopte un budget de la défense en hausse de 6,4 milliards d'euros",
+            "u": "https://www.publicsenat.fr/actualites/international/dgse-renforcee-munitions-a400m-ia-premiere-unite-robotique-le-senat-adopte-un-budget-de-la-defense-en-hausse-de-64-milliards-deuros"
+          }
+        },
+        {
+          "titre": "Le Sénat sabre le Pass Culture",
+          "texte": "Dans l'examen du budget 2027, le Sénat a supprimé une part importante des crédits du Pass Culture, tout en ouvrant 20 millions d'euros pour la sécurisation des musées avec le soutien du gouvernement.",
+          "src": {
+            "t": "Public Sénat – Budget 2027 : le Sénat sabre une part importante des crédits du Pass Culture",
+            "u": "https://www.publicsenat.fr/actualites/culture/budget-2027-le-senat-sabre-une-part-importante-des-credits-du-pass-culture"
+          }
+        },
+        {
+          "titre": "Agriculteurs : la FNSEA vise la grande distribution",
+          "texte": "La FNSEA et les Jeunes agriculteurs poursuivent cette semaine leurs actions auprès de la distribution, en pleines négociations commerciales. Hervé Lapie (FNSEA) réclame 40 centimes de plus par litre de lait pour les éleveurs.",
+          "src": {
+            "t": "Agra – Agra Fil du 8 décembre 2026",
+            "u": "https://agra.fr/fil/agra-fil-du-8-decembre-2026"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Mar. 8 déc.",
+          "t": "Recours possible au 49.3 sur le budget de la Sécu à l'Assemblée ; David Lisnard réunit ses soutiens parlementaires ; fin du préavis de grève des remorqueurs (7 h), reconductible"
+        },
+        {
+          "d": "Mer. 9 déc.",
+          "t": "Conseil des ministres ; vote solennel du Sénat sur le budget de l'État"
+        },
+        {
+          "d": "10-13 déc.",
+          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "Examen possible d'une motion de censure ; l'exécutif reçoit les syndicats de la fonction publique"
+        },
+        {
+          "d": "Sam. 12 déc.",
+          "t": "Appel à manifester à Paris contre la chaîne CNews"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
+        },
+        {
+          "d": "Sam. 19 déc.",
+          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "label": "Lundi 7 décembre 2026",
@@ -3451,508 +3926,6 @@
         {
           "d": "Mar. 15 déc.",
           "t": "Versement de la prime de Noël"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen à Bruxelles sur le budget 2028-2034"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "label": "Mardi 1er décembre 2026",
-      "maj": "Mise à jour à 6 h 28",
-      "intro": "Sébastien Lecornu reçoit cette semaine les partis un par un pour sauver son budget, et le PS menace déjà de le censurer. Les fonctionnaires sont appelés à la grève ce mardi pour le dégel du point d'indice. Côté justice, Nicolas Sarkozy est condamné en appel à cinq ans ferme dans l'affaire libyenne et Rima Hassan à six mois avec sursis. À l'international, l'Estonie ferme sa frontière avec la Russie.",
-      "stories": [
-        {
-          "id": "2026-12-01-budget-consultations-matignon",
-          "rubrique": "Budget",
-          "titre": "Budget : Lecornu reçoit les partis un par un, le PS menace de censurer un budget « régressif »",
-          "chapo": "Après le vote des recettes au Sénat, le Premier ministre a ouvert lundi soir avec les socialistes une semaine de consultations à Matignon. Communistes et RN sont reçus ce mardi.",
-          "faits": [
-            "Sébastien Lecornu reçoit les forces politiques du lundi 30 novembre au jeudi 3 décembre : le PS lundi soir (Olivier Faure, Boris Vallaud, Patrick Kanner), le PCF puis le RN mardi, les Écologistes puis les groupes du bloc central mercredi, les groupes du socle commun au Sénat puis LFI jeudi.",
-            "Le Premier ministre a écrit aux parlementaires en proposant cinq thèmes de compromis (agriculture, lycéens et étudiants, pouvoir d'achat, collectivités, logement), à condition de ne pas dépasser 5 % de déficit public.",
-            "Le ministre des Comptes publics David Amiel prévoit désormais 5,1 % de déficit en 2027 et juge les hypothèses économiques de septembre dépassées. L'Insee a confirmé un nouveau recul du PIB au troisième trimestre, et S&P a placé vendredi la note de la France sous perspective négative.",
-            "Au Sénat, l'examen des dépenses a commencé lundi ; le vote sur l'ensemble du texte est prévu le 9 décembre. L'Assemblée avait rejeté la partie recettes début novembre."
-          ],
-          "enjeu": "Sans majorité, le gouvernement cherche au minimum une abstention des socialistes pour éviter une censure. La taxation des très hauts patrimoines reste le principal point de blocage avec le PS, à cinq mois de la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les budgets de rigueur, qu'il juge payés par les salariés, et refuse de négocier avec le gouvernement ; il appelle plutôt à la mobilisation sociale.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une hausse de la fiscalité sur les plus riches et les grandes entreprises, refuse les économies sur les services publics et défend la censure d'un gouvernement qu'il juge illégitime.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Olivier Faure (PS) prévient : « En l'état, je ne vois pas comment nous ne censurerions pas » ce « projet de budget régressif ». Il pose comme condition un impôt plancher de 2 % sur les patrimoines de plus de 100 millions d'euros.",
-              "src": "franceinfo, 30 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une fiscalité plus forte sur les hauts patrimoines et les activités polluantes, et s'oppose aux coupes dans les crédits de la transition écologique et des collectivités.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Mathieu Lefèvre (Renaissance), porte-parole du gouvernement, juge un compromis « indispensable » : « Une présidentielle sans budget n'arriverait pas à mettre en œuvre les promesses faites aux Français ».",
-              "src": "France 2, 30 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un compromis budgétaire avec les oppositions modérées et pour un effort partagé de réduction de la dette, y compris par une contribution des plus aisés.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une baisse des dépenses publiques plutôt qu'une hausse des impôts, et se montre réservé sur les concessions fiscales accordées à la gauche.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Philippe Juvin (LR), rapporteur général du budget à l'Assemblée, avertit : « Sans mesure de correction, le budget 2027 serait insincère ».",
-              "src": "LCP, 30 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Sébastien Chenu (RN) annonce que son groupe votera contre le budget et dit que le RN « ne s'interdit rien » sur la censure. Il veut un budget « qu'on puisse modifier immédiatement si Marine Le Pen est élue ».",
-              "src": "LCP, 30 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement de fortes baisses d'impôts financées par des économies sur l'immigration, les aides sociales et le fonctionnement de l'État, et s'oppose à tout compromis avec la gauche.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Budget 2027 : Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
-              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
-            },
-            {
-              "t": "franceinfo – Budget 2027 : « En l'état, je ne vois pas comment nous ne censurerions pas », déclare Olivier Faure",
-              "u": "https://www.franceinfo.fr/economie/budget/budget-2027-en-l-etat-je-ne-vois-pas-comment-nous-ne-censurerions-pas-declare-olivier-faure-premier-secretaire-du-ps_8306628.html"
-            },
-            {
-              "t": "Touch Actu – Budget 2027 : le PS menace de censure, Faure à Matignon",
-              "u": "https://touch-actu.fr/actualites/portraits-politiques-9043-budget-2027-olivier-faure-menace-de-censurer-le-ps-recu-a-matignon-ce-lundi-soir"
-            },
-            {
-              "t": "France 24 – La France entre en récession, le PIB continue de reculer",
-              "u": "https://www.france24.com/fr/france/20261127-la-france-entre-en-r%C3%A9cession-le-pib-continue-de-reculer"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-08/AFP__20260722__HL_CSCHMITT_3240100__v1__HighRes__FrancePoliticsGovernmentMinistersEl.jpg?itok=xK6aKabf",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-01-greve-fonction-publique",
-          "rubrique": "Social",
-          "titre": "Point d'indice : journée de grève dans la fonction publique, des appels aussi dans le privé",
-          "chapo": "Les syndicats de la fonction publique appellent à la grève et à manifester ce mardi pour le dégel du point d'indice. Écoles, cantines et crèches pourraient être perturbées, peu de gêne attendue dans les trains.",
-          "faits": [
-            "L'intersyndicale de la fonction publique appelle à la grève ce mardi 1er décembre dans les trois versants (État, territoriale, hospitalière). La CGT, la CFDT et l'UNSA appellent aussi les salariés du privé à rejoindre les cortèges.",
-            "Les syndicats réclament le dégel et l'indexation du point d'indice : « Sans dégel de la valeur du point d'indice, les 5,8 millions d'agents publics continueront à perdre en pouvoir d'achat », écrivent-ils. Le gouvernement a annoncé le 13 novembre 8 points supplémentaires pour les agents les moins payés, mais refuse une hausse générale.",
-            "À la SNCF, seule la CGT Cheminots s'associe au mouvement et attend « peu de perturbations ». Dans les écoles, des fermetures de cantines et de garderies sont annoncées dans plusieurs communes. À Paris, le cortège doit relier République à Nation.",
-            "Le gouvernement doit recevoir les syndicats le 11 décembre. Les élections professionnelles de la fonction publique se tiennent du 3 au 10 décembre."
-          ],
-          "enjeu": "C'est la quatrième journée de mobilisation de l'automne dans la fonction publique, à la veille des élections professionnelles. Le dégel du point d'indice coûterait plusieurs milliards à un budget que le gouvernement veut tenir à 5 % de déficit.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les grèves des agents publics, appelle à les reconduire et réclame une hausse générale des salaires indexée sur les prix.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les mobilisations des fonctionnaires, réclame le dégel et l'indexation du point d'indice et l'abrogation du jour de carence.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une revalorisation du point d'indice et dénonce l'érosion du pouvoir d'achat des agents publics, tout en appelant à une négociation salariale.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les revendications salariales des agents, en particulier dans l'éducation, la santé et les collectivités, et défend le renforcement des services publics.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant les mesures ciblées sur les bas salaires et juge une hausse générale du point d'indice incompatible avec le redressement des comptes publics.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement au dialogue social et à des revalorisations ciblées, tout en soulignant la contrainte budgétaire.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement la maîtrise de la masse salariale publique et une rémunération davantage liée au mérite plutôt qu'une hausse uniforme du point d'indice.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la réduction des effectifs et de la dépense publique, et s'oppose à une hausse générale du point d'indice sans réformes en contrepartie.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dit habituellement soutenir le pouvoir d'achat des agents de terrain, tout en promettant des économies sur l'administration et l'immigration ; il reste à distance des cortèges syndicaux.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement une réduction du nombre de fonctionnaires et de la dépense publique, et critique les grèves dans les services publics.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio – Grève du 1er décembre : le point d'indice au cœur des revendications des fonctionnaires",
-              "u": "https://www.sudradio.fr/sud-radio/greve-du-1er-decembre-le-degel-du-point-dindice-au-coeur-des-revendications-des-fonctionnaires"
-            },
-            {
-              "t": "24matins – Grève du 1er décembre, qui sera touché et à quoi s'attendre mardi",
-              "u": "https://www.24matins.fr/greve-du-1er-decembre-qui-sera-touche-et-a-quoi-sattendre-mardi-1424885"
-            },
-            {
-              "t": "Horizon Actu – Grève du 1er décembre : où auront lieu les manifestations dans le Nord-Pas-de-Calais",
-              "u": "https://www.horizonactu.fr/actualite-50686-mobilisation-greve-du-1er-decembre-ou-auront-lieu-les-manifestations-et-quelles-perturbations-dans-le-nord-pas-de-calais"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/11/2c58c2556e7ad446793f5ead0141be01f3074009.jpg",
-            "credit": "Sud Radio",
-            "alt": "Illustration de l'article de Sud Radio"
-          }
-        },
-        {
-          "id": "2026-12-01-sarkozy-appel-libye",
-          "rubrique": "Justice",
-          "titre": "Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme, sans retour en détention",
-          "chapo": "La cour d'appel de Paris a confirmé lundi la peine de première instance pour association de malfaiteurs. L'ancien président se pourvoit en cassation, ce qui suspend la prison.",
-          "faits": [
-            "La cour d'appel de Paris a condamné lundi 30 novembre Nicolas Sarkozy à cinq ans d'emprisonnement ferme pour association de malfaiteurs, comme en première instance en septembre 2025. Elle n'a prononcé aucun mandat de dépôt.",
-            "La cour a reconnu un « pacte corruptif » avec la Libye, mais l'a relaxé de corruption passive, couverte par l'immunité présidentielle, ainsi que de financement illégal de campagne et de recel de détournement de fonds publics. Le parquet général avait requis sept ans.",
-            "Elle a confirmé cinq ans d'inéligibilité et prononcé une interdiction de vote de cinq ans avec exécution provisoire. Son avocat, Christophe Ingrain, a annoncé un pourvoi en cassation, qui suspend la peine de prison.",
-            "Claude Guéant est condamné à cinq ans de prison, Brice Hortefeux à deux ans ferme aménageables à domicile, Alexandre Djouhri à cinq ans dont deux avec sursis probatoire."
-          ],
-          "enjeu": "La décision confirme pour la première fois en appel la culpabilité d'un ancien chef de l'État dans le dossier libyen. Le pourvoi reporte l'exécution de la peine de prison de plusieurs mois, et un autre volet de l'affaire doit être jugé en 2027.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans ces affaires la preuve des liens entre le pouvoir politique et l'argent, et dénonce une justice plus clémente pour les puissants que pour les classes populaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Après la condamnation de première instance, Manuel Bompard (LFI) reprochait à la droite son changement de discours sur le « soi-disant laxisme de la justice » quand « ce sont eux et leurs amis » qui sont condamnés.",
-              "src": "6Médias, 26 septembre 2025"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur le respect des décisions de justice et l'indépendance des magistrats, et défend un renforcement des règles sur le financement des campagnes.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant l'exigence d'exemplarité des responsables publics et dénonce les attaques contre les juges après la condamnation d'élus.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement le respect de l'autorité judiciaire et la présomption d'innocence jusqu'à une décision définitive, sans commenter le fond.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant, attaché à la moralisation de la vie publique, rappelle habituellement que la justice doit passer pour tous, et laisse les voies de recours s'exercer.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant s'en tient habituellement au respect des décisions de justice et des droits de la défense, sans prendre position sur le fond.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Après le jugement de première instance, Bruno Retailleau (LR) avait dit ne pas douter que Nicolas Sarkozy saurait « faire prévaloir son innocence » en appel ; plusieurs élus LR avaient dénoncé une peine excessive.",
-              "src": "6Médias, 26 septembre 2025"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Après la première instance, Marine Le Pen (RN) avait critiqué non la culpabilité mais « la généralisation de l'exécution provisoire », qu'elle juge contraire au double degré de juridiction.",
-              "src": "6Médias, 26 septembre 2025"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement une justice politisée, tout en rappelant ses critiques envers la droite au pouvoir sous Nicolas Sarkozy.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "TIME France – Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
-              "u": "https://www.timefrance.fr/politique/financement-libyen-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-de-prison-ferme/"
-            },
-            {
-              "t": "France 24 – Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation",
-              "u": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012"
-            },
-            {
-              "t": "Orange – Entre critiques et railleries, la classe politique réagit à la condamnation de Nicolas Sarkozy (septembre 2025)",
-              "u": "https://actu.orange.fr/politique/entre-critiques-et-railleries-la-classe-politique-reagit-a-la-condamnation-de-nicolas-sarkozy-magic-CNT000002kTR7X.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.timefrance.fr/wp-content/uploads/2025/11/gettyimages-2237305765-e1796053696983.jpg",
-            "credit": "TIME France",
-            "alt": "Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison ferme"
-          }
-        },
-        {
-          "id": "2026-12-01-rima-hassan-condamnee",
-          "rubrique": "Justice",
-          "titre": "Rima Hassan condamnée à six mois avec sursis pour apologie du terrorisme, sans inéligibilité",
-          "chapo": "Le tribunal correctionnel de Paris a sanctionné lundi l'eurodéputée LFI pour un message publié en mars sur X. Sa défense conteste la culpabilité mais relève l'absence d'inéligibilité.",
-          "faits": [
-            "Le tribunal correctionnel de Paris a condamné lundi 30 novembre Rima Hassan, eurodéputée LFI, à six mois d'emprisonnement avec sursis pour apologie du terrorisme. Le parquet avait requis dix mois avec sursis et deux ans d'inéligibilité.",
-            "Les poursuites portaient sur un message publié sur X en mars 2026, faisant référence à Kōzō Okamoto, seul survivant du commando de l'attentat de l'aéroport de Lod (26 morts en 1972). Le message, vite supprimé, a été vu plus de 250 000 fois.",
-            "Son avocat, Vincent Brengarth, se dit « consterné » par la déclaration de culpabilité mais note qu'il n'y a « strictement aucune conséquence » sur son mandat. À l'audience, Rima Hassan avait dénoncé une « tentative d'intimidation »."
-          ],
-          "enjeu": "Le jugement relance le débat sur les limites de la liberté d'expression et l'usage du délit d'apologie du terrorisme contre des responsables politiques. Il touche une figure de LFI à l'approche de la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les poursuites pour apologie du terrorisme visant les soutiens de la cause palestinienne, qu'il considère comme une criminalisation de l'opinion.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon et les dirigeants de LFI ont dénoncé un acharnement d'État visant, selon eux, à faire taire les voix contestataires.",
-              "src": "Planet.fr, 30 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement le respect des décisions de justice, tout en se montrant attentif à la liberté d'expression, et prend ses distances avec certaines prises de position de LFI sur le Proche-Orient.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté d'expression et s'inquiète d'un usage extensif du délit d'apologie du terrorisme, tout en condamnant toute justification d'attentats.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement le respect des décisions de justice et reproche à LFI une ambiguïté face au terrorisme.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement que la justice est indépendante et que la liberté d'expression a des limites fixées par la loi.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les prises de position de LFI sur le Proche-Orient et soutient une application ferme du délit d'apologie du terrorisme.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une plus grande fermeté contre l'apologie du terrorisme, y compris par des peines d'inéligibilité pour les élus condamnés.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant accuse habituellement LFI de complaisance envers l'islamisme et le terrorisme, et juge les peines prononcées dans ce type d'affaires trop légères.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement LFI comme un relais de l'islamisme et réclame des sanctions plus lourdes, dont l'inéligibilité.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Procès pour apologie du terrorisme : Rima Hassan condamnée à six mois de prison avec sursis",
-              "u": "https://lcp.fr/actualites/proces-pour-apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec"
-            },
-            {
-              "t": "Ouest-France – Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d'inéligibilité",
-              "u": "https://www.ouest-france.fr/politique/la-france-insoumise/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-sans-peine-dineligibilite-7879db08-ec95-11f1-8e4e-f44a9b15a834"
-            },
-            {
-              "t": "Planet.fr – Rima Hassan : l'eurodéputée LFI finalement condamnée pour apologie du terrorisme",
-              "u": "https://www.planet.fr/rima-hassan-leurodeputee-lfi-finalement-condamnee-pour-apologie-du-terrorisme-a-minima.3000609.817022.html"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-04/rima%20hassan%20juin%202024.jpg?itok=qMQoSlZH",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-01-estonie-frontiere-russie",
-          "rubrique": "International",
-          "titre": "L'Estonie ferme sa frontière avec la Russie pour au moins six mois après un sabotage présumé",
-          "chapo": "Tallinn a fermé lundi soir ses points de passage routiers et piétons, après une tentative d'incendie d'une usine de drones attribuée à Moscou. La Russie dénonce un « nouveau rideau de fer ».",
-          "faits": [
-            "Les points de passage routiers et piétons entre l'Estonie et la Russie, dont celui de Narva, ont fermé lundi 30 novembre à 19 heures, heure locale, pour au moins six mois. Seule une liaison ferroviaire de marchandises reste ouverte.",
-            "Tallinn invoque une tentative d'incendie, déjouée début novembre, contre une usine de drones près de la capitale, qu'elle attribue à Moscou. Le Premier ministre Kristen Michal estime que « la Russie intensifie ses attaques en Estonie et partout en Europe ».",
-            "Moscou rejette les accusations, dénonce un « nouveau rideau de fer » et met en garde contre un risque de « guerre ouverte ». À Narva, ville de 50 000 habitants à plus de 95 % russophones, la mairie demande une dérogation pour ses habitants."
-          ],
-          "enjeu": "La fermeture illustre la montée des actions hybrides attribuées à la Russie sur le flanc est de l'OTAN, où la France déploie des soldats en Estonie. Les ministres des Affaires étrangères de l'Alliance se réunissent mercredi à Bruxelles.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos l'OTAN et la Russie, dénonce l'escalade militaire et s'oppose au réarmement européen.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement les ingérences russes mais met en garde contre l'escalade, plaide pour la diplomatie et critique l'alignement sur l'OTAN.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant affiche habituellement sa solidarité avec les pays baltes face aux menaces russes et soutient le renforcement de la défense européenne.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement fermement les alliés baltes et l'Ukraine, et réclame des sanctions plus dures contre la Russie, notamment sur l'énergie.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la solidarité avec les alliés de l'OTAN, la présence militaire française sur le flanc est et une défense européenne renforcée face à la Russie.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la solidarité européenne avec les pays baltes et une réponse coordonnée de l'Union aux menaces hybrides russes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une hausse de l'effort de défense et une ligne ferme face à la Russie au sein de l'OTAN.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les engagements de la France dans l'OTAN et la fermeté face aux menaces russes, tout en insistant sur la souveraineté nationale en matière de défense.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement les atteintes à la souveraineté des États mais met en garde contre toute escalade avec la Russie et contre l'envoi de troupes françaises dans un conflit.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à éviter l'escalade avec la Russie, critique l'OTAN et le soutien à l'Ukraine, et privilégie une diplomatie de puissance.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Euronews – Estonie : derniers passages vers la Russie avant la fermeture de la frontière après un sabotage présumé",
-              "u": "https://fr.euronews.com/2026/11/30/estonie-derniers-passages-vers-la-russie-avant-la-fermeture-de-la-frontiere-apres-un-sabot"
-            },
-            {
-              "t": "France 24 – L'Estonie a fermé sa frontière avec la Russie sur fond de tensions régionales",
-              "u": "https://www.france24.com/fr/europe/20261129-l-estonie-s-appr%C3%AAte-%C3%A0-fermer-sa-fronti%C3%A8re-avec-la-russie"
-            },
-            {
-              "t": "RTS – L'Estonie ferme sa frontière avec la Russie pour au moins 6 mois",
-              "u": "https://www.rts.ch/info/monde/2026/article/l-estonie-ferme-sa-frontiere-avec-la-russie-pour-au-moins-6-mois-29433045.html"
-            }
-          ],
-          "image": {
-            "u": "https://images.euronews.com/articles/stories/10/01/34/57/1200x675_cmsv2_78a5cb38-d06d-5e74-b180-63ddad3f4494-10013457.jpg",
-            "credit": "Euronews",
-            "alt": "Estonie : derniers passages vers la Russie avant la fermeture de la frontière après un sabotage présumé"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "RSF demande à l'Arcom de suspendre CNews un mois",
-          "texte": "Reporters sans frontières a saisi l'Arcom le 26 novembre pour réclamer la suspension de CNews pendant un mois, en invoquant un manque de pluralisme. La chaîne dénonce « l'acharnement » de RSF. Sébastien Chenu (RN) a pris lundi la défense de CNews.",
-          "src": {
-            "t": "The Media Leader – RSF demande à l'Arcom de suspendre CNews pendant un mois",
-            "u": "https://fr.themedialeader.com/rsf-demande-a-larcom-de-suspendre-cnews-pendant-un-mois/"
-          }
-        },
-        {
-          "titre": "« Viande dopée » : le Brésil accuse Macron de désinformation",
-          "texte": "Emmanuel Macron a qualifié de « dopée » la viande brésilienne le 25 novembre devant des représentants agricoles à l'Élysée. Le ministère brésilien de l'Agriculture dénonce une « désinformation » et des « pressions protectionnistes ». L'UE a suspendu en septembre plusieurs produits animaux brésiliens.",
-          "src": {
-            "t": "Orange – « Viande dopée » : le Brésil qualifie la déclaration d'Emmanuel Macron de « désinformation »",
-            "u": "https://actu.orange.fr/international/viande-dopee-le-bresil-qualifie-la-declaration-d-emmanuel-macron-de-desinformation-l-express-via-6medias-CNT000002u5kBV.html"
-          }
-        },
-        {
-          "titre": "Note de la France : S&P passe la perspective en négatif",
-          "texte": "S&P a maintenu vendredi la note A+ de la France mais l'a assortie d'une perspective négative. L'agence prévoit 5,3 % de déficit en 2027 sans nouvelles mesures. Roland Lescure y voit « un signal très clair qu'il faut qu'on ait un budget ».",
-          "src": {
-            "t": "Europe Business News – Note de la France : S&P conserve le A+ mais passe la perspective en négatif",
-            "u": "https://europe-business-news.com/30/11/2026/note-france-sp-perspective-negative-a-plus/"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Grève et manifestations dans la fonction publique"
-        },
-        {
-          "d": "Mar. 1er déc.",
-          "t": "Le PCF puis le RN reçus à Matignon sur le budget"
-        },
-        {
-          "d": "Mer. 2 déc.",
-          "t": "Les Écologistes puis les groupes du bloc central reçus à Matignon"
-        },
-        {
-          "d": "Mer. 2 déc.",
-          "t": "Réunion des ministres des Affaires étrangères de l'OTAN à Bruxelles"
-        },
-        {
-          "d": "Jeu. 3 déc.",
-          "t": "Socle commun du Sénat puis LFI reçus à Matignon ; niche écologiste à l'Assemblée"
-        },
-        {
-          "d": "3-10 déc.",
-          "t": "Élections professionnelles dans la fonction publique"
-        },
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Budget de la Sécu en séance à l'Assemblée"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "Ven. 11 déc.",
-          "t": "L'exécutif reçoit les syndicats de la fonction publique"
-        },
-        {
-          "d": "12-13 déc.",
-          "t": "L'Après se prononce sur sa stratégie pour 2027"
         },
         {
           "d": "Jeu. 17 déc.",
