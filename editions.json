@@ -101,7 +101,12 @@
               "t": "Public Sénat – Budget 2027 : le calendrier final des dernières séances au Parlement",
               "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/Lecornu-Assemblee-2-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-09-huit-epr2",
@@ -184,7 +189,12 @@
               "t": "Journal du Net – Emmanuel Macron demande à EDF de construire huit EPR2 supplémentaires",
               "u": "https://www.journaldunet.com/economie/industrie/1560003-emmanuel-macron-demande-a-edf-de-construire-huit-epr2-supplementaires/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01324085_000001-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-09-affaire-arnault",
@@ -267,7 +277,12 @@
               "t": "franceinfo – Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault",
               "u": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Screenshot%202026-12-08%20160757.png?itok=wXDbhMRH",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-09-senat-superieur-repas",
@@ -346,7 +361,12 @@
               "t": "LCP – 100 000 boursiers de plus, 60 000 places supplémentaires dans le supérieur : le plan de Sébastien Lecornu",
               "u": "https://lcp.fr/actualites/100000-boursiers-de-plus-60000-places-supplementaires-dans-le-superieur-le-plan-de"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-10/S%C3%A9bastien%20Lecornu%20lors%20des%20QAG%2C%20le%206%20octobre%202026.jpg?itok=SaHmhY_c",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-09-afd-saxe-anhalt",
@@ -429,7 +449,12 @@
               "t": "Yahoo Actualités (RFI) – Allemagne : la victoire de l'AfD en Saxe-Anhalt fait frémir la classe politique française",
               "u": "https://fr.news.yahoo.com/allemagne-victoire-lafd-saxe-anhalt-223147513.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/Ulrich-Siegmund--scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         }
       ],
       "breves": [
