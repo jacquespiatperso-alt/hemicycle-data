@@ -93,7 +93,12 @@
               "t": "LCP – Budget 2027 : « passage en force », « solution la moins pire »… les réactions au 49.3",
               "u": "https://lcp.fr/actualites/budget-2027-passage-en-force-solution-la-moins-pire-les-reactions-au-493-declenche-par"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01302295_000067-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-10-protection-enfance-imprescriptibilite",
@@ -176,7 +181,12 @@
               "t": "Sénat – Projet de loi relatif à la protection des enfants : la loi en clair",
               "u": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-relatif-a-la-protection-des-enfants.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Aurore%20Berg%C3%A9%20dans%20l%27h%C3%A9micycle%2C%20le%209%20d%C3%A9cembre%202026.jpg?itok=TroQmftj",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-10-fin-devoir-conjugal",
@@ -255,7 +265,12 @@
               "t": "Assemblée nationale – Proposition de loi visant à mettre fin au devoir conjugal : adoption du texte de la CMP",
               "u": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/proposition-de-loi-visant-a-mettre-fin-au-devoir-conjugal-lecture-des-conclusions-de-la-commission-mixte-paritaire"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/2/b/d/2bd6cc2bdf450ef228fa8a82dc22fe6f-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "L'Assemblée nationale a approuvé mercredi un texte visant à mettre fin au \"devoir conjugal\", en inscrivant dans le code civil que le mariage n'implique aucune obligation d'avoir des relations sexuelles ( AFP / DAMIEN MEYER )"
+          }
         },
         {
           "id": "2026-12-10-ecologistes-vote-accord-lfi",
@@ -334,7 +349,12 @@
               "t": "France 24 – Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
               "u": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/d64303ef6a2590f8cf90b173760f8308d1faf6d7.jpg",
+            "credit": "Sud Radio (AFP)",
+            "alt": "Illustration de l'article de Sud Radio (AFP)"
+          }
         },
         {
           "id": "2026-12-10-israel-eisenkot-knesset",
@@ -413,7 +433,12 @@
               "t": "The Times of Israel – Knesset to vote on Eisenkot's coalition today, paving way for new era of Israeli politics",
               "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b15dca924e3-1796594857.jpg?resize=1920%2C1440",
+            "credit": "Al Jazeera",
+            "alt": "Israeli opposition leader Eisenkot faces Knesset vote on Thursday"
+          }
         }
       ],
       "breves": [
