@@ -1,6 +1,482 @@
 {
-  "updated": "2026-12-09T06:31:42+01:00",
+  "updated": "2026-12-10T06:31:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "label": "Jeudi 10 décembre 2026",
+      "maj": "Mise à jour à 6 h 31",
+      "intro": "Pas d'accord entre députés et sénateurs sur le budget de l'État : Sébastien Lecornu devrait recourir vendredi à un nouveau 49.3, le jour où les motions de censure sur la Sécu seront examinées, et le RN fait de l'abattement des retraités sa condition. L'Assemblée a voté l'imprescriptibilité des crimes sexuels sur mineurs et, à l'unanimité, la fin du « devoir conjugal ». Les adhérents écologistes se prononcent jusqu'à dimanche sur l'accord avec LFI. En Israël, la Knesset vote ce jeudi sur le gouvernement de Gadi Eisenkot, qui mettrait fin à l'ère Netanyahou.",
+      "stories": [
+        {
+          "id": "2026-12-10-budget-cmp-echec-49-3",
+          "rubrique": "Budget",
+          "titre": "Budget de l'État : députés et sénateurs échouent à s'entendre, un nouveau 49.3 attendu vendredi",
+          "chapo": "Quelques heures après le vote du Sénat, la commission mixte paritaire sur le budget 2027 s'est séparée sans accord mercredi soir. Le gouvernement doit engager sa responsabilité vendredi sur les recettes, tandis que le RN fait de l'abattement fiscal des retraités sa ligne rouge.",
+          "faits": [
+            "Mercredi 9 décembre, le Sénat a adopté le projet de loi de finances pour 2027 par 188 voix contre 123, après trois semaines de débats. Selon Bercy, le déficit public atteindrait 5,1 % du PIB après son passage au Sénat, pour un objectif gouvernemental de 5 % en 2027.",
+            "Réunie à 21 h 30 au Palais Bourbon, la commission mixte paritaire (sept députés, sept sénateurs) a échoué au bout d'environ une heure, sans examiner le détail du texte, faute d'accord sur les grandes orientations.",
+            "Le texte revient en nouvelle lecture à l'Assemblée vendredi 11 décembre à 9 h ; Sébastien Lecornu doit y recourir au 49.3 sur la partie recettes l'après-midi. Les motions de censure liées seraient examinées lundi.",
+            "Vendredi matin, les députés examinent aussi les deux motions de censure de gauche déposées après le 49.3 sur le budget de la Sécu ; le RN a indiqué qu'il ne les voterait pas, ce qui rend leur adoption peu probable.",
+            "Le gouvernement veut retenir dans le budget de l'État le plafonnement à 1 000 euros de l'abattement de 10 % des retraités (contre 4 439 euros aujourd'hui), voté par le Sénat. Marine Le Pen exige son abandon."
+          ],
+          "enjeu": "Le sort du budget dépend désormais de l'abstention du RN ou du PS lors des motions de censure de lundi. L'abattement des retraités est devenu le point de friction central avec le RN, qui n'exclut pas de censurer sur le budget de l'État.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement les budgets d'austérité, dénonce le 49.3 comme un déni de démocratie et appelle à la mobilisation des salariés plutôt qu'aux tractations parlementaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Mathilde Panot (LFI) appelle à « battre ce budget de malheur de la Sécurité sociale » ; son collègue Hadrien Clouet (LFI) voit dans l'attitude du RN la preuve d'un « deal » avec le gouvernement.",
+              "src": "LCP, 8 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Thierry Cozic (PS), président de la commission des finances du Sénat, juge l'échec de la CMP attendu et estime que le gouvernement s'est « mis entre les mains du RN » ; Patrick Kanner (PS) dénonce un texte injuste.",
+              "src": "Public Sénat, 9 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant s'oppose habituellement au recours au 49.3 et aux économies sur les services publics et la transition écologique ; il s'associe d'ordinaire aux motions de censure de la gauche sur le budget.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, a appelé au Sénat les socialistes à ne pas faire basculer le pays, en mettant en garde contre l'absence de budget et une nouvelle crise politique à cinq mois de la présidentielle.",
+              "src": "Public Sénat, 9 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le gouvernement sur le budget, plaide pour un compromis entre les groupes et pour un effort de redressement des comptes jugé indispensable.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une baisse plus marquée des dépenses publiques et la stabilité institutionnelle, et refuse en principe de s'associer à une censure qui priverait le pays de budget.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Christine Lavarde (LR), rapporteure générale au Sénat, regrette l'échec de la CMP ; Jean-François Husson (LR) estime que la situation « a des airs de IVe République ».",
+              "src": "Public Sénat, 9 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) veut « rétablir totalement » l'abattement de 10 % des retraités, chiffre la mesure à 3,7 milliards d'euros de hausse d'impôts et dit refuser ce « racket fiscal ».",
+              "src": "LCP, 9 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le niveau des prélèvements et des dépenses publiques, réclame des économies sur l'immigration et le fonctionnement de l'État, et appelle à la censure des budgets du gouvernement.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget 2027 : pas d'accord entre députés et sénateurs, un nouveau 49.3 se profile à l'Assemblée",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+            },
+            {
+              "t": "LCP – Budget 2027 : vers un nouveau 49.3 après l'échec des négociations entre les députés et sénateurs sur le budget de l'État",
+              "u": "https://lcp.fr/actualites/budget-2027-vers-un-nouveau-493-apres-l-echec-des-negociations-entre-les-deputes-et"
+            },
+            {
+              "t": "Public Sénat – Budget 2027 : le Sénat adopte le projet de loi de finances, après une série de modifications",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-une-serie-de-modifications"
+            },
+            {
+              "t": "LCP – Budget 2027 : après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement",
+              "u": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au"
+            },
+            {
+              "t": "LCP – Budget 2027 : « passage en force », « solution la moins pire »… les réactions au 49.3",
+              "u": "https://lcp.fr/actualites/budget-2027-passage-en-force-solution-la-moins-pire-les-reactions-au-493-declenche-par"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-protection-enfance-imprescriptibilite",
+          "rubrique": "Justice",
+          "titre": "Protection de l'enfance : l'Assemblée vote l'imprescriptibilité des crimes sexuels sur mineurs",
+          "chapo": "Les députés ont adopté mercredi le compromis trouvé avec les sénateurs sur le projet de loi relatif à la protection des enfants. Le Sénat doit procéder au vote définitif le 17 décembre.",
+          "faits": [
+            "Mercredi 9 décembre, l'Assemblée nationale a adopté le texte de la commission mixte paritaire par 321 voix pour, 5 contre et 138 abstentions. Les cinq voix contre viennent du groupe communiste (GDR) ; la plupart des autres députés de gauche se sont abstenus.",
+            "Les crimes sexuels commis sur des mineurs deviendraient imprescriptibles. Aujourd'hui, la prescription est de 30 ans à compter de la majorité de la victime, qui peut donc porter plainte jusqu'à 48 ans ; seuls les crimes contre l'humanité sont imprescriptibles en droit français.",
+            "Le texte ouvre la réclusion à perpétuité pour les violeurs en série de mineurs, crée une ordonnance de sûreté de l'enfant, sur le modèle de l'ordonnance de protection, et étend le contrôle d'honorabilité à toutes les structures qui accueillent des mineurs.",
+            "Il comporte aussi des mesures pour les quelque 390 000 enfants suivis par l'aide sociale à l'enfance. Le projet est porté par Aurore Bergé, ministre de l'Égalité entre les femmes et les hommes."
+          ],
+          "enjeu": "L'imprescriptibilité, longtemps réclamée par des associations de victimes, marque une rupture dans le droit pénal. La gauche juge toutefois que le texte ne répond pas à la crise de l'aide sociale à l'enfance, faute de moyens supplémentaires.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant lie habituellement la protection de l'enfance aux moyens des services publics et du travail social, et se méfie des réponses d'abord pénales.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Marianne Maximi (LFI), co-rapporteure, estime que le texte parvient à « invisibiliser encore les enfants placés » et lui reproche de manquer de moyens ; les députés communistes ont voté contre pour la même raison.",
+              "src": "LCP, 9 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Isabelle Santiago (PS) voit dans le texte « des premiers pas », mais pas la refonte attendue de la protection de l'enfance.",
+              "src": "LCP, 9 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le renforcement des droits des victimes de violences sexuelles, tout en réclamant davantage de moyens pour l'aide sociale à l'enfance et les départements.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Aurore Bergé (Renaissance), ministre de l'Égalité entre les femmes et les hommes, salue une réforme d'une « portée historique ».",
+              "src": "LCP, 9 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les textes de protection des mineurs portés par le gouvernement et insiste sur la coordination entre justice, départements et associations.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un durcissement des sanctions contre les violences faites aux enfants et une meilleure efficacité de l'aide sociale à l'enfance.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l'alourdissement des peines pour les crimes sexuels sur mineurs, tout en restant attentif aux charges qui pèsent sur les départements.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des peines plus sévères pour les auteurs de crimes sexuels sur mineurs et un contrôle renforcé des personnes au contact des enfants.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant prône habituellement une répression maximale des crimes contre les enfants et met en avant la défense de la famille.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Protection de l'enfance : ce que prévoit le projet de loi en passe d'être définitivement adopté après le vote des députés",
+              "u": "https://lcp.fr/actualites/protection-de-l-enfance-ce-que-prevoit-le-projet-de-loi-en-passe-d-etre-definitivement"
+            },
+            {
+              "t": "LCP – Protection de l'enfance : vers l'adoption définitive du projet de loi, après l'accord entre députés et sénateurs",
+              "u": "https://lcp.fr/actualites/protection-de-l-enfance-vers-l-adoption-definitive-du-projet-de-loi-apres-l-accord-entre"
+            },
+            {
+              "t": "Assemblée nationale – Projet de loi relatif à la protection des enfants (dossier législatif)",
+              "u": "https://www.assemblee-nationale.fr/dyn/17/dossiers/projet_de_loi_relatif_a_la_protection_des_enfants"
+            },
+            {
+              "t": "Sénat – Projet de loi relatif à la protection des enfants : la loi en clair",
+              "u": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-relatif-a-la-protection-des-enfants.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-fin-devoir-conjugal",
+          "rubrique": "Société",
+          "titre": "Fin du « devoir conjugal » : l'Assemblée adopte le texte à l'unanimité",
+          "chapo": "Les députés ont voté mercredi la proposition de loi transpartisane qui inscrit dans le Code civil que le mariage n'impose pas de relations sexuelles. Le Sénat doit l'adopter définitivement le 17 décembre.",
+          "faits": [
+            "Mercredi 9 décembre, l'Assemblée a adopté le texte de la commission mixte paritaire par 420 voix pour, aucune contre et une abstention (scrutin n° 10383). Tous les groupes ont voté pour.",
+            "Le Code civil précisera que la communauté de vie « ne crée aucune obligation pour les époux d'avoir des relations sexuelles » ; les officiers d'état civil liront cette mention lors des mariages.",
+            "Des juges avaient déduit de la communauté de vie un « devoir conjugal », et des divorces pour faute ont été prononcés en raison d'un refus de relations sexuelles. La Cour européenne des droits de l'homme a condamné la France sur ce point en janvier 2025.",
+            "Un article interdisant de fonder un divorce pour faute sur l'absence ou le refus de relations sexuelles a été retiré à la demande du Sénat ; un compromis a été trouvé en commission mixte paritaire le 26 novembre."
+          ],
+          "enjeu": "Le texte met le droit du mariage en cohérence avec la notion de consentement. Le retrait de l'article sur le divorce pour faute laisse aux juges le soin d'appliquer la nouvelle règle, ce que certains députés regrettent.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant inscrit habituellement ce type de réforme dans la lutte contre les violences faites aux femmes et le patriarcat, en jugeant les avancées juridiques insuffisantes sans moyens pour les victimes.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Elsa Faucillon (PCF) souligne que l'expression était largement banalisée et que des femmes étaient jugées pour ne pas avoir répondu aux attentes placées sur une épouse.",
+              "src": "AFP via Boursorama, 9 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Marie-José Allemand (PS) observe que des jeunes pensent encore qu'une femme mariée doit satisfaire sexuellement son mari.",
+              "src": "AFP via Boursorama, 9 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marie-Charlotte Garin (Les Écologistes), autrice du texte : « Le devoir conjugal sort aujourd'hui du droit, il reste encore à le sortir des têtes et des lits. »",
+              "src": "AFP via Boursorama, 9 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les textes transpartisans sur l'égalité femmes-hommes et le consentement ; ses députés ont voté le texte, comme l'ensemble des groupes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appuie habituellement les évolutions du droit de la famille fondées sur le consentement ; ses députés ont voté le texte, comme l'ensemble des groupes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les réformes de modernisation du Code civil sur l'égalité entre époux ; ses députés ont voté le texte, comme l'ensemble des groupes.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Sylvie Bonnet (LR) regrette la suppression de l'article qui empêchait de fonder un divorce pour faute sur le refus de relations sexuelles.",
+              "src": "AFP via Boursorama, 9 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant a voté le texte ; ses députés avaient approuvé la suppression de l'article sur le divorce pour faute, jugé redondant. Il se montre habituellement réservé sur les modifications du droit de la famille.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la défense du mariage et de la famille et se montre critique envers les réformes portées au nom de l'égalité femmes-hommes.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (AFP) – « Devoir conjugal » : l'Assemblée vote pour en finir avec une obligation sexuelle dans le mariage",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/devoir-conjugal-l-assemblee-vote-pour-en-finir-avec-une-obligation-sexuelle-dans-le-mariage-b714a03bb298640ecf79dc1fc39ddd45"
+            },
+            {
+              "t": "France 24 – Mariage : la fin du devoir conjugal ?",
+              "u": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal"
+            },
+            {
+              "t": "Assemblée nationale – Proposition de loi visant à mettre fin au devoir conjugal : adoption du texte de la CMP",
+              "u": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/proposition-de-loi-visant-a-mettre-fin-au-devoir-conjugal-lecture-des-conclusions-de-la-commission-mixte-paritaire"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-ecologistes-vote-accord-lfi",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Les adhérents écologistes votent jusqu'à dimanche sur l'accord avec LFI et le retrait de Marine Tondelier",
+          "chapo": "Les militants des Écologistes se prononcent par voie électronique sur la coalition conclue avec La France insoumise, qui prévoit le soutien du parti à Jean-Luc Mélenchon. L'accord divise la famille écologiste.",
+          "faits": [
+            "Le vote électronique est ouvert de jeudi 10 décembre 9 h à dimanche 13 décembre 9 h. Les adhérents doivent dire s'ils approuvent l'accord de coalition avec LFI, qui implique le retrait de la candidature de Marine Tondelier au profit de Jean-Luc Mélenchon.",
+            "Annoncé le 30 novembre sur France 2, l'accord prévoit une coalition gouvernementale, programmatique et législative. Selon l'AFP, les écologistes auraient 95 circonscriptions aux législatives et pourraient entrer au gouvernement en cas de victoire de Jean-Luc Mélenchon.",
+            "Selon Marine Tondelier, le texte comporte des précisions sur le soutien à l'Ukraine (aide financière, livraisons d'armes, intangibilité des frontières). Le parti mènerait sa propre campagne, avec ses couleurs et ses événements.",
+            "Créditée de 2 à 3 % des intentions de vote, Marine Tondelier fait valoir la dynamique de Jean-Luc Mélenchon. Les anciens candidats écologistes Yannick Jadot et Noël Mamère parlent de « trahison » et de « capitulation » ; Delphine Batho, elle-même candidate, appelle à soutenir une autre candidature écologiste."
+          ],
+          "enjeu": "Un oui ferait de LFI le pivot d'une large partie de la gauche pour 2027 et réduirait le nombre de candidatures à gauche. Un non relancerait la question d'une candidature écologiste autonome et fragiliserait la direction du parti.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant se tient habituellement à distance des accords électoraux entre partis de gauche institutionnels et présente ses propres candidatures, au nom de l'indépendance du camp des travailleurs.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "La France insoumise salue dans un communiqué un « projet d'accord historique » avec les écologistes.",
+              "src": "LCP, 30 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique), candidat à la présidentielle, accuse Marine Tondelier d'abandonner les valeurs européennes en se ralliant à Jean-Luc Mélenchon.",
+              "src": "AFP via Sud Radio, 10 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) estime que l'accord tient compte de la dynamique de Jean-Luc Mélenchon et peut qualifier la gauche pour le second tour ; David Cormand (Les Écologistes) prédit une majorité de oui.",
+              "src": "AFP via Sud Radio, 10 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement LFI comme un repoussoir et met en garde contre les alliances qui, selon lui, placent la gauche sous l'influence de Jean-Luc Mélenchon.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à un rassemblement central et critique les alliances de gauche organisées autour de LFI.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les accords de la gauche avec LFI et cherche à attirer les électeurs sociaux-démocrates et écologistes modérés.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement les alliances avec LFI comme une radicalisation de la gauche et s'en sert pour appeler les électeurs modérés à le rejoindre.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement l'union de la gauche autour de LFI comme son principal adversaire et en fait un argument pour se poser en alternative.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une gauche jugée trop proche de LFI et fait de l'opposition à Jean-Luc Mélenchon un axe de sa campagne.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio (AFP) – Les écologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+              "u": "https://www.sudradio.fr/societe/les-ecologistes-votent-jusqua-dimanche-sur-laccord-de-coalition-avec-lfi"
+            },
+            {
+              "t": "LCP – Présidentielle 2027 : Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon",
+              "u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
+            },
+            {
+              "t": "France 24 – Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
+              "u": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-israel-eisenkot-knesset",
+          "rubrique": "International",
+          "titre": "Israël : la Knesset vote ce jeudi sur le gouvernement de Gadi Eisenkot, qui mettrait fin à l'ère Netanyahou",
+          "chapo": "L'ancien chef d'état-major a bâti une coalition minoritaire et hétéroclite après les législatives d'octobre. Si elle obtient la confiance, Benjamin Netanyahou, Premier ministre par intérim, quittera le pouvoir.",
+          "faits": [
+            "Le vote de confiance est prévu jeudi 10 décembre à la Knesset, avant la date limite de lundi ; la séance a été annoncée pour 17 h 30, heure locale. Aucun parti n'a obtenu de majorité aux élections d'octobre dans ce Parlement de 120 sièges.",
+            "La coalition réunit Yashar, le parti de Gadi Eisenkot, Yesh Atid (Yaïr Lapid), Israël Beitenou (Avigdor Lieberman), les Démocrates (Yaïr Golan) et le parti ultraorthodoxe Judaïsme unifié de la Torah. Selon Al Jazeera, elle compterait jusqu'à 54 sièges, sous la majorité de 61, et compterait sur le soutien extérieur de partis arabes.",
+            "Le gouvernement compterait 26 membres, dont Avigdor Lieberman à la Défense, Yaïr Lapid aux Affaires étrangères et Yaïr Golan à la Sécurité intérieure. Les ultraorthodoxes ont obtenu des concessions sur les exemptions de service militaire et le financement de leurs écoles.",
+            "Selon Europe 1, le programme prévoit une commission d'enquête indépendante sur le 7-Octobre et la préservation de la stabilité économique de l'Autorité palestinienne, tout en maintenant les objectifs face au Hamas et au programme nucléaire iranien. Benjamin Netanyahou dénonce un « gouvernement de destruction »."
+          ],
+          "enjeu": "Un changement de gouvernement à Jérusalem pourrait modifier la relation avec l'Autorité palestinienne et avec les Européens, dont la France, qui a reconnu l'État de Palestine. Mais la marge est très étroite et le vote pourrait se jouer à une voix.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la politique israélienne envers les Palestiniens, quel que soit le gouvernement, et soutient les mobilisations de solidarité avec Gaza.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant estime habituellement qu'un changement de Premier ministre ne suffit pas, réclame des sanctions contre Israël et la fin de la colonisation, et soutient la reconnaissance pleine de l'État de Palestine.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la solution à deux États, soutient la reconnaissance de la Palestine et appelle à la fin de la colonisation, tout en affirmant la sécurité d'Israël.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit international, réclame des sanctions contre la colonisation et la protection des civils, et soutient la solution à deux États.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la ligne de l'exécutif : sécurité d'Israël, reconnaissance de l'État de Palestine, solution à deux États et relance d'un processus politique.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la diplomatie française en faveur de deux États et voit dans toute alternance une occasion de relancer le dialogue.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la sécurité d'Israël et la solution à deux États, en insistant sur la lutte contre le Hamas et la menace iranienne.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l'accent sur la sécurité d'Israël et la lutte contre le terrorisme, et a critiqué la reconnaissance de l'État de Palestine par la France.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la lutte contre l'islamisme et le Hamas, se dit attaché à la sécurité d'Israël et a jugé prématurée la reconnaissance de l'État de Palestine.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant affiche habituellement un soutien marqué à Israël face au Hamas et à l'Iran, et rejette la reconnaissance de l'État de Palestine.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Europe 1 – Israël : la Knesset se réunit pour un vote de confiance sur la formation du gouvernement de Gadi Eisenkot",
+              "u": "https://www.europe1.fr/international/israel-la-knesset-se-reunit-pour-un-vote-de-confiance-sur-la-formation-du-gouvernement-de-gadi-eisenkot-1254899"
+            },
+            {
+              "t": "Al Jazeera – Israeli opposition leader Eisenkot faces Knesset vote on Thursday",
+              "u": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+            },
+            {
+              "t": "The Times of Israel – Knesset to vote on Eisenkot's coalition today, paving way for new era of Israeli politics",
+              "u": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Présidentielle : les bulletins de vote ne seront plus envoyés à domicile",
+          "texte": "Un décret présenté mercredi en Conseil des ministres supprime l'envoi des bulletins au domicile des électeurs, permet la transmission électronique des formulaires de parrainage aux élus et fixe au vendredi minuit précédant le scrutin la date limite d'établissement des procurations.",
+          "src": {
+            "t": "Élysée – Compte rendu du Conseil des ministres du 9 décembre 2026",
+            "u": "https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026"
+          }
+        },
+        {
+          "titre": "Ukraine : la visite de Volodymyr Zelensky à l'Élysée reportée",
+          "texte": "Annoncée mercredi par l'Élysée pour ce jeudi, la rencontre entre Emmanuel Macron et le président ukrainien, qui devait porter sur la défense aérienne et les garanties de sécurité, a finalement été reportée.",
+          "src": {
+            "t": "Bloomberg – Macron and Zelenskyy Postpone Meeting on Air Defenses",
+            "u": "https://www.bloomberg.com/news/articles/2026-12-09/macron-to-meet-with-zelenskyy-in-paris-thursday-on-air-defenses"
+          }
+        },
+        {
+          "titre": "PAC : les agriculteurs européens manifesteront à Bruxelles le 17 décembre",
+          "texte": "Le Copa-Cogeca appelle à manifester pendant le Conseil européen contre les coupes de plus de 20 % envisagées dans la politique agricole commune pour 2028-2034 et contre l'idée d'un fonds unique. António Costa doit présenter un nouveau compromis vendredi.",
+          "src": {
+            "t": "Agra – Agra Fil du 10 décembre 2026",
+            "u": "https://www.agra.fr/fil/agra-fil-du-10-decembre-2026"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Jeu. 10 déc.",
+          "t": "Conseil d'administration d'EDF sur la décision finale d'investissement des EPR2 ; vote de confiance à la Knesset ; David Lisnard invité de France 2"
+        },
+        {
+          "d": "10-13 déc.",
+          "t": "Vote des adhérents écologistes sur l'accord avec LFI (jusqu'à dimanche 9 h)"
+        },
+        {
+          "d": "Ven. 11 déc.",
+          "t": "Motions de censure sur le budget de la Sécu le matin ; nouvelle lecture du budget de l'État à l'Assemblée, 49.3 attendu sur les recettes"
+        },
+        {
+          "d": "Sam. 12 déc.",
+          "t": "Appel à manifester à Paris contre la chaîne CNews"
+        },
+        {
+          "d": "Dim. 13 déc.",
+          "t": "Meeting de David Lisnard à Lyon"
+        },
+        {
+          "d": "Lun. 14 déc.",
+          "t": "Examen des motions de censure sur le budget de l'État"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Conseil européen à Bruxelles ; vote définitif au Sénat sur la protection de l'enfance et la fin du devoir conjugal ; manifestation agricole à Bruxelles"
+        },
+        {
+          "d": "18-19 déc.",
+          "t": "Adoption définitive des budgets espérée par le gouvernement"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "label": "Mercredi 9 décembre 2026",
@@ -3283,582 +3759,6 @@
         },
         {
           "d": "Sam. 19 déc.",
-          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "label": "Jeudi 3 décembre 2026",
-      "maj": "Mise à jour à 6 h 36",
-      "intro": "Le Conseil des ministres a donné son feu vert au 49.3 sur les budgets, et Sébastien Lecornu reçoit LFI ce jeudi pour clore ses consultations. Le projet de loi logement bute sur un désaccord entre députés et sénateurs, tandis que l'Assemblée vote le dépistage chromosomique des embryons en PMA. Édouard Philippe étrille le second quinquennat d'Emmanuel Macron, et une enquête pour faux est ouverte après la plainte de Jordan Bardella. En Ukraine, des frappes russes en plein jour font 24 morts.",
-      "stories": [
-        {
-          "id": "2026-12-03-budget-49-3-autorise",
-          "rubrique": "Budget",
-          "titre": "Budget : le Conseil des ministres autorise le 49.3, Lecornu termine ses consultations avec LFI",
-          "chapo": "Le gouvernement a délibéré mercredi sur un éventuel recours au 49.3 pour les budgets de l'État et de la Sécurité sociale. Aucun choix n'est arrêté, assure Matignon, qui reçoit ce jeudi les derniers groupes.",
-          "faits": [
-            "Le Conseil des ministres a autorisé mercredi le gouvernement à engager, s'il le décide, sa responsabilité par l'article 49.3 sur le budget de l'État et sur celui de la Sécurité sociale. « Aucun choix n'est fait, toute la boîte à outils constitutionnelle est sur la table », a déclaré le porte-parole Mathieu Lefèvre.",
-            "Les autres options restent ouvertes : un budget par ordonnances, présenté comme un « ultime recours », pour lequel un texte a été transmis au Conseil d'État, ou une loi spéciale, qui devrait être déposée avant le 19 décembre pour que les impôts puissent être perçus au 1er janvier.",
-            "Le délai de 70 jours d'examen du budget de l'État expire le 17 décembre à minuit. Le Sénat doit voter le texte le 9 décembre ; le budget de la Sécu, sans accord entre les deux chambres, revient à l'Assemblée le 7 décembre en nouvelle lecture.",
-            "Après le PS, le PCF, le RN, les Écologistes et le bloc central, Sébastien Lecornu reçoit ce jeudi les présidents des groupes du socle commun au Sénat, puis Manuel Bompard et Mathilde Panot pour LFI. Le gouvernement vise 43 milliards d'euros d'économies et un déficit de 5 % en 2027, dans une France entrée en récession."
-          ],
-          "enjeu": "Un 49.3 ouvre 24 heures pour déposer une motion de censure. Le sort du gouvernement dépend alors des socialistes et du RN, qui posent chacun leurs conditions à quatre mois et demi de la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le 49.3 comme un passage en force au service d'un budget d'austérité et appelle à la mobilisation sociale plutôt qu'aux tractations parlementaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant dépose habituellement une motion de censure à chaque 49.3, réclame une hausse des impôts sur les plus hauts revenus et patrimoines et refuse les économies sur les services publics.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Patrick Kanner (PS), président des sénateurs socialistes, juge le Premier ministre « dos au mur » et attend ses propositions avant de décider d'une censure : « nous ne sommes pas des censeurs compulsifs ».",
-              "src": "AFP et Public Sénat, 2 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement le recours au 49.3 et conditionne tout compromis à une fiscalité accrue sur les hauts patrimoines et au maintien des crédits de la transition écologique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, estime que « le scénario préférable pour le pays reste un vote classique par les deux chambres », mais dit se préparer « à tous les autres scénarios ».",
-              "src": "Le Figaro, cité par Public Sénat, 2 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'adoption rapide d'un budget, y compris par le 49.3, et plaide pour un compromis avec les socialistes afin d'éviter la censure.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'adoption d'un budget pour éviter le blocage et défend des économies sur la dépense publique plutôt que de nouveaux impôts.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Philippe Juvin (LR), rapporteur général du budget à l'Assemblée, juge le budget 2027 « insincère » sans corrections et demande de revoir à la baisse la prévision de croissance de 1 %.",
-              "src": "LCP, 30 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Sébastien Chenu (RN), qui préside les députés RN, n'exclut pas la censure si le budget passe par ordonnances ou s'il maintient la désindexation des retraites, une ligne rouge jugée « infranchissable ».",
-              "src": "AFP, 2 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement de fortes baisses d'impôts financées par des économies sur l'immigration et le train de vie de l'État, et se dit favorable à la censure d'un gouvernement issu du macronisme.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 : 49.3, ordonnances, loi spéciale… Quelle serait l'option préférable pour Sébastien Lecornu ?",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu"
-            },
-            {
-              "t": "Boursorama (AFP) – Face à l'impasse budgétaire, Lecornu n'écarte plus un « 49.3 » et le risque d'une censure",
-              "u": "https://www.boursorama.com/impots/actualites/face-a-l-impasse-budgetaire-lecornu-n-ecarte-plus-un-49-3-et-le-risque-d-une-censure-f2ece02247375a587faad79686dba39c"
-            },
-            {
-              "t": "LCP – Budget 2027 : Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
-              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01322497_000032-e1796230911264-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-03-logement-cmp-echec",
-          "rubrique": "Logement",
-          "titre": "Logement : députés et sénateurs échouent à s'entendre, le projet de loi Jeanbrun renvoyé après le budget",
-          "chapo": "La commission mixte paritaire sur le projet de loi de relance du logement s'est soldée par un échec dans la nuit de mercredi à jeudi. Le texte repartira en nouvelle lecture dans les deux chambres.",
-          "faits": [
-            "Réunis tard dans la nuit du 2 au 3 décembre, les sept députés et sept sénateurs de la commission mixte paritaire se sont partagés à 7 voix contre 7, faute de compromis sur le projet de loi de relance du logement et de décentralisation.",
-            "Le principal point de blocage portait sur un droit de veto encadré des maires sur l'attribution des logements sociaux, défendu par la droite sénatoriale et refusé par la gauche.",
-            "Les parlementaires s'étaient pourtant accordés pour supprimer l'interdiction progressive de louer les passoires thermiques, ajoutée à l'Assemblée par un amendement du RN.",
-            "Porté par le ministre du Logement, Vincent Jeanbrun, le texte vise la construction de 400 000 logements par an. Sébastien Lecornu a annoncé qu'il reviendrait en nouvelle lecture après les débats budgétaires, ce qui repousse son adoption au-delà de la fin d'année."
-          ],
-          "enjeu": "Le gouvernement espérait une adoption définitive avant la fin de l'année. Le report bouscule un calendrier parlementaire déjà chargé avant la suspension des travaux pour la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la réquisition des logements vacants, le blocage des loyers et un vaste programme public de logement social, et se méfie de tout pouvoir accru des maires sur les attributions.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement l'encadrement des loyers partout, la construction massive de logements sociaux et le maintien des obligations de rénovation thermique des logements loués.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Iñaki Echaniz (PS), député, reproche à la droite sénatoriale son intransigeance et juge la mesure sur le veto des maires « très probablement anticonstitutionnelle ».",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'interdiction progressive de louer les passoires thermiques et la priorité aux logements sociaux, et s'oppose à tout recul sur la rénovation énergétique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, annonce que le texte reviendra en nouvelle lecture après le budget et assure que le gouvernement tiendra ses engagements, notamment pour la reconstruction après les incendies en Gironde et dans les Landes.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement une relance de la construction par la simplification des normes et un rôle accru des élus locaux, tout en cherchant un compromis avec la gauche modérée.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour davantage de pouvoirs aux maires en matière d'urbanisme et d'attribution des logements, et pour un allègement des normes qui freinent la construction.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Sophie Primas (LR), sénatrice, impute l'échec au RN, accusé de s'être allié à la gauche, et parle d'un « coup dur pour les collectivités ».",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la priorité nationale dans l'attribution des logements sociaux et l'assouplissement des contraintes de rénovation thermique imposées aux propriétaires bailleurs.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement la priorité aux Français pour le logement social, la baisse des normes et la défense des petits propriétaires face aux obligations énergétiques.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Logement : échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi ?",
-              "u": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour"
-            },
-            {
-              "t": "Lyon Pôle Immo – Loi relance logement : l'échec de la commission mixte paritaire",
-              "u": "https://www.lyonpoleimmo.com/2026/12/02/96385/loi-relance-logement-lechec-de-la-commission-mixte-paritaire/"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/52909691774_d2ffb58754_k.jpg?itok=RLPEUJjc",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-03-pma-dpi-a-assemblee",
-          "rubrique": "Santé",
-          "titre": "PMA : l'Assemblée vote le dépistage chromosomique des embryons pour éviter des fausses couches",
-          "chapo": "Les députés ont adopté en première lecture une proposition de loi qui autorise, dans certains cas, le diagnostic préimplantatoire des aneuploïdies (DPI-A). Le texte doit maintenant passer au Sénat.",
-          "faits": [
-            "L'Assemblée nationale a adopté mercredi, par 121 voix contre 26 et 8 abstentions, la proposition de loi de la députée Constance de Pélichy (Liot) autorisant le DPI-A, un test qui vérifie avant implantation qu'un embryon conçu par FIV n'a pas un nombre anormal de chromosomes.",
-            "Le test n'est pas généralisé : il est ouvert notamment en cas d'échecs d'implantation ou de fausses couches répétées. Le seuil d'âge des femmes concernées sera fixé par décret, sans pouvoir descendre sous 35 ans.",
-            "Selon la rapporteure, le test ne permet d'interdire aucun transfert et sert seulement à choisir l'ordre de transfert des embryons. Les opposants redoutent une dérive eugénique et l'élimination d'embryons viables.",
-            "La ministre de la Santé, Stéphanie Rist, se dit « ouverte au débat » mais aurait préféré une expérimentation encadrée et alerte sur le manque de centres capables de réaliser ces tests. Le DPI-A est déjà autorisé en Belgique."
-          ],
-          "enjeu": "Le texte doit encore être inscrit au Sénat, alors que la rapporteure espère une adoption définitive avant la suspension des travaux fin février. Plusieurs députés préféraient attendre l'avis du Comité consultatif national d'éthique et la prochaine loi de bioéthique.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'égalité d'accès aux soins et à la PMA, pris en charge par la Sécurité sociale, et dénonce les écarts entre celles qui peuvent se soigner à l'étranger et les autres.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Ségolène Amiot (LFI) a témoigné de ses huit années de parcours de PMA, entre injections, traitements hormonaux et fausses couches. Les députés insoumis ont voté pour, selon le décompte de PoliGraph.",
-              "src": "AFP et PoliGraph, 2 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Les députés socialistes ont très largement voté le texte, par 24 voix pour et une contre, selon le décompte de PoliGraph.",
-              "src": "PoliGraph, 2 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) a raconté avoir eu recours à ce test en Belgique et a porté le sujet dans la campagne présidentielle ; les députés écologistes ont voté pour.",
-              "src": "AFP, 2 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Stéphanie Rist (Renaissance), ministre de la Santé, se dit « ouverte au débat » mais plaidait pour une expérimentation limitée ; les députés EPR ont voté pour à 18 voix contre 2.",
-              "src": "AFP et PoliGraph, 2 décembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Les députés du groupe Les Démocrates ont soutenu le texte, avec 9 voix pour et une abstention, selon le décompte de PoliGraph.",
-              "src": "PoliGraph, 2 décembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Les députés Horizons ont soutenu le texte, avec 7 voix pour et une abstention, selon le décompte de PoliGraph.",
-              "src": "PoliGraph, 2 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Anne-Laure Blin (LR) accuse le texte d'avoir des visées eugéniques, des propos qui ont suscité l'indignation sur de nombreux bancs ; une majorité des députés LR présents a voté contre.",
-              "src": "AFP et PoliGraph, 2 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Les députés RN se sont divisés : 11 pour, 17 contre et 4 abstentions, selon le décompte de PoliGraph.",
-              "src": "PoliGraph, 2 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à l'extension des techniques de procréation et de sélection des embryons, au nom de la défense de la vie et de la famille.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Boursorama (AFP) – PMA : pour éviter des fausses couches, l'Assemblée débat de l'autorisation de tests sur les embryons",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/pma-pour-eviter-des-fausses-couches-l-assemblee-debat-de-l-autorisation-de-tests-sur-les-embryons-8ec21c8e215a529007589b74f6fdf4a3"
-            },
-            {
-              "t": "franceinfo – L'Assemblée nationale adopte un texte pour autoriser dans certains cas des tests d'anomalies chromosomiques sur les embryons dans le cadre d'une PMA",
-              "u": "https://www.franceinfo.fr/societe/l-assemblee-nationale-adopte-un-texte-pour-autoriser-dans-certains-cas-des-tests-d-anomalies-chromosomiques-sur-les-embryons-dans-le-cadre-pma_8311797.html"
-            },
-            {
-              "t": "PoliGraph – Scrutin n° 10285 : proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies",
-              "u": "https://poligraph.fr/parlement/votes/2026-12-02-scrutin-10285-l-ensemble-de-la-proposition-de-loi-visant-a-autoriser"
-            }
-          ],
-          "image": {
-            "u": "https://www.boursorama.com/static/i/content/images/2/8/3/2830f75ccc914dc4cf06739c47225e71-1200x800.jpg",
-            "credit": "Boursorama (AFP)",
-            "alt": "Une proposition de loi doit être débattue à l'Assemblée nationale pour autoriser, dans certains cas, des tests d'anomalies chromosomiques sur les embryons, avant leur implantation dans le cadre d'une PMA ( AFP / LOIC VENANCE )"
-          }
-        },
-        {
-          "id": "2026-12-03-philippe-attal-presidentielle",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Présidentielle : Philippe juge le second quinquennat Macron « le plus raté », Attal se donne jusqu'à Noël pour une primaire",
-          "chapo": "Au lendemain du dîner sans issue chez Gérard Larcher, les candidats du centre et de la droite affûtent leurs arguments. Édouard Philippe prend ses distances avec le chef de l'État, Gabriel Attal présente son programme.",
-          "faits": [
-            "Interrogé par le média Le Crayon, Édouard Philippe (Horizons) a déclaré : « Je pense que malheureusement, le deuxième quinquennat d'Emmanuel Macron sera le plus raté de la Ve République. » Il a été Premier ministre de 2017 à 2020.",
-            "Le même jour, Gabriel Attal (Renaissance) a présenté à Paris 74 engagements dans un livret de 70 pages tiré à 200 000 exemplaires. Il plaide toujours pour une primaire : « Je crois qu'on a jusqu'à Noël pour décider d'un mode de départage. »",
-            "Faute de primaire, Gabriel Attal proposera en janvier une réunion des candidats opposés au RN et à LFI, pour un rassemblement « des sociaux-démocrates jusqu'à la droite républicaine ». Édouard Philippe reste le seul à refuser une primaire.",
-            "Selon LCP, Gabriel Attal est loin derrière David Lisnard et Édouard Philippe dans les sondages, au niveau de Bruno Retailleau. Le dîner organisé lundi par Gérard Larcher n'a pas permis de départager ces candidats."
-          ],
-          "enjeu": "À cinq mois du premier tour, le centre et la droite comptent plusieurs candidats sans méthode commune pour en désigner un seul. La critique du bilan d'Emmanuel Macron devient un marqueur entre anciens alliés.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos les candidats issus du macronisme et de la droite, jugés comptables des mêmes politiques libérales, et défend une candidature indépendante des appareils.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement le bilan d'Emmanuel Macron comme un échec collectif de ceux qui l'ont servi, Édouard Philippe et Gabriel Attal compris, et se pose en alternative à ce bloc.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant estime habituellement que les candidats du bloc central ne proposent pas de rupture avec la politique menée depuis 2017 et défend une candidature sociale-démocrate distincte.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement le bilan écologique et social des deux quinquennats d'Emmanuel Macron et renvoie ses anciens ministres à leur part de responsabilité.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) affirme que « les favoris d'hier ne sont plus les favoris d'aujourd'hui » et promet de défendre sa candidature « avec le même esprit de responsabilité et la même volonté de rassembler ».",
-              "src": "LCP, 2 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour l'union du centre et de la droite modérée derrière un candidat unique, et défend le bilan des réformes menées depuis 2017 auxquelles il a participé.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons), candidat à la présidentielle, estime que « le deuxième quinquennat d'Emmanuel Macron sera le plus raté de la Ve République » et refuse toujours une primaire.",
-              "src": "BFM TV et Le Crayon, 2 décembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant revendique habituellement une candidature de droite indépendante du macronisme et souhaite que le candidat commun du centre et de la droite soit désigné sur un projet clairement à droite.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement les candidats du centre et de la droite comme les héritiers du bilan d'Emmanuel Macron et se pose en seule alternance crédible.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'union des droites, de LR jusqu'au RN, et rejette toute alliance avec les héritiers du macronisme.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Présidentielle : Gabriel Attal veut un rassemblement « des sociaux-démocrates jusqu'à la droite républicaine »",
-              "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
-            },
-            {
-              "t": "Entrevue – « Le plus raté de la Ve République » : Édouard Philippe étrille le second quinquennat de Macron",
-              "u": "https://entrevue.fr/politique/le-plus-rate-de-la-ve-republique-edouard-philippe-etrille-le-second/"
-            },
-            {
-              "t": "Ouest-France – Présidentielle 2027 : le second quinquennat Macron « sera le plus raté de la Ve République », estime Édouard Philippe",
-              "u": "https://www.ouest-france.fr/politique/edouard-philippe/presidentielle-2027-le-second-quinquennat-macron-sera-le-plus-rate-de-la-ve-republique-estime-edouard-philippe-e4bc73d4-eea7-11f1-a017-cdc15e202018"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/AFP__20261202__D99B8PT__v1__HighRes__France2027PoliticsElection_0.jpg?itok=MzPb-qqu",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-03-bardella-enquete-faux",
-          "rubrique": "Justice",
-          "titre": "Écrits antisémites attribués à Bardella : le parquet de Paris ouvre une enquête pour faux après sa plainte",
-          "chapo": "Le président du RN conteste l'authenticité de messages de 2013 publiés par Mediapart et Le Monde. Sa plainte contre X a conduit le parquet à ouvrir une enquête pour faux et usage de faux.",
-          "faits": [
-            "Le parquet de Paris a ouvert une enquête pour faux et usage de faux après une plainte contre X de Jordan Bardella, reçue le 10 novembre. Elle est confiée à sa section des affaires économiques, financières et commerciales.",
-            "Le 28 septembre, Mediapart avait publié des messages tirés d'une conversation Facebook de 2013 attribués au président du RN, notamment « Les banques sont toutes détenues par des juifs », et des références répétées à Alain Soral.",
-            "Mediapart a publié début octobre une extraction des messages par Meta certifiée par huissier. Le 26 novembre, Le Monde a dit avoir obtenu la même conversation et l'avoir fait certifier « complet et non altéré ».",
-            "Jordan Bardella dénonce une « barbouzerie » et des « faux grossiers ». Une autre plainte, pour diffamation, vise Mediapart. Le site se « félicite » de l'enquête, qui permettra selon lui d'établir la « parfaite authenticité » des documents."
-          ],
-          "enjeu": "L'enquête doit trancher une question d'authenticité qui pèse sur le RN à quelques mois de la présidentielle. Chaque camp y voit une validation de sa version.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans ce type d'affaire la preuve de l'enracinement antisémite de l'extrême droite et appelle à la combattre dans la rue autant que dans les urnes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ce type de révélations comme la confirmation des racines idéologiques du RN, et estime que la normalisation du parti masque son histoire.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement que toute la lumière soit faite sur ce type d'accusations et rappelle les origines du Front national dans son opposition au RN.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à la vigilance face à l'antisémitisme et voit dans ce type d'affaire une raison de faire barrage au RN.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant laisse habituellement la justice se prononcer sur l'authenticité de documents contestés, tout en présentant le RN comme un danger pour la démocratie et la cohésion du pays.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant s'en remet habituellement à l'enquête judiciaire sur ce type de dossier et met en garde contre une banalisation de l'extrême droite.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant s'en remet habituellement à la justice sur ce type d'accusations et concentre ses critiques du RN sur son programme économique.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement toute forme d'antisémitisme et s'en remet à la justice sur l'authenticité des documents, tout en se démarquant du RN.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) conteste l'authenticité des messages, parle de « faux grossiers » et assure ne craindre « pas du tout » que l'enquête se retourne contre lui.",
-              "src": "BFM TV, cité par l'AFP, 2 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement ce type de révélations comme une campagne médiatique contre le camp national, tout en se posant en concurrent du RN sur sa droite.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Boursorama (AFP) – Écrits antisémites attribués à Bardella : enquête ouverte pour faux, après une plainte du président du RN",
-              "u": "https://www.boursorama.com/bourse/actualites/ecrits-antisemites-attribues-a-bardella-enquete-ouverte-pour-faux-apres-une-plainte-du-president-du-rn-d8b08302ac3c5a8b09c541cae34e5cb7"
-            },
-            {
-              "t": "La Libre – Enquête ouverte pour faux et usage de faux après une plainte de Bardella visant Mediapart",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/02/enquete-ouverte-pour-faux-et-usage-de-faux-apres-une-plainte-de-bardella-visant-mediapart-UYACIFXYTFDLRKCZIVVACYFBXM/"
-            },
-            {
-              "t": "franceinfo – Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux",
-              "u": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.boursorama.com/static/i/content/images/d/9/9/d99ed082d1ae87d097c0e07bd223db78-1200x800.jpg",
-            "credit": "Boursorama (AFP)",
-            "alt": "Jordan Bardella, président du Rassemblement National (RN), s'adresse aux médias lors d’une visite au commissariat de Fort-de-France, en Martinique, le 1er décembre 2026 ( AFP / Fanny Fontan )"
-          }
-        },
-        {
-          "id": "2026-12-03-ukraine-frappes-24-morts",
-          "rubrique": "International",
-          "titre": "Ukraine : 24 morts dans des frappes russes en plein jour, l'ambassade d'Allemagne touchée à Kiev",
-          "chapo": "Pour le deuxième jour consécutif, Kiev a été frappée par des drones et des missiles russes, cette fois en pleine journée. Berlin accuse Vladimir Poutine de ne pas vouloir négocier.",
-          "faits": [
-            "Les autorités ukrainiennes font état d'au moins 24 morts et plus de 90 blessés mercredi dans tout le pays, dont au moins dix à Kiev, frappée en plein jour jusque dans son centre historique, près de l'Opéra national.",
-            "À Kharkiv, deuxième ville du pays, une frappe sur la gare routière a fait six morts et plus de dix blessés en fin de matinée.",
-            "À Kiev, la façade de l'ambassade d'Allemagne a été endommagée par un drone écrasé à proximité, sans faire de blessé parmi le personnel. La veille, la résidence de l'ambassadeur britannique avait été touchée, et des missiles balistiques avaient fait cinq morts dans la capitale.",
-            "Le ministre allemand des Affaires étrangères, Johann Wadephul, dénonce la « perfidie » de Vladimir Poutine, qui « ne veut pas négocier ». Volodymyr Zelensky accuse Moscou de viser délibérément des lieux très fréquentés."
-          ],
-          "enjeu": "Ces frappes surviennent alors que Washington pousse à un accord de paix et que les ministres de l'OTAN se sont réunis à Bruxelles. Elles relancent le débat en Europe sur le soutien militaire à Kiev et la pression sur Moscou.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement l'invasion russe tout en refusant l'escalade militaire et l'alignement sur l'OTAN, et appelle à la solidarité avec les travailleurs ukrainiens et russes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement l'agression russe, appelle à un cessez-le-feu et à une solution négociée sous l'égide de l'ONU, et se montre réservé sur les livraisons d'armes à long terme.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un soutien militaire et financier sans faille à l'Ukraine, des sanctions renforcées contre la Russie et l'utilisation des avoirs russes gelés.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement fermement l'Ukraine, réclame un durcissement des sanctions, notamment énergétiques, et une défense européenne plus intégrée.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement chaque frappe sur les civils ukrainiens, soutient l'aide militaire à Kiev et défend des garanties de sécurité européennes dans tout accord de paix.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine et plaide pour une Europe plus unie et plus autonome en matière de défense face à la Russie.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un soutien militaire résolu à l'Ukraine et une hausse de l'effort de défense français et européen.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement les frappes russes, soutient l'Ukraine et insiste sur le réarmement de la France, tout en restant attentif au coût de l'aide.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement l'invasion russe mais s'oppose aux livraisons d'armes à longue portée et à l'envoi de troupes, et plaide pour une paix négociée rapidement.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une sortie rapide du conflit par la négociation et critique le coût du soutien à l'Ukraine pour les Français.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "HuffPost – Guerre en Ukraine : importants dégâts à Kiev, l'ambassade d'Allemagne endommagée",
-              "u": "https://fr.news.yahoo.com/sport/guerre-ukraine-importants-d%C3%A9g%C3%A2ts-%C3%A0-194746323.html"
-            },
-            {
-              "t": "France 24 – Ukraine : au moins 17 personnes tuées dans des frappes russes, l'ambassade d'Allemagne endommagée",
-              "u": "https://www.france24.com/fr/europe/20261202-ukraine-17-personnes-tu%C3%A9es-dans-des-frappes-russes-l-ambassade-d-allemagne-endommag%C3%A9e"
-            },
-            {
-              "t": "franceinfo – De nouvelles frappes russes ont fait au moins 24 morts en Ukraine, dont dix à Kiev",
-              "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html"
-            }
-          ],
-          "image": {
-            "u": "https://s.yimg.com/lo/mysterio/api/ae50aef0426681800a91587be5dac7b14eff3b88005bf6797ccc2087e026460f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F99954671f5260e57191b619bbf6bf716.jpg",
-            "credit": "HuffPost",
-            "alt": "Illustration de l'article de HuffPost"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Un ex-général syrien remis à la France",
-          "texte": "Bassam al-Hassan, ancien conseiller de Bachar al-Assad visé par un mandat d'arrêt français pour complicité de crimes contre l'humanité et de crimes de guerre lors des attaques chimiques d'août 2013 près de Damas, a été remis par le Liban et placé en rétention à son arrivée à Roissy mercredi.",
-          "src": {
-            "t": "Times of Israel – Assad-era Syrian general taken into custody in France over 2013 sarin gas attacks",
-            "u": "https://www.timesofisrael.com/assad-era-syrian-general-taken-into-custody-in-france-over-2013-sarin-gas-attacks/"
-          }
-        },
-        {
-          "titre": "Le Pen veut un référendum sur le principe de précaution",
-          "texte": "Devant la fédération France Industrie, Marine Le Pen a proposé de remplacer par référendum le principe de précaution, inscrit dans la Constitution depuis 2005, par un « principe de réparation ». Elle juge qu'« on est enfermés dans l'idéologie de l'écologie punitive ».",
-          "src": {
-            "t": "20 Minutes (Yahoo Actualités) – Présidentielle 2027 : sur l'environnement, Marine Le Pen veut un référendum pour supprimer le « principe de précaution »",
-            "u": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l-environnement-marine-142722650.html"
-          }
-        },
-        {
-          "titre": "Rue d'Aubagne : le procès en appel jusqu'au 19 décembre",
-          "texte": "Le procès en appel des effondrements de la rue d'Aubagne, qui ont fait huit morts à Marseille en 2018, se poursuit jusqu'au 19 décembre. Les audiences de cette semaine se penchent sur le rôle des services de l'ancien maire Jean-Claude Gaudin.",
-          "src": {
-            "t": "ici – Le procès en appel des effondrements de la rue d'Aubagne se tiendra du 2 novembre au 19 décembre 2026",
-            "u": "https://www.francebleu.fr/infos/faits-divers-justice/le-proces-en-appel-des-effondrements-de-la-rue-d-aubagne-se-tiendra-du-2-novembre-au-19-decembre-2026-4111674"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Jeu. 3 déc.",
-          "t": "Socle commun du Sénat puis LFI reçus à Matignon"
-        },
-        {
-          "d": "Jeu. 3 déc.",
-          "t": "Congrès des Régions de France"
-        },
-        {
-          "d": "3-10 déc.",
-          "t": "Élections professionnelles dans la fonction publique"
-        },
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Budget de la Sécu en nouvelle lecture à l'Assemblée"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "10-13 déc.",
-          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
-        },
-        {
-          "d": "Ven. 11 déc.",
-          "t": "L'exécutif reçoit les syndicats de la fonction publique"
-        },
-        {
-          "d": "Mar. 15 déc.",
-          "t": "Versement de la prime de Noël"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
-        },
-        {
-          "d": "Ven. 19 déc.",
           "t": "Date limite de dépôt d'une éventuelle loi spéciale"
         }
       ]
