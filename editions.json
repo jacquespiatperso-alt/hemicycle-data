@@ -1,6 +1,470 @@
 {
-  "updated": "2026-12-10T06:31:00+01:00",
+  "updated": "2026-12-11T06:30:01+01:00",
   "editions": [
+    {
+      "date": "2026-12-11",
+      "label": "Vendredi 11 décembre 2026",
+      "maj": "Mise à jour à 6 h 30",
+      "intro": "Journée budgétaire à l'Assemblée : les motions de censure sur la Sécu sont examinées ce matin, avant un nouveau 49.3 sur les recettes du budget de l'État, alourdi de 4 milliards d'économies. Jean-Luc Mélenchon est mis en cause pour des messages antisémites relayés sur ses comptes Facebook, et la Sécurité sociale selon David Lisnard divise la droite et le centre. EDF lance les six premiers EPR2. En Israël, Gadi Eisenkot succède à Benyamin Netanyahou.",
+      "stories": [
+        {
+          "id": "2026-12-11-budget-censure-secu-49-3-etat",
+          "rubrique": "Budget",
+          "titre": "Budget : la censure sur la Sécu examinée ce matin, un nouveau 49.3 attendu sur le budget de l'État",
+          "chapo": "Les députés examinent à partir de 9 h les deux motions de censure de la gauche sur le budget de la Sécurité sociale, que le RN ne votera pas. Dans la foulée, Sébastien Lecornu doit engager sa responsabilité sur les recettes du budget de l'État, alourdi de 4 milliards d'euros d'économies supplémentaires.",
+          "faits": [
+            "Deux motions de censure visent le 49.3 engagé mardi sur le budget de la Sécurité sociale : l'une déposée par des députés insoumis, écologistes et communistes, l'autre par les socialistes. Avec 574 sièges pourvus, la majorité requise est de 288 voix, alors que les quatre groupes de gauche comptent 193 députés.",
+            "Le RN a annoncé qu'il ne voterait pas ces motions, après avoir obtenu l'indexation de l'ensemble des pensions sur l'inflation ; leur rejet ne fait guère de doute.",
+            "Mercredi, le ministre de l'Économie Roland Lescure a abaissé la prévision de croissance à 0,2 % pour 2026 (contre 0,5 %) et à 0,5 % pour 2027 (contre 1 %). Jeudi, Sébastien Lecornu a annoncé 4 milliards d'euros d'économies supplémentaires pour tenir un déficit de 5 % du PIB en 2027, contre 5,4 % attendus cette année.",
+            "Le budget de l'État revient ce vendredi en nouvelle lecture à l'Assemblée, avec un 49.3 attendu sur la partie recettes. Les motions de censure correspondantes seraient examinées lundi 14 décembre ; le gouvernement vise une adoption définitive le 18 décembre.",
+            "Le gouvernement maintient le plafonnement à 1 000 euros (contre 4 439 euros) de l'abattement fiscal de 10 % des retraités, en promettant qu'aucun retraité aujourd'hui non imposable ne le deviendra. Selon Sud Radio, 43 des 47 députés LR et apparentés lui ont écrit pour demander l'abandon de la mesure."
+          ],
+          "enjeu": "La séance du matin devrait être sans surprise, mais le vrai test arrive lundi : le RN menace de censurer le budget de l'État si l'abattement des retraités n'est pas rétabli, et la contestation gagne aussi une partie de la droite. La révision de la croissance réduit encore les marges du gouvernement.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement les budgets d'austérité, dénonce le 49.3 comme un passage en force et appelle à la mobilisation des salariés plutôt qu'aux négociations parlementaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Les députés LFI et communistes, cosignataires de la première motion, y dénoncent un « macronisme crépusculaire » et un « sous-financement chronique » de la Sécurité sociale.",
+              "src": "LCP, 9 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Dans leur motion, les députés socialistes reprochent au gouvernement un budget sans « une seule mesure de justice fiscale » et réclament notamment de renforcer la surtaxe sur les grandes entreprises.",
+              "src": "LCP, 9 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Les députés écologistes cosignent avec LFI et le PCF la motion de censure qui reproche au budget de la Sécu un sous-financement chronique de la protection sociale.",
+              "src": "LCP, 9 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, juge les 4 milliards d'économies supplémentaires indispensables : c'est selon lui « le seul moyen » de ramener le déficit à 5 % ; Roland Lescure (Renaissance) prévient que faire tomber le gouvernement serait « la crise de trop ».",
+              "src": "Public Sénat, 9 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le gouvernement sur le budget, plaide pour un compromis entre les groupes et juge indispensable le redressement des comptes publics.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une baisse plus marquée des dépenses publiques et la stabilité institutionnelle, et refuse en principe de s'associer à une censure qui priverait le pays de budget.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "43 des 47 députés LR et apparentés, dont Laurent Wauquiez et Michel Barnier, ont écrit à Sébastien Lecornu pour lui demander de renoncer au plafonnement de l'abattement fiscal des retraités.",
+              "src": "Sud Radio, 11 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Le RN ne votera pas les motions sur la Sécu ; Jean-Philippe Tanguy (RN) prévient toutefois que « si le gouvernement ne revoit pas sa copie », son groupe se garde « le droit de le censurer » sur le budget de l'État.",
+              "src": "Sud Radio, 11 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le niveau des prélèvements et des dépenses publiques, réclame des économies sur l'immigration et le train de vie de l'État, et appelle à censurer les budgets du gouvernement.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio – Budget : Lecornu devrait franchir une première haie mais reste menacé sur le budget de l'État",
+              "u": "https://www.sudradio.fr/societe/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-letat"
+            },
+            {
+              "t": "LCP – Motions de censure sur le budget de la Sécu : date d'examen, conditions pour renverser le gouvernement, scénarios possibles",
+              "u": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le"
+            },
+            {
+              "t": "Public Sénat – Le ministre de l'Économie annonce une prévision de croissance en baisse à 0,2 % en 2026 et 0,5 % en 2027",
+              "u": "https://www.publicsenat.fr/actualites/economie/le-ministre-de-leconomie-annonce-une-prevision-de-croissance-en-baisse-a-02-en-2026-et-05-en-2027"
+            },
+            {
+              "t": "franceinfo – Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
+              "u": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html"
+            },
+            {
+              "t": "Public Sénat – Budget 2027 : le calendrier final des dernières séances au Parlement",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-melenchon-facebook-antisemitisme",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon : LFI plaide des « erreurs »",
+          "chapo": "Selon une enquête de Mediapart, deux comptes Facebook du candidat insoumis ont partagé depuis l'été une demi-douzaine de publications antisémites ou complotistes. LFI met en cause des erreurs de modérateurs, une explication contestée jusque dans la gauche.",
+          "faits": [
+            "Mediapart a révélé mercredi soir qu'environ six publications problématiques avaient été relayées par deux comptes Facebook de Jean-Luc Mélenchon ; la plupart ont été rapidement supprimées, mais certaines étaient encore en ligne jeudi.",
+            "Le cas principal date du 28 septembre : une publication du pape Léon XIV sur Gaza a été partagée avec, au-dessus, un texte antisémite de son auteur initial, resté en ligne environ neuf heures. D'autres partages concernent notamment une publication de François Asselineau (UPR) et un entretien de Laurent Ozon sur TV Libertés.",
+            "L'équipe du candidat attribue ces partages à des erreurs de manipulation de modérateurs bénévoles ou professionnels, affirme qu'« aucune de ces erreurs n'était malveillante » et dit avoir pris des mesures.",
+            "Jean-Luc Mélenchon s'est dit « triste » de voir Mediapart relayer, selon lui, une campagne d'accusation d'antisémitisme ; il devait s'exprimer jeudi soir sur sa chaîne YouTube."
+          ],
+          "enjeu": "L'affaire tombe alors que les adhérents écologistes votent jusqu'à dimanche sur un accord avec LFI et le ralliement à la candidature de Jean-Luc Mélenchon. Elle relance le débat sur l'antisémitisme dans la campagne, quelques semaines après les écrits attribués à Jordan Bardella.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l'antisémitisme comme le racisme, tout en refusant que la critique de la politique israélienne soit assimilée à de l'antisémitisme ; il se tient à distance de la campagne de LFI.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Manuel Bompard (LFI) juge « atterrant » que des erreurs soient présentées comme des partages volontaires et dénonce « une nouvelle campagne de dénigrement » contre LFI et son candidat.",
+              "src": "LCP et Euronews, 10 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Boris Vallaud (PS), président du groupe socialiste à l'Assemblée, ironise sur un antisémitisme « accidentel » et affirme que « la gauche, ça ne sera jamais ça ».",
+              "src": "LCP, 10 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) assure que son parti restera « très exigeant et vigilant » sur l'antisémitisme ; Yannick Jadot (Les Écologistes) dénonce de son côté un antisémitisme d'extrême droite relayé par Jean-Luc Mélenchon.",
+              "src": "LCP, 10 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Jean-René Cazeneuve (Renaissance) conteste la thèse de l'erreur : « 1 erreur, pourquoi pas. 6 erreurs, c'est un aveu. »",
+              "src": "LCP, 10 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant fait habituellement de la lutte contre l'antisémitisme une exigence républicaine et critique les ambiguïtés qu'il reproche à LFI sur ce sujet.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Nathalie Loiseau (Horizons) estime que l'antisémitisme « n'est pas une erreur, mais une faute » ; Charlotte Parmentier-Lecocq (Horizons), porte-parole d'Édouard Philippe, souhaite que ses électeurs voient « la haine et la violence qu'il propage ».",
+              "src": "LCP, 10 décembre 2026"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant accuse habituellement LFI de complaisance envers l'antisémitisme et appelle les autres partis de gauche à rompre toute alliance avec Jean-Luc Mélenchon.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement à LFI d'entretenir un antisémitisme lié au conflit au Proche-Orient et se présente comme un rempart, tout en étant lui-même mis en cause par les écrits attribués à Jordan Bardella.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant accuse habituellement LFI d'antisémitisme et de complaisance avec l'islamisme, et fait de l'opposition à Jean-Luc Mélenchon un axe de sa campagne.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "RTBF – Des publications antisémites et complotistes sur les réseaux de Jean-Luc Mélenchon : « des erreurs » se défend LFI",
+              "u": "https://www.rtbf.be/article/des-publications-antisemites-et-complotistes-sur-les-reseaux-de-jean-luc-melenchon-des-erreurs-se-defend-lfi-11828039"
+            },
+            {
+              "t": "LCP – Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites",
+              "u": "https://lcp.fr/actualites/mediapart-accuse-les-comptes-facebook-de-jean-luc-melenchon-d-avoir-partage-des"
+            },
+            {
+              "t": "Euronews – Des posts antisémites relayés sur les comptes de Jean-Luc Mélenchon, LFI plaide des « erreurs » de partage",
+              "u": "https://fr.euronews.com/2026/12/10/des-posts-antisemites-relayes-sur-les-comptes-de-jean-luc-melechon-lfi-plaide-des-erreurs-"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-lisnard-securite-sociale-concurrence",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Sécurité sociale : la « mise en concurrence » prônée par David Lisnard fait débat jusque dans son camp",
+          "chapo": "Le candidat de Nouvelle Énergie, que certains sondages placent désormais en troisième position, évoque une mise en concurrence de l'assurance maladie sur le modèle néerlandais. Ses concurrents du centre et de la droite prennent leurs distances.",
+          "faits": [
+            "David Lisnard, maire de Cannes et candidat de Nouvelle Énergie, défend une « mise en concurrence, pas une suppression » de la Sécurité sociale, en s'inspirant du système néerlandais d'assureurs privés encadrés.",
+            "Son programme officiel n'est attendu qu'en janvier ; son porte-parole Thomas Elexhauser indique qu'il n'y a « pas de position affirmée à date », tandis que le député Guillaume Kasbarian, qui le soutient, parle d'une liberté de choix et non d'une privatisation.",
+            "Aux Pays-Bas, selon un rapport du Sénat de 2024, une vingtaine d'assureurs privés se partagent le marché, quatre couvrant 84 % de la population, avec une franchise obligatoire de 385 euros et une prime moyenne d'environ 150 euros par mois.",
+            "Interrogé jeudi, David Lisnard a par ailleurs assuré ne « croire absolument pas » à ce que porte le Rassemblement national, et exclu de gouverner avec Marine Le Pen."
+          ],
+          "enjeu": "Porté par sa percée dans les sondages, David Lisnard devient la cible de ses concurrents, qui font de la Sécurité sociale une ligne de partage. Le débat oppose une réforme libérale du financement de la santé à la défense du modèle de 1945.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une Sécurité sociale intégralement publique, financée par les cotisations et gérée par les salariés, et dénonce toute ouverture aux assureurs privés.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le principe du 100 % Sécu, avec un remboursement intégral des soins par l'assurance maladie, et dénonce toute privatisation de la protection sociale.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Olivier Faure (PS) prévient que les Français n'accepteront pas « que l'on détruise une par une » les conquêtes sociales héritées du Front populaire, en réponse au programme libéral de David Lisnard.",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une Sécurité sociale publique et solidaire, et s'oppose à l'entrée des assureurs privés, accusée d'accroître les inégalités d'accès aux soins.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la Sécurité sociale publique tout en appelant à des réformes de son financement et à la maîtrise des dépenses de santé.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) critique la mise en concurrence avec des assureurs privés, qui menacerait selon lui les fondements de la société, et met en garde contre « l'ultralibéralisme ».",
+              "src": "LCP, 10 décembre 2026 ; BFMTV, 6 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) affirme ne pas vouloir « casser la Sécurité sociale ».",
+              "src": "LCP, 10 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) assure qu'il ne propose pas de « privatiser la Sécurité sociale » et dit avoir « des différences » avec David Lisnard, dont il se dit pourtant proche.",
+              "src": "LCP, 10 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant se pose habituellement en défenseur de la Sécurité sociale et des retraités face aux projets libéraux, tout en réclamant des économies sur la fraude sociale et l'aide médicale d'État.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une baisse des prélèvements et des économies ciblées sur la fraude et les étrangers, plutôt qu'une refonte du système d'assurance maladie.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Présidentielle 2027 : David Lisnard veut-il ou non privatiser la Sécurité sociale ?",
+              "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
+            },
+            {
+              "t": "DH (AFP) – Présidentielle : haro sur le libéral Lisnard, propulsé troisième homme",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
+            },
+            {
+              "t": "Ouest-France – Présidentielle 2027 : « Je ne crois absolument pas » à ce que porte le Rassemblement national, assure David Lisnard",
+              "u": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-compte-reclamer-4-milliards-deconomies-supplementaires-a-ses-ministres-a3148205-a723-445c-bc9c-27ae86903dae"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-edf-epr2-decision-investissement",
+          "rubrique": "Énergie",
+          "titre": "Nucléaire : EDF donne son feu vert final aux six premiers EPR2, premier réacteur à Penly en 2038",
+          "chapo": "Deux jours après l'annonce de huit réacteurs supplémentaires par Emmanuel Macron, le conseil d'administration d'EDF a approuvé jeudi la décision finale d'investissement pour les six premiers EPR2, sous réserve de l'accord définitif de Bruxelles sur le financement.",
+          "faits": [
+            "Le conseil d'administration d'EDF a approuvé à l'unanimité, jeudi 10 décembre, la décision finale d'investissement pour six EPR2 : deux à Penly (Seine-Maritime), deux à Gravelines (Nord) et deux au Bugey (Ain). Il a aussi autorisé les études pour huit réacteurs supplémentaires.",
+            "Le devis s'élève à 72,8 milliards d'euros aux prix de 2020. EDF maintient une mise en service du premier réacteur de Penly en 2038, puis des suivants tous les 12 à 18 mois.",
+            "Le financement repose sur un prêt de la Caisse des dépôts couvrant environ 60 % du devis, garanti par l'État, à taux nul pendant la construction puis à 3 %, et sur un contrat pour différence de 40 ans avec un prix de référence d'environ 100 euros le mégawattheure.",
+            "La décision reste suspendue à l'autorisation formelle de la Commission européenne pour ces aides, et la garantie de l'État doit encore être votée dans la loi de finances pour 2027."
+          ],
+          "enjeu": "Le programme entre dans sa phase industrielle, mais son financement dépend encore de Bruxelles et d'un budget 2027 dont l'adoption n'est pas acquise. Coût et délais, après les dérives de Flamanville, restent au cœur du débat.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement une politique énergétique jugée dictée par les grands groupes et le marché ; une partie de ses composantes réclame la sortie du nucléaire et un service public de l'énergie sous contrôle des salariés.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Maxime Laisney (LFI) parle d'une « saison 2 du fiasco de Flamanville » et assure que LFI mettra fin au programme EPR2 si elle arrive au pouvoir.",
+              "src": "L'Insoumission, 8 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un mix associant la prolongation du parc existant et un fort développement des renouvelables, en insistant sur la maîtrise des coûts et le contrôle du Parlement sur les grands choix énergétiques.",
+              "src": ""
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) conteste le financement des nouveaux EPR2, met en cause leur coût et les délais des chantiers et juge l'éolien et le solaire plus rapides à déployer.",
+              "src": "LCI via L'EnerGeek, 9 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la relance du nucléaire engagée depuis 2022, présentée comme un levier de souveraineté énergétique, de compétitivité et de décarbonation, en complément des renouvelables.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement un mix associant nucléaire et renouvelables, tout en demandant de la vigilance sur le coût pour les finances publiques et sur l'information du Parlement.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une relance ambitieuse du nucléaire, avec de nouveaux EPR en plus des six déjà prévus, sans renoncer aux renouvelables.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la construction de nouveaux réacteurs et la prolongation du parc, et reproche aux gouvernements passés d'avoir tardé, notamment avec la fermeture de Fessenheim.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la construction de nouveaux EPR et la modernisation du parc, financées en partie par la fin des aides à l'éolien, auquel il est hostile.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement un vaste programme nucléaire au nom de l'indépendance nationale et réclame l'arrêt du développement de l'éolien.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "L'EnerGeek – Six EPR2 : EDF approuve l'investissement sous condition d'un feu vert européen",
+              "u": "https://lenergeek.com/2026/12/11/edf-epr2-six-reacteurs-investissement-10-decembre-2026/"
+            },
+            {
+              "t": "Ouest-France – Nucléaire : la Commission européenne valide 70 milliards d'aides aux six premiers réacteurs EPR 2, Emmanuel Macron en annonce huit de plus",
+              "u": "https://ouest-france.fr/environnement/nucleaire/nucleaire-la-commission-europeenne-valide-70-milliards-daides-aux-six-premiers-reacteurs-epr-2-emmanuel-macron-en-annonce-huit-de-plus-eaf1b268-f2e5-11f1-9da8-b471bf7a4477"
+            },
+            {
+              "t": "EDF – Le conseil d'administration d'EDF autorise la décision finale d'investissement pour les six premiers réacteurs du programme EPR2",
+              "u": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs"
+            },
+            {
+              "t": "L'EnerGeek – Huit nouveaux EPR2 : Marine Tondelier conteste leur financement",
+              "u": "https://lenergeek.com/2026/12/09/huit-epr2-financement-calendrier-marine-tondelier-lci/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-11-israel-eisenkot-premier-ministre",
+          "rubrique": "International",
+          "titre": "Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahou",
+          "chapo": "La Knesset a accordé jeudi sa confiance au gouvernement minoritaire de l'ancien chef d'état-major, par 58 voix contre 50. Benyamin Netanyahou devient chef de l'opposition ; Emmanuel Macron appelle à un « nouveau chapitre » des relations franco-israéliennes.",
+          "faits": [
+            "Le Parlement israélien a investi jeudi 10 décembre le gouvernement de Gadi Eisenkot, 66 ans, par 58 voix contre 50. Sa coalition, de la gauche à la droite nationaliste en passant par le parti ultra-orthodoxe Judaïsme unifié de la Torah, n'atteint pas la majorité de 61 sièges.",
+            "Le gouvernement s'appuie sur le soutien extérieur du parti arabe Raam, dont les huit députés ont voté pour ; quatre élus de la coalition et l'ancien Premier ministre Naftali Bennett ont voté contre.",
+            "Gadi Eisenkot promet une commission d'enquête sur les attaques du 7 octobre 2023 dans les prochaines semaines, l'abrogation de lois de la réforme judiciaire et une nouvelle stratégie face au programme nucléaire iranien d'ici cinq mois.",
+            "Benyamin Netanyahou a prédit un effondrement rapide de la coalition. Emmanuel Macron a adressé ses « chaleureuses félicitations », comme Friedrich Merz et Ursula von der Leyen."
+          ],
+          "enjeu": "L'alternance ouvre une fenêtre pour relancer les relations entre Israël, la France et l'Union européenne, abîmées ces dernières années. Mais la fragilité de la coalition et la place des partis arabes pèseront sur sa capacité à agir, notamment à Gaza.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la politique israélienne envers les Palestiniens, quel que soit le gouvernement, et soutient les mobilisations de solidarité avec Gaza.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant estime habituellement qu'un changement de Premier ministre ne suffit pas, réclame des sanctions contre Israël et la fin de la colonisation, et soutient la reconnaissance pleine de l'État de Palestine.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la solution à deux États, soutient la reconnaissance de la Palestine et appelle à la fin de la colonisation, tout en affirmant la sécurité d'Israël.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit international, réclame des sanctions contre la colonisation et la protection des civils, et soutient la solution à deux États.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la ligne de l'exécutif : sécurité d'Israël, reconnaissance de l'État de Palestine, solution à deux États et relance d'un processus politique.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la diplomatie française en faveur de deux États et voit dans toute alternance une occasion de relancer le dialogue.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la sécurité d'Israël et la solution à deux États, en insistant sur la lutte contre le Hamas et la menace iranienne.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l'accent sur la sécurité d'Israël et la lutte contre le terrorisme, et a critiqué la reconnaissance de l'État de Palestine par la France.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la lutte contre l'islamisme et le Hamas, se dit attaché à la sécurité d'Israël et a jugé prématurée la reconnaissance de l'État de Palestine.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant affiche habituellement un soutien marqué à Israël face au Hamas et à l'Iran, et rejette la reconnaissance de l'État de Palestine.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "L'essentiel – Gadi Eisenkot devient Premier ministre d'Israël après un vote de confiance",
+              "u": "https://www.lessentiel.lu/fr/story/proche-orient-gadi-eisenkot-nouveau-premier-ministre-d-israel-103683129"
+            },
+            {
+              "t": "franceinfo – Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot",
+              "u": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html"
+            },
+            {
+              "t": "JNS – Knesset approves Eisenkot government, ousting Netanyahu",
+              "u": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "« Quoi qu'il m'arrive, merci » : Lecornu entretient le suspense",
+          "texte": "Devant le Sénat, mercredi, avant le vote du budget de l'État, Sébastien Lecornu a conclu par cette formule qui a nourri les spéculations sur son avenir à Matignon. Il a aussi promis un geste sur la CSG et ouvert la discussion sur le FCTVA des collectivités.",
+          "src": {
+            "t": "Public Sénat – Budget 2027 : « Quoi qu'il m'arrive, merci »… Sébastien Lecornu laisse planer le suspense sur son avenir à Matignon",
+            "u": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-quoi-quil-marrive-merci-sebastien-lecornu-laisse-planer-le-suspense-sur-son-avenir-a-matignon"
+          }
+        },
+        {
+          "titre": "Le PIB a reculé de 0,2 % au troisième trimestre",
+          "texte": "Ce recul mesuré par l'Insee explique la révision des prévisions du gouvernement : 0,2 % de croissance en 2026 et 0,5 % en 2027. Roland Lescure maintient l'objectif d'un déficit à 5 % du PIB l'an prochain.",
+          "src": {
+            "t": "Public Sénat – Le ministre de l'Économie annonce une prévision de croissance en baisse",
+            "u": "https://www.publicsenat.fr/actualites/economie/le-ministre-de-leconomie-annonce-une-prevision-de-croissance-en-baisse-a-02-en-2026-et-05-en-2027"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Ven. 11 déc.",
+          "t": "Motions de censure sur le budget de la Sécu à 9 h ; nouvelle lecture du budget de l'État à l'Assemblée, 49.3 attendu sur les recettes"
+        },
+        {
+          "d": "11-13 déc.",
+          "t": "Vote des adhérents écologistes sur l'accord avec LFI (jusqu'à dimanche 9 h)"
+        },
+        {
+          "d": "Sam. 12 déc.",
+          "t": "Appel à manifester à Paris contre la chaîne CNews"
+        },
+        {
+          "d": "Dim. 13 déc.",
+          "t": "Meeting de David Lisnard à Lyon"
+        },
+        {
+          "d": "Lun. 14 déc.",
+          "t": "Motions de censure sur les recettes du budget de l'État et sur la seconde partie du budget de la Sécu"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Conseil européen à Bruxelles ; nouvelle lecture du budget de la Sécu au Sénat ; manifestation agricole à Bruxelles"
+        },
+        {
+          "d": "Ven. 18 déc.",
+          "t": "Adoption définitive des budgets visée par le gouvernement"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "label": "Jeudi 10 décembre 2026",
@@ -3161,622 +3625,6 @@
         {
           "d": "Ven. 11 déc.",
           "t": "L'exécutif reçoit les syndicats de la fonction publique"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
-        },
-        {
-          "d": "Sam. 19 déc.",
-          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "label": "Vendredi 4 décembre 2026",
-      "maj": "Mise à jour à 6 h 28",
-      "intro": "La Nation rend hommage ce matin aux Invalides aux victimes de l'attentat raciste de Trappes, sur fond de polémique autour de la présence du RN. Sébastien Lecornu achève ses consultations budgétaires, LFI promettant la censure en cas de 49.3. À gauche, Karim Bouamrane rallie Raphaël Glucksmann tandis que l'appel de Mathilde Panot aux jeunes fait polémique. L'Assemblée vote un texte sur la réparation de l'esclavage, 2026 s'impose comme l'année la plus chaude en France, et le Danemark rejoint la dissuasion avancée française.",
-      "stories": [
-        {
-          "id": "2026-12-04-trappes-hommage-national",
-          "rubrique": "Société",
-          "titre": "Attentat raciste de Trappes : hommage national aux Invalides, les victimes contestent la présence du RN",
-          "chapo": "Sébastien Lecornu préside ce vendredi à 10 heures l'hommage de la Nation aux victimes de l'attentat du 23 octobre dans les Yvelines. Des victimes et leurs proches demandent que le Rassemblement national n'y soit pas représenté ; le parti maintient sa venue.",
-          "faits": [
-            "Le 23 octobre, un homme a ouvert le feu depuis sa voiture à Trappes puis à La Verrière (Yvelines). Pengo Bossio Wangi, 26 ans, a été tué et sept personnes blessées, dont une enfant de 12 ans.",
-            "Le suspect, Kévin T., 39 ans, a été mis en examen le 29 octobre par un juge antiterroriste pour assassinat et tentatives d'assassinat en relation avec une entreprise terroriste, avec la circonstance aggravante de racisme. Il a reconnu avoir visé des personnes selon leur origine ou leur religion, d'après le parquet national antiterroriste.",
-            "La cérémonie a lieu dans la cour d'honneur des Invalides, à la demande d'Emmanuel Macron, et la date a été fixée avec la famille de la victime.",
-            "Jeudi, huit avocats représentant quinze victimes et proches ont demandé le « retrait de toute représentation » du RN, dénonçant une « récupération politique ». Certaines victimes ont annoncé qu'elles ne viendraient pas. Le RN sera représenté par la sénatrice Edwige Diaz et le député Kévin Mauvieux."
-          ],
-          "enjeu": "La cérémonie doit afficher l'unité nationale face à un attentat visant des personnes pour leur origine. La polémique sur la présence du RN, à quatre mois et demi de la présidentielle, oppose le respect de la volonté des victimes à la place des partis représentés au Parlement.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le racisme comme produit d'un climat politique qu'il attribue à l'extrême droite et appelle à la mobilisation antiraciste dans la rue plutôt qu'aux cérémonies officielles.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en cause la responsabilité de l'extrême droite dans la diffusion des discours de haine et soutient les familles de victimes qui refusent la présence du RN.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Karim Bouamrane (PS), maire de Saint-Ouen, juge « scandaleuse » l'invitation du RN à l'hommage national et dit se ranger derrière la demande des victimes.",
-              "src": "Ouest-France, 3 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une lutte renforcée contre le racisme et l'extrême droite violente, et appelle à respecter la parole des victimes dans l'organisation des hommages.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le caractère républicain des hommages nationaux, ouverts à l'ensemble des forces représentées au Parlement, tout en condamnant le racisme et l'antisémitisme.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur l'unité nationale lors des hommages aux victimes et appelle à éviter toute polémique partisane autour de ces cérémonies.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant l'autorité de l'État et l'unité de la Nation face au terrorisme, quelle qu'en soit la motivation, et refuse l'exploitation politique des drames.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement tout terrorisme et insiste sur la fermeté pénale, en défendant le caractère républicain et rassembleur des hommages nationaux.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) maintient la présence de son parti : « La République ne peut pas être à la carte ». Le député Philippe Ballard (RN) regrette une polémique quand « l'heure devrait être au recueillement ».",
-              "src": "BFMTV et Ouest-France, 3 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement les violences tout en dénonçant leur utilisation contre la droite nationale, et rejette l'idée d'un lien entre ses discours et les passages à l'acte.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Hommage national aux victimes de l'attentat raciste de Trappes : le RN confirme sa présence, le maire de Saint-Ouen dénonce « un scandale »",
-              "u": "https://www.ouest-france.fr/faits-divers/attentat/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-le-rn-confirme-sa-presence-le-maire-de-saint-ouen-denonce-un-scandale-42910318-ef06-11f1-abac-4b71c6510ef6"
-            },
-            {
-              "t": "Ouest-France – « Le RN n'a pas sa place à l'hommage national », selon des victimes de l'attentat raciste de Trappes",
-              "u": "https://www.ouest-france.fr/faits-divers/attentat/le-rn-na-pas-sa-place-a-lhommage-national-ce-vendredi-selon-des-victimes-de-lattentat-raciste-de-trappes-a5949b60-ef6e-11f1-abac-4b71c6510ef6"
-            },
-            {
-              "t": "DH (AFP) – Attentat raciste dans les Yvelines : l'assaillant mis en examen à Paris et écroué",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/10/29/attentat-raciste-dans-les-yvelines-lassaillant-mis-en-examen-a-paris-et-ecroue-UBYVODLS4RD33ILKYQQBMOXV5M/"
-            },
-            {
-              "t": "Yahoo Actualités (20 Minutes) – Attentat raciste de Trappes : l'hommage national aux victimes aura lieu le 4 décembre",
-              "u": "https://fr.news.yahoo.com/sport/attentat-raciste-trappes-l-hommage-164200405.html"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTgxYjk1MWM0OGU5NmUwM2UyZjJiNDI5NTVlNTg2ZWM?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1e1aeda2a342758de98ff267469373a5672583d7f9ba4fb581624f7a48944ef7",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-04-budget-consultations-lfi-censure",
-          "rubrique": "Budget",
-          "titre": "Budget : fin des consultations à Matignon, LFI promet la censure en cas de 49.3",
-          "chapo": "Attendue jeudi à Matignon pour le dernier rendez-vous, La France insoumise a fixé ses conditions : sans effort supplémentaire des grandes fortunes et des multinationales, elle censurera. Le gouvernement maintient la stabilité fiscale et l'objectif de 5 % de déficit.",
-          "faits": [
-            "Sébastien Lecornu devait achever jeudi sa semaine de consultations des forces politiques, en recevant les présidents des groupes du socle commun au Sénat puis La France insoumise, après le PS, le PCF, le RN, les Écologistes et le bloc central.",
-            "Avant ce rendez-vous, Mathilde Panot a prévenu sur franceinfo que la censure serait la seule option de son groupe si le gouvernement refusait de nouvelles recettes sur les plus grandes fortunes et les multinationales. LFI réclame aussi des hausses de salaires, le dégel du point d'indice et un blocage des prix.",
-            "Le porte-parole du gouvernement, Mathieu Lefèvre, a défendu sur franceinfo « la stabilité fiscale » et « un déficit public ramené à 5 % du produit intérieur brut » en 2027, et écarté toute négociation avec le RN.",
-            "Selon BFMTV, Matignon a écrit aux organisations agricoles : en cas de 49.3, les amendements du plan d'urgence agricole seraient intégrés au texte final. Le Sénat vote le budget de l'État le 9 décembre ; le délai d'examen expire le 17 décembre à minuit."
-          ],
-          "enjeu": "Avec LFI décidée à censurer, l'issue d'un éventuel 49.3 dépend surtout des socialistes et du RN. Le gouvernement doit choisir dans les prochains jours entre ce passage en force, une loi spéciale ou des ordonnances.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement tout budget d'austérité, dénonce le 49.3 comme un déni démocratique et appelle les salariés à se mobiliser plutôt qu'à attendre une censure parlementaire.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Mathilde Panot (LFI) prévient que la censure sera la seule option de son groupe si le gouvernement ne taxe pas davantage les grandes fortunes et les multinationales, et rappelle que LFI censure après chaque 49.3.",
-              "src": "franceinfo, 3 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Patrick Kanner (PS), président des sénateurs socialistes, attend les propositions du Premier ministre avant de trancher sur la censure : « nous ne sommes pas des censeurs compulsifs ».",
-              "src": "Public Sénat, 2 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement le recours au 49.3 et conditionne tout compromis budgétaire à une fiscalité accrue sur les hauts patrimoines et au maintien des crédits de la transition écologique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Mathieu Lefèvre (Renaissance), porte-parole du gouvernement, défend « la stabilité fiscale » et un déficit ramené à 5 % du PIB, et exclut toute négociation avec le Rassemblement national.",
-              "src": "franceinfo, 3 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour l'adoption rapide d'un budget, y compris par le 49.3, et pour un compromis avec les socialistes sur la justice fiscale afin d'éviter la censure.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la réduction du déficit par la baisse des dépenses publiques, refuse les hausses d'impôts et soutient l'adoption du budget pour garantir la stabilité.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un budget centré sur les économies de dépenses, s'oppose aux nouvelles taxes et refuse la censure tant que les hausses d'impôts sont écartées.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant conditionne habituellement son vote sur la censure au pouvoir d'achat et au refus des hausses d'impôts, et réclame des économies sur l'immigration et le train de vie de l'État.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement un budget jugé trop dépensier, réclame des baisses massives d'impôts et de dépenses sociales et soutient le principe d'une censure du gouvernement.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 : Sébastien Lecornu prêt à avoir recours au 49.3",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-pret-a-avoir-recours-au-49-3"
-            },
-            {
-              "t": "LCP – Budget 2027 : Sébastien Lecornu prêt à recourir au 49.3",
-              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182"
-            },
-            {
-              "t": "Public Sénat – Nouveau 49.3 pour le budget ? « Nous ne sommes pas des censeurs compulsifs », déclare Patrick Kanner",
-              "u": "https://www.publicsenat.fr/actualites/politique/nouveau-49-3-pour-le-budget-nous-ne-sommes-pas-des-censeurs-compulsifs-declare-patrick-kanner"
-            },
-            {
-              "t": "Politique Matin – Mathilde Panot sur franceinfo brandit la censure sur le budget",
-              "u": "https://www.politiquematin.fr/mathilde-panot-franceinfo-budget-2027-censure-3-decembre-2026"
-            },
-            {
-              "t": "Politique Matin – Mathieu Lefèvre sur franceinfo maintient le cap du budget 2027",
-              "u": "https://www.politiquematin.fr/mathieu-lefevre-franceinfo-budget-2027-stabilite-fiscale-deficit-3-decembre-2026"
-            },
-            {
-              "t": "NosParlementaires – Vote du budget 2027 : toutes les dates jusqu'au 17 décembre",
-              "u": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01321952_000073-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-04-presidentielle-bouamrane-panot",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Présidentielle : Bouamrane rallie Glucksmann, l'appel de Panot aux jeunes fait polémique",
-          "chapo": "À gauche, le maire PS de Saint-Ouen renonce à sa candidature et soutient le candidat PS-Place publique. Chez LFI, l'appel de Mathilde Panot à convaincre parents et grands-parents de voter Mélenchon déclenche une salve de critiques.",
-          "faits": [
-            "Karim Bouamrane, maire PS de Saint-Ouen, candidat déclaré depuis juin, a annoncé jeudi sur BFMTV qu'il retirait sa candidature pour soutenir Raphaël Glucksmann, qu'il juge « le meilleur candidat pour incarner la social-démocratie ». Un sondage OpinionWay le créditait de moins de 1 % des intentions de vote.",
-            "Il appelle François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre la campagne de Raphaël Glucksmann, qui tient un meeting dimanche à Paris.",
-            "En meeting à Besançon le 1er décembre, Mathilde Panot (LFI) a invité les militants à un « travail de conviction » auprès de leurs proches. Elle a confirmé jeudi sur franceinfo : « Oui, j'appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents ».",
-            "Les adhérents des Écologistes voteront du 10 au 13 décembre sur l'accord de coalition conclu le 30 novembre avec LFI, qui réserve 95 circonscriptions législatives aux Écologistes."
-          ],
-          "enjeu": "La gauche reste partagée entre deux pôles, Glucksmann d'un côté, Mélenchon et les Écologistes de l'autre. La polémique autour de LFI alimente le débat sur les méthodes de campagne à quatre mois et demi du premier tour.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ses propres candidatures, refuse les alliances avec la social-démocratie et appelle à construire un parti des travailleurs indépendant des partis de gouvernement.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Manuel Bompard (LFI) défend Mathilde Panot, assure qu'elle n'a jamais appelé à « rompre des liens familiaux » pour des désaccords politiques et dénonce une couverture médiatique partiale.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Karim Bouamrane (PS) retire sa candidature et soutient Raphaël Glucksmann, en souhaitant que « tout soit rassemblé » pour que la social-démocratie accède au pouvoir.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Benoît Biteau (Les Écologistes), député, défend l'accord avec LFI soumis aux adhérents : « On n'a pas d'autres choix que d'avancer vers une coalition de toute la gauche ».",
-              "src": "RFI, 3 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Mathieu Lefèvre (Renaissance), porte-parole du gouvernement, se dit choqué par les propos de Mathilde Panot et dénonce une « police de la pensée » et un « chantage affectif » chez LFI.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à un rassemblement du centre autour d'un candidat commun et met en garde contre la polarisation entre la gauche radicale et l'extrême droite.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la candidature d'Édouard Philippe comme seule alternative crédible aux extrêmes et refuse le principe d'une primaire avec la droite.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement LFI comme une force de division et appelle la droite et le centre à s'organiser pour offrir une alternative au duel annoncé entre les extrêmes.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) juge « humainement terrifiants » les propos de Mathilde Panot, dont elle a relayé un extrait.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Sarah Knafo (Reconquête), eurodéputée, dénonce une « nouvelle méthode » de LFI et une « dérive sectaire ».",
-              "src": "LCP, 3 décembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
-              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
-            },
-            {
-              "t": "LCP – Malgré la polémique, Mathilde Panot appelle vraiment les enfants à convaincre leurs proches",
-              "u": "https://lcp.fr/actualites/malgre-la-polemique-mathilde-panot-appelle-vraiment-les-enfants-a-convaincre-leurs"
-            },
-            {
-              "t": "Public Sénat – Accord LFI-Écologistes : « C'est un renoncement de l'idéal européen pour les écologistes », juge Carole Delga",
-              "u": "https://www.publicsenat.fr/actualites/politique/accord-lfi-ecologistes-cest-un-renoncement-de-lideal-europeen-pour-les-ecologistes-juge-carole-delga"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01313628_000043-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-04-esclavage-reparation-haiti",
-          "rubrique": "Société",
-          "titre": "Esclavage : l'Assemblée vote un texte sur la réparation et la dette imposée à Haïti",
-          "chapo": "Adoptée sans voix contre lors de la journée réservée aux écologistes, la proposition de loi de Steevy Gustave crée deux comités, l'un sur les préjudices de la traite et de l'esclavage, l'autre sur la rançon imposée à Haïti en 1825.",
-          "faits": [
-            "Les députés ont adopté jeudi en première lecture la proposition de loi « visant à la réparation des préjudices résultant de la traite et de l'esclavage », par 134 voix pour et 49 abstentions. Le texte part au Sénat.",
-            "Un comité de personnalités qualifiées évaluera le préjudice subi et les conditions d'une réparation. Un second comité chiffrera les sommes liées à la rançon de 150 millions de francs-or imposée à Haïti en 1825 et étudiera les modalités d'une restitution.",
-            "Le texte ne crée aucun droit à indemnisation et ne prévoit aucun versement automatique. Il se place dans la continuité de la loi Taubira de 2001.",
-            "Le même jour, l'Assemblée a adopté à l'unanimité une résolution sur la reconnaissance du cancer du sein comme maladie professionnelle et, en deuxième lecture, un texte sur l'indemnisation des maisons fissurées par la sécheresse, malgré l'opposition du gouvernement."
-          ],
-          "enjeu": "Le vote rouvre le débat sur la portée concrète de la reconnaissance de l'esclavage comme crime contre l'humanité. La question de la dette haïtienne engage aussi la diplomatie française, alors qu'un groupe de travail international a été annoncé par l'Élysée avec le Ghana.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement des réparations pour les descendants d'esclaves et pour Haïti, et relie la question à la critique du colonialisme et de ses héritages économiques.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les démarches de réparation et la restitution à Haïti, et y voit une étape de la reconnaissance des crimes coloniaux de la France.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant revendique habituellement l'héritage de la loi Taubira de 2001 et soutient les initiatives de mémoire et de réparation, en privilégiant des mesures collectives.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Steevy Gustave (Les Écologistes), auteur du texte, assure : « Je ne demande ni humiliation, ni repentance, ni chèque automatique », et souligne que « personne n'a voté contre ».",
-              "src": "AFP via Orange Actu et LCP, 3 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Éléonore Caroit (Renaissance), ministre déléguée chargée de la Francophonie, s'est dite disponible pour travailler sur ces questions ; les députés macronistes ont soutenu le texte.",
-              "src": "LCP et AFP, 3 décembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Sophie Mette (Les Démocrates) a voté pour, tout en craignant qu'un nouveau comité n'anticipe les conclusions du groupe de travail international annoncé par le président de la République avec le Ghana.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Emmanuel Riotte (Horizons) s'est abstenu, pointant la difficulté d'une réparation matérielle alors que les victimes directes ont disparu et l'incertitude juridique d'un préjudice transgénérationnel.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute logique de repentance ou de réparation financière, tout en reconnaissant l'esclavage comme un crime, et met en garde contre la division mémorielle.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Cyril Tribuiani (RN) s'est abstenu en demandant « qui paierait », estimant que les Français d'aujourd'hui ne portent aucune responsabilité ; Hanane Mansouri (UDR) juge l'action prescrite depuis 1848.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement toute réparation liée à l'esclavage, qu'il assimile à une repentance, et défend une lecture fière de l'histoire nationale.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Esclavage : l'Assemblée nationale vote un texte visant à examiner les réparations",
-              "u": "https://lcp.fr/actualites/esclavage-l-assemblee-nationale-vote-a-l-unanimite-un-texte-visant-a-examiner-les"
-            },
-            {
-              "t": "Orange Actu (AFP) – Cancer, esclavage, dégâts de la sécheresse : des succès pour les écologistes à l'Assemblée",
-              "u": "https://actu.orange.fr/politique/cancer-esclavage-degats-de-la-secheresse-trois-succes-pour-les-ecologistes-a-l-assemblee-CNT000002ubm0o.html"
-            },
-            {
-              "t": "LCP – Cancer du sein : les députés demandent au gouvernement de l'inscrire parmi les maladies professionnelles",
-              "u": "https://lcp.fr/actualites/cancer-du-sein-les-deputes-demandent-au-gouvernement-de-l-inscrire-parmi-les-maladies"
-            },
-            {
-              "t": "NosParlementaires – Niche écologiste du 3 décembre : les 10 textes au vote",
-              "u": "https://nosparlementaires.fr/actualites/niche-ecologiste-3-decembre-2026-textes"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/steevy%20gustave%203%20dec%202026.jpg?itok=AnJLOggV",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-04-climat-2026-annee-record",
-          "rubrique": "Environnement",
-          "titre": "Climat : 2026, année la plus chaude jamais mesurée en France, le congé climatique retiré à l'Assemblée",
-          "chapo": "Météo-France confirme un record absolu de chaleur, avec 15 °C de moyenne et un record de surfaces brûlées. Le même jour, les écologistes ont retiré leur texte sur le droit de retrait et le congé climatique, faute de pouvoir le faire voter.",
-          "faits": [
-            "Selon le bilan publié jeudi par Météo-France, la température moyenne a atteint 15,0 °C en 2026, soit 2,0 °C au-dessus de la normale 1991-2020 : c'est l'année la plus chaude depuis le début des mesures en 1900, devant 2022. L'été et les mois de juin et juillet sont aussi les plus chauds jamais relevés.",
-            "Près d'un tiers du pays a battu son record absolu de chaleur et 73 départements ont été placés au moins une fois en vigilance rouge canicule. Environ 100 700 hectares ont brûlé, un record depuis 1976, dont 42 000 dans l'incendie de Saumos (Gironde).",
-            "La ministre de la Transition écologique, Monique Barbut, a annoncé la présentation la semaine prochaine d'un plan d'adaptation au changement climatique renforcé.",
-            "À l'Assemblée, le groupe écologiste a retiré jeudi sa proposition de loi créant un droit de retrait en cas de canicule et cinq jours de congé climatique, invoquant les nombreux amendements du bloc central et le risque d'obstruction."
-          ],
-          "enjeu": "Le bilan pose la question du rythme de l'adaptation : écoles, hôpitaux, travail en extérieur, forêts et production nucléaire. Le plan attendu la semaine prochaine sera jugé à l'aune de ses moyens, en pleine bataille budgétaire.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant lie habituellement le dérèglement climatique au système capitaliste et réclame des protections immédiates pour les travailleurs exposés à la chaleur, financées par les grandes entreprises.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une planification écologique, la protection des salariés face aux canicules et un plan massif de rénovation des écoles et des logements.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un renforcement des moyens de l'adaptation, notamment pour les collectivités, et des protections nouvelles pour les salariés exposés à la chaleur.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) défendait le congé climatique comme « une mesure de progrès social » face à l'aggravation des canicules.",
-              "src": "LCP, 3 décembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant le plan national d'adaptation et la décarbonation par le nucléaire et les renouvelables, en privilégiant le dialogue social aux nouvelles obligations pour les entreprises.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'adaptation des territoires au réchauffement, avec un rôle accru des collectivités, et privilégie la concertation avec les partenaires sociaux sur le travail.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une écologie de la croissance et de l'innovation, et se montre réservé sur les nouvelles charges pour les entreprises comme un congé climatique.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement l'adaptation pragmatique, la défense du nucléaire et des agriculteurs, et s'oppose aux nouvelles contraintes et cotisations pour les entreprises.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Sébastien Chenu (RN) avait promis de « faire feu de tout bois » contre le texte écologiste sur le congé climatique.",
-              "src": "AFP via Orange Actu, 3 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement l'écologie punitive et les nouvelles normes, et privilégie l'adaptation et la défense du nucléaire à des mesures sociales nouvelles.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Euronews – France logs its hottest year on record in 2026, with fires and heatwaves",
-              "u": "https://www.euronews.com/2026/12/03/france-logs-its-hottest-year-on-record-in-2026-with-fires-and-heatwaves"
-            },
-            {
-              "t": "Météo-France – Bilan climatique de l'année 2026, année la plus chaude jamais enregistrée en France",
-              "u": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
-            },
-            {
-              "t": "Ouest-France – Face aux risques d'obstructions, les Écologistes préfèrent retirer leur proposition de loi visant à créer un « congé climatique »",
-              "u": "https://www.ouest-france.fr/politique/eelv/face-aux-risques-dobstructions-les-ecologistes-preferent-retirer-leur-proposition-de-loi-visant-a-creer-un-conge-climatique-508047de-ef49-11f1-abac-4b71c6510ef6"
-            },
-            {
-              "t": "LCP – Congé climatique : face à l'aggravation des canicules, les députés écologistes veulent adapter le droit du travail",
-              "u": "https://lcp.fr/actualites/conge-climatique-face-a-l-aggravation-des-canicules-les-deputes-ecologistes-veulent"
-            }
-          ],
-          "image": {
-            "u": "https://images.euronews.com/articles/stories/10/01/92/53/1200x675_cmsv2_6367a014-7691-5779-9dbe-5508dc6f635c-10019253.jpg",
-            "credit": "Euronews",
-            "alt": "France logs its hottest year on record in 2026, with fires and heatwaves"
-          }
-        },
-        {
-          "id": "2026-12-04-dissuasion-avancee-danemark",
-          "rubrique": "Europe",
-          "titre": "Dissuasion nucléaire : après les Pays-Bas, le Danemark signe avec la France",
-          "chapo": "Mette Frederiksen et Emmanuel Macron ont signé jeudi à Paris une déclaration d'intention sur la dissuasion nucléaire, au lendemain d'un accord similaire avec les Pays-Bas. L'initiative de « dissuasion avancée » lancée en mars s'étend en Europe.",
-          "faits": [
-            "La Première ministre danoise Mette Frederiksen a signé jeudi à Paris avec Emmanuel Macron une déclaration d'intention de coopération sur la dissuasion nucléaire, selon le gouvernement danois.",
-            "Elle invoque la guerre en Ukraine et des « cas toujours plus nombreux de sabotages, de cyberattaques et d'assassinats russes en Europe » : « Cette nouvelle réalité exige que nous renforcions nos capacités ».",
-            "La veille, Emmanuel Macron et le Premier ministre néerlandais Rob Jetten avaient conclu un « cadre de coopération bilatérale » du même type à l'Élysée.",
-            "Lancée le 2 mars depuis l'Île Longue, la « dissuasion avancée » est ouverte aux États européens volontaires, sans partage de la décision d'emploi de l'arme nucléaire, qui reste au seul président français. Elle prévoit notamment le déploiement ponctuel de Rafale des forces stratégiques chez un partenaire."
-          ],
-          "enjeu": "La France devient un pilier de la sécurité nucléaire européenne, en complément de l'Otan. L'avenir de cette doctrine sera un sujet de la présidentielle, les candidats étant partagés sur son principe et sur la place de la France dans l'Alliance atlantique.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l'arme nucléaire et la course aux armements, et réclame le désarmement et la sortie des alliances militaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) avait jugé « bonne » la nouvelle doctrine en mars, tant que « la France reste seule maître » des intérêts vitaux et de l'usage de l'arme, tout en demandant une analyse approfondie.",
-              "src": "AFP via Orange Actu, 2 mars 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Le Parti socialiste avait salué en mars l'ambition européenne de la doctrine, en demandant que ses grandes orientations puissent être débattues devant le Parlement.",
-              "src": "AFP via Orange Actu, 2 mars 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement réservé sur l'extension du rôle de l'arme nucléaire et privilégie une défense européenne commune et le soutien à l'Ukraine.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la dissuasion avancée comme une contribution française à l'autonomie stratégique européenne, en complément de l'Otan.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une défense européenne renforcée et voit dans la coopération nucléaire avec les partenaires un moyen de consolider la sécurité du continent.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le renforcement de la défense européenne et de la dissuasion, et réclame une hausse durable de l'effort militaire français.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) s'était dit « rassuré » en mars par le maintien d'une prérogative souveraine intacte et souhaitait ajouter l'achat prioritaire de matériel français et européen à la doctrine.",
-              "src": "AFP via Orange Actu, 2 mars 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen et Jordan Bardella (RN) avaient pris acte du discours en mars, mais craignaient une dispersion des moyens nucléaires sur le territoire européen sans contrepartie.",
-              "src": "AFP via Orange Actu, 2 mars 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une dissuasion strictement nationale et s'oppose à toute forme d'européanisation de l'arme nucléaire française.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "France 24 – Le Danemark et la France signent un accord de coopération en matière de dissuasion nucléaire",
-              "u": "https://www.france24.com/fr/europe/20261203-danemark-france-signent-accord-coop%C3%A9ration-dissuasion-nucl%C3%A9aire-frederiksen-macron"
-            },
-            {
-              "t": "La Libre – Macron et Jetten concluent une coopération dans la dissuasion nucléaire avancée",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/02/macron-et-jetten-concluent-une-cooperation-dans-la-dissuasion-nucleaire-avancee-OMHJVPU4YNH3DOUHPLABAKGZCQ/"
-            },
-            {
-              "t": "Investing.com – Le Danemark et la France signent une déclaration sur la dissuasion nucléaire",
-              "u": "https://fr.investing.com/news/economy-news/le-danemark-et-la-france-signent-une-declaration-sur-la-dissuasion-nucleaire-93CH-3721153"
-            },
-            {
-              "t": "Orange Actu (AFP) – Dissuasion nucléaire : les annonces d'Emmanuel Macron accueillies avec prudence par les oppositions",
-              "u": "https://actu.orange.fr/politique/dissuasion-nucleaire-les-annonces-d-emmanuel-macron-accueillies-avec-prudence-par-les-oppositions-magic-CNT000002nEENe.html"
-            }
-          ],
-          "image": {
-            "u": "https://s.france24.com/media/display/ff719454-ef13-11f1-8b2c-bb901a9e300d/w:1280/p:16x9/AFP-20261203-D9DB3Q6-v1-HighRes-FranceDenmarkPoliticsDiplomacy.jpg",
-            "credit": "France 24",
-            "alt": "Illustration de l'article de France 24"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Le Pen veut revenir sur la reconnaissance de la Palestine",
-          "texte": "Devant la presse diplomatique, Marine Le Pen (RN) a annoncé jeudi qu'elle « dénoncera » la reconnaissance de l'État de Palestine par la France si elle est élue, tout en se disant favorable à deux États. Elle la reconnaîtra, dit-elle, quand la Palestine ne sera plus « à la main du Hamas ».",
-          "src": {
-            "t": "LCP – Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance de l'État de Palestine",
-            "u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
-          }
-        },
-        {
-          "titre": "Essais nucléaires : la loi sur les victimes définitivement adoptée",
-          "texte": "L'Assemblée a adopté mardi sans modification, par 203 voix et 99 abstentions, la proposition de loi qui facilite l'indemnisation des victimes des 193 essais nucléaires menés en Polynésie, malgré les amendements du gouvernement, tous rejetés.",
-          "src": {
-            "t": "LCP – Indemnisation des victimes d'essais nucléaires : les députés adoptent définitivement le texte",
-            "u": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le"
-          }
-        },
-        {
-          "titre": "Lycées : Delga juge « pas sérieuse » la réponse du gouvernement",
-          "texte": "Au congrès de Régions de France, Carole Delga a rejeté les 4 milliards d'euros de prêts à taux préférentiel proposés par Édouard Geffray pour rénover les lycées, estimant les régions déjà au maximum de leur endettement, alors que des blocages lycéens se poursuivent depuis septembre.",
-          "src": {
-            "t": "Public Sénat – « Ce n'est pas une mesure sérieuse » : Carole Delga fustige la réponse du gouvernement à la mobilisation lycéenne",
-            "u": "https://www.publicsenat.fr/actualites/politique/ce-nest-pas-une-mesure-serieuse-carole-delga-fustige-la-reponse-du-gouvernement-a-la-mobilisation-lyceenne"
-          }
-        },
-        {
-          "titre": "Ukraine : nouvelles frappes meurtrières à Kiev",
-          "texte": "Au lendemain des frappes qui ont fait 24 morts, une attaque russe sur un centre commercial de Kiev a tué au moins quatre personnes jeudi. Berlin a convoqué l'ambassadeur de Russie après les dégâts subis par son ambassade, et Kiev réclame davantage de défense antiaérienne.",
-          "src": {
-            "t": "Public Sénat – Guerre en Ukraine : la Russie intensifie ses frappes, l'ambassade d'Allemagne à Kiev endommagée",
-            "u": "https://www.publicsenat.fr/actualites/international/guerre-en-ukraine-la-russie-intensifie-ses-frappes-lambassade-dallemagne-a-kiev-endommagee"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Ven. 4 déc.",
-          "t": "Hommage national aux victimes de l'attentat de Trappes, aux Invalides (10 h)"
-        },
-        {
-          "d": "Dim. 6 déc.",
-          "t": "Meeting de Raphaël Glucksmann à Paris"
-        },
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Budget de la Sécu en nouvelle lecture à l'Assemblée"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "10-13 déc.",
-          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
-        },
-        {
-          "d": "Ven. 11 déc.",
-          "t": "L'exécutif reçoit les syndicats de la fonction publique"
-        },
-        {
-          "d": "Mar. 15 déc.",
-          "t": "Versement de la prime de Noël"
         },
         {
           "d": "Jeu. 17 déc.",
