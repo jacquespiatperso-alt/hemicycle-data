@@ -93,7 +93,12 @@
               "t": "Public Sénat – Budget 2027 : le calendrier final des dernières séances au Parlement",
               "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/cd5db73b44382d643446342e44eb1584423e3c1a.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-11-melenchon-facebook-antisemitisme",
@@ -172,7 +177,12 @@
               "t": "Euronews – Des posts antisémites relayés sur les comptes de Jean-Luc Mélenchon, LFI plaide des « erreurs » de partage",
               "u": "https://fr.euronews.com/2026/12/10/des-posts-antisemites-relayes-sur-les-comptes-de-jean-luc-melechon-lfi-plaide-des-erreurs-"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://static-content.rtbf.be/article/image/1920x1080/d/8/f/b2340b261bd1be9eb2457e526080c48b.jpg",
+            "credit": "RTBF",
+            "alt": "Des publications antisémites et complotistes sur les réseaux de Jean-Luc Mélenchon : \"des erreurs\" se défend LFI"
+          }
         },
         {
           "id": "2026-12-11-lisnard-securite-sociale-concurrence",
@@ -251,7 +261,12 @@
               "t": "Ouest-France – Présidentielle 2027 : « Je ne crois absolument pas » à ce que porte le Rassemblement national, assure David Lisnard",
               "u": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-compte-reclamer-4-milliards-deconomies-supplementaires-a-ses-ministres-a3148205-a723-445c-bc9c-27ae86903dae"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-09/David%20Lisnard_0.jpg?itok=MBi8BhY5",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-11-edf-epr2-decision-investissement",
@@ -334,7 +349,12 @@
               "t": "L'EnerGeek – Huit nouveaux EPR2 : Marine Tondelier conteste leur financement",
               "u": "https://lenergeek.com/2026/12/09/huit-epr2-financement-calendrier-marine-tondelier-lci/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lenergeek.com/wp-content/uploads/2026/11/029c6cab-centrale-nucleaire-penly-vue-depuis-plage-1600x1066-1.jpg",
+            "credit": "L'EnerGeek",
+            "alt": "Centrale nucléaire de Penly au bord de la Manche, derrière une plage de galets et les falaises de Petit-Caux."
+          }
         },
         {
           "id": "2026-12-11-israel-eisenkot-premier-ministre",
@@ -413,7 +433,12 @@
               "t": "JNS – Knesset approves Eisenkot government, ousting Netanyahu",
               "u": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://image.lessentiel.lu/2026/12/10/44e5e2e8-c19c-4abf-bdbd-2a987d6222b4.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1024%2C682&s=a0803e3d3f2b11e64f4dc0f7e52dba53",
+            "credit": "L'essentiel",
+            "alt": "Illustration de l'article de L'essentiel"
+          }
         }
       ],
       "breves": [
