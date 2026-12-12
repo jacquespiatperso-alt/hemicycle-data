@@ -97,7 +97,12 @@
               "t": "franceinfo – Budget de l'État : « La perspective d'une crise financière est, à cette heure, écartée », se satisfait Sébastien Lecornu",
               "u": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Vid%C3%A9o%20%2824%29_edited.jpg?itok=ViA7rWgY",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-12-lisnard-decheance-nationalite",
@@ -176,7 +181,12 @@
               "t": "Ouest-France – Présidentielle 2027 : « Il n'y a pas de Français en période d'essai », réplique Raphaël Glucksmann à David Lisnard",
               "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.dhnet.be/resizer/v2/ABQ6YJNJT5FUVOWDREC7LOKL6A.jpeg?auth=f2b66fbb7b3f5e417c5cd8f1816dc15c412533e88b472f4771fbdfa608f601cf&width=1200&height=630&quality=85&focal=384%2C256",
+            "credit": "DH (AFP)",
+            "alt": "Illustration de l'article de DH (AFP)"
+          }
         },
         {
           "id": "2026-12-12-manifestation-cnews",
@@ -259,7 +269,12 @@
               "t": "Sud Radio – Le siège de CNews ciblé par des manifestants, 21 interpellations",
               "u": "https://www.sudradio.fr/societe/le-siege-de-cnews-cible-par-des-manifestants-21-interpellations"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://static1.ozap.com/uploads/0c/16/db/56/a00af845c1a6b8ed-1200x630-1.jpg",
+            "credit": "Puremédias",
+            "alt": "Illustration de l'article de Puremédias"
+          }
         },
         {
           "id": "2026-12-12-ukraine-treves-zaporijjia",
@@ -338,7 +353,12 @@
               "t": "Boursorama (AFP) – Ukraine : 25 morts dans des frappes russes à Zaporijjia, quatre dans un attentat à Kiev",
               "u": "https://www.boursorama.com/actualite-economique/actualites/ukraine-25-morts-dans-des-frappes-russes-a-zaporijjia-quatre-dans-un-attentat-a-kiev-7f2034cc9d54726f848729266eca8ced"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.france24.com/media/display/3493293c-f599-11f1-a00a-f11af202405b/w:1280/p:16x9/c89ae5921d3331d3d251d0b3102b6f6f3b3eda5f.jpg",
+            "credit": "France 24 (AFP)",
+            "alt": "Illustration de l'article de France 24 (AFP)"
+          }
         }
       ],
       "breves": [
