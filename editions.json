@@ -1,6 +1,544 @@
 {
-  "updated": "2026-12-12T06:29:00+01:00",
+  "updated": "2026-12-13T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-13",
+      "label": "Dimanche 13 décembre 2026",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "Roland Lescure détaille les 4 milliards d’économies supplémentaires, avant l’examen lundi des motions de censure. Emmanuel Macron achève sa tournée aux Antilles, où Jean-Luc Mélenchon fait campagne, pendant que Marine Le Pen est à Mayotte. Les écologistes rendent ce matin leur verdict sur l’accord avec LFI, David Lisnard réunit ses soutiens à Lyon, et la marche contre CNews a rassemblé plusieurs milliers de personnes. Trois ministères ont été visés par des cyberattaques, et le G20 s’ouvre lundi à Miami, sans l’Ukraine.",
+      "stories": [
+        {
+          "id": "2026-12-13-budget-lescure-4-milliards",
+          "rubrique": "Budget",
+          "titre": "Budget : Roland Lescure détaille les 4 milliards d’économies supplémentaires, la censure examinée lundi",
+          "chapo": "L’État et ses opérateurs porteront plus de la moitié de l’effort annoncé cette semaine, avec près de 4 800 suppressions de postes. Lundi, les députés examinent les motions de censure de la gauche, que le RN ne devrait pas voter.",
+          "faits": [
+            "Dans un entretien au Parisien publié samedi, le ministre de l’Économie Roland Lescure indique que « plus de la moitié de l’effort de 4 milliards reposera sur l’État et ses opérateurs », ce qui porte l’effort sur les dépenses de l’État à 11 milliards d’euros, selon l’AFP.",
+            "Le gouvernement prévoit de supprimer 1 800 postes dans l’administration centrale et 3 000 chez les opérateurs de l’État, contre 800 et 1 200 dans le plan initial d’octobre. Tous les ministères sont concernés, sauf l’Enseignement supérieur, l’Éducation nationale et l’Agriculture.",
+            "Côté recettes, l’impôt sur les bénéfices des grandes entreprises rapporterait 700 millions d’euros de plus, et la révision de contrats dans les énergies renouvelables doit dégager 1 milliard. Le plafonnement à 1 000 euros (contre 4 439) de l’abattement de 10 % des retraités est maintenu ; selon le ministre, « aucun des 660 000 retraités concernés ne rentrera dans l’impôt », pour un coût de 100 millions d’euros.",
+            "Les motions de censure déposées après les 49.3 sur les recettes du budget de l’État et sur la seconde partie du budget de la Sécu sont examinées lundi 14 décembre. Si elles sont rejetées, deux nouveaux 49.3 sont attendus sur les dépenses ; le gouvernement vise une adoption définitive le 18 décembre, pour un déficit de 5 % du PIB en 2027."
+          ],
+          "enjeu": "Le gouvernement mise sur l’abstention du RN pour faire passer ses deux budgets avant Noël. Le choix de faire porter l’effort sur les effectifs de l’État ouvre un nouveau front avec les syndicats de fonctionnaires et une partie de la gauche, tandis que la droite réclame davantage d’économies.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les budgets d’austérité, les suppressions de postes dans les services publics et les concessions faites aux entreprises, et appelle à la mobilisation des salariés plutôt qu’aux motions parlementaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI), président de la commission des Finances, a annoncé une motion de censure et estime que ces budgets « ne font qu’aggraver la situation », avec plus de coupes et plus de récession.",
+              "src": "MoneyVox, 11 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "La députée Estelle Mercier (PS) dénonce un « passage en force » du gouvernement, qui compte selon elle sur la « clémence » du Rassemblement national pour faire adopter le budget.",
+              "src": "MoneyVox, 11 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement des budgets jugés injustes et défavorables à la transition écologique, et réclame davantage de recettes sur les plus hauts patrimoines plutôt que des coupes dans les services publics.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Le député Denis Masséglia (Renaissance) défend l’adoption du texte en estimant qu’un budget imparfait vaut mieux que pas de budget du tout.",
+              "src": "MoneyVox, 11 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le gouvernement sur le budget, insiste sur la réduction du déficit et plaide pour une contribution plus juste des plus hauts revenus.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’adoption du budget, défend une baisse plus marquée des dépenses publiques et met en garde contre les hausses d’impôts.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Le député Nicolas Ray (LR) juge que le budget aurait nécessité « plus d’économies », mais indique que son groupe le soutient.",
+              "src": "MoneyVox, 11 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jean-Philippe Tanguy (RN) revendique des « avancées », dont la réindexation des pensions, et demande au gouvernement d’« annuler » la mesure sur l’abattement des retraités, sans évoquer la censure.",
+              "src": "MoneyVox, 11 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des économies massives sur l’immigration, l’aide au développement et la bureaucratie, et rejette toute hausse d’impôts.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre (AFP) – « Plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros reposera sur l’État",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-reposera-sur-letat-WVFXDJZWEVHIVJ4AJM3NBXYULE/"
+            },
+            {
+              "t": "Boursorama (AFP) – Budget : l’État et ses opérateurs à nouveau à contribution, détaille Lescure",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/budget-l-etat-et-ses-operateurs-a-nouveau-a-contribution-detaille-lescure-6cfa47b781bf092f30bc78b544abd5a9"
+            },
+            {
+              "t": "MoneyVox – Budget 2027 : Lecornu dégaine un 49.3 sur la partie recettes du PLF, au cœur d’un bras de fer avec le RN",
+              "u": "https://www.moneyvox.fr/impot/actualites/111687/budget-2027-lecornu-degaine-un-493-sur-la-partie-recettes-du-plf-au-coeur-un-bras-de-fer-avec-le-rn"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-outre-mer-macron-melenchon-le-pen",
+          "rubrique": "Outre-mer",
+          "titre": "Antilles et Mayotte : Macron dresse son bilan, Mélenchon et Le Pen y font campagne",
+          "chapo": "Emmanuel Macron achève ce dimanche à Saint-Martin une tournée de trois jours aux Antilles, marquée par un mea culpa et des annonces sur le narcotrafic et l’eau. Jean-Luc Mélenchon est en Martinique, Marine Le Pen à Mayotte.",
+          "faits": [
+            "En Martinique vendredi, Emmanuel Macron, qui n’était pas revenu aux Antilles depuis huit ans, a reconnu des résultats « pas à la hauteur », notamment sur les sargasses et l’eau en Guadeloupe. Contre le narcotrafic, il a annoncé une brigade nautique de la police aux frontières au port de Martinique, des radars au sud de la Guadeloupe et de nouveaux scanners dans les grands ports, après la saisie le 3 décembre de 7 tonnes de cocaïne en haute mer par la Marine nationale.",
+            "Samedi en Guadeloupe, il a inauguré le nouveau CHU des Abymes (716 millions d’euros financés par l’État) et confirmé 20 millions d’euros pour la régie de l’eau créée au 1er janvier. Il s’est dit favorable à une opération d’intérêt national sur les réseaux d’eau, à finaliser lors d’une réunion à l’Élysée le 15 janvier.",
+            "Jean-Luc Mélenchon (LFI), arrivé vendredi en Martinique, tient un meeting ce dimanche au Robert puis une réunion publique jeudi à Capesterre-Belle-Eau (Guadeloupe). En 2022, il avait obtenu au premier tour 53 % en Martinique et 56 % en Guadeloupe.",
+            "Marine Le Pen (RN) est arrivée samedi à Mayotte, où elle avait réalisé en 2022 son meilleur score du premier tour (43 %). Elle y a mis l’accent sur l’immigration en provenance des Comores, qu’elle décrit comme « une forme d’accaparement du territoire par le nombre », et doit visiter l’hôpital ce dimanche avant une réunion publique."
+          ],
+          "enjeu": "À quatre mois de la présidentielle, les outre-mer, où Jean-Luc Mélenchon et Marine Le Pen ont réalisé leurs meilleurs scores en 2022, deviennent un terrain de campagne. Pour le chef de l’État, la tournée sert de bilan sur l’eau, la vie chère et la sécurité, des dossiers que ses successeurs devront reprendre.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la vie chère, l’héritage colonial et le scandale du chlordécone, et soutient les mouvements sociaux et syndicaux locaux plutôt que les annonces gouvernementales.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) a souhaité à Emmanuel Macron « bonne chance pour sa tournée d’excuses » et décrit les Antilles comme « une sorte de loupe » de la situation de l’Hexagone ; LFI réclame l’indemnisation de toutes les victimes du chlordécone.",
+              "src": "AFP via La Libre, 12 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un rattrapage des investissements publics outre-mer, notamment dans l’eau et la santé, et des évolutions institutionnelles négociées avec les élus locaux.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les dégâts du chlordécone, l’adaptation aux sargasses et au changement climatique, et réclame des investissements massifs dans les réseaux d’eau.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le bilan de l’exécutif outre-mer, en mettant en avant les investissements de l’État comme le nouveau CHU de Guadeloupe et le renforcement de la lutte contre le narcotrafic.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’action de l’exécutif outre-mer et plaide pour une plus grande différenciation des politiques publiques selon les territoires.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une réponse ferme contre le narcotrafic et une meilleure efficacité des investissements de l’État dans les territoires ultramarins.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un renforcement des moyens régaliens outre-mer, une lutte accrue contre l’immigration irrégulière à Mayotte et une remise en cause du droit du sol dans ce département.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) accuse Jean-Luc Mélenchon de vouloir « larguer » les outre-mer et d’« organiser le largage » de Mayotte, en ajoutant : « Sa position est claire, la mienne est exactement à l’inverse ». Elle appelle à « élever la voix » face au gouvernement comorien.",
+              "src": "AFP via La Libre, 12 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement la suppression du droit du sol à Mayotte, l’arrêt de l’immigration en provenance des Comores et des sanctions contre les pays qui refusent de reprendre leurs ressortissants.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Outremers360 – En Guadeloupe, Emmanuel Macron annonce 20 millions d’euros pour la régie de l’eau et inaugure le nouveau CHU",
+              "u": "https://outremers360.com/bassin-atlantique-appli/en-guadeloupe-emmanuel-macron-annonce-20-millions-deuros-pour-la-regie-de-leau-pour-securiser-a-long-terme-les-problematiques-de-leau-et-inaugure-le-nouveau-chu"
+            },
+            {
+              "t": "Boursorama (AFP) – « Nous l’emporterons » : Macron annonce de nouveaux moyens contre le narcotrafic aux Antilles",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-cb6bd17cf2cb0e0da442d2f71423deec"
+            },
+            {
+              "t": "La Libre (AFP) – Depuis Mayotte, Le Pen joue sa carte immigration et le match à distance avec Mélenchon",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon-SHVBBPSC3RAF5BP2JSGEBQXUVE/"
+            },
+            {
+              "t": "La Libre (AFP) – Présidentielle : Mélenchon est arrivé en Martinique pour lancer son étape antillaise",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/"
+            },
+            {
+              "t": "Sud Radio (AFP) – Sept tonnes de cocaïne saisies dans l’Atlantique, « coup majeur porté aux narcotrafiquants » selon Macron",
+              "u": "https://www.sudradio.fr/societe/sept-tonnes-de-cocaine-saisies-dans-latlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-ecologistes-verdict-lisnard-lyon",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Les écologistes rendent leur verdict sur l’accord avec LFI, David Lisnard réunit ses soutiens à Lyon",
+          "chapo": "Le résultat du vote des adhérents écologistes sur le ralliement à Jean-Luc Mélenchon est attendu ce dimanche à 10 h. Le même jour, David Lisnard tient à Lyon le premier grand meeting de sa campagne.",
+          "faits": [
+            "Un peu plus de 12 000 adhérents des Écologistes étaient appelés à voter de jeudi 9 h à dimanche 9 h sur l’accord avec LFI, qui prévoit le retrait de Marine Tondelier, créditée de 1 à 2 % des intentions de vote, au profit de Jean-Luc Mélenchon, environ 18 %. Le résultat sera annoncé lors d’une conférence de presse à 10 h.",
+            "L’accord prévoit 95 circonscriptions pour les écologistes aux législatives et leur participation au gouvernement en cas de victoire. L’ancien maire de Grenoble Éric Piolle a voté pour ; la députée Dominique Voynet et Léa Balage El Mariky, directrice de campagne de Marine Tondelier, ont voté contre, selon l’AFP.",
+            "David Lisnard (Nouvelle Énergie) attend plus de 12 000 personnes à Lyon, autant que Raphaël Glucksmann à Paris une semaine plus tôt. Son parti revendique près de 200 000 adhérents et plus de 1 000 maires et parlementaires, et le candidat a reçu le soutien du député Nicolas Metzdorf et de l’ancien ministre Guillaume Kasbarian.",
+            "Sur France 2, il a proposé de réduire la dépense publique de 200 milliards d’euros sur le quinquennat, en affirmant : « soit on redresse les comptes publics, soit on ne versera plus les retraites »."
+          ],
+          "enjeu": "Un « oui » des adhérents écologistes réduirait le nombre de candidats à gauche et conforterait Jean-Luc Mélenchon, mais un vote serré fragiliserait Marine Tondelier. À droite, David Lisnard cherche à s’imposer comme l’alternative au duel annoncé entre Marine Le Pen et Jean-Luc Mélenchon, au détriment de Bruno Retailleau.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement les alliances électorales avec des partis qu’il juge réformistes et présente ses propres candidats, tout en combattant les programmes de baisse des dépenses sociales.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’union autour de son candidat sur la base de son programme et présente l’accord avec les écologistes comme un élargissement de sa coalition.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) a critiqué la « période d’essai » pour certains naturalisés évoquée par David Lisnard, en répliquant qu’« il n’y a pas de Français en période d’essai ».",
+              "src": "Ouest-France, 11 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) assure que l’accord « ne renie en rien nos combats écologistes, ni sur l’Europe, ni sur l’Ukraine », reconnaît un choix qui « n’était pas facile » et prévient que si les adhérents votent contre, « alors on ne la fera pas ».",
+              "src": "AFP via La Libre, 13 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement le duel annoncé entre Marine Le Pen et Jean-Luc Mélenchon comme un danger et appelle à rassembler les électeurs du centre, alors que certains de ses anciens responsables rejoignent David Lisnard.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un candidat central capable d’éviter un second tour entre les deux extrêmes et met en garde contre les programmes de rupture budgétaire.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une forte réduction de la dépense publique et la recherche d’une candidature commune du centre et de la droite pour 2027.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une baisse importante de la dépense publique et une ligne ferme sur l’immigration, et voit dans la candidature de David Lisnard une concurrence directe pour son propre candidat.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) a ironisé sur David Lisnard : « Le système croit avoir trouvé son nouveau Macron ». Le RN a aussi vivement critiqué sa phrase sur les retraites.",
+              "src": "AFP via La Libre, 13 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’alliance entre écologistes et insoumis et appelle à l’union des droites sur une ligne centrée sur l’immigration et l’identité.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre (AFP) – Présidentielle : après « L’Heure de vérité », Lisnard compte ses troupes à Lyon",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/"
+            },
+            {
+              "t": "La Libre (AFP) – Pour ou contre un ralliement à Mélenchon ? Les Écologistes dans l’attente",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente-TDWORTOGWNGATFT524TT6IWGAM/"
+            },
+            {
+              "t": "Ouest-France – Présidentielle 2027 : « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
+              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-marche-cnews",
+          "rubrique": "Société",
+          "titre": "Plusieurs milliers de manifestants contre CNews, tensions près du siège de la chaîne",
+          "chapo": "À l’appel d’une coalition d’environ 90 organisations, des cortèges ont défilé samedi à Paris et dans plusieurs villes pour demander le retrait de la fréquence de CNews. La chaîne rejette les accusations.",
+          "faits": [
+            "À Paris, le cortège est parti des Invalides vers le quartier de Javel, où se trouvent les locaux de CNews ; il a réuni entre 3 000 et 4 000 personnes selon les organisateurs, cités par le JDD. Une source policière attendait 2 000 à 4 000 participants. Plusieurs centaines de personnes ont aussi défilé à Marseille, et des rassemblements étaient prévus à Lyon, Nice, Nancy, Aurillac et Aubenas.",
+            "Selon le JDD, des poubelles ont été incendiées rue Frémicourt et les forces de l’ordre ont demandé aux manifestants de se disperser pour laisser intervenir les pompiers ; une partie du cortège a tenu un sit-in face à un barrage policier près des locaux de la chaîne.",
+            "La coalition « CMort » réunit notamment NousToutes, Attac, Les Soulèvements de la Terre et des sections de SUD et de la CGT. Reporters sans frontières a demandé à l’Arcom de suspendre CNews pendant un mois ; depuis 2017, le régulateur a adressé à la chaîne 12 mises en demeure et 11 sanctions financières, pour un total de 830 000 euros, selon l’AFP.",
+            "CNews conteste que ses programmes alimentent la haine et indique être en lien avec la préfecture de police pour protéger ses salariés et ses locaux. Une pétition pour l’arrêt de la chaîne a dépassé un million de signatures sur le site de l’Assemblée."
+          ],
+          "enjeu": "Le débat oppose les défenseurs d’un contrôle plus strict du pluralisme sur les chaînes de la TNT et ceux qui y voient une atteinte à la liberté de la presse. La décision appartient à l’Arcom, alors que Vincent Bolloré est jugé à Paris jusqu’au 17 décembre dans une affaire de corruption au Togo.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les mobilisations contre les médias du groupe Bolloré, qu’il accuse de diffuser des idées d’extrême droite, et réclame la fin de la concentration des médias entre les mains de grands patrons.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant soutient la pétition pour l’arrêt de CNews, qu’il accuse de manquements répétés au pluralisme, et réclame une loi contre la concentration des médias.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement un renforcement des pouvoirs de l’Arcom et des règles anticoncentration, et a soutenu la demande de débat en séance sur la pétition visant CNews.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la ligne éditoriale de CNews et la concentration des médias, et appelle l’Arcom à faire respecter les obligations de pluralisme.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le rôle de régulateur de l’Arcom et l’indépendance des rédactions, tout en refusant que le Parlement décide de l’avenir d’une chaîne.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un renforcement de l’indépendance des rédactions et de la régulation, sans fermeture de chaîne décidée sous la pression politique.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté de la presse et le rôle de l’Arcom, et se montre réservé face aux appels à fermer une chaîne.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) avait salué le refus de débattre de la pétition à l’Assemblée en affirmant que « la liberté de la presse ne se défend pas à la carte », quelles que soient les opinions des médias.",
+              "src": "Le JDD, 11 novembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) avait parlé d’une « petite victoire de la démocratie et de la liberté » face à une « délirante pétition d’extrême gauche appelant à la censure de CNews ».",
+              "src": "Le JDD, 11 novembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement CNews, qu’il présente comme une chaîne pluraliste, et dénonce les appels à sa fermeture comme une atteinte à la liberté d’expression.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre (AFP) – « Pas de fréquence pour la haine » : plusieurs milliers de manifestants contre CNews",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/manifestations-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi-ISEPEAGPNFD4THKMJHU7JKYSRQ/"
+            },
+            {
+              "t": "Le JDD – Slogans hostiles, feux de poubelles : des milliers de manifestants défilent à Paris pour réclamer la fermeture de CNews",
+              "u": "https://www.lejdd.fr/Societe/slogans-hostiles-feux-de-poubelles-des-milliers-de-manifestants-defilent-a-paris-pour-reclamer-la-fermeture-de-cnews-191193"
+            },
+            {
+              "t": "Le JDD – Appel à fermer CNews : la droite salue le rejet de la pétition à l’Assemblée",
+              "u": "https://www.lejdd.fr/politique/lextreme-gauche-ne-sera-jamais-larbitre-des-opinions-de-retailleau-a-bardella-la-droite-salue-le-rejet-de-la-petition-anti-cnews-a-lassemblee-188376"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-cyberattaques-ministeres",
+          "rubrique": "Sécurité",
+          "titre": "Cyberattaques : trois ministères touchés en une semaine, dont la direction du Trésor à Bercy",
+          "chapo": "Les ministères de la Santé et du Travail, puis la direction générale du Trésor, ont reconnu samedi avoir été visés par des intrusions informatiques. Aucun vol de données n’a été identifié à ce stade.",
+          "faits": [
+            "Selon un communiqué de Bercy daté du 11 décembre et rendu public samedi, des attaquants ont exploité dans la nuit du 9 au 10 décembre « une récente faille critique » liée à un logiciel de Microsoft, non précisé, pour pénétrer le système d’information de la direction générale du Trésor. Plusieurs services ont été coupés « de manière préventive pour la durée des investigations ».",
+            "Le cabinet de Roland Lescure assure qu’« à ce stade, on n’a pas identifié de vols de données » et que l’attaque ne peut pas se propager à tout Bercy. La direction du Trésor gère notamment la trésorerie et la dette de l’État, via l’Agence France Trésor.",
+            "Les ministères de la Santé et du Travail ont détecté le dimanche 6 décembre une attaque contre une plateforme d’hébergement utilisée par certaines applications. Une cellule de crise a été activée avec l’appui de l’Anssi ; les services essentiels restent opérationnels et aucune revendication de vol n’a été faite. Aucun lien entre les deux attaques n’a été établi.",
+            "Jeudi, la Cnil a mis en demeure la DGFiP pour « de nombreux manquements », après deux intrusions survenues cet été dans les systèmes fiscaux ; la DGFiP a confirmé qu’environ 700 000 particuliers et professionnels et environ 200 000 comptes cadastraux avaient été concernés."
+          ],
+          "enjeu": "La succession d’attaques relance la question de la sécurité des systèmes de l’État et de sa dépendance aux logiciels américains. Le gouvernement devra montrer que les mesures annoncées après les fuites de l’été suffisent à protéger les données des contribuables et des assurés.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les suppressions de postes et le recours aux prestataires privés dans la fonction publique, qu’il juge responsables de la fragilité des services de l’État.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour la souveraineté numérique, la sortie des logiciels des grandes entreprises américaines dans l’administration et le recours aux logiciels libres.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement plus de moyens pour l’Anssi et une meilleure transparence du gouvernement envers les citoyens dont les données sont exposées.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement les logiciels libres et des solutions européennes, et critique la dépendance de l’administration aux grands groupes numériques américains.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant le renforcement de l’Anssi et la transposition de la directive européenne NIS 2 pour protéger les administrations et les entreprises.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une stratégie européenne de cybersécurité et un cloud souverain pour les données sensibles de l’État.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la cybersécurité comme enjeu de défense nationale et soutient une hausse des moyens consacrés à la protection des systèmes publics.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les failles de l’administration dans la protection des données et réclame des sanctions plus lourdes contre les cybercriminels.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Après les fuites de données fiscales de l’été, le député Guillaume Bigot (RN) avait reproché au gouvernement son « opacité » et demandé pourquoi les contribuables concernés n’avaient pas été alertés plus tôt.",
+              "src": "Assemblée nationale, question écrite publiée le 18 août 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la faiblesse de l’État face aux cyberattaques et réclame une souveraineté numérique nationale.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "L’essentiel (AFP) – Cyberattaques à Bercy : la direction du Trésor visée après le Fisc",
+              "u": "https://www.lessentiel.lu/fr/story/france-piratages-en-serie-a-bercy-apres-le-fisc-la-direction-du-tresor-103684288"
+            },
+            {
+              "t": "Le JDD – Cyberattaque : la direction générale du Trésor à son tour ciblée",
+              "u": "https://www.lejdd.fr/Societe/apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-dune-cyberattaque-191172"
+            },
+            {
+              "t": "Enerzine – Bercy frappé à son tour, le Trésor coupe plusieurs services après une faille Microsoft",
+              "u": "https://www.enerzine.com/cyberattaque-bercy-tresor-faille-microsoft/202439-2026-12"
+            },
+            {
+              "t": "Assemblée nationale – Question n° 17757 : Vol de données à Bercy : opacité gouvernementale et failles de sécurité",
+              "u": "https://questions.assemblee-nationale.fr/q17/17-17757QE.htm"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-13-g20-miami",
+          "rubrique": "International",
+          "titre": "G20 de Miami : les dirigeants chez Trump, sans Zelensky, Poutine attendu en visioconférence",
+          "chapo": "Le sommet s’ouvre lundi dans le golf de Donald Trump à Doral, en Floride. Emmanuel Macron y arrive ce dimanche soir, après avoir demandé en vain que l’Ukraine soit invitée.",
+          "faits": [
+            "Le G20 se tient lundi 14 et mardi 15 décembre au Trump National Doral, près de Miami ; le dîner des dirigeants est prévu lundi soir à Mar-a-Lago. La Maison-Blanche assure que le sommet est organisé « à prix coûtant » dans cette propriété gérée par les fils du président.",
+            "Donald Trump a affirmé samedi que Vladimir Poutine participerait « par Zoom », la Russie étant aussi représentée par Sergueï Lavrov. Volodymyr Zelensky n’est pas invité : « M. Zelensky n’est pas un membre du G20 », a dit le président américain. L’Afrique du Sud a été exclue et le prince héritier saoudien a annulé sa venue.",
+            "Emmanuel Macron avait demandé jeudi que Volodymyr Zelensky soit invité ; un conseiller de l’Élysée a jugé l’absence de l’Ukraine « difficile à comprendre et à accepter », selon le Kyiv Independent. Moscou et Kiev ont donné leur accord à deux courtes trêves de fin d’année et à un échange de prisonniers, dont les dates restent à fixer.",
+            "Washington tempère les attentes : Xi Jinping dînera avec Donald Trump mardi, sans annonce prévue, alors que la trêve commerciale entre les deux pays expire le 10 janvier. Un accord avec le Vietnam doit être signé lundi."
+          ],
+          "enjeu": "Pour la France et les Européens, l’enjeu est d’éviter que les trêves de fin d’année soient négociées sans l’Ukraine. Le sommet teste aussi la place du G20 face à une présidence américaine qui choisit ses invités et ramène l’ordre du jour aux seules questions économiques.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement à la fois l’invasion russe et les grandes puissances réunies au G20, qu’il accuse de défendre les intérêts des multinationales plutôt que ceux des peuples.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une conférence de paix sous l’égide de l’ONU et critique l’alignement des Européens sur Washington, tout en condamnant l’agression russe.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien sans faille à l’Ukraine et refuse toute négociation sur son avenir menée sans les Ukrainiens et les Européens.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine, réclame des sanctions renforcées contre la Russie et critique la diplomatie personnelle de Donald Trump.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la ligne de l’Élysée, qui réclame la présence de l’Ukraine à toute discussion sur un cessez-le-feu et défend le rôle des Européens dans les négociations.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une Europe unie et autonome face aux États-Unis et à la Russie, et un soutien durable à l’Ukraine.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine et une hausse de l’effort de défense européen, et se montre méfiant envers les initiatives de Donald Trump vis-à-vis de Moscou.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine tout en appelant à une diplomatie réaliste, et défend le dialogue avec Washington pour éviter un accord défavorable aux Européens.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant se dit habituellement favorable à une paix négociée rapidement, refuse l’envoi de troupes françaises et critique l’alignement sur les positions de Bruxelles.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une sortie rapide du conflit par la négociation et pour une diplomatie fondée sur les seuls intérêts nationaux français.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre (AFP) – Les dirigeants du G20 arrivent à Miami pour un sommet dans le golf privé de Trump",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump-VAURV27EE5A7LATZVBKLDSF4JE/"
+            },
+            {
+              "t": "La Libre (AFP) – Washington tempère les attentes avant le G20",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/washington-tempere-les-attentes-avant-le-g20-VW6EAU4JWNFY3F2WWFELLK4Q74/"
+            },
+            {
+              "t": "La Libre (Belga) – Trump affirme que Poutine participera au sommet du G20 par visioconférence",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/trump-affirme-que-poutine-participera-au-sommet-du-g20-par-visioconference-Y7OLFYQSYFHJNHNYFGAQ2TPCUQ/"
+            },
+            {
+              "t": "Kyiv Independent – Macron calls for Zelensky to be invited to G20 summit in Miami",
+              "u": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Narcotrafic : 7 tonnes de cocaïne saisies dans l’Atlantique",
+          "texte": "La Marine nationale a intercepté le 3 décembre, en haute mer, un navire de pêche sans pavillon transportant 201 ballots, soit 7 021 kg de cocaïne. C’est la dixième et la plus importante saisie de l’année par les forces armées aux Antilles ; Emmanuel Macron y voit « un coup majeur porté aux narcotrafiquants ».",
+          "src": {
+            "t": "Sud Radio (AFP) – Sept tonnes de cocaïne saisies dans l’Atlantique",
+            "u": "https://www.sudradio.fr/societe/sept-tonnes-de-cocaine-saisies-dans-latlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron"
+          }
+        },
+        {
+          "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
+          "texte": "Âgée de 19 ans, Shana Mendes a été élue samedi soir Miss France 2027. Elle représentait la région Nord-Pas-de-Calais.",
+          "src": {
+            "t": "La Libre (AFP) – Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
+            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027-WLEZQCOLYRBD5BHLVAPE2OYICI/"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Dim. 13 déc.",
+          "t": "Résultat du vote des écologistes sur l’accord avec LFI (10 h) ; meeting de David Lisnard à Lyon ; meeting de Jean-Luc Mélenchon au Robert (Martinique) ; Emmanuel Macron à Saint-Martin ; Marine Le Pen à Mayotte"
+        },
+        {
+          "d": "Lun. 14 déc.",
+          "t": "Motions de censure sur le budget de l’État et la seconde partie du budget de la Sécu à l’Assemblée ; ouverture du G20 à Doral (Floride)"
+        },
+        {
+          "d": "Mar. 15 déc.",
+          "t": "Fin du G20 et dîner entre Donald Trump et Xi Jinping"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Conseil européen et manifestation agricole à Bruxelles ; fin du procès Bolloré ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
+        },
+        {
+          "d": "Ven. 18 déc.",
+          "t": "Adoption définitive des budgets visée par le gouvernement"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "label": "Samedi 12 décembre 2026",
@@ -2963,514 +3501,6 @@
         {
           "d": "Sam. 12 déc.",
           "t": "Appel à manifester à Paris contre la chaîne CNews"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
-        },
-        {
-          "d": "Sam. 19 déc.",
-          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "label": "Dimanche 6 décembre 2026",
-      "maj": "Mise à jour à 6 h 27",
-      "intro": "Le banquet du Canon français s'est tenu samedi à Vannes sous haute surveillance, face à un millier de contre-manifestants, avec trois gardes à vue. La gauche affiche ses divisions en un week-end de meetings concurrents : Mélenchon au Havre, Glucksmann à Paris et Roussel à Avion. Au Sénat, la droite alourdit les coupes sur l'asile, tandis que la grève des remorqueurs paralyse une partie des ports. À l'international, l'Iran annonce cinq pétroliers en feu près du détroit d'Ormuz.",
-      "stories": [
-        {
-          "id": "2026-12-06-canon-francais-vannes-bilan",
-          "rubrique": "Sécurité",
-          "titre": "Canon français à Vannes : 3 000 convives, un millier de contre-manifestants et trois gardes à vue",
-          "chapo": "Le banquet s'est tenu samedi sous la protection de 650 policiers et gendarmes. Quelques heurts ont éclaté en fin de matinée, sans incident majeur selon la préfecture, une semaine après les violences de Biarritz.",
-          "faits": [
-            "Environ 3 000 participants ont pris part au banquet au parc Chorus. La contre-manifestation, statique, a réuni un millier de personnes selon le préfet du Morbihan, Michaël Galy, qui en attendait 2 000 à 3 000.",
-            "650 policiers et gendarmes ont été mobilisés, avec drones, blindés et embarcations. Selon la préfecture, 2 750 personnes et 2 200 véhicules ont été contrôlés en Bretagne et en Loire-Atlantique, et 84 infractions relevées.",
-            "Trois personnes ont été placées en garde à vue ; une hachette, des couteaux, des gazeuses et des boules de pétanque ont été saisis. Le préfet attribue des jets de pierres, de peinture et d'excréments à environ 250 personnes « plus radicalisées » ; un canon à eau et du gaz lacrymogène ont été utilisés, et trois ou quatre CRS ont été légèrement contusionnés.",
-            "Le 28 novembre à Biarritz, des heurts avaient fait 12 blessés, dont 7 policiers. Le parquet de Caen enquête depuis mai sur des saluts nazis signalés lors d'un banquet en avril ; les organisateurs mettent en avant une charte qui interdit les propos racistes ou antisémites."
-          ],
-          "enjeu": "Après Biarritz, l'État devait garantir à la fois la tenue d'un événement autorisé et le droit de manifester, et le ministre de l'Intérieur Laurent Nuñez a salué le calme de la journée. Le débat porte désormais sur les prochains banquets, que LFI appelle à contester, et sur leur éventuelle interdiction, réclamée par la gauche radicale et refusée par la droite.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les mobilisations antifascistes de rue contre les rassemblements qu'il rattache à l'extrême droite et dénonce les dispositifs policiers déployés pour les protéger.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Mathilde Panot (LFI) réclame l'interdiction des banquets du Canon français, qu'elle accuse de « valorisation du nazisme ». Le député Thomas Portes (LFI) a diffusé les dates des prochains banquets en appelant à manifester.",
-              "src": "AFP et Le JDD, 5 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les rassemblements identitaires et leurs soutiens financiers, tout en condamnant les violences et en défendant le droit de manifester pacifiquement.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les contre-manifestations pacifiques face à l'extrême droite et participe aux rassemblements unitaires de la gauche, des syndicats et des associations.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté de réunion dans le cadre de la loi, la fermeté contre toute violence et le rôle des préfets dans l'encadrement de ces événements.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l'apaisement, au respect de l'État de droit et à la condamnation des violences d'où qu'elles viennent.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une ligne d'ordre public : protection des événements autorisés et poursuites contre les auteurs de violences.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) estime qu'« il ne faut surtout pas interdire » ces banquets et, évoquant les armes saisies à Vannes, s'en prend à des militants d'extrême gauche qu'il qualifie de « fascistes rouges ».",
-              "src": "franceinfo et X, 5 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) a apporté son soutien aux organisateurs du Canon français, dénonçant un « climat insupportable » imposé selon lui par l'extrême gauche.",
-              "src": "BFMTV, 4 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement ces banquets comme une célébration des traditions françaises et réclame la dissolution des groupes d'extrême gauche qu'il accuse des violences.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Canon français à Vannes : 3 000 convives, 1 000 manifestants pour une journée sous tension mais sans incident majeur",
-              "u": "https://www.ouest-france.fr/societe/canon-francais-a-vannes-3-000-convives-1000-manifestants-une-journee-sous-tension-mais-sans-incident-majeur-0632db36-f077-11f1-92a4-d1a3d49e8576"
-            },
-            {
-              "t": "Boursorama (AFP) – Tensions autour du banquet du Canon français à Vannes",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/tensions-autour-du-banquet-du-canon-francais-a-vannes-7ff9ff38fa9f96025859b1e211eb4e1c"
-            },
-            {
-              "t": "Le JDD – À Vannes, le Canon français ripaille sous bonne garde",
-              "u": "https://www.lejdd.fr/Societe/a-vannes-le-canon-francais-ripaille-sous-bonne-garde-190602"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZmU1OWEzZWM5ZDJiNzZmZWM4ZWFjMzA1MjkwMjRmZDc?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f6680c0e74e76658cead6db08bd28b8529924f5df8529e7d1a5738536aac874e",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-06-gauche-meetings-week-end",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Mélenchon au Havre, Glucksmann à Paris, Roussel à Avion : la gauche teste ses forces en ordre dispersé",
-          "chapo": "Jean-Luc Mélenchon a ouvert samedi un week-end de meetings concurrents à gauche. Raphaël Glucksmann tient ce dimanche à Paris son premier grand rendez-vous de campagne, Fabien Roussel le sien dans le bassin minier.",
-          "faits": [
-            "Au Havre, Jean-Luc Mélenchon (LFI), qui approche les 20 % dans les sondages selon l'AFP, a réuni environ 4 000 personnes au Carré des docks et près de 6 000 à l'extérieur. Il a jugé Édouard Philippe « cuit » et dénoncé un « alignement Le Pen-Lisnard ».",
-            "Raphaël Glucksmann (Place publique), soutenu par le PS et crédité d'environ 10 %, tient ce dimanche son premier grand meeting au Paris Event Center de la Villette. Son équipe attend 10 000 personnes, avec Olivier Faure et le maire de Paris, Emmanuel Grégoire, à la tribune.",
-            "Le même jour, Fabien Roussel (PCF), crédité d'environ 2 à 3 %, tient son premier meeting à Avion (Pas-de-Calais). Il refuse de se retirer au profit de Jean-Luc Mélenchon, alors que la moitié du groupe communiste à l'Assemblée, dont son président Stéphane Peu, soutient le candidat insoumis.",
-            "Les adhérents écologistes voteront du 10 au 13 décembre sur l'accord de coalition conclu par Marine Tondelier avec LFI. François Ruffin s'est retiré de la course."
-          ],
-          "enjeu": "À quatre mois du premier tour, la gauche reste partagée entre au moins trois candidatures. Jean-Luc Mélenchon veut s'imposer comme le vote utile pour le second tour, Raphaël Glucksmann doit montrer qu'il reste dans la course malgré des sondages en baisse, et Fabien Roussel défend sa candidature face aux pressions de son propre camp.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ses propres candidatures, défend un programme de rupture anticapitaliste et refuse les alliances avec la gauche de gouvernement.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) demande à ses partisans d'élargir sans attendre leur électorat et met en garde contre un second tour « blanc bonnet ou bonnet blanc ». Fabien Roussel (PCF) assure que « ceux qui s'apprêtent à voter pour moi ne voteront pas Mélenchon ».",
-              "src": "AFP, 4 et 5 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Pierre Jouvet (PS), membre de l'équipe de Raphaël Glucksmann, présente le meeting de dimanche comme le lancement de la campagne, destiné à exposer la vision du candidat pour la France et le monde.",
-              "src": "AFP, 5 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) dit vouloir faire campagne pour que Jean-Luc Mélenchon « soit au deuxième tour et pour qu'il gagne », au nom d'une coalition « gouvernementale, programmatique, législative ».",
-              "src": "France 2, cité par LCP, 30 novembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos LFI et le RN et présente le bloc central comme la seule alternative aux deux extrêmes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le rassemblement des modérés au centre et critique la stratégie de rupture portée par LFI.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant, dont le candidat Édouard Philippe a été visé par Jean-Luc Mélenchon, défend habituellement des réformes économiques et le rassemblement du centre et de la droite.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement le ralliement d'une partie de la gauche à LFI et présente la droite comme l'alternative à la fois à LFI et au RN.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement la recomposition de la gauche autour de LFI comme une radicalisation et se pose en principal adversaire de Jean-Luc Mélenchon.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans LFI une menace pour l'identité et l'ordre, et appelle à l'union des droites face à la gauche.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "France 3 Normandie – « Entrez en état d'alerte électorale ! » : au Havre, Jean-Luc Mélenchon s'attaque à Édouard Philippe",
-              "u": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/entrez-en-etat-d-alerte-electorale-au-havre-jean-luc-melenchon-defend-la-jeunesse-et-l-ecologie-et-s-attaque-a-edouard-philippe-3461495.html"
-            },
-            {
-              "t": "La Gazette France (AFP) – Mélenchon lance au Havre un gros week-end de meetings à gauche",
-              "u": "https://www.lagazettefrance.fr/article/melenchon-lance-au-havre-un-gros-week-end-de-meetings-a-gauche"
-            },
-            {
-              "t": "Le Singulier – Mélenchon cible Philippe et Lisnard et presse la gauche d'élargir son camp",
-              "u": "https://lesinguliersete.fr/melenchon-cible-philippe-et-lisnard-et-presse-la-gauche-delargir-son-camp/"
-            },
-            {
-              "t": "Boursorama (AFP) – Présidentielle : en manque de dynamique, Fabien Roussel ne veut rien lâcher",
-              "u": "https://www.boursorama.com/bourse/actualites/presidentielle-en-manque-de-dynamique-fabien-roussel-ne-veut-rien-lacher-172c03ecb85a00cafe382dff396d0143"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : Marine Tondelier annonce un accord avec LFI",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"
-            }
-          ],
-          "image": {
-            "u": "https://france3-regions.franceinfo.fr/image/gUaJ8DF9FvR5i3xKIzcD8KshZtc/930x620/regions/2026/12/05/6b144556166ea734968306.jpg",
-            "credit": "France 3 Normandie",
-            "alt": "Illustration de l'article de France 3 Normandie"
-          }
-        },
-        {
-          "id": "2026-12-06-senat-budget-asile-agriculture",
-          "rubrique": "Budget",
-          "titre": "Budget au Sénat : la droite alourdit les coupes sur l'asile, 100 millions rétablis pour l'agriculture",
-          "chapo": "Avant le vote solennel de mercredi sur le budget de l'État, le Sénat a adopté vendredi 79 millions d'euros d'économies supplémentaires sur l'asile et rétabli à l'unanimité une dotation agricole aux régions. Lundi, le budget de la Sécu revient à l'Assemblée.",
-          "faits": [
-            "Un amendement de David Margueritte (LR) retire 79 M€ de plus à la mission asile : 10 M€ sur l'OFPRA et 69 M€ sur l'allocation et l'hébergement des demandeurs d'asile. Il a été adopté par 192 voix contre 151, avec LR, la majorité de l'Union centriste et le groupe RN-UDR.",
-            "Le projet du gouvernement prévoyait déjà de réduire de 16,8 M€ (13,7 %) le budget de l'OFPRA, dont les délais d'instruction ont été à peu près divisés par deux depuis 2020 sans atteindre la cible de 60 jours.",
-            "Le Sénat a rétabli à l'unanimité les 100 M€ promis aux régions pour l'installation agricole, dernière annuité d'un engagement pris en 2023 que le gouvernement avait supprimée dans son projet.",
-            "Le projet de loi de financement de la Sécurité sociale revient lundi 7 décembre en nouvelle lecture à l'Assemblée, après l'échec de la commission mixte paritaire le 26 novembre, notamment sur les retraites."
-          ],
-          "enjeu": "Le Sénat imprime sa marque sur le budget, mais en cas de 49.3 c'est le gouvernement qui choisira les amendements conservés dans le texte final. Les rapporteurs LR lui demandent déjà de ne pas revenir sur les votes sénatoriaux.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les coupes dans l'accueil des demandeurs d'asile et réclame des aides publiques ciblées sur les petits agriculteurs.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Gabriel Amard (LFI) a soutenu le rétablissement des 100 M€ pour l'installation agricole ; la gauche a voté contre les coupes supplémentaires sur l'asile et proposait d'annuler la baisse du budget de l'OFPRA.",
-              "src": "Public Sénat, 5 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Les sénateurs socialistes ont voté contre les coupes supplémentaires sur l'asile. Sur la Sécu, Annie Le Houérou (PS) ne voit pas de signe d'ouverture du gouvernement sur de nouvelles recettes.",
-              "src": "Public Sénat, 26 novembre et 5 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux économies sur l'accueil des exilés et défend le soutien public à l'installation de jeunes agriculteurs, notamment en agriculture biologique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le groupe RDPI, qui rassemble les sénateurs Renaissance, a voté contre les 79 M€ d'économies supplémentaires sur l'asile et a soutenu le rétablissement de la dotation agricole aux régions.",
-              "src": "Public Sénat, 5 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une maîtrise de la dépense compatible avec le bon fonctionnement des services publics, dont une instruction rapide des demandes d'asile.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Le groupe Les Indépendants, où siègent les sénateurs Horizons, a voté contre les coupes supplémentaires sur l'asile.",
-              "src": "Public Sénat, 5 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Marie-Carole Ciuntu (LR), rapporteure, estime que « l'OFPRA doit comprendre que l'on ne peut pas augmenter ses moyens sans réduction des délais ». Pierre Boileau (LR) demande au gouvernement de ne pas revenir sur les 100 M€ agricoles en cas de 49.3.",
-              "src": "Public Sénat, 5 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Les sénateurs RN-UDR ont voté les coupes supplémentaires sur l'asile, et Thierry d'Aigremont (RN) a soutenu le rétablissement des 100 M€ pour l'installation agricole.",
-              "src": "Public Sénat, 5 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une forte réduction des dépenses liées à l'immigration et à l'asile, et défend les agriculteurs français face à la concurrence étrangère.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Immigration : le Sénat alourdit les coupes dans le budget de l'OFPRA, chargé d'examiner les demandes d'asile",
-              "u": "https://www.publicsenat.fr/actualites/parlementaire/immigration-le-senat-alourdit-les-coupes-dans-le-budget-de-lofpra-charge-dexaminer-les-demandes-dasile"
-            },
-            {
-              "t": "Public Sénat – Agriculture : le Sénat rétablit à l’unanimité une subvention de 100 millions aux régions supprimée par le gouvernement",
-              "u": "https://www.publicsenat.fr/actualites/parlementaire/agriculture-le-senat-retablit-a-lunanimite-une-subvention-de-100-millions-aux-regions-supprimee-par-le-gouvernement"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 de la Sécurité sociale : députés et sénateurs échouent à trouver un compromis",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
-            },
-            {
-              "t": "Destimed – Budget de la Sécurité sociale : retour du texte à l'Assemblée nationale lundi",
-              "u": "https://www.destimed.fr/budget-de-la-securite-sociale-retour-du-texte-a-lassemblee-nationale-lundi/"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01166393_000004-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-06-greve-remorqueurs-pavillon",
-          "rubrique": "Social",
-          "titre": "Ports : la grève des remorqueurs reconduite pour défendre le pavillon français",
-          "chapo": "Depuis mercredi, les marins remorqueurs à l'appel de la CGT perturbent le trafic au Havre, à Fos-Marseille, à Dunkerque et à Saint-Nazaire. Ils contestent une procédure de Bruxelles contre l'obligation de pavillon national.",
-          "faits": [
-            "Lancée le 2 décembre pour 72 heures, la grève a été reconduite. À Marseille-Fos, la CGT a annoncé samedi sa prolongation au moins jusqu'à mardi 8 décembre.",
-            "Jeudi, selon l'AFP, neuf remorqueurs étaient à l'arrêt au Havre et huit dans la zone de Fos, aucun remorquage n'était assuré à Dunkerque et aucun navire de plus de 120 mètres n'entrait à Saint-Nazaire. Une vingtaine de pétroliers attendaient au mouillage à Fos.",
-            "La Commission européenne conteste la réservation du remorquage portuaire au pavillon national : après une mise en demeure en janvier, elle a adressé le 1er octobre un avis motivé à la France, à l'Espagne et à l'Italie.",
-            "La CGT craint des changements de pavillon vers des registres moins protecteurs et des navires que les préfets ne pourraient plus réquisitionner. Haropa Port jugeait jeudi l'impact « modéré » à ce stade."
-          ],
-          "enjeu": "Le conflit oppose les règles européennes de libre prestation de services à un modèle que le gouvernement dit lui-même défendre au nom de la sécurité maritime et de la souveraineté. Plus la grève dure, plus le coût pour les ports et l'approvisionnement en carburants augmente.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les grèves contre le dumping social et dénonce la mise en concurrence des travailleurs organisée par les règles européennes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pavillon français et les droits sociaux des marins face aux procédures de libéralisation de la Commission européenne.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'emploi maritime sous pavillon français et une Europe sociale qui protège contre le dumping entre États membres.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les normes sociales et environnementales élevées dans le transport maritime et une harmonisation européenne vers le haut.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la position française dans le dialogue avec Bruxelles tout en appelant à préserver la continuité de l'activité portuaire.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement la négociation avec les institutions européennes pour concilier règles du marché intérieur et spécificités nationales.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Agnès Firmin Le Bodo (Horizons), députée de Seine-Maritime, estime que l'obligation de pavillon pour le remorquage relève de la sécurité maritime et non du protectionnisme, et demande au gouvernement de défendre le modèle français.",
-              "src": "Assemblée nationale, question publiée le 31 mars 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Interrogé au nom de Philippe Tabarot (LR), ministre des Transports, le gouvernement s'est engagé à défendre la réservation du pavillon national, invoquant le droit social français, la sécurité et la possibilité de réquisitionner les remorqueurs.",
-              "src": "Assemblée nationale, réponse publiée le 8 avril 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pavillon français et l'emploi national dans le secteur maritime, et critique les procédures de la Commission européenne.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les décisions de Bruxelles comme des atteintes à la souveraineté et défend une protection nationale des métiers stratégiques.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Marine & Océans (AFP) – Des navires bloqués par une grève des remorqueurs dans les ports français",
-              "u": "https://marine-oceans.com/actualites/des-navires-bloques-par-une-greve-des-remorqueurs-dans-les-ports-francais/"
-            },
-            {
-              "t": "franceinfo – La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
-              "u": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html"
-            },
-            {
-              "t": "Libnanews – Grève des remorqueurs : plusieurs grands ports français restent perturbés jusqu’à mardi",
-              "u": "https://libnanews.com/greve-des-remorqueurs-plusieurs-grands-ports-francais-restent-perturbes-jusqua-mardi/"
-            },
-            {
-              "t": "Assemblée nationale – Question n°672 : pavillon remorquage",
-              "u": "https://questions.assemblee-nationale.fr/q17/17-672QOSD.htm"
-            }
-          ],
-          "image": {
-            "u": "https://www.franceinfo.fr/pictures/bhB3La8ZQRIT2xdoHVlDcZSQKDQ/0x147:5780x3398/1500x843/2026/12/05/6b144f2196122937879867.jpg",
-            "credit": "franceinfo",
-            "alt": "Une vue du port de Marseille-Fos (Bouches-du-Rhône), le 30 octobre 2026."
-          }
-        },
-        {
-          "id": "2026-12-06-ormuz-petroliers",
-          "rubrique": "International",
-          "titre": "Détroit d'Ormuz : l'Iran annonce cinq pétroliers en feu, la médiation piétine",
-          "chapo": "Les Gardiens de la révolution affirment que cinq pétroliers ont pris feu samedi à l'est du détroit, sans confirmation indépendante. Plus de neuf mois après le début du blocage, la navigation reste dangereuse et aucun accord n'est en vue.",
-          "faits": [
-            "La marine des Gardiens de la révolution dit que cinq pétroliers effectuant des transferts de brut jugés non autorisés par Téhéran ont été touchés par des explosions et des incendies, sans donner leurs noms ni leurs pavillons.",
-            "Le service britannique UKMTO a requalifié en attaque un incident visant un pétrolier au mouillage près de Foujeïrah (Émirats arabes unis) ; trois membres d'équipage ont été hospitalisés. Aucun lien n'est établi avec l'annonce iranienne.",
-            "Au moins 18 pétroliers ont été attaqués en novembre, selon le Washington Institute. D'après l'agence américaine de l'énergie (EIA), 9,1 millions de barils par jour ont transité au troisième trimestre 2026, contre 21,6 millions fin 2025.",
-            "Le Qatar poursuit une médiation avec le Pakistan, soutenue par l'Arabie saoudite, l'Égypte et la Turquie. Le secrétaire général de l'ONU, António Guterres, réclame le rétablissement de la liberté de navigation."
-          ],
-          "enjeu": "Le détroit voit normalement passer une part majeure du pétrole mondial, et sa quasi-fermeture pèse sur les prix de l'énergie en Europe. La France a exclu toute levée des sanctions contre l'Iran tant que le détroit restera bloqué.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement à la fois le régime iranien et l'intervention militaire américaine dans la région, et s'oppose à toute participation française au conflit.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à la désescalade, à une solution négociée sous l'égide de l'ONU et refuse l'alignement de la France sur la stratégie américaine.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la liberté de navigation et les sanctions contre le régime iranien, tout en plaidant pour une issue diplomatique.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour la désescalade et voit dans la crise un argument pour réduire la dépendance de l'Europe au pétrole.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la ligne de l'exécutif : liberté de navigation sans conditions, maintien des sanctions et soutien aux médiations régionales.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une diplomatie européenne active, le respect du droit de la mer et le maintien de la pression sur Téhéran.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la sécurité des routes maritimes, au besoin avec des moyens militaires européens, et la fermeté face à l'Iran.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la fermeté face au régime iranien, la protection des intérêts énergétiques français et le soutien aux alliés de la région.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement l'accent sur les conséquences pour le prix des carburants en France et refuse tout engagement militaire français jugé risqué.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une ligne de fermeté contre le régime iranien et met en avant l'impact de la crise sur le pouvoir d'achat des Français.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Guerre au Moyen-Orient : cinq pétroliers touchés près d'Ormuz, les dernières infos",
-              "u": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-cinq-petroliers-touches-pres-dormuz-les-houthis-menacent-riyad-les-dernieres-infos-95afd80a-f120-11f1-bc2f-c3f38f7e51a5"
-            },
-            {
-              "t": "Libnanews – Ormuz : l'Iran dit que cinq pétroliers ont pris feu, sans confirmation indépendante",
-              "u": "https://libnanews.com/ormuz-liran-dit-que-cinq-petroliers-ont-pris-feu-sans-confirmation-independante/"
-            },
-            {
-              "t": "Armees.com – Ormuz : les attaques de pétroliers se poursuivent",
-              "u": "https://armees.com/ormuz-attaques-petroliers-securisation-americaine-decembre-2026/"
-            },
-            {
-              "t": "Atlasinfo – La France réaffirme que les sanctions contre l'Iran resteront en vigueur tant que le détroit d'Ormuz est bloqué",
-              "u": "https://atlasinfo.fr/la-france-reaffirme-que-les-sanctions-contre-liran-resteront-en-vigueur-tant-que-le-detroit-dormuz-est-bloque.html"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTFhMDdkMTY4NTZiOGEwZGRhZDU5NzA1MWJlYWFjZmQ?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bab6b2fd1f24a6e5c88283bcc502804bb768115ba0b3aa215fb889eca03f00da",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Lycéens et étudiants : Lecornu attendu lundi",
-          "texte": "Le Premier ministre tient lundi 7 décembre une conférence de presse avec des « annonces importantes » pour les lycéens et les étudiants, mobilisés depuis la rentrée. Il s'est dit prêt à aller plus loin sur les bourses des classes moyennes.",
-          "src": {
-            "t": "L'Express Éducation – Sébastien Lecornu dévoilera lundi 7 décembre ses mesures pour les étudiants",
-            "u": "https://lexpress-education.com/actualites/sebastien-lecornu-annonces-lundi-7-decembre-etudiants/"
-          }
-        },
-        {
-          "titre": "87 % des Français jugent que l'Élysée fait pression sur les journalistes",
-          "texte": "Selon un sondage Ifop pour l'Association de la presse présidentielle, 87 % des Français pensent que la présidence exerce des pressions sur les journalistes qui la couvrent. L'association organise lundi le Grand Oral des candidats à la présidentielle.",
-          "src": {
-            "t": "Public Sénat – Sondage : 87 % des Français pensent que la présidence de la République exerce des pressions sur les journalistes",
-            "u": "https://www.publicsenat.fr/actualites/politique/sondage-87-des-francais-pensent-que-la-presidence-de-la-republique-exerce-des-pressions-sur-les-journalistes"
-          }
-        },
-        {
-          "titre": "Ukraine : l'UE condamne des frappes qui ont touché des ambassades",
-          "texte": "Au nom des Vingt-Sept, Kaja Kallas a condamné samedi des frappes russes qui ont endommagé plusieurs ambassades à Kyiv, dont celles d'Allemagne et des Pays-Bas, estimant que les attaques contre les civils pourraient constituer des crimes de guerre. L'UE prépare de nouvelles sanctions.",
-          "src": {
-            "t": "Libnanews – Ambassades endommagées en Ukraine : l'Union européenne condamne les frappes russes",
-            "u": "https://libnanews.com/ambassades-endommagees-en-ukraine-lunion-europeenne-condamne-les-frappes-russes/"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Dim. 6 déc.",
-          "t": "Meetings de Raphaël Glucksmann à Paris et de Fabien Roussel à Avion"
-        },
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Conférence de presse de Sébastien Lecornu pour les lycéens et étudiants ; budget de la Sécu en nouvelle lecture à l'Assemblée ; Grand Oral des candidats de la presse présidentielle"
-        },
-        {
-          "d": "Mar. 8 déc.",
-          "t": "Échéance de la grève des remorqueurs dans les ports, reconductible"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Vote solennel du Sénat sur le budget de l'État"
-        },
-        {
-          "d": "10-13 déc.",
-          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
-        },
-        {
-          "d": "Ven. 11 déc.",
-          "t": "L'exécutif reçoit les syndicats de la fonction publique"
         },
         {
           "d": "Jeu. 17 déc.",
