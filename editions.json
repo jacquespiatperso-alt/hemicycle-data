@@ -88,7 +88,12 @@
               "t": "La Libre (AFP) – « Plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros reposera sur l’État",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-reposera-sur-letat-WVFXDJZWEVHIVJ4AJM3NBXYULE/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWJhNzcyMjAxZDYxZDA4YzNjOWE3NzgxZTVkYmIzODE?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b3ba4ced8c2e9883b7b8afa87dbd012264d616a6afd7e479ef621dcfdb1bfb66",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-13-outre-mer-macron-melenchon-le-pen",
@@ -263,7 +268,12 @@
               "t": "La Libre (AFP) – Pour ou contre un ralliement à Mélenchon ? Les Écologistes dans l’attente",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente-TDWORTOGWNGATFT524TT6IWGAM/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/fe20f2cc64163a494c6ea193ce735d020c056692.jpg",
+            "credit": "Sud Radio (AFP)",
+            "alt": "Illustration de l'article de Sud Radio (AFP)"
+          }
         },
         {
           "id": "2026-12-13-marche-cnews",
@@ -342,7 +352,12 @@
               "t": "La Libre (AFP) – « Pas de fréquence pour la haine » : plusieurs milliers de manifestants contre CNews",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/manifestations-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi-ISEPEAGPNFD4THKMJHU7JKYSRQ/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://static.lejdd.fr/lmnr/var/jdd/public/media/image/2026/11/11/11/sipa_01313113_000009.jpg?VersionId=aM1o7YCe9tSh5y3CPVflYmrBg_RarueO",
+            "credit": "Le JDD",
+            "alt": "Illustration de l'article de Le JDD"
+          }
         },
         {
           "id": "2026-12-13-cyberattaques-ministeres",
@@ -513,7 +528,12 @@
               "t": "La Libre (Belga) – Trump affirme que Poutine participera au sommet du G20 par visioconférence",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/trump-affirme-que-poutine-participera-au-sommet-du-g20-par-visioconference-Y7OLFYQSYFHJNHNYFGAQ2TPCUQ/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2305354130_20261212-105037_20261212-105348.jpg",
+            "credit": "Kyiv Independent",
+            "alt": "Illustration de l'article de Kyiv Independent"
+          }
         }
       ],
       "breves": [
