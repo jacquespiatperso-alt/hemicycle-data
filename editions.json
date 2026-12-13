@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T06:27:00+01:00",
+  "updated": "2026-12-13T06:29:00+01:00",
   "editions": [
     {
       "date": "2026-12-13",
       "label": "Dimanche 13 décembre 2026",
-      "maj": "Mise à jour à 6 h 27",
+      "maj": "Mise à jour à 6 h 29",
       "intro": "Roland Lescure détaille les 4 milliards d’économies supplémentaires, avant l’examen lundi des motions de censure. Emmanuel Macron achève sa tournée aux Antilles, où Jean-Luc Mélenchon fait campagne, pendant que Marine Le Pen est à Mayotte. Les écologistes rendent ce matin leur verdict sur l’accord avec LFI, David Lisnard réunit ses soutiens à Lyon, et la marche contre CNews a rassemblé plusieurs milliers de personnes. Trois ministères ont été visés par des cyberattaques, et le G20 s’ouvre lundi à Miami, sans l’Ukraine.",
       "stories": [
         {
@@ -73,8 +73,8 @@
           },
           "sources": [
             {
-              "t": "La Libre (AFP) – « Plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros reposera sur l’État",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-reposera-sur-letat-WVFXDJZWEVHIVJ4AJM3NBXYULE/"
+              "t": "Ouest-France – Budget 2027 : le gouvernement souhaite supprimer environ 4 800 postes dans l’administration centrale et les opérateurs de l’État",
+              "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-gouvernement-souhaite-supprimer-environ-4-800-postes-dans-ladministration-centrale-et-les-operateurs-de-letat-22cbaa98-f662-11f1-a42a-9e0dd52ecb90"
             },
             {
               "t": "Boursorama (AFP) – Budget : l’État et ses opérateurs à nouveau à contribution, détaille Lescure",
@@ -83,13 +83,12 @@
             {
               "t": "MoneyVox – Budget 2027 : Lecornu dégaine un 49.3 sur la partie recettes du PLF, au cœur d’un bras de fer avec le RN",
               "u": "https://www.moneyvox.fr/impot/actualites/111687/budget-2027-lecornu-degaine-un-493-sur-la-partie-recettes-du-plf-au-coeur-un-bras-de-fer-avec-le-rn"
+            },
+            {
+              "t": "La Libre (AFP) – « Plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros reposera sur l’État",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-reposera-sur-letat-WVFXDJZWEVHIVJ4AJM3NBXYULE/"
             }
-          ],
-          "image": {
-            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
-            "credit": "La Libre (AFP)",
-            "alt": "Illustration de l'article de La Libre (AFP)"
-          }
+          ]
         },
         {
           "id": "2026-12-13-outre-mer-macron-melenchon-le-pen",
@@ -249,23 +248,22 @@
           },
           "sources": [
             {
+              "t": "Sud Radio (AFP) – Coalition Mélenchon-écologistes : les militants tranchent",
+              "u": "https://www.sudradio.fr/societe/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente"
+            },
+            {
+              "t": "Ouest-France – Présidentielle 2027 : « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
+              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
+            },
+            {
               "t": "La Libre (AFP) – Présidentielle : après « L’Heure de vérité », Lisnard compte ses troupes à Lyon",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/"
             },
             {
               "t": "La Libre (AFP) – Pour ou contre un ralliement à Mélenchon ? Les Écologistes dans l’attente",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente-TDWORTOGWNGATFT524TT6IWGAM/"
-            },
-            {
-              "t": "Ouest-France – Présidentielle 2027 : « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
-              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
             }
-          ],
-          "image": {
-            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
-            "credit": "La Libre (AFP)",
-            "alt": "Illustration de l'article de La Libre (AFP)"
-          }
+          ]
         },
         {
           "id": "2026-12-13-marche-cnews",
@@ -333,23 +331,18 @@
           },
           "sources": [
             {
-              "t": "La Libre (AFP) – « Pas de fréquence pour la haine » : plusieurs milliers de manifestants contre CNews",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/manifestations-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi-ISEPEAGPNFD4THKMJHU7JKYSRQ/"
-            },
-            {
               "t": "Le JDD – Slogans hostiles, feux de poubelles : des milliers de manifestants défilent à Paris pour réclamer la fermeture de CNews",
               "u": "https://www.lejdd.fr/Societe/slogans-hostiles-feux-de-poubelles-des-milliers-de-manifestants-defilent-a-paris-pour-reclamer-la-fermeture-de-cnews-191193"
             },
             {
               "t": "Le JDD – Appel à fermer CNews : la droite salue le rejet de la pétition à l’Assemblée",
               "u": "https://www.lejdd.fr/politique/lextreme-gauche-ne-sera-jamais-larbitre-des-opinions-de-retailleau-a-bardella-la-droite-salue-le-rejet-de-la-petition-anti-cnews-a-lassemblee-188376"
+            },
+            {
+              "t": "La Libre (AFP) – « Pas de fréquence pour la haine » : plusieurs milliers de manifestants contre CNews",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/manifestations-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi-ISEPEAGPNFD4THKMJHU7JKYSRQ/"
             }
-          ],
-          "image": {
-            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
-            "credit": "La Libre (AFP)",
-            "alt": "Illustration de l'article de La Libre (AFP)"
-          }
+          ]
         },
         {
           "id": "2026-12-13-cyberattaques-ministeres",
@@ -505,6 +498,10 @@
           },
           "sources": [
             {
+              "t": "Kyiv Independent – Macron calls for Zelensky to be invited to G20 summit in Miami",
+              "u": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/"
+            },
+            {
               "t": "La Libre (AFP) – Les dirigeants du G20 arrivent à Miami pour un sommet dans le golf privé de Trump",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump-VAURV27EE5A7LATZVBKLDSF4JE/"
             },
@@ -515,17 +512,8 @@
             {
               "t": "La Libre (Belga) – Trump affirme que Poutine participera au sommet du G20 par visioconférence",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/trump-affirme-que-poutine-participera-au-sommet-du-g20-par-visioconference-Y7OLFYQSYFHJNHNYFGAQ2TPCUQ/"
-            },
-            {
-              "t": "Kyiv Independent – Macron calls for Zelensky to be invited to G20 summit in Miami",
-              "u": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/"
             }
-          ],
-          "image": {
-            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
-            "credit": "La Libre (AFP)",
-            "alt": "Illustration de l'article de La Libre (AFP)"
-          }
+          ]
         }
       ],
       "breves": [
