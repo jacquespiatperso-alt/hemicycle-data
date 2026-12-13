@@ -84,7 +84,12 @@
               "t": "MoneyVox – Budget 2027 : Lecornu dégaine un 49.3 sur la partie recettes du PLF, au cœur d’un bras de fer avec le RN",
               "u": "https://www.moneyvox.fr/impot/actualites/111687/budget-2027-lecornu-degaine-un-493-sur-la-partie-recettes-du-plf-au-coeur-un-bras-de-fer-avec-le-rn"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         },
         {
           "id": "2026-12-13-outre-mer-macron-melenchon-le-pen",
@@ -171,7 +176,12 @@
               "t": "Sud Radio (AFP) – Sept tonnes de cocaïne saisies dans l’Atlantique, « coup majeur porté aux narcotrafiquants » selon Macron",
               "u": "https://www.sudradio.fr/societe/sept-tonnes-de-cocaine-saisies-dans-latlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://odm360-public-files.s3-eu-west-1.amazonaws.com/wp-media/uploads/thumbnails/2026/12/1200/thumb_1200x630-UNE-OM360-Dec2026-16-6b1d9f9fe09e3.jpeg",
+            "credit": "Outremers360",
+            "alt": "Illustration de l'article de Outremers360"
+          }
         },
         {
           "id": "2026-12-13-ecologistes-verdict-lisnard-lyon",
@@ -250,7 +260,12 @@
               "t": "Ouest-France – Présidentielle 2027 : « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
               "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         },
         {
           "id": "2026-12-13-marche-cnews",
@@ -329,7 +344,12 @@
               "t": "Le JDD – Appel à fermer CNews : la droite salue le rejet de la pétition à l’Assemblée",
               "u": "https://www.lejdd.fr/politique/lextreme-gauche-ne-sera-jamais-larbitre-des-opinions-de-retailleau-a-bardella-la-droite-salue-le-rejet-de-la-petition-anti-cnews-a-lassemblee-188376"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         },
         {
           "id": "2026-12-13-cyberattaques-ministeres",
@@ -412,7 +432,12 @@
               "t": "Assemblée nationale – Question n° 17757 : Vol de données à Bercy : opacité gouvernementale et failles de sécurité",
               "u": "https://questions.assemblee-nationale.fr/q17/17-17757QE.htm"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://image.lessentiel.lu/2026/12/12/ab6e67fd-3fa8-45a3-8539-0f32b0e7fc35.avif?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1024%2C576&s=320c5501e57ad1dc7872d502bb90f417",
+            "credit": "L’essentiel (AFP)",
+            "alt": "Illustration de l'article de L’essentiel (AFP)"
+          }
         },
         {
           "id": "2026-12-13-g20-miami",
@@ -495,7 +520,12 @@
               "t": "Kyiv Independent – Macron calls for Zelensky to be invited to G20 summit in Miami",
               "u": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         }
       ],
       "breves": [
