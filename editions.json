@@ -1,6 +1,453 @@
 {
-  "updated": "2026-12-13T06:29:00+01:00",
+  "updated": "2026-12-14T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-14",
+      "label": "Lundi 14 décembre 2026",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "Les députés examinent ce lundi quatre motions de censure contre Sébastien Lecornu, que le RN ne votera pas. Les écologistes ont approuvé à 67 % leur accord avec LFI et le soutien à Jean-Luc Mélenchon, tandis que David Lisnard a revendiqué 15 000 personnes à son meeting de Lyon. Marine Le Pen a achevé sa visite à Mayotte avec une série de promesses, et le G20 s’ouvre à Miami, avec Vladimir Poutine en visioconférence et sans Volodymyr Zelensky.",
+      "stories": [
+        {
+          "id": "2026-12-14-budget-censure-lundi",
+          "rubrique": "Budget",
+          "titre": "Budget : quatre motions de censure examinées ce lundi, le RN ne les votera pas",
+          "chapo": "La gauche tente de renverser Sébastien Lecornu après les 49.3 sur le budget de l’État et la Sécurité sociale. Sans les voix du RN, les motions n’ont aucune chance d’aboutir, et le gouvernement vise toujours une adoption définitive vendredi.",
+          "faits": [
+            "À partir de 9 heures, l’Assemblée examine deux motions de censure visant le 49.3 sur la suite du budget de la Sécurité sociale, puis deux autres visant la partie « recettes » du budget de l’État. Il faut 288 voix pour faire tomber le gouvernement.",
+            "Une motion est portée par Cyrielle Chatelain (Les Écologistes), Mathilde Panot (LFI) et Stéphane Peu (PCF) avec plus d’une centaine de députés, l’autre par Boris Vallaud et 60 députés socialistes. Vendredi, les deux premières motions sur la Sécu n’avaient recueilli que 125 et 172 voix.",
+            "Le Rassemblement national a annoncé qu’il ne voterait pas ces motions. Si elles sont rejetées, de nouveaux 49.3 sont attendus sur les « dépenses » des deux textes, dont celui de la Sécu qui comprend la réindexation des pensions sur l’inflation.",
+            "Le gouvernement vise une adoption définitive le vendredi 18 décembre, après un passage au Sénat et un ultime 49.3 mercredi. Il prévoit 11 milliards d’euros d’effort sur l’État, dont 4 800 suppressions de postes, et une ponction de 3,3 milliards sur les avoirs bancaires en déshérence, selon Sud Radio."
+          ],
+          "enjeu": "Sauf surprise, le gouvernement franchira l’obstacle grâce à l’abstention du RN, qui revendique des concessions sur les retraités. Pour la gauche, ces votes servent surtout à marquer son opposition à la trajectoire d’économies à quatre mois de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les budgets d’austérité et les suppressions de postes dans les services publics, et juge que les motions parlementaires ne remplacent pas la mobilisation des salariés.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI), président de la commission des Finances, dénonce « une politique d’austérité qui aggrave la récession » et soutient la motion de censure déposée avec les écologistes et les communistes.",
+              "src": "Sud Radio, 14 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Boris Vallaud (PS) a déposé avec 60 députés socialistes une motion de censure qui conteste la répartition des efforts demandés pour réduire le déficit social.",
+              "src": "Politique Matin, 14 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Cyrielle Chatelain (Les Écologistes) porte une motion de censure qui dénonce les économies prévues sur la santé et leurs effets sur le prix des complémentaires santé.",
+              "src": "Politique Matin, 14 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Le Premier ministre Sébastien Lecornu (Renaissance) estime que « la perspective d’une crise financière est, à cette heure, écartée » et appelle les députés à ne pas dévier de l’objectif d’un déficit à 5 % du PIB.",
+              "src": "LCP, 11 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le gouvernement sur le budget, insiste sur la réduction du déficit et plaide pour une contribution plus juste des plus hauts revenus.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’adoption du budget, défend une baisse plus marquée des dépenses publiques et met en garde contre les hausses d’impôts.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Le député Nicolas Ray (LR) juge que le budget aurait nécessité « plus d’économies », mais indique que son groupe le soutient.",
+              "src": "MoneyVox, 11 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jordan Bardella (RN) confirme que son parti ne votera pas la censure et affirme que « la véritable censure » aura lieu dans les urnes, en avril.",
+              "src": "Sud Radio, 14 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des économies massives sur l’immigration, l’aide au développement et la bureaucratie, et rejette toute hausse d’impôts.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio – Budget : quatre motions de censure pour le prix d’une, Lecornu attendu sur les dépenses",
+              "u": "https://www.sudradio.fr/societe/budget-quatre-motions-de-censure-pour-le-prix-dune-lecornu-attendu-sur-les-depenses"
+            },
+            {
+              "t": "Politique Matin – Budget de la Sécurité sociale : pourquoi deux nouvelles motions de censure lundi 14 décembre ?",
+              "u": "https://www.politiquematin.fr/plfss-2027-motions-censure-14-decembre"
+            },
+            {
+              "t": "LCP – Budget 2027 : « La perspective d’une crise financière est à cette heure écartée », se félicite Sébastien Lecornu",
+              "u": "https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite"
+            },
+            {
+              "t": "LCP – Budget de la Sécu : la gauche dépose deux nouvelles motions de censure",
+              "u": "https://lcp.fr/actualites/budget-de-la-secu-la-gauche-depose-deux-nouvelles-motions-de-censure-en-reponse-au"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-ecologistes-accord-lfi-67",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Les adhérents écologistes approuvent à 67 % l’accord avec LFI et le soutien à Mélenchon",
+          "chapo": "Avec une participation record de 75 %, les militants valident le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon. Le vote laisse des fractures, après les départs de Yannick Jadot et de Jérémie Iordanoff.",
+          "faits": [
+            "Les adhérents des Écologistes ont approuvé dimanche à 67 % des suffrages exprimés l’accord de coalition avec La France insoumise, contre 33 % d’opposés. La participation atteint 75 %, un record selon le parti ; le vote électronique était ouvert depuis jeudi.",
+            "L’accord, annoncé le 30 novembre, prévoit une campagne commune pour Jean-Luc Mélenchon, un programme commun et onze priorités. Aux législatives, les écologistes obtiendraient 95 circonscriptions sous la bannière « Union populaire pour la 6e République », et un Premier ministre issu de LFI en cas de victoire.",
+            "Le scrutin est intervenu après les révélations de Mediapart, le 9 décembre, sur au moins six publications antisémites ou complotistes relayées sur les comptes Facebook de Jean-Luc Mélenchon. LFI a évoqué des erreurs de modération ; la députée Léa Balage El Mariky a annoncé qu’elle voterait contre l’accord.",
+            "Sur RTL et Public Sénat dimanche, Marine Tondelier a déclaré : « Je ne pense pas que Jean-Luc Mélenchon soit antisémite », tout en disant qu’elle aurait aimé qu’il présente des excuses."
+          ],
+          "enjeu": "L’accord installe Jean-Luc Mélenchon comme principal candidat de la gauche radicale et écologiste, face à Raphaël Glucksmann. Reste à savoir combien d’élus et d’électeurs écologistes suivront, alors que plusieurs figures ont déjà rejoint le camp social-démocrate.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant se tient habituellement à l’écart des accords électoraux entre partis de gauche, qu’il juge tournés vers les institutions, et présente ses propres candidatures pour défendre un programme ouvrier.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) s’était dit « plutôt content » de la main tendue de Marine Tondelier, en appelant à ce que les discussions « avancent ».",
+              "src": "Boursorama (AFP), 19 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) juge que ce choix « tourne le dos à une tradition historique extrêmement profonde des écologistes », pro-européenne.",
+              "src": "Boursorama (AFP), 19 novembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) défend l’accord, estime que « le seul qui peut être au deuxième tour, c’est Jean-Luc Mélenchon » et assure que le parti restera « vigilant » face à l’antisémitisme.",
+              "src": "Public Sénat, 13 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les alliances avec La France insoumise, qu’il présente comme une radicalisation de la gauche, et se pose en rempart contre les extrêmes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant regrette habituellement l’effacement d’une écologie modérée et pro-européenne au profit de LFI, et appelle à un rassemblement central.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les alliances avec LFI et présente le second tour comme un choix entre la stabilité et les extrêmes.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les accords entre écologistes et insoumis, qu’il présente comme une soumission à Jean-Luc Mélenchon et à son programme.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Jean-Luc Mélenchon comme son principal adversaire et utilise ce type d’accord pour se poser en seule alternative.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une alliance entre la gauche radicale et l’écologie politique, qu’il juge contraire à l’identité et aux intérêts du pays.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+              "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
+            },
+            {
+              "t": "Public Sénat – Présidentielle : 67 % des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+            },
+            {
+              "t": "Public Sénat – « Je ne pense pas que Jean-Luc Mélenchon soit antisémite » : Marine Tondelier défend son alliance avec LFI",
+              "u": "https://www.publicsenat.fr/actualites/politique/je-ne-pense-pas-que-jean-luc-melenchon-soit-antisemite-marine-tondelier-defend-son-alliance-avec-lfi"
+            },
+            {
+              "t": "Boursorama – Après le pas de Tondelier vers Mélenchon, Glucksmann en appelle à « la tradition pro-européenne » des écologistes",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/apres-le-pas-de-tondelier-vers-melenchon-glucksmann-en-appelle-a-la-tradition-pro-europeenne-des-ecologistes-a5f0e2d57db6d84306faecd80063de1e"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-lisnard-meeting-lyon",
+          "rubrique": "Présidentielle 2027",
+          "titre": "À Lyon, David Lisnard revendique 15 000 personnes et promet de baisser la CSG et de sortir des 35 heures",
+          "chapo": "Pour son premier grand meeting, le candidat de Nouvelle Énergie a voulu confirmer sa percée dans les sondages. Il a visé le RN, LFI et les autres candidats de la droite et du centre.",
+          "faits": [
+            "Dimanche à Eurexpo, près de Lyon, David Lisnard a réuni 15 000 personnes selon son équipe, pour un discours de 1 h 50. Onze députés étaient présents selon son entourage, dont Guillaume Kasbarian et Alexandra Martin, ainsi que des sénateurs LR et centristes, Alain Madelin et Hervé Morin.",
+            "Il a promis une baisse de la CSG des actifs, l’exonération de cotisations sociales pendant douze mois pour les jeunes entrepreneurs, un contrat de travail unique et la sortie du « carcan rigide des 35 heures ».",
+            "Il propose un étage de retraite par capitalisation obligatoire au-dessus d’un socle de répartition, un référendum sur l’immigration ou la justice pénale des mineurs, l’élargissement de la déchéance de nationalité et l’abrogation des accords franco-algériens de 1968.",
+            "Il a qualifié l’indigénisme et le racialisme de « néoracismes » et rangé Édouard Philippe, Gabriel Attal et Bruno Retailleau parmi les « derniers tenants du système », selon LCP et Public Sénat."
+          ],
+          "enjeu": "Porté par des sondages qui le placent devant Édouard Philippe, David Lisnard cherche à devenir le candidat unique de la droite et du centre. Son programme libéral et ses attaques contre ses concurrents compliquent un rapprochement avec LR et Horizons.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les programmes de baisse des cotisations, de remise en cause des 35 heures et de capitalisation, qu’il présente comme des attaques contre les salariés.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) a dénoncé lors de son meeting au Havre le libéralisme économique de David Lisnard et défendu les services publics, le code du travail et la retraite par répartition.",
+              "src": "Parlons Politique, 13 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les projets de capitalisation des retraites et de baisse massive des dépenses publiques, qu’il juge menaçants pour la protection sociale.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement aux programmes libéraux de droite d’ignorer la transition écologique et de fragiliser les services publics.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant le bilan des réformes menées depuis 2017 et présente ses propres candidats comme les mieux placés pour faire barrage aux extrêmes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un rassemblement du centre et de la droite modérée, et met en garde contre des programmes jugés trop brutaux socialement.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la candidature d’Édouard Philippe comme la seule capable de rassembler la droite et le centre au second tour.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) met en garde : « Méfions-nous des sondages », alors que David Lisnard attend son ralliement.",
+              "src": "Europe 1, 14 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement les candidats de la droite libérale comme des héritiers du macronisme et se pose en seule alternative au « système ».",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant salue habituellement les propositions de référendum sur l’immigration et de déchéance de nationalité, tout en jugeant la droite classique peu crédible pour les appliquer.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – À Lyon, David Lisnard fait le plein et veut faire « voler en éclats » le scénario d’un duel Le Pen-Mélenchon",
+              "u": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
+            },
+            {
+              "t": "Public Sénat – Devant 15 000 personnes réunies à Lyon, David Lisnard dénonce la « violence » et le « néoracisme » de l’extrême gauche",
+              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens"
+            },
+            {
+              "t": "Europe 1 – Présidentielle 2027 : en France comme à l’étranger, le phénomène Lisnard intrigue la presse",
+              "u": "https://www.europe1.fr/politique/presidentielle-2027-en-france-comme-a-letranger-le-phenomene-lisnard-intrigue-la-presse-1257275"
+            },
+            {
+              "t": "Parlons Politique – À Lyon, le meeting de David Lisnard met à l’épreuve ses promesses de baisse des dépenses",
+              "u": "https://www.parlons-politique.fr/elections/a-lyon-le-meeting-de-david-lisnard-met-a-lepreuve-ses-promesses-de-baisse-des-depenses-et-de-transformation-des-services-publics_32958/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-le-pen-mayotte",
+          "rubrique": "Outre-mer",
+          "titre": "À Mayotte, Marine Le Pen promet la fin des aides sociales aux migrants et de l’eau potable « partout » en 18 mois",
+          "chapo": "Deux ans après le cyclone Chido, la candidate du RN a détaillé ses engagements pour l’archipel. Elle conteste aussi à Emmanuel Macron la légitimité de signer le futur budget européen.",
+          "faits": [
+            "Dimanche, au second jour de sa visite à Mayotte, Marine Le Pen a tenu une réunion à Bouéni, commune dirigée par ses alliés de l’UDR, devant environ 200 partisans, selon Imaz Press.",
+            "Elle promet de mettre fin aux aides sociales accordées aux migrants, de supprimer le droit du sol par référendum, de geler les aides publiques et les transferts d’argent vers les Comores, et de déployer une frégate entre Mayotte et Anjouan.",
+            "Elle s’engage à ce que « l’eau potable » coule « partout » en 18 mois grâce à une dotation dans un budget rectificatif à la mi-2027, et promet un hôpital pédiatrique avec un service d’urgence et un port de pêche à M’tsapéré.",
+            "Elle a jugé qu’Emmanuel Macron n’avait « plus aujourd’hui la légitimité » pour signer l’accord sur le budget européen 2028-2034, dont la négociation a été repoussée à fin janvier."
+          ],
+          "enjeu": "Mayotte, où Marine Le Pen avait obtenu de forts scores en 2022, est un terrain clé de sa campagne sur l’immigration. Ses promesses chiffrées posent la question de leur financement, et son attaque sur le budget européen anticipe un affrontement avec Bruxelles.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la politique migratoire menée à Mayotte et défend l’égalité des droits sociaux pour tous les habitants de l’archipel, quelle que soit leur origine.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la remise en cause du droit du sol à Mayotte et attribue la crise de l’archipel au sous-investissement de l’État dans l’eau, la santé et l’école.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit du sol et réclame un plan massif d’investissement pour l’eau, la santé et le logement à Mayotte.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l’accent sur l’accès à l’eau, l’adaptation au changement climatique et la reconstruction après Chido, et s’oppose à la suppression du droit du sol.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Emmanuel Macron, fondateur de Renaissance, a répondu depuis la Martinique sur le budget européen : « On ira défendre notre copie ».",
+              "src": "Imaz Press, 13 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la loi de refondation de Mayotte et plaide pour une coopération renforcée avec les Comores plutôt que des sanctions.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement un durcissement ciblé du droit du sol à Mayotte et une lutte plus ferme contre l’immigration irrégulière, dans le cadre européen.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la suppression du droit du sol à Mayotte et une pression accrue sur les Comores pour obtenir les reconduites à la frontière.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) promet que son gouvernement « mettra un terme aux aides sociales accordées aux migrants » et que « l’eau potable devra couler à nouveau partout » en 18 mois.",
+              "src": "Imaz Press, 13 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement la suppression du droit du sol sur tout le territoire et des mesures de rétorsion fortes contre les Comores.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Imaz Press – À Mayotte, Le Pen multiplie les promesses et met un coup de pression à Macron",
+              "u": "https://imazpress.com/france-monde/a-mayotte-le-pen-multiplie-les-promesses-et-met-un-coup-de-pression-a-macron"
+            },
+            {
+              "t": "Toute l’Europe – Budget 2028-2034 de l’UE : le report du Conseil européen ravive les incertitudes",
+              "u": "https://www.touteleurope.eu/institutions/budget-2028-2034-de-l-ue-le-report-du-conseil-europeen-ravive-les-incertitudes-sur-un-accord-entre-les-vingt-sept/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-g20-miami-ouverture",
+          "rubrique": "International",
+          "titre": "G20 : le sommet s’ouvre au golf de Donald Trump, avec Poutine en visioconférence et sans Zelensky",
+          "chapo": "Les dirigeants sont arrivés dimanche à Miami pour deux jours de réunions à Doral. La guerre en Ukraine, les trêves de fin d’année et la relation avec la Chine domineront un sommet dont la Maison-Blanche a tempéré les attentes.",
+          "faits": [
+            "Le sommet du G20 se tient lundi 14 et mardi 15 décembre au Trump National Doral, le golf de la famille Trump près de Miami, sous forte surveillance. Donald Trump reçoit les dirigeants lundi soir à Mar-a-Lago.",
+            "Vladimir Poutine participera par visioconférence selon Donald Trump, Sergueï Lavrov le représentant sur place. Volodymyr Zelensky n’a pas été invité, Washington faisant valoir que l’Ukraine n’est pas membre du G20 ; l’Afrique du Sud n’a pas été conviée.",
+            "Moscou et Kiev ont donné un accord de principe à des trêves de fin d’année et à un échange de prisonniers, dont les dates restent à négocier. Le prince héritier saoudien a annulé sa venue.",
+            "Xi Jinping a rencontré dimanche les dirigeants de l’UE ; un dîner avec Donald Trump est prévu mardi, leur quatrième rencontre de l’année, alors que la trêve commerciale sino-américaine expire en janvier."
+          ],
+          "enjeu": "Pour Emmanuel Macron et les Européens, l’enjeu est d’obtenir une trêve en Ukraine sans que Kiev soit écarté des discussions. Le sommet teste aussi la capacité du G20 à fonctionner sous une présidence américaine qui en a écarté plusieurs acteurs.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le G20 comme un club des grandes puissances capitalistes et renvoie dos à dos les impérialismes américain et russe.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l’alignement sur Washington, plaide pour une solution diplomatique en Ukraine sous l’égide de l’ONU et dénonce l’exclusion de pays du Sud.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien ferme à l’Ukraine et juge inacceptable toute négociation sur son avenir sans sa présence à la table.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine face à la Russie et regrette que le climat et la solidarité internationale passent au second plan dans ces sommets.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Emmanuel Macron, fondateur de Renaissance, assure que Volodymyr Zelensky est « prêt » à une trêve à Noël et a demandé à Donald Trump de l’inviter au G20 ; l’Élysée juge son absence difficile à comprendre.",
+              "src": "Europe 1, 11 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une Europe unie dans son soutien à l’Ukraine et le multilatéralisme face aux décisions unilatérales des grandes puissances.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un soutien constant à l’Ukraine et un renforcement de la défense européenne face à l’imprévisibilité américaine.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine tout en appelant à une diplomatie française indépendante et réaliste face aux États-Unis et à la Chine.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à une issue négociée en Ukraine, se montre réservé sur une escalade de l’aide militaire et met en avant les intérêts économiques de la France.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant privilégie habituellement une approche réaliste des relations avec la Russie et met en avant la souveraineté nationale face aux organisations internationales.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Swissinfo – Les dirigeants du G20 arrivent à Miami, Poutine en visioconférence",
+              "u": "https://www.swissinfo.ch/fre/les-dirigeants-du-g20-arrivent-%C3%A0-miami,-poutine-en-visioconf%C3%A9rence/92533885"
+            },
+            {
+              "t": "Europe 1 – Ukraine : Volodymyr Zelensky prêt à respecter une trêve à Noël, selon Emmanuel Macron",
+              "u": "https://www.europe1.fr/international/ukraine-volodymyr-zelensky-pret-a-respecter-une-treve-a-noel-selon-emmanuel-macron-1256402"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Présidentielle : les dates du scrutin de nouveau en discussion",
+          "texte": "Le ministre de l’Intérieur Laurent Nuñez reçoit mardi les partis pour une « nouvelle consultation », à la demande d’Emmanuel Macron. Le premier tour est fixé au 18 avril et le second au 2 mai ; plusieurs candidats et Gérard Larcher demandent d’avancer le vote d’une semaine, aux 11 et 25 avril, pour éviter le lendemain du 1er-Mai.",
+          "src": {
+            "t": "Europe 1 – Laurent Nuñez recevra mardi les formations politiques pour une consultation sur les dates du scrutin",
+            "u": "https://www.europe1.fr/politique/election-presidentielle-2027-laurent-nunez-recevra-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-1257278"
+          }
+        },
+        {
+          "titre": "Budget européen : le sommet reporté, les agriculteurs annulent leur manifestation",
+          "texte": "Le sommet des 17 et 18 décembre sur le budget de l’UE 2028-2034 est repoussé à la seconde moitié de janvier, à la demande du gouvernement espagnol sortant. Les syndicats agricoles ont en conséquence renoncé à la manifestation prévue jeudi à Bruxelles pour défendre le budget de la PAC.",
+          "src": {
+            "t": "Agra – Pac : les agriculteurs renoncent à leur manifestation du 17 décembre à Bruxelles",
+            "u": "https://www.agra.fr/lives/pac-les-agriculteurs-renoncent-leur-manifestation-du-17-decembre-bruxelles"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Lun. 14 déc.",
+          "t": "Motions de censure sur le budget de la Sécu et le budget de l’État à l’Assemblée (dès 9 h) ; ouverture du G20 à Doral (Floride)"
+        },
+        {
+          "d": "Mar. 15 déc.",
+          "t": "Consultation des partis sur les dates de la présidentielle place Beauvau ; fin du G20 et dîner entre Donald Trump et Xi Jinping"
+        },
+        {
+          "d": "Mer. 16 déc.",
+          "t": "Dernier 49.3 attendu à l’Assemblée sur les budgets"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Fin du procès Bolloré ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
+        },
+        {
+          "d": "Ven. 18 déc.",
+          "t": "Adoption définitive des budgets visée par le gouvernement"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "label": "Dimanche 13 décembre 2026",
@@ -2978,563 +3425,6 @@
         {
           "d": "Ven. 11 déc.",
           "t": "Examen possible d'une motion de censure ; l'exécutif reçoit les syndicats de la fonction publique"
-        },
-        {
-          "d": "Sam. 12 déc.",
-          "t": "Appel à manifester à Paris contre la chaîne CNews"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Fin du délai d'examen du budget de l'État ; Conseil européen à Bruxelles"
-        },
-        {
-          "d": "Sam. 19 déc.",
-          "t": "Date limite de dépôt d'une éventuelle loi spéciale"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "label": "Lundi 7 décembre 2026",
-      "maj": "Mise à jour à 6 h 30",
-      "intro": "Raphaël Glucksmann a tenu dimanche à Paris son premier grand meeting et refuse un « second tour suicidaire » entre Marine Le Pen et Jean-Luc Mélenchon. Ce lundi, Sébastien Lecornu présente de nouvelles mesures pour les lycéens et étudiants, tandis que le budget de la Sécu revient à l'Assemblée en nouvelle lecture. Viginum fait état de plus de 150 opérations d'ingérence visant la présidentielle, et la grève des remorqueurs se prolonge dans les ports. À l'international, l'Iran annonce deux nouveaux pétroliers en feu dans le détroit d'Ormuz.",
-      "stories": [
-        {
-          "id": "2026-12-07-glucksmann-meeting-paris",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Premier grand meeting de Glucksmann à Paris : il refuse un « second tour suicidaire » Le Pen-Mélenchon",
-          "chapo": "Au lendemain du meeting de Jean-Luc Mélenchon au Havre, le candidat de Place publique et du PS a rassemblé ses soutiens dimanche à La Villette. Il se pose en recours face à l'affiche que dessinent les sondages.",
-          "faits": [
-            "Raphaël Glucksmann a tenu dimanche 6 décembre son premier grand meeting de campagne au Paris Event Center, devant 12 000 personnes selon son équipe, qui en annonçait 10 000. LFI revendique 10 000 personnes la veille au Havre pour Jean-Luc Mélenchon.",
-            "Il a rejeté « un second tour suicidaire » entre le RN et LFI et s'est décrit en « président démocrate. Ni Dieu, ni César, ni tribun », lançant : « Jupiter, c'est fini, place au collectif ».",
-            "Il promet la proportionnelle aux législatives avant une dissolution de l'Assemblée, la suppression du 49.3 et une hausse de 80 à 150 euros par mois des salaires inférieurs à 4 000 euros nets. Son programme complet est attendu début 2027.",
-            "Olivier Faure, Martine Aubry, Jean-Marc Ayrault, Bertrand Delanoë, Anne Hidalgo, Emmanuel Maurel et le sénateur écologiste Yannick Jadot étaient présents. Fabien Roussel (PCF) tenait le même jour un meeting à Avion (Pas-de-Calais).",
-            "Les sondages placent à ce stade Jean-Luc Mélenchon, crédité de 17 à 22 %, et Marine Le Pen au second tour ; Raphaël Glucksmann, monté jusqu'à 16,5 % après la primaire du 11 octobre, passe parfois sous les 10 %, selon Public Sénat."
-          ],
-          "enjeu": "La gauche non insoumise cherche à enrayer la dynamique de Jean-Luc Mélenchon avant la cristallisation des intentions de vote, attendue en février par l'équipe Glucksmann. Le vote des adhérents écologistes sur un accord avec LFI, du 10 au 13 décembre, pèsera sur ce rapport de force.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos les candidatures de la gauche de gouvernement, qu'il juge acquises à l'économie de marché, et présente ses propres candidats comme ceux du camp des travailleurs.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Manuel Bompard (LFI) reproche à Raphaël Glucksmann « d'insulter les militants de gauche et leur candidat ». Fabien Roussel (PCF), en meeting à Avion, maintient de son côté sa propre candidature.",
-              "src": "AFP, 6 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) se présente comme le recours face à un duel RN-LFI. Olivier Faure (PS) estime que « jamais l'extrême droite n'a été aussi proche du pouvoir » et appelle au rassemblement derrière lui.",
-              "src": "LCP, 6 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Le sénateur Yannick Jadot (Les Écologistes), présent au meeting, salue « une force apaisée » et juge que « la campagne populaire est lancée ». Le parti, lui, consulte ses adhérents sur un accord avec LFI.",
-              "src": "AFP, 6 décembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement le bloc central comme seul rempart face aux deux extrêmes et conteste à la gauche sociale-démocrate sa capacité à financer ses promesses salariales.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un rassemblement des forces modérées, de la gauche réformiste au centre droit, afin d'éviter un second tour entre le RN et LFI.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant, mobilisé derrière Édouard Philippe, met habituellement en avant le sérieux budgétaire et critique les hausses de salaires financées par la dépense publique.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant reproche habituellement à la gauche sociale-démocrate ses alliances passées avec LFI et juge ses propositions fiscales et salariales coûteuses pour les entreprises.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement Raphaël Glucksmann au bilan de la gauche au pouvoir et à son engagement européen, et se présente comme la seule alternative au bloc central.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement une gauche qu'il juge unie sur le fond malgré ses divisions affichées et rejette son programme européen et migratoire.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un « second tour suicidaire » entre Mélenchon et Le Pen",
-              "u": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"
-            },
-            {
-              "t": "Public Sénat – « Jupiter c'est fini, place au collectif ! » : Raphaël Glucksmann réussit son premier grand meeting de campagne",
-              "u": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
-            },
-            {
-              "t": "AFP via Bluewin – « Un second tour suicidaire » : en meeting à Paris, Raphaël Glucksmann renvoie dos à dos Le Pen et Mélenchon",
-              "u": "https://www.bluewin.ch/fr/infos/monde/un-second-tour-suicidaire-en-meeting-a-paris-raphael-glucksmann-renvoie-dos-a-dos-le-pen-et-melenchon-li.3701236"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Meeting%20de%20R.Glucksmann%20au%20Paris%20Event%20Center%2C%20le%206%20d%C3%A9cembre%202026.jpeg?itok=SSnO-1HR",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-07-lecornu-annonces-jeunesse",
-          "rubrique": "Éducation",
-          "titre": "Lycéens et étudiants : Lecornu présente ce lundi de nouvelles mesures, l'Unef prévient contre des « miettes »",
-          "chapo": "Le Premier ministre tient une conférence de presse consacrée à la jeunesse, après près de trois mois de mobilisation. Les mesures doivent être intégrées au budget 2027.",
-          "faits": [
-            "Matignon a annoncé le 4 décembre des « annonces importantes » pour les lycéens et les étudiants, présentées ce lundi 7 décembre en conférence de presse. Sébastien Lecornu a cité dans Le Figaro les bourses pour les classes moyennes et le nombre de places dans le supérieur.",
-            "Fin octobre, le gouvernement avait déjà annoncé le remplacement de Parcoursup, des places supplémentaires dans le supérieur, des classes de seconde limitées à 28 élèves dans les lycées les moins favorisés et l'indexation des bourses sur l'inflation.",
-            "Au pic de la mobilisation, début et mi-octobre, plus de 1 000 lycées et jusqu'à 40 % des établissements du supérieur ont été perturbés, selon le gouvernement. Le mouvement a reflué, mais des blocages se poursuivent à Bordeaux, Lille, Montpellier ou Paris, parfois avec des heurts.",
-            "Le Sénat a adopté vendredi le volet Éducation nationale du budget, avec environ 1 800 postes d'enseignants et l'annulation de 836 suppressions de postes dans le second degré, selon l'AFP."
-          ],
-          "enjeu": "Le gouvernement doit convaincre une jeunesse mobilisée sans alourdir un budget 2027 qui pourrait passer par le 49.3, avec le risque d'une censure. Les organisations de jeunesse réclament 250 000 places dans le supérieur et la suppression de Parcoursup.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les blocages et les assemblées générales de la jeunesse et juge les annonces gouvernementales insuffisantes face aux suppressions de moyens.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement la suppression de Parcoursup, une allocation d'autonomie pour les étudiants et dénonce les interventions policières devant les lycées.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Les sénateurs socialistes, menés par Patrick Kanner (PS), jugent que la colère lycéenne appelle « une réponse politique à la hauteur » et demandent 1 250 postes d'enseignants et 5 % de hausse des salaires.",
-              "src": "Lettre ouverte, 3 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un plan d'investissement dans l'école et l'université, une hausse des bourses et le dialogue avec les organisations de jeunesse.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) juge certaines revendications légitimes et se dit prêt à « aller plus loin », en citant les bourses des classes moyennes et les places dans le supérieur.",
-              "src": "Le Figaro, cité par l'AFP, 4 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement l'accent sur l'orientation, la transparence de l'accès au supérieur et la concertation avec les enseignants.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement des réponses ciblées sur l'orientation, tout en demandant qu'elles soient financées sans dérapage budgétaire.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement le retour de l'ordre dans les établissements et des sanctions contre les dégradations, tout en jugeant légitime une réforme de l'orientation.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la gestion gouvernementale de la crise et réclame la fin des blocages, sans s'associer aux revendications de la gauche.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l'influence de l'extrême gauche dans les mobilisations et demande l'évacuation des établissements bloqués.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio – Mouvement de la jeunesse : des annonces attendues lundi, la situation très tendue dans certains lycées",
-              "u": "https://www.sudradio.fr/societe/mouvement-de-la-jeunesse-des-annonces-attendues-lundi-la-situation-tres-tendue-dans-certains-lycees"
-            },
-            {
-              "t": "Info du jour – Jeunesse en colère : Sébastien Lecornu attendu au tournant ce lundi",
-              "u": "https://infodujour.fr/education/college-lycee/88420-jeunesse-en-colere-sebastien-lecornu-attendu-au-tournant-ce-lundi"
-            },
-            {
-              "t": "Le Tribunal du Net – Lycéens et étudiants : Lecornu promet des annonces importantes lundi",
-              "u": "https://www.letribunaldunet.fr/actualites/lecornu-annonces-lyceens-etudiants-lundi-7-decembre.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/cedc41546589b5f0a3f88882e6de73f506a246aa.jpg",
-            "credit": "Sud Radio",
-            "alt": "Illustration de l'article de Sud Radio"
-          }
-        },
-        {
-          "id": "2026-12-07-plfss-nouvelle-lecture",
-          "rubrique": "Budget",
-          "titre": "Budget de la Sécu : retour à l'Assemblée en nouvelle lecture, la réforme des retraites au cœur du désaccord",
-          "chapo": "Après l'échec de la commission mixte paritaire le 26 novembre, les députés reprennent ce lundi l'examen du budget de la Sécurité sociale pour 2027. Aucune date de vote n'est encore fixée.",
-          "faits": [
-            "La nouvelle lecture du projet de loi de financement de la Sécurité sociale (PLFSS) s'ouvre ce lundi 7 décembre en séance, avant de se poursuivre mercredi 9 et vendredi 11 décembre, selon le calendrier publié par NosParlementaires.",
-            "Députés et sénateurs ont échoué le 26 novembre à s'accorder en commission mixte paritaire. Le principal désaccord porte sur la réforme des retraites de 2023 : le Sénat a annulé le 16 novembre la suspension votée fin 2025, ce qui ferait reprendre la marche vers 64 ans pour les pensions prenant effet à partir du 1er juillet 2027.",
-            "Le texte initial visait un déficit de 12,7 milliards d'euros en 2027, contre 21,8 milliards attendus en 2026. Après le vote du Sénat, le ministre des Comptes publics David Amiel l'évalue à 14 milliards.",
-            "Le délai de 50 jours étant expiré, le gouvernement pourrait mettre le texte en œuvre par ordonnance, une option qu'il n'a pas retenue à ce stade."
-          ],
-          "enjeu": "Le gouvernement doit trouver une majorité alors que la question des retraites divise l'Assemblée et le Sénat. Après la nouvelle lecture, le Sénat se prononcera à nouveau, puis l'Assemblée aura le dernier mot en lecture définitive.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement l'abrogation pure et simple de la réforme des retraites et le refus de toute économie sur la Sécurité sociale.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'abrogation de la réforme de 2023 et le financement de la Sécurité sociale par une taxation accrue du capital et des hauts revenus.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "La sénatrice Annie Le Houérou (PS) ne voit pas d'issue positive pour son groupe, faute de signes d'ouverture sur des recettes supplémentaires.",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le maintien de la suspension de la réforme des retraites et de nouvelles recettes pour l'hôpital et la prévention.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "David Amiel (Renaissance), ministre des Comptes publics, indique qu'après le passage au Sénat le déficit de la Sécurité sociale passerait de 12,7 à 14 milliards d'euros en 2027.",
-              "src": "NosParlementaires, 2 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un compromis transpartisan sur les retraites et pour la maîtrise des dépenses de santé.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la réduction du déficit social et s'oppose aux mesures qui l'aggravent sans financement.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Le sénateur Jean-François Rapin (LR) observe que « tout le monde sait qu'il faut équilibrer les comptes, mais personne ne dit comment faire » et juge probable l'échec de la nouvelle lecture.",
-              "src": "Public Sénat, 26 novembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement l'abrogation de la réforme des retraites et s'oppose aux mesures touchant le pouvoir d'achat des retraités.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le poids des dépenses sociales liées à l'immigration et réclame des économies sur ce poste.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget 2027 de la Sécurité sociale : députés et sénateurs échouent à trouver un compromis",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
-            },
-            {
-              "t": "NosParlementaires – Calendrier PLFSS 2027 : échec de la CMP, retour à l'Assemblée",
-              "u": "https://nosparlementaires.fr/actualites/plfss-2027-calendrier-examen-date-par-date"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/11/SIPA_01166393_000004-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-07-viginum-ingerences-presidentielle",
-          "rubrique": "Sécurité",
-          "titre": "Ingérences étrangères : plus de 150 opérations visant des candidats à la présidentielle détectées par Viginum",
-          "chapo": "Le service de l'État chargé de la vigilance numérique désigne la Russie comme l'acteur le plus agressif, à cinq mois du scrutin.",
-          "faits": [
-            "Viginum a détecté « un peu plus de 150 opérations » visant des candidats à la présidentielle de 2027 depuis l'été, a indiqué son chef, Marc-Antoine Brillant, dans un podcast de LCP publié le 4 décembre.",
-            "Il désigne la Russie comme « l'acteur le plus agressif ». La campagne russe « Matriochka » a notamment visé Raphaël Glucksmann et Édouard Philippe avec de faux comptes les accusant de crimes et délits.",
-            "D'autres opérations cherchent à jeter le doute sur la sincérité du scrutin ou s'appuient sur de faux sites usurpant l'identité de médias établis, en exploitant l'immigration, le pouvoir d'achat ou l'insécurité.",
-            "Marc-Antoine Brillant juge ces opérations « très grossières et maladroites », d'une portée souvent limitée. Les équipes visées sont prévenues lorsqu'une opération est attribuée à un acteur étranger."
-          ],
-          "enjeu": "La protection du débat électoral devient un enjeu de campagne, quelques jours après la diffusion d'une fausse conversation entre Emmanuel Macron et Andy Burnham, que Paris et Londres attribuent à Moscou. La surveillance doit se poursuivre jusqu'au silence électoral.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant se méfie habituellement des dispositifs de surveillance de l'État et y voit un risque de contrôle de l'expression politique.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les ingérences de toutes les puissances, y compris américaines, et met en garde contre un usage politique de la lutte contre la désinformation.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement une fermeté accrue face aux ingérences russes et une meilleure régulation des plateformes.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une régulation européenne des réseaux sociaux et la protection des médias d'information.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le renforcement de Viginum et dénonce la guerre informationnelle menée par la Russie.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la protection de la sincérité du scrutin et sur l'éducation aux médias.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement des moyens renforcés pour contrer les opérations étrangères et une réponse européenne coordonnée.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à la fermeté face aux ingérences étrangères, qu'elles viennent de Russie ou d'ailleurs.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant récuse habituellement les accusations de proximité avec Moscou et met en garde contre un usage de la lutte anti-désinformation contre l'opposition.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement une censure des opinions dissidentes au nom de la lutte contre la désinformation.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Ingérences étrangères : à cinq mois de la présidentielle, la France a déjà détecté plus de 150 opérations de déstabilisation",
-              "u": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Miniature%20YouTube%20du%20podcast%20LCP%20%281%29.jpg?itok=9alY7qeN",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-07-remorqueurs-greve-ports",
-          "rubrique": "Social",
-          "titre": "Ports : la grève des remorqueurs se poursuit jusqu'à mardi, des réquisitions à Saint-Nazaire",
-          "chapo": "Les marins remorqueurs défendent l'obligation du pavillon français, contestée par Bruxelles. Le Havre, Dunkerque et Marseille-Fos restent perturbés.",
-          "faits": [
-            "Engagée le 2 décembre, la grève des remorqueurs a été reconduite pour 72 heures, jusqu'à mardi 8 décembre à 7 h, selon la CGT à Marseille. Le Havre, Dunkerque et Marseille-Fos sont touchés, avec des perturbations signalées à Dieppe.",
-            "À Saint-Nazaire, deux remorqueurs ont été réquisitionnés samedi et trois mouvements de pétroliers ont pu avoir lieu malgré la grève, selon Ouest-France.",
-            "Les grévistes défendent l'obligation de battre pavillon français pour le remorquage portuaire. La Commission européenne conteste cette réservation nationale et a adressé un avis motivé à la France, à l'Espagne et à l'Italie le 1er octobre.",
-            "La CGT craint qu'une ouverture à d'autres pavillons européens mette en concurrence les salaires, le temps de travail et la protection sociale des marins."
-          ],
-          "enjeu": "Le conflit oppose une règle nationale de souveraineté portuaire au droit européen de la libre prestation de services. Une prolongation pèserait sur l'approvisionnement des dépôts pétroliers et sur l'activité des ports.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les grèves des travailleurs portuaires et dénonce le dumping social organisé par la concurrence européenne.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pavillon français et les statuts protecteurs des marins contre les règles européennes de concurrence.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pavillon français et demande des garanties sociales dans toute ouverture à la concurrence.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les droits sociaux des marins tout en appelant à des solutions négociées au niveau européen.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant cherche habituellement à concilier droit européen et souveraineté portuaire, tout en veillant à la continuité de l'activité des ports.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour le dialogue social et une négociation avec Bruxelles préservant l'emploi maritime français.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la compétitivité des ports français et la continuité du service.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la souveraineté maritime française tout en critiquant les grèves qui pénalisent l'économie portuaire.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les injonctions de Bruxelles et défend le pavillon français au nom de la souveraineté nationale.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les règles européennes de concurrence et défend la préférence nationale dans l'emploi maritime.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Au port de Saint-Nazaire, deux remorqueurs réquisitionnés ce samedi et trois mouvements de pétroliers, malgré la grève",
-              "u": "https://www.ouest-france.fr/mer/au-port-de-saint-nazaire-deux-remorqueurs-requisitionnes-ce-samedi-et-trois-mouvements-de-petroliers-malgre-la-greve-6b4c0c7a-f0ce-11f1-92a4-d1a3d49e8576"
-            },
-            {
-              "t": "Libnanews – Grève des remorqueurs : plusieurs grands ports français restent perturbés jusqu'à mardi",
-              "u": "https://libnanews.com/greve-des-remorqueurs-plusieurs-grands-ports-francais-restent-perturbes-jusqua-mardi/"
-            },
-            {
-              "t": "France 3 Normandie – Pourquoi les remorqueurs du port du Havre font grève dès ce mercredi 2 décembre ?",
-              "u": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/pourquoi-les-remorqueurs-du-port-du-havre-font-greve-des-ce-mercredi-2-decembre-3458897.html"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWI0OTRjM2Y3YzA1ZjdjZDg1YmJiMDI5OWJhZDRmZTQ?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ddf88e5f55873ee78fae166de01f6c61accc6a02b443887c7025d8f47b96c218",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-07-ormuz-mines-petroliers",
-          "rubrique": "International",
-          "titre": "Détroit d'Ormuz : deux nouveaux pétroliers en feu après avoir heurté des mines, selon l'Iran",
-          "chapo": "Au lendemain de l'annonce de cinq navires touchés, Téhéran fait état de deux nouveaux incidents. Washington affirme avoir déminé les principales routes du détroit.",
-          "faits": [
-            "Les Gardiens de la Révolution et l'armée iraniennes ont annoncé dimanche 6 décembre que deux pétroliers avaient pris feu après avoir heurté des mines, l'un dans la partie orientale du détroit, l'autre dans l'ouest de la mer d'Oman, selon des communiqués relayés par l'AFP.",
-            "Téhéran qualifie ces navires d'« en infraction » : il revendique le contrôle du détroit depuis le début de la guerre au Moyen-Orient et vise régulièrement les navires qui passent sans son autorisation.",
-            "Les États-Unis maintiennent un blocus naval des ports iraniens, escortent des pétroliers le long des côtes omanaises et affirment avoir déminé les principales routes.",
-            "La veille, l'Iran avait annoncé cinq pétroliers en feu près du détroit, par lequel transite une part majeure du pétrole exporté par les pays du Golfe."
-          ],
-          "enjeu": "La multiplication des incidents menace la sécurité de la navigation et les prix de l'énergie, alors que la médiation piétine. La France, présente militairement dans la région, plaide pour la liberté de navigation.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les guerres impérialistes au Moyen-Orient et la présence militaire occidentale dans le Golfe.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à la désescalade, à une solution diplomatique et à l'indépendance de la France vis-à-vis de Washington.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté de navigation, la fermeté face au régime iranien et une initiative diplomatique européenne.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour la désescalade et souligne la nécessité de réduire la dépendance de l'Europe aux hydrocarbures.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté de navigation, la sécurité des approvisionnements et la voie diplomatique portée par la France.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement une approche multilatérale et une médiation pour sécuriser le détroit.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la sécurité maritime et sur la solidarité avec les partenaires du Golfe.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à la fermeté face à Téhéran et à la protection des intérêts énergétiques français.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant l'impact sur le prix des carburants pour les Français et réclame une diplomatie centrée sur l'intérêt national.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le régime iranien et met en avant les conséquences énergétiques pour la France.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Marine & Océans – Détroit d'Ormuz : deux pétroliers en feu après avoir heurté des mines (Gardiens et armée iranienne)",
-              "u": "https://marine-oceans.com/actualites/detroit-dormuz-deux-petroliers-en-feu-apres-avoir-heurte-des-mines-gardiens-et-armee-iranienne/"
-            },
-            {
-              "t": "Libnanews – Ormuz et golfe d'Oman : l'Iran dit que deux pétroliers ont pris feu après avoir heurté des mines",
-              "u": "https://libnanews.com/ormuz-et-golfe-doman-liran-dit-que-deux-petroliers-ont-pris-feu-apres-avoir-heurte-des-mines/"
-            }
-          ],
-          "image": {
-            "u": "https://libnanews.com/wp-content/uploads/2026/12/2020-12-02-detroit-ormuz-terra-deux-petroliers-iran.png",
-            "credit": "Libnanews",
-            "alt": "Le détroit d’Ormuz vu par satellite le 2 décembre 2020"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Fabien Roussel relance sa campagne à Avion",
-          "texte": "Crédité d'environ 2 % dans les sondages, le candidat communiste a tenu dimanche à Avion (Pas-de-Calais) un meeting de relance. Il assure que ceux qui voteront pour lui « ne voteront pas Jean-Luc Mélenchon » et mise sur 2,2 millions de tracts distribués en porte-à-porte.",
-          "src": {
-            "t": "La Gazette France – Présidentielle : en manque de dynamique, Fabien Roussel ne veut rien lâcher",
-            "u": "https://www.lagazettefrance.fr/article/presidentielle-en-manque-de-dynamique-fabien-roussel-ne-veut-rien-lacher"
-          }
-        },
-        {
-          "titre": "BCE : Laurence Boone auditionnée au Parlement européen",
-          "texte": "Le Parlement européen auditionne ce lundi à Bruxelles Pablo Hernández de Cos, candidat à la présidence de la BCE, ainsi que la Française Laurence Boone et Markus Brunnermeier, candidats au directoire.",
-          "src": {
-            "t": "Boursorama – Agenda France & International, semaine du 7 décembre",
-            "u": "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-7-decembre-348331ec863ffb454f807e6cea6d6e96"
-          }
-        },
-        {
-          "titre": "Taxe sur les petits colis : l'aéroport de Vatry menacé de fermeture",
-          "texte": "La taxe sur les petits colis précipite le déclin de l'aéroport de Vatry (Marne), spécialisé dans le fret, jusqu'à sa fermeture annoncée, une mesure jugée « contre-productive et suicidaire » pour le site.",
-          "src": {
-            "t": "Public Sénat – Pour Vatry, la taxe sur les petits colis précipite le déclin de l'aéroport jusqu'à sa fermeture",
-            "u": "https://www.publicsenat.fr/actualites/politique/contre-productive-et-suicidaire-pour-vatry-la-taxe-sur-les-petits-colis-precipite-le-declin-de-laeroport-jusqua-sa-fermeture"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Lun. 7 déc.",
-          "t": "Conférence de presse de Sébastien Lecornu pour les lycéens et étudiants ; budget de la Sécu en nouvelle lecture à l'Assemblée ; les candidats face à la presse présidentielle sur LCP"
-        },
-        {
-          "d": "Mar. 8 déc.",
-          "t": "Fin du préavis de grève des remorqueurs (7 h), reconductible"
-        },
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Conseil des ministres ; vote solennel du Sénat sur le budget de l'État ; suite du budget de la Sécu à l'Assemblée"
-        },
-        {
-          "d": "10-13 déc.",
-          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
-        },
-        {
-          "d": "Ven. 11 déc.",
-          "t": "L'exécutif reçoit les syndicats de la fonction publique ; suite du budget de la Sécu à l'Assemblée"
         },
         {
           "d": "Sam. 12 déc.",
