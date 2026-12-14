@@ -88,7 +88,12 @@
               "t": "LCP – Budget de la Sécu : la gauche dépose deux nouvelles motions de censure",
               "u": "https://lcp.fr/actualites/budget-de-la-secu-la-gauche-depose-deux-nouvelles-motions-de-censure-en-reponse-au"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/92f157dc87c2dcd2e4a9a75288a8cf1a449adfab.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-14-ecologistes-accord-lfi-67",
@@ -171,7 +176,12 @@
               "t": "Boursorama – Après le pas de Tondelier vers Mélenchon, Glucksmann en appelle à « la tradition pro-européenne » des écologistes",
               "u": "https://www.boursorama.com/actualite-economique/actualites/apres-le-pas-de-tondelier-vers-melenchon-glucksmann-en-appelle-a-la-tradition-pro-europeenne-des-ecologistes-a5f0e2d57db6d84306faecd80063de1e"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-06/field_media_image-27681-00311226_P0209433.jpg?itok=uXMGuAFc",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-14-lisnard-meeting-lyon",
@@ -254,7 +264,12 @@
               "t": "Parlons Politique – À Lyon, le meeting de David Lisnard met à l’épreuve ses promesses de baisse des dépenses",
               "u": "https://www.parlons-politique.fr/elections/a-lyon-le-meeting-de-david-lisnard-met-a-lepreuve-ses-promesses-de-baisse-des-depenses-et-de-transformation-des-services-publics_32958/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/WhatsApp%20Image%202026-12-13%20at%2017.52.49.jpeg?itok=ddARSnnZ",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-14-le-pen-mayotte",
@@ -329,7 +344,12 @@
               "t": "Toute l’Europe – Budget 2028-2034 de l’UE : le report du Conseil européen ravive les incertitudes",
               "u": "https://www.touteleurope.eu/institutions/budget-2028-2034-de-l-ue-le-report-du-conseil-europeen-ravive-les-incertitudes-sur-un-accord-entre-les-vingt-sept/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://imazpress.com/thumbs/1200x630/source/7314da3c0eb72741b243614c5e41c511ce68f940.jpg",
+            "credit": "Imaz Press",
+            "alt": "Illustration de l'article de Imaz Press"
+          }
         },
         {
           "id": "2026-12-14-g20-miami-ouverture",
@@ -404,7 +424,12 @@
               "t": "Europe 1 – Ukraine : Volodymyr Zelensky prêt à respecter une trêve à Noël, selon Emmanuel Macron",
               "u": "https://www.europe1.fr/international/ukraine-volodymyr-zelensky-pret-a-respecter-une-treve-a-noel-selon-emmanuel-macron-1256402"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/fd6a0349525194a8f3fc898527524ade9fa02130-92533872.jpg?ver=164e2cf8&fit=1200,900",
+            "credit": "Swissinfo",
+            "alt": "Illustration de l'article de Swissinfo"
+          }
         }
       ],
       "breves": [
