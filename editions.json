@@ -84,7 +84,12 @@
               "t": "Libnanews – Budget 2027 : nouveau 49.3 après le rejet de deux motions de censure",
               "u": "https://libnanews.com/budget-2027-nouveau-49-3-apres-le-rejet-de-deux-motions-de-censure/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Marie%20Pochon.jpg?itok=bGddlQrI",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-15-photovoltaique-contrats",
@@ -175,7 +180,12 @@
               "t": "Dijon Actualités – Contrats photovoltaïques : la députée Océane Godard s’oppose à la résiliation anticipée de 222 000 contrats",
               "u": "https://dijon-actualites.fr/2026/12/09/contrats-photovoltaiques-la-deputee-de-cote-dor-oceane-godard-soppose-a-la-resiliation-anticipee-de-222-000-contrats/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://i.headtopics.com/images/2026/12/14/ladepechedumidi/agriculteurs-en-colere-contre-la-revision-des-cont-agriculteurs-en-colere-contre-la-revision-des-cont-12D63EC24D277F58D8DC7BC097681869-16x9.webp",
+            "credit": "La Dépêche via Head Topics",
+            "alt": "Agriculteurs en colère contre la révision des contrats photovoltaïques dans le Tarn-et-Garonne"
+          }
         },
         {
           "id": "2026-12-15-attal-primaire-centre",
@@ -258,7 +268,12 @@
               "t": "Public Sénat – Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
               "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/AFP__20260930__HL_NGUYONNET_3312483__v1__HighRes__FrancePoliticsModemMeetingIsleSurL.jpg?itok=BrQp5BdE",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-15-nimes-valentin-procureure",
@@ -341,7 +356,12 @@
               "t": "franceinfo – Mort de Valentin à Nîmes : un sénateur du Gard va saisir deux ministres après la tenue d’un rassemblement d’ultradroite",
               "u": "https://www.franceinfo.fr/faits-divers/police/mort-de-valentin-a-nimes-un-senateur-du-gard-va-saisir-deux-ministres-apres-la-tenue-d-un-rassemblement-d-ultradroite-pourtant-interdit_8328705.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://actu17.fr/medias/2026/12/valentin_081226.webp",
+            "credit": "Actu17",
+            "alt": "Illustration de l'article de Actu17"
+          }
         },
         {
           "id": "2026-12-15-g20-poutine-europeens",
@@ -420,7 +440,12 @@
               "t": "Boursorama (Reuters) – Les dirigeants européens font bloc contre Poutine au sommet du G20",
               "u": "https://www.boursorama.com/actualite-economique/actualites/les-dirigeants-europeens-font-bloc-contre-poutine-au-sommet-du-g20-6ca6ec29b6bae4c55d6af87a0024b118"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/684cf8575bb092ba4a5c392bd52daea99812cfac2621e65d366147b75f1a6627/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Ffrance_24_french_articles_972%2F5317b6f00b564c55c83cbbb4ddb6d09f.jpg_up.jpg",
+            "credit": "France 24",
+            "alt": "Illustration de l'article de France 24"
+          }
         }
       ],
       "breves": [
