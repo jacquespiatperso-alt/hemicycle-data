@@ -85,7 +85,12 @@
               "t": "Ouest-France – Budget 2027 : le risque de censure du gouvernement s’éloigne",
               "u": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-le-risque-de-censure-du-gouvernement-seloigne-sebastien-lecornu-estime-que-la-crise-financiere-aussi-3a2a244b-3215-43e7-a137-c7b0f21eb158"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-01/lecornu%20assemblee.jpg?itok=BfpXJwiO",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-16-kolinka-hommage-rn",
@@ -168,7 +173,12 @@
               "t": "franceinfo – « Sur le plan moral, on est heurté » par la présence du RN, estime Violette Spillebout",
               "u": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/3/7/9/379a610224ca3c23673bfeef6098fafe-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "Photo de Ginette Kolinka, rescapée française de la Shoah, prise à Paris le 15 novembre 2024 ( AFP / JOEL SAGET )"
+          }
         },
         {
           "id": "2026-12-16-peages-vinci",
@@ -247,7 +257,12 @@
               "t": "MoneyVox (AFP) – Autoroutes : le ministre des Transports dénonce les tarifs « délirants » des péages voulus par Vinci",
               "u": "https://www.moneyvox.fr/votre-argent/actualites/111741/autoroutes-le-ministre-des-transports-denonce-les-tarifs-delirants-des-peages-voulus-par-vinci"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Fafp-news%2F31a45fcc-6a92-4ced-ac62-00074b6720e7.jpg?format=1200x630&facedetect=1&quality=85",
+            "credit": "Orange Actualités (AFP)",
+            "alt": "Illustration de l'article de Orange Actualités (AFP)"
+          }
         },
         {
           "id": "2026-12-16-arrets-maladie",
@@ -330,7 +345,12 @@
               "t": "Politique Matin – Arrêts maladie : négociation sous tension pour 1 milliard d’économies",
               "u": "https://www.politiquematin.fr/negociation-arrets-maladie-syndicats-patronat-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://tpeactu.fr/wp-content/uploads/2026/09/arrets-maladie-indemnites-journalieres.jpg",
+            "credit": "TPE Actu",
+            "alt": "Illustration de l'article de TPE Actu"
+          }
         },
         {
           "id": "2026-12-16-conseil-europeen-bce-ukraine",
@@ -417,7 +437,12 @@
               "t": "Conseil de l’UE – European Council of 16 December 2026 : invitation letter by President António Costa",
               "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/b4256440b1289b90dfb6f1b2416247a00ecd22481bbec7f762853af16cb54b92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Frfi_475%2F72d2a7c5f0289a7cdf7249f217936872.jpg_up.jpg",
+            "credit": "RFI",
+            "alt": "Illustration de l'article de RFI"
+          }
         }
       ],
       "breves": [
