@@ -1,6 +1,462 @@
 {
-  "updated": "2026-12-15T06:31:00+01:00",
+  "updated": "2026-12-16T06:26:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-16",
+      "label": "Mercredi 16 décembre 2026",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Dernière ligne droite pour le budget : les motions de censure sur les dépenses sont examinées ce matin, sur une copie qui relève l’abattement des retraités et les donations exonérées. L’hommage national à Ginette Kolinka, jeudi, tourne à la polémique autour de la présence du RN, contre l’avis de la famille. Le gouvernement refuse les hausses de péages prêtées à Vinci, et le ministre du Travail se dit prêt à prolonger la négociation sur les arrêts maladie. À Bruxelles, les Vingt-Sept désignent ce soir le successeur de Christine Lagarde à la BCE et réaffirment leur soutien à l’Ukraine.",
+      "stories": [
+        {
+          "id": "2026-12-16-budget-censure-depenses",
+          "rubrique": "Budget",
+          "titre": "Budget : dernières motions de censure ce matin sur les dépenses, la copie finale du gouvernement dévoilée",
+          "chapo": "Les députés examinent ce mercredi les motions déposées contre les 49.3 sur les dépenses et l’ensemble des deux budgets. Faute de voix du RN, elles devraient échouer, et les textes partiront au Sénat dans l’après-midi, avant une adoption définitive visée vendredi.",
+          "faits": [
+            "Une motion ne pouvant être votée moins de 48 heures après son dépôt, les motions déposées lundi contre les 49.3 sur les dépenses du budget de la Sécurité sociale et du budget de l’État sont examinées ce mercredi matin. Il faut 288 voix pour renverser le gouvernement.",
+            "Si elles sont rejetées, les textes sont adoptés en nouvelle lecture et transmis au Sénat, qui les examine à partir de 16 h 30. Ils reviendront ensuite à l’Assemblée pour une lecture définitive, avec deux derniers 49.3, soit sept au total, selon LCP.",
+            "La copie du gouvernement vise un déficit de 5 % du PIB en 2027, contre 5,4 % en 2026. Les pensions restent indexées sur l’inflation, et le plafond de l’abattement fiscal de 10 % des retraités passe de 4 439 à 1 000 euros, avec un mécanisme pour éviter que de nouveaux retraités deviennent imposables.",
+            "Le texte relève à 70 000 euros le plafond des donations familiales exonérées, supprime la limite d’âge de 80 ans des donateurs, durcit la surtaxe sur les très grandes entreprises et porte de 10 % à 20 % la TVA sur la télévision payante.",
+            "La résiliation anticipée de contrats de soutien au photovoltaïque signés entre 2006 et 2010 est maintenue, ainsi qu’un prélèvement exceptionnel de 3,3 milliards d’euros sur les avoirs en déshérence gérés par la Caisse des dépôts."
+          ],
+          "enjeu": "Le RN ayant annoncé qu’il ne censurerait pas, Sébastien Lecornu devrait obtenir ses budgets avant Noël, pour une promulgation avant le 31 décembre après saisine du Conseil constitutionnel. La gauche dénonce un budget d’austérité négocié avec l’extrême droite, quand la droite réclame encore moins de dépenses.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement des budgets d’austérité financés par les salariés et les services publics, et juge que les motions de censure ne remplacent pas la mobilisation sociale.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI), président de la commission des Finances, accuse le gouvernement de négocier « avec le Rassemblement national depuis des semaines » et dénonce 4 milliards d’euros de coupes supplémentaires.",
+              "src": "AFP et Ouest-France, 11 et 14 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "La députée Dieynaba Diop (PS) reproche au gouvernement de céder « aux revendications du Rassemblement national » et parle d’un « pacte de non-censure » entre l’exécutif et le RN.",
+              "src": "LCP, 14 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marie Pochon (Les Écologistes) juge que le gouvernement n’avait pas besoin du 49.3, puisqu’il disposait selon elle du « soutien de l’extrême droite » pour faire passer ses textes.",
+              "src": "LCP, 14 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) défend la hausse du plafond des donations exonérées, qu’il présente comme un « vrai pacte entre générations ».",
+              "src": "LCP, 15 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’adoption d’un budget pour éviter l’instabilité, tout en plaidant pour une contribution plus juste des plus hauts revenus et des grandes fortunes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Frédéric Valletoux (Horizons) estime qu’« il n’y aurait pas d’option plus coûteuse que de censurer ce gouvernement ».",
+              "src": "Ouest-France, 11 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Philippe Juvin (LR), rapporteur général du budget, estime que « la solution, elle est de baisser la dépense publique et de favoriser la croissance ».",
+              "src": "AFP, 14 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jean-Philippe Tanguy (RN) affirme qu’« il n’y a pas de raison de censurer, compte tenu des victoires » obtenues par son parti, notamment sur l’indexation des pensions ; Olivier Fayssat (UDR) annonce que son groupe ne votera pas la censure.",
+              "src": "Ouest-France, 11 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des économies sur l’immigration, l’aide au développement et le train de vie de l’État, et rejette toute hausse d’impôts sur les ménages et les entreprises.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Budget 2027 : déficit, retraités, donations… Ce que contient la copie que le gouvernement veut faire adopter via le 49.3",
+              "u": "https://lcp.fr/actualites/budget-2027-deficit-retraites-donations-ce-que-contient-la-copie-que-le-gouvernement"
+            },
+            {
+              "t": "LCP – Budget 2027 : entre 49.3 et motions de censure, quel calendrier pour la fin de la séquence budgétaire ?",
+              "u": "https://lcp.fr/actualites/budget-2027-entre-493-et-motions-de-censure-quel-calendrier-pour-la-fin-de-la-sequence"
+            },
+            {
+              "t": "Ouest-France – Budget 2027 : le risque de censure du gouvernement s’éloigne",
+              "u": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-le-risque-de-censure-du-gouvernement-seloigne-sebastien-lecornu-estime-que-la-crise-financiere-aussi-3a2a244b-3215-43e7-a137-c7b0f21eb158"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-kolinka-hommage-rn",
+          "rubrique": "Société",
+          "titre": "Hommage national à Ginette Kolinka : le RN maintient sa venue malgré la famille, Macron en appelle à la « décence »",
+          "chapo": "La famille de la rescapée d’Auschwitz-Birkenau, morte le 9 décembre à 101 ans, s’oppose à la présence du Rassemblement national à la cérémonie prévue jeudi aux Invalides. Le parti confirme qu’il sera là, et la polémique gagne toute la classe politique.",
+          "faits": [
+            "Ginette Kolinka, déportée à 19 ans, qui a témoigné toute sa vie de la Shoah, est morte le 9 décembre à 101 ans. Emmanuel Macron, qui l’a qualifiée de « conscience d’un siècle », présidera jeudi matin un hommage national aux Invalides.",
+            "Sa belle-fille, Hélène Kolinka, affirme que « l’extrême droite, elle ne voulait pas en entendre parler ». La famille s’oppose à la présence de représentants du RN et envisage de ne pas assister à la cérémonie s’ils viennent. En novembre, Ginette Kolinka avait dit sur RTL qu’elle ne voterait jamais pour Marine Le Pen.",
+            "Marine Le Pen confirme la venue du RN : « Un hommage national ne peut pas se faire en excluant une partie de la nation ». Elle reconnaît avoir « eu tort » de s’abstenir lors de certains hommages passés (le RN s’était retiré, à la demande des familles, pour Robert Badinter en 2024 et Marc Bloch en juin) et annonce que son parti assistera désormais à tous les hommages nationaux.",
+            "Depuis le G20 de Miami, Emmanuel Macron a jugé « normal », au nom du protocole, que le RN soit invité, tout en estimant que « l’esprit de décence et la dignité devraient conduire chacun à réfléchir »."
+          ],
+          "enjeu": "La cérémonie pose la question de la place du RN dans les rituels de la mémoire nationale, entre l’invitation protocolaire des groupes parlementaires et le souhait des familles. À quatre mois de la présidentielle, le RN y voit une question de reconnaissance, ses adversaires un enjeu moral.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’extrême droite comme l’héritière des courants collaborationnistes et appelle à la combattre dans la rue plutôt qu’à lui reconnaître une place dans les cérémonies.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI) indique que si la famille ne se rend pas à la cérémonie, LFI « suivrait leur souhait » et s’abstiendrait aussi d’y aller.",
+              "src": "RMC, via AFP, 15 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Olivier Faure (PS) dénonce « une profanation de sa mémoire », et Raphaël Glucksmann (Place publique) juge « profondément inacceptable » la présence de l’extrême droite à cet hommage.",
+              "src": "AFP et Ouest-France, 15 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à respecter la volonté des familles des victimes et des résistants, et refuse toute banalisation de l’extrême droite dans les commémorations.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "La députée Violette Spillebout (Renaissance) estime que « sur le plan moral, on est heurté » par la présence annoncée du RN.",
+              "src": "franceinfo, 15 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le caractère rassembleur des hommages nationaux et appelle chacun à la retenue et au respect des familles endeuillées.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) juge qu’« il ne [lui] paraît pas insupportable d’écouter ce que dit la famille ».",
+              "src": "BFMTV, via Ouest-France, 15 décembre 2026"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect du protocole républicain et la solennité des hommages nationaux, tout en appelant à éviter les polémiques partisanes autour des morts.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) juge « normal » que son parti soit présent et ajoute « Nous avons eu tort » de ne pas l’être par le passé ; Sébastien Chenu (RN) assure que le RN s’inclinera devant sa mémoire, « ça ne l’oblige pas à nous aimer ».",
+              "src": "AFP et Ouest-France, 15 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement ce qu’il considère comme une instrumentalisation de la mémoire contre la droite nationale et défend la présence de tous les élus aux cérémonies officielles.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Hommage à Ginette Kolinka : le RN défend sa présence, Emmanuel Macron en appelle à la « décence »",
+              "u": "https://www.ouest-france.fr/culture/histoire/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-emmanuel-macron-en-appelle-a-la-decence-182cc366-f8d7-11f1-8d3c-6c4c1e8f88a2"
+            },
+            {
+              "t": "Boursorama (AFP) – Hommage à Ginette Kolinka : le RN défend sa présence, Macron en appelle à la « décence »",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-macron-en-appelle-a-la-decence-303d05b85ce998ea35dcfb5208de1512"
+            },
+            {
+              "t": "Orange Actualités (L’Express) – Hommage national à Ginette Kolinka : sa famille ne veut pas de la présence du RN",
+              "u": "https://actu.orange.fr/france/hommage-national-a-ginette-kolinka-sa-famille-ne-veut-pas-de-la-presence-du-rn-l-express-via-6medias-CNT000002uh652.html"
+            },
+            {
+              "t": "franceinfo – « Sur le plan moral, on est heurté » par la présence du RN, estime Violette Spillebout",
+              "u": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-peages-vinci",
+          "rubrique": "Économie",
+          "titre": "Péages : le gouvernement refuse les hausses de 30 à 60 % prêtées à Vinci et maintient 2,5 %",
+          "chapo": "Après la révélation de grilles tarifaires qui feraient bondir le prix de certains trajets, l’exécutif assure que la hausse moyenne sera limitée à 2,5 % au 1er février. En toile de fond, Vinci conteste la hausse d’une taxe sur les autoroutes prévue dans le budget 2027.",
+          "faits": [
+            "Selon Le Parisien, Vinci Autoroutes a proposé pour 2027 des hausses de 30 % à 60 % sur certains trajets : Paris-Bordeaux passerait de 60,90 à 79,50 euros, Aix-Nice de 21,20 à 34,70 euros. Le groupe n’a ni confirmé ni démenti ces chiffres.",
+            "Le ministre des Transports, Philippe Tabarot, a affirmé mardi à l’Assemblée que la hausse moyenne sera de 2,5 % au 1er février 2027, sous l’inflation de référence de 3,4 %, et que « le gouvernement ne cédera ni aux menaces, ni aux pressions ».",
+            "Le budget 2027 prévoit de relever la taxe sur l’exploitation des infrastructures de transport de longue distance : selon l’association des sociétés d’autoroutes, elle passerait de 4,6 % à 12,2 % du chiffre d’affaires pour les concessionnaires les plus rentables. L’État en attend environ 800 millions d’euros de plus par an.",
+            "Le président de Vinci Autoroutes, Nicolas Notebaert, dit qu’il appliquera la décision de l’État mais qu’« on irait en justice » si la taxe est votée sans compensation. Il propose plutôt d’allonger d’environ un an les concessions, qui arrivent à échéance entre 2032 et 2036."
+          ],
+          "enjeu": "Le bras de fer relance le débat sur les concessions autoroutières, privatisées en 2006, dont l’Autorité de régulation des transports évaluait en 2022 le taux de rentabilité interne entre 7,9 % et 9,4 % pour les réseaux de Vinci. Il pèsera sur l’avenir des contrats, qui expirent à partir de 2032, et sur le prix payé par les automobilistes.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement l’expropriation sans indemnité des sociétés d’autoroutes et la gratuité des infrastructures financées par les usagers depuis des décennies.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Sylvain Carrière (LFI) avance une marge de 71 % sur les autoroutes de Vinci et 3 milliards d’euros de dividendes, juge « ridicule » le chantage du groupe et plaide pour la nationalisation des autoroutes.",
+              "src": "AFP via MoneyVox, 15 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une reprise en main publique des concessions à leur échéance et une taxation des surprofits des sociétés d’autoroutes.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une renationalisation des autoroutes et l’affectation de leurs recettes au financement du rail et des transports collectifs.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "David Amiel (Renaissance), ministre des Comptes publics, juge « évidemment inacceptables » les menaces de Vinci et qualifie la hausse évoquée d’« indécence invraisemblable ».",
+              "src": "TF1 et franceinfo, via AFP, 15 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une meilleure régulation des concessions et un partage plus équitable de leurs bénéfices entre l’État, les sociétés et les usagers.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect des contrats de concession tout en appelant l’État à mieux négocier leur renouvellement à l’échéance.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Philippe Tabarot (LR), ministre des Transports, estime que « les chiffres agités par Vinci sont délirants et cette méthode est profondément indécente ».",
+              "src": "Assemblée nationale, via AFP, 15 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant promet habituellement une baisse des péages et une renationalisation des autoroutes, présentées comme une mesure de pouvoir d’achat pour les automobilistes.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement les automobilistes face à ce qu’il décrit comme un matraquage fiscal et routier, et critique les privatisations conduites par l’État.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Les tarifs des péages d’autoroutes vont-ils flamber de 30 %, voire de 60 % sur certains trajets en 2027 ?",
+              "u": "https://www.ouest-france.fr/economie/transports/autoroute/les-tarifs-des-peages-dautoroutes-vont-ils-flamber-de-30-pourcent-voire-60-pourcent-sur-certains-trajets-en-2027-vinci-laisse-planer-la-menace-4317c24a-f7a3-11f1-a42a-9e0dd52ecb90"
+            },
+            {
+              "t": "Orange Actualités (AFP) – Autoroutes : le gouvernement ferme face aux « menaces » de Vinci, agacé par la fiscalité",
+              "u": "https://actu.orange.fr/economie/autoroutes-le-gouvernement-ferme-face-aux-quot-menaces-quot-de-vinci-agace-par-la-fiscalite-CNT000002uhdZJ.html"
+            },
+            {
+              "t": "MoneyVox (AFP) – Autoroutes : le ministre des Transports dénonce les tarifs « délirants » des péages voulus par Vinci",
+              "u": "https://www.moneyvox.fr/votre-argent/actualites/111741/autoroutes-le-ministre-des-transports-denonce-les-tarifs-delirants-des-peages-voulus-par-vinci"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-arrets-maladie",
+          "rubrique": "Social",
+          "titre": "Arrêts maladie : Jean-Pierre Farandou prêt à laisser janvier aux partenaires sociaux, le plafond au Smic en suspens",
+          "chapo": "Syndicats et patronat, qui devaient trouver un milliard d’euros d’économies sur les arrêts de travail d’ici au 19 décembre, demandent plus de temps. Le ministre du Travail se dit prêt à accorder un mois supplémentaire, sous condition.",
+          "faits": [
+            "Lancée le 29 octobre, la négociation doit dégager un milliard d’euros d’économies en année pleine sur l’indemnisation des arrêts maladie. Le ministre du Travail, Jean-Pierre Farandou, avait fixé l’échéance au 19 décembre ; la dernière séance prévue s’est tenue lundi 14 décembre.",
+            "Selon Le Monde, syndicats et patronat cherchaient à formuler une demande commune de délai. Mardi sur France 2, Jean-Pierre Farandou s’est dit prêt à leur laisser le mois de janvier, à condition de recevoir un courrier montrant leur volonté d’aboutir.",
+            "Faute d’accord, le gouvernement n’exclut pas d’abaisser par décret le plafond des indemnités journalières de 1,4 à 1 Smic. Le plafond avait déjà été ramené de 1,8 à 1,4 Smic en avril 2025.",
+            "Le patronat réclame des jours de carence obligatoires dans le privé, sur le modèle de la fonction publique ; les syndicats les refusent sans contreparties en matière de prévention, de conditions de travail et de prévoyance."
+          ],
+          "enjeu": "Le gouvernement veut éviter une mesure imposée, après la censure en 2022 d’un dispositif comparable par le Conseil constitutionnel. Pour les salariés au-dessus du Smic, l’issue de la négociation pèsera directement sur le montant perçu en cas d’arrêt.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement toute baisse de l’indemnisation des arrêts maladie comme une attaque contre les salariés malades, et rejette le principe même d’une négociation sur ce terrain.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement aux jours de carence et à la baisse des indemnités journalières, et attribue la hausse des arrêts à la dégradation des conditions de travail.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le dialogue social et refuse que les économies reposent sur les salariés malades, en insistant sur la prévention et la santé au travail.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la santé au travail, l’épuisement professionnel et la prévention, et s’oppose à une réduction des droits des salariés en arrêt.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une maîtrise des dépenses d’indemnités journalières par la responsabilisation de tous les acteurs, en privilégiant un accord entre partenaires sociaux.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant privilégie habituellement la négociation entre partenaires sociaux et une réforme équilibrée, qui protège les salariés les plus modestes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour des réformes structurelles de l’Assurance maladie, dont une meilleure maîtrise des arrêts de travail, au nom du redressement des comptes sociaux.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’instauration de jours de carence dans le privé et une lutte renforcée contre les abus, au nom de l’équité avec la fonction publique.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement aux mesures qui réduisent le pouvoir d’achat des salariés malades, tout en réclamant une lutte accrue contre la fraude sociale.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l’accent sur la lutte contre la fraude et les abus aux prestations sociales, plutôt que sur une baisse générale des droits.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Arrêts maladie : syndicats de salariés et patronat veulent un nouveau délai pour négocier",
+              "u": "https://www.ouest-france.fr/sante/arrets-maladie-syndicats-de-salaries-et-patronat-veulent-un-nouveau-delai-pour-negocier-c762e9a6-f6d3-11f1-b219-3f5f3696a494"
+            },
+            {
+              "t": "TPE Actu – Arrêt maladie : jusqu’à 337 € d’IJ en moins sur 30 jours ?",
+              "u": "https://tpeactu.fr/2026/12/14/arret-maladie-indemnites-journalieres-plafond-smic-simulateur/"
+            },
+            {
+              "t": "Politique Matin – Arrêts maladie : Jean-Pierre Farandou prêt à un délai",
+              "u": "https://www.politiquematin.fr/jean-pierre-farandou-france-2-arrets-maladie-15-decembre-2026"
+            },
+            {
+              "t": "Politique Matin – Arrêts maladie : négociation sous tension pour 1 milliard d’économies",
+              "u": "https://www.politiquematin.fr/negociation-arrets-maladie-syndicats-patronat-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-16-conseil-europeen-bce-ukraine",
+          "rubrique": "Europe",
+          "titre": "Conseil européen : Pablo Hernández de Cos à la tête de la BCE, Laurence Boone au directoire, soutien réaffirmé à l’Ukraine",
+          "chapo": "Les dirigeants de l’Union se retrouvent ce mercredi soir à Bruxelles pour un sommet resserré. Ils doivent nommer le successeur de Christine Lagarde et adopter des conclusions renforçant la pression sur la Russie.",
+          "faits": [
+            "Le Conseil européen doit désigner l’Espagnol Pablo Hernández de Cos, directeur général de la Banque des règlements internationaux et ancien gouverneur de la Banque d’Espagne, à la présidence de la BCE à partir du 8 février 2027, pour un mandat de huit ans, après le départ anticipé de Christine Lagarde.",
+            "La Française Laurence Boone, ancienne secrétaire d’État chargée de l’Europe, doit entrer au directoire le 4 janvier 2027, et l’économiste allemand Markus Brunnermeier le 1er juin. Le conseil des gouverneurs de la BCE n’a pas émis d’objection.",
+            "La lettre d’invitation d’António Costa prévoit aussi des conclusions réaffirmant le « soutien ferme » de l’UE à l’Ukraine et renforçant la pression sur la Russie, ainsi qu’un dîner avec le Premier ministre indien Narendra Modi.",
+            "En marge du G20 de Miami, le chancelier allemand Friedrich Merz a affirmé mardi que l’Ukraine, l’Europe et les États-Unis étaient prêts à des pourparlers de paix avec Moscou à Abou Dhabi ou en Suisse, et a fait état de l’adoption d’un 22e paquet de sanctions européennes."
+          ],
+          "enjeu": "La nouvelle équipe de la BCE fixera la politique monétaire de la zone euro pendant huit ans, alors que la dette française est scrutée par les marchés. Sur l’Ukraine, les Européens cherchent à peser dans d’éventuelles négociations, selon la formule de Friedrich Merz : « rien sur l’Europe sans l’Europe ».",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la BCE comme une institution au service des marchés financiers et s’oppose à la militarisation de l’Union européenne.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l’indépendance de la BCE et ses choix monétaires, et plaide pour une solution diplomatique en Ukraine plutôt que pour l’escalade des sanctions.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement un engagement européen fort aux côtés de l’Ukraine et une BCE attentive à l’emploi autant qu’à l’inflation.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine, réclame des sanctions plus dures contre Moscou et souhaite que la BCE intègre le climat dans sa politique monétaire.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Emmanuel Macron, fondateur de Renaissance, a salué « un trio de personnalités équilibré » pour la BCE et l’« action déterminante » de Christine Lagarde.",
+              "src": "RFI, 26 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une Europe plus intégrée, une BCE indépendante et un soutien européen uni à l’Ukraine.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un soutien constant à l’Ukraine, un renforcement de la défense européenne et le sérieux budgétaire attendu par les institutions européennes.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine et une BCE garante de la stabilité monétaire, tout en défendant la place des États face à Bruxelles.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la BCE et les nominations faites à Bruxelles, appelle à une issue négociée en Ukraine et se montre réservé sur les sanctions coûteuses pour la France.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement le fonctionnement des institutions européennes, défend la souveraineté monétaire et prône une approche réaliste envers la Russie.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "RFI – L’Espagnol Pablo Hernandez de Cos va être nommé président de la Banque centrale européenne",
+              "u": "https://fr.news.yahoo.com/lespagnol-pablo-hernandez-cos-va-152559082.html"
+            },
+            {
+              "t": "Ukrinform – EU leaders to reaffirm support for Ukraine, agree on tougher pressure on Russia at Dec 16 summit",
+              "u": "https://www.ukrinform.net/rubric-polytics/4195235-eu-leaders-to-reaffirm-support-for-ukraine-agree-on-tougher-pressure-on-russia-at-dec-16-summit.html"
+            },
+            {
+              "t": "Ukrinform – Ukraine, Europe and U.S. ready for talks with Russia at any time in UAE or Switzerland, Merz says",
+              "u": "https://www.ukrinform.net/rubric-polytics/4195586-ukraine-europe-and-us-ready-for-talks-with-russia-at-any-time-in-uae-or-switzerland-merz.html"
+            },
+            {
+              "t": "BCE – La BCE adopte des avis sur la nomination de son futur président et de deux membres du directoire",
+              "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.fr.html"
+            },
+            {
+              "t": "Conseil de l’UE – European Council of 16 December 2026 : invitation letter by President António Costa",
+              "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Présidentielle : les partis consultés sur un vote avancé d’une semaine",
+          "texte": "Laurent Nuñez a reçu mardi les formations politiques sur les dates du scrutin, fixées au 18 avril et au 2 mai. Le RN, le PS, Horizons et LR sont favorables à un décalage d’une semaine, soit les 11 et 25 avril, quand LFI refuse de « changer les règles du jeu ». La décision est attendue fin janvier ou début février.",
+          "src": {
+            "t": "Euronews – Présidentielle 2027 : Nuñez reçoit les partis pour discuter des dates du scrutin",
+            "u": "https://fr.euronews.com/2026/12/15/presidentielle-2027-pourquoi-les-dates-de-lelection-pourraient-etre-avancees"
+          }
+        },
+        {
+          "titre": "Canal+ : la TVA sur la télévision payante doublée",
+          "texte": "La copie budgétaire du gouvernement porte de 10 % à 20 % la TVA sur la télévision payante, pour un rendement estimé à 300 millions d’euros, dont la moitié pour l’État. Le groupe Canal+ dénonce « l’hostilité persistante » de l’exécutif.",
+          "src": {
+            "t": "LCP – Budget 2027 : déficit, retraités, donations… Ce que contient la copie que le gouvernement veut faire adopter via le 49.3",
+            "u": "https://lcp.fr/actualites/budget-2027-deficit-retraites-donations-ce-que-contient-la-copie-que-le-gouvernement"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Mer. 16 déc.",
+          "t": "Motions de censure sur les 49.3 « dépenses » à l’Assemblée (matin), puis nouvelle lecture des budgets au Sénat à 16 h 30 ; Conseil européen à Bruxelles (BCE, Ukraine)"
+        },
+        {
+          "d": "Jeu. 17 déc.",
+          "t": "Hommage national à Ginette Kolinka aux Invalides ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
+        },
+        {
+          "d": "Ven. 18 déc.",
+          "t": "Dernières motions de censure et adoption définitive des budgets visée par le gouvernement"
+        },
+        {
+          "d": "Sam. 19 déc.",
+          "t": "Échéance initiale de la négociation sur les arrêts maladie"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "label": "Mardi 15 décembre 2026",
@@ -2929,527 +3385,6 @@
         {
           "d": "Jeu. 17 déc.",
           "t": "Conseil européen à Bruxelles ; vote définitif au Sénat sur la protection de l'enfance et la fin du devoir conjugal ; manifestation agricole à Bruxelles"
-        },
-        {
-          "d": "18-19 déc.",
-          "t": "Adoption définitive des budgets espérée par le gouvernement"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "label": "Mercredi 9 décembre 2026",
-      "maj": "Mise à jour à 6 h 31",
-      "intro": "Sébastien Lecornu a déclenché mardi un premier 49.3 sur le budget de la Sécu, avec des retraites finalement toutes indexées sur l'inflation ; deux motions de censure de gauche seront examinées vendredi, mais le RN ne semble pas prêt à les voter. Emmanuel Macron lance huit réacteurs EPR2 de plus, et le député LFI Raphaël Arnault refuse de démissionner après la révélation de ses messages dans l'affaire Quentin Deranque. Le Sénat a voté le budget du supérieur en maintenant le repas à 1 euro pour tous. En Europe, l'extrême droite prend pour la première fois depuis 1945 la tête d'une région allemande.",
-      "stories": [
-        {
-          "id": "2026-12-09-secu-49-3-motions",
-          "rubrique": "Budget",
-          "titre": "Budget de la Sécu : Lecornu dégaine un premier 49.3, deux motions de censure examinées vendredi",
-          "chapo": "Sébastien Lecornu a engagé mardi la responsabilité de son gouvernement sur la première partie du budget de la Sécurité sociale pour 2027. La gauche a déposé deux motions de censure, mais le RN laisse entendre qu'il ne fera pas tomber le gouvernement.",
-          "faits": [
-            "Mardi 8 décembre, le Premier ministre a eu recours à l'article 49.3 sur l'article liminaire et la première partie du projet de loi de financement de la Sécurité sociale (PLFSS), qui porte sur les comptes 2026. Selon LCP, c'est la 32e utilisation de cet article depuis la réélection d'Emmanuel Macron en 2022.",
-            "Deux motions de censure ont été déposées : une motion commune de LFI, des écologistes et du groupe GDR, et une motion du groupe socialiste. Elles doivent être examinées vendredi 11 décembre.",
-            "Le ministre du Travail, Jean-Pierre Farandou, a annoncé que toutes les pensions seraient indexées sur l'inflation en 2027, alors que le texte initial n'indexait que les pensions de base jusqu'à 1 260 euros. En contrepartie, l'abattement fiscal de 10 % des retraités serait plafonné à 1 000 euros, contre 4 439 euros aujourd'hui, une option votée par le Sénat.",
-            "Pour atteindre la censure, il faut 288 voix ; les groupes de gauche en totalisent 193 et ne peuvent pas l'emporter sans le RN (119 députés), qui dit préférer « un budget imparfait » à l'absence de budget.",
-            "Selon Public Sénat, d'autres 49.3 doivent suivre sur le budget de l'État et la seconde partie du PLFSS, avec une adoption définitive espérée les 18 ou 19 décembre."
-          ],
-          "enjeu": "Sauf revirement du RN, le gouvernement devrait survivre aux motions de vendredi, mais il entame une série de 49.3 qui l'exposera à une censure à chaque étape. Le recul sur les retraites, qui reprend une demande de la droite sénatoriale et du RN, n'a pas suffi à obtenir un accord avec les socialistes.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le 49.3 comme un passage en force, rejette les économies sur la protection sociale et appelle à la mobilisation des salariés plutôt qu'à la seule bataille parlementaire.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Hadrien Clouet (LFI) dénonce un « deal RN-gouvernement » qui ferait baisser le niveau de vie de millions de personnes. Mathilde Panot (LFI) cosigne la motion commune avec les écologistes et les communistes.",
-              "src": "LCP, 8 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Estelle Mercier (PS) regrette qu'« aucune de nos propositions de justice fiscale » n'ait été retenue et juge que les ajustements ne changent pas la « logique libérale et austéritaire » du budget. Le groupe socialiste dépose sa propre motion.",
-              "src": "LCP, 8 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Sandrine Rousseau (Les Écologistes), signataire de la motion commune, estime que « cela relève de l'obsession de la macronie que d'aller chercher les économies chez les plus fragiles ».",
-              "src": "LCP, 8 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) justifie le 49.3 par l'impossibilité de trouver un compromis permettant un vote comme l'an dernier, et s'engage à indexer toutes les pensions sur l'inflation en 2027.",
-              "src": "Public Sénat, 8 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'adoption d'un budget avant la fin de l'année, au besoin par le 49.3, et met en garde contre une censure qui plongerait le pays dans l'instabilité.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la réduction du déficit social par la maîtrise des dépenses et juge préférable un budget adopté par 49.3 à une loi spéciale.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR), rapporteure générale du budget au Sénat, juge le 49.3 « clairement la moins mauvaise des solutions » et salue un dispositif sur les retraites « beaucoup plus protecteur vis-à-vis des petites pensions ».",
-              "src": "Public Sénat, 8 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Christophe Bentz (RN) affirme préférer « un budget imparfait que pas de budget du tout » et nie tout accord avec le gouvernement. Jordan Bardella (RN) assure que son parti ne sera « jamais » de ceux qui provoqueront une crise financière.",
-              "src": "LCP, 8 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement un budget jugé trop dépensier, réclame des économies sur les dépenses sociales liées à l'immigration et se dit favorable à la censure du gouvernement.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Budget de la Sécurité sociale : Sébastien Lecornu active le 49.3 une première fois",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-de-la-securite-sociale-sebastien-lecornu-active-le-49-3-une-premiere-fois"
-            },
-            {
-              "t": "LCP – Après le 49.3 sur le budget de la Sécu, le gouvernement devra affronter deux motions de censure de gauche",
-              "u": "https://lcp.fr/actualites/apres-le-493-sur-le-budget-de-la-secu-le-gouvernement-devra-affronter-deux-motions-de"
-            },
-            {
-              "t": "Public Sénat – Niveau des retraites en 2027 : le gouvernement retient la position adoptée par le Sénat",
-              "u": "https://www.publicsenat.fr/actualites/politique/niveau-des-retraites-en-2027-le-gouvernement-retient-la-position-adoptee-par-le-senat"
-            },
-            {
-              "t": "LCP – « Le compte n'y est pas » : les socialistes toujours pas convaincus par le budget du gouvernement",
-              "u": "https://lcp.fr/actualites/le-compte-n-y-est-pas-les-socialistes-toujours-pas-convaincus-par-le-budget-du"
-            },
-            {
-              "t": "Public Sénat – Budget de la Sécu : le 49.3 est la « moins mauvaise des solutions », selon Christine Lavarde",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-de-la-secu-le-49-3-est-la-moins-mauvaise-des-solutions-selon-christine-lavarde"
-            },
-            {
-              "t": "LCP – « Nous ne ferons pas le choix du désordre » : Jordan Bardella laisse entendre que le RN ne votera pas la censure",
-              "u": "https://lcp.fr/actualites/nous-ne-ferons-pas-le-choix-du-desordre-jordan-bardella-laisse-entendre-que-le-rn-ne"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : le calendrier final des dernières séances au Parlement",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/Lecornu-Assemblee-2-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-09-huit-epr2",
-          "rubrique": "Énergie",
-          "titre": "Nucléaire : Emmanuel Macron lance huit EPR2 de plus, Bruxelles donne un premier feu vert au financement",
-          "chapo": "À l'issue d'un Conseil de politique nucléaire à l'Élysée, le chef de l'État a annoncé huit nouveaux réacteurs, qui portent le programme à quatorze. La Commission européenne a adressé un accord de principe sur l'aide publique aux six premiers.",
-          "faits": [
-            "Mardi 8 décembre, Emmanuel Macron a annoncé la construction de huit EPR2 supplémentaires, par paires, au Blayais (Gironde), à Chinon (Indre-et-Loire), à Creys-Malville (Isère) et à Nogent-sur-Seine (Aube). Ils s'ajoutent aux six prévus à Penly, Gravelines et au Bugey, annoncés à Belfort en 2022.",
-            "EDF doit étudier d'ici 2030 six réacteurs de plus à Belleville, au Tricastin et à Golfech, ce qui pourrait porter le programme à vingt réacteurs.",
-            "Les six premiers EPR2 coûteraient 72,8 milliards d'euros (aux conditions de 2020), soit environ 100 milliards en euros courants. L'État prévoit un prêt bonifié couvrant jusqu'à 60 % du coût, plafonné à 60 milliards et adossé à l'épargne réglementée de la Caisse des dépôts, et un prix de l'électricité garanti plafonné à 100 euros le MWh.",
-            "La Commission européenne a envoyé une « lettre de confort », un accord de principe qui n'est pas encore une décision formelle sur les aides d'État, attendue en 2027. Le conseil d'administration d'EDF doit prendre la décision finale d'investissement jeudi 10 décembre ; la première coulée de béton à Penly est prévue en mars 2029."
-          ],
-          "enjeu": "À cinq mois de la fin de son mandat, le chef de l'État engage le pays sur des investissements qui courent jusqu'aux années 2040 et au-delà. Le sujet divise les candidats à la présidentielle, entre ceux qui veulent aller plus loin et LFI, qui promet d'arrêter le programme.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement une politique énergétique jugée dictée par les grands groupes et le marché ; une partie de ses composantes réclame la sortie du nucléaire et un service public de l'énergie sous contrôle des salariés.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Maxime Laisney (LFI) parle d'une « saison 2 du fiasco de Flamanville » et assure que LFI mettra fin au programme EPR2 si elle arrive au pouvoir.",
-              "src": "L'Insoumission, 8 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un mix associant la prolongation du parc existant et un fort développement des renouvelables, en insistant sur la maîtrise des coûts et le contrôle du Parlement sur les grands choix énergétiques.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement au nouveau nucléaire, dont il critique le coût, les retards et les risques climatiques sur les sites, et donne la priorité aux renouvelables et à la sobriété.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la relance du nucléaire engagée depuis 2022, présentée comme un levier de souveraineté énergétique, de compétitivité et de décarbonation, en complément des renouvelables.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un mix associant nucléaire et renouvelables, tout en demandant de la vigilance sur le coût pour les finances publiques et sur l'information du Parlement.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une relance ambitieuse du nucléaire, avec de nouveaux EPR en plus des six déjà prévus, sans renoncer aux renouvelables.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la construction de nouveaux réacteurs et la prolongation du parc, et reproche aux gouvernements passés d'avoir tardé, notamment avec la fermeture de Fessenheim.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la construction de nouveaux EPR et la modernisation du parc, financées en partie par la fin des aides à l'éolien, auquel il est hostile.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un vaste programme nucléaire au nom de l'indépendance nationale et réclame l'arrêt du développement de l'éolien.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « C'est le choix de la souveraineté » : Emmanuel Macron annonce huit EPR2 supplémentaires, Bruxelles donne son feu vert au financement des six premiers",
-              "u": "https://www.publicsenat.fr/actualites/politique/cest-le-choix-de-la-souverainete-emmanuel-macron-annonce-huit-epr2-supplementaires-bruxelles-donne-son-feu-vert-le-financement-des-six-premiers"
-            },
-            {
-              "t": "Actu-Environnement – Conseil de politique nucléaire : 8 nouveaux EPR annoncés par Emmanuel Macron",
-              "u": "https://www.actu-environnement.com/ae/news/relance-nucleaire-epr2-macron-sites-48903.php4"
-            },
-            {
-              "t": "franceinfo – Construction de 14 réacteurs EPR2 : la filière française du nucléaire est-elle prête à relever le défi ?",
-              "u": "https://www.franceinfo.fr/environnement/energie/nucleaire/construction-de-14-reacteurs-epr2-la-filiere-francaise-du-nucleaire-est-elle-prete-a-relever-le-defi_8320836.html"
-            },
-            {
-              "t": "Journal du Net – Emmanuel Macron demande à EDF de construire huit EPR2 supplémentaires",
-              "u": "https://www.journaldunet.com/economie/industrie/1560003-emmanuel-macron-demande-a-edf-de-construire-huit-epr2-supplementaires/"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01324085_000001-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-09-affaire-arnault",
-          "rubrique": "Justice",
-          "titre": "Mort de Quentin Deranque : Raphaël Arnault refuse de démissionner malgré la révélation de ses messages",
-          "chapo": "Le député LFI du Vaucluse est visé par des appels à la démission après la publication de messages qu'il aurait envoyés le soir de l'agression mortelle du militant d'extrême droite à Lyon. Il affirme n'être « responsable de rien », et LFI fait bloc.",
-          "faits": [
-            "Selon Le Figaro, Raphaël Arnault (LFI) a écrit sur Signal, quelques heures après l'agression de février : « C'est sympa l'Assemblée hein mais bordel c'est quand même plus concret la rue ». Le contenu a été confirmé à l'AFP par une source proche du dossier.",
-            "Quentin Deranque, militant d'extrême droite de 23 ans, est mort le 14 février à Lyon, deux jours après des affrontements entre groupes radicaux en marge d'une conférence de l'eurodéputée LFI Rima Hassan. Deux anciens collaborateurs parlementaires du député sont mis en examen pour meurtre et complicité.",
-            "Raphaël Arnault n'est ni mis en examen ni témoin assisté. Mardi, sur X, il a affirmé qu'il n'était pas présent, qu'il ignorait la gravité des blessures et qu'il n'est « responsable de rien dans ce drame » ; il a déposé deux plaintes.",
-            "La présidente de l'Assemblée, Yaël Braun-Pivet, estime qu'il devrait démissionner, tout en rappelant que ni elle ni le bureau ne peuvent démettre un député. Mardi, des députés LR et Horizons ont réclamé sa démission dans l'hémicycle."
-          ],
-          "enjeu": "L'affaire relance le débat sur les liens entre LFI et les mouvements antifascistes radicaux, au moment où la gauche cherche à s'unir pour la présidentielle. Seuls la justice ou le député lui-même peuvent mettre fin à son mandat.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les poursuites et les campagnes visant les militants antifascistes comme une criminalisation, et insiste sur la présomption d'innocence.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Mathilde Panot (LFI) affirme que « Raphaël Arnault ne démissionnera pas » et lui apporte « tout [son] soutien ». Jean-Luc Mélenchon (LFI) dénonce « la énième campagne contre nous » et juge le député « coupable de rien, inculpé de rien ».",
-              "src": "AFP, 7 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement toute violence politique, demande à LFI de clarifier sa position sur ce sujet et a déjà mis en cause la présence du député au Parlement depuis le début de l'affaire.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement la violence politique d'où qu'elle vienne et s'en remet à la justice, tout en restant partagé sur la question de l'alliance avec LFI.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Yaël Braun-Pivet (Renaissance), présidente de l'Assemblée, juge les messages « hyper choquants » et estime que le député devrait démissionner, tout en rappelant qu'elle ne peut pas le démettre.",
-              "src": "RTL, cité par l'AFP, 7 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement la violence politique, plaide pour le respect de la procédure judiciaire et appelle les partis à faire le ménage dans leurs rangs.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Nathalie Colin-Oesterlé (apparentée Horizons) a demandé dans l'hémicycle que Raphaël Arnault démissionne.",
-              "src": "LCP, 8 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Xavier Breton (LR) réclame la démission du député et demande ce que savaient Jean-Luc Mélenchon, Mathilde Panot et Manuel Bompard. Bruno Retailleau (LR) accuse Raphaël Arnault d'avoir menti.",
-              "src": "LCP, 8 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) estime que le député devrait « bien sûr » démissionner, « mais surtout » que LFI devrait l'exclure de son groupe.",
-              "src": "AFP, 7 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la violence de l'extrême gauche, réclame la dissolution des groupes antifascistes et l'inéligibilité des élus qu'il juge complices.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – « Je ne suis responsable de rien dans ce drame » : face aux appels à la démission, Raphaël Arnault livre sa version des faits",
-              "u": "https://lcp.fr/actualites/je-ne-suis-responsable-de-rien-dans-ce-drame-face-aux-appels-a-la-demission-raphael"
-            },
-            {
-              "t": "DH (AFP) – Affaire Deranque : la pression monte sur Raphaël Arnault, LFI fait bloc",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/07/affaire-deranque-la-pression-monte-sur-raphael-arnault-lfi-fait-bloc-JEV7WZLWVZABXJSCJE7HTG67KM/"
-            },
-            {
-              "t": "LCP – Mort de Quentin Deranque : pour Yaël Braun-Pivet, le député Raphaël Arnault (LFI) « devrait lui-même démissionner de son mandat »",
-              "u": "https://lcp.fr/actualites/mort-de-quentin-deranque-pour-yael-braun-pivet-le-depute-raphael-arnault-lfi-devrait-lui"
-            },
-            {
-              "t": "franceinfo – Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault",
-              "u": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Screenshot%202026-12-08%20160757.png?itok=wXDbhMRH",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-09-senat-superieur-repas",
-          "rubrique": "Éducation",
-          "titre": "Le Sénat vote le budget du supérieur sans les annonces de Lecornu et garde le repas à 1 euro pour tous",
-          "chapo": "Au lendemain du plan du Premier ministre pour les lycéens et étudiants, les sénateurs ont adopté les crédits de l'enseignement supérieur en regrettant que les nouvelles mesures n'y figurent pas encore. La droite sénatoriale a échoué à revenir sur le repas à 1 euro.",
-          "faits": [
-            "Mardi 8 décembre, le Sénat a adopté les crédits de la mission « Recherche et enseignement supérieur » pour 2027. Les mesures annoncées lundi par Sébastien Lecornu (100 000 boursiers de plus, 60 000 places supplémentaires dont 30 000 dès 2027) n'ont pas été traduites en amendements ; le ministre Philippe Baptiste a indiqué qu'elles le seraient plus tard dans la navette.",
-            "Un amendement de la rapporteure spéciale Vanina Paoli-Gagin, qui voulait réserver le repas à 1 euro aux boursiers (3,30 euros pour les autres), a été rejeté par 173 voix contre 156 ; 48 centristes ont voté contre avec la gauche et le RDSE.",
-            "Selon le ministre, le budget prévoit près de 230 millions d'euros et 804 emplois supplémentaires dans les Crous pour généraliser le repas à 1 euro. Les sénateurs ont aussi adopté l'indexation des bourses sur critères sociaux à la rentrée 2027.",
-            "La sénatrice écologiste Antoinette Guhl estime qu'il manque 100 000 places dans le supérieur."
-          ],
-          "enjeu": "Le gouvernement doit encore inscrire dans le budget les engagements pris pour apaiser la mobilisation de la jeunesse, alors que l'Unef et l'Union étudiante veulent poursuivre le mouvement. Le maintien du repas à 1 euro pour tous, issu d'un accord avec les socialistes l'an dernier, est confirmé à ce stade.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant juge habituellement les annonces gouvernementales insuffisantes face à la précarité étudiante et appelle à poursuivre la mobilisation jusqu'à la satisfaction de toutes les revendications.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement un revenu étudiant, la gratuité des repas et des transports et un plan massif de recrutement et de construction dans l'enseignement supérieur.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Colombe Brossel (PS) demande ce qui a empêché le gouvernement de présenter des amendements rectificatifs. Yan Chantrel (PS) prévient que ce ne sera pas l'actuel gouvernement qui « signera le chèque », mais ses successeurs.",
-              "src": "Public Sénat, 8 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Guillaume Gontard (Les Écologistes) lance « Ne touchez pas aux repas à 1 euro », en soulignant une hausse de 50 % des repas servis en un an. Antoinette Guhl estime qu'il manque 100 000 places dans le supérieur.",
-              "src": "Public Sénat, 8 décembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les mesures annoncées par le gouvernement comme une réponse concrète aux étudiants, tout en les inscrivant dans la trajectoire de redressement des comptes publics.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'effort pour la vie étudiante et l'orientation, et plaide pour des aides mieux ciblées sur les étudiants modestes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement des aides ciblées sur les boursiers plutôt que des mesures universelles, au nom de la maîtrise de la dépense publique.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Max Brisson (LR) dit ne pas comprendre « les zigzags du gouvernement » et juge que 30 millions d'euros de crédits pour le bâti scolaire équivalent à « deux collèges ».",
-              "src": "Public Sénat, 8 décembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la gestion du gouvernement face à la colère des jeunes et met en avant la priorité aux étudiants français dans l'accès aux logements et aux aides.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement des mesures jugées coûteuses et l'influence de l'extrême gauche dans les universités, et défend la sélection à l'entrée du supérieur.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « Je ne comprends pas les zigzags du gouvernement » : le Sénat adopte le budget de l'enseignement supérieur",
-              "u": "https://www.publicsenat.fr/actualites/politique/je-ne-comprends-pas-les-zigzags-du-gouvernement-le-senat-adopte-le-budget-de-lenseignement-superieur-mais-denonce-labsence-de-traduction-dans-le-texte-des-derni"
-            },
-            {
-              "t": "Public Sénat – Budget : la majorité sénatoriale échoue à supprimer la généralisation du repas à 1 euro à tous les étudiants",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-la-majorite-senatoriale-echoue-a-supprimer-la-generalisation-du-repas-a-1-euro-a-tous-les-etudiants"
-            },
-            {
-              "t": "LCP – 100 000 boursiers de plus, 60 000 places supplémentaires dans le supérieur : le plan de Sébastien Lecornu",
-              "u": "https://lcp.fr/actualites/100000-boursiers-de-plus-60000-places-supplementaires-dans-le-superieur-le-plan-de"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-10/S%C3%A9bastien%20Lecornu%20lors%20des%20QAG%2C%20le%206%20octobre%202026.jpg?itok=SaHmhY_c",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-09-afd-saxe-anhalt",
-          "rubrique": "Europe",
-          "titre": "Allemagne : l'AfD prend la tête de la Saxe-Anhalt, une première pour l'extrême droite depuis 1945",
-          "chapo": "Ulrich Siegmund a été élu ministre-président du Land grâce à des voix venues d'autres partis lors d'un vote à bulletin secret. Le chancelier Friedrich Merz parle d'une « césure » pour le pays.",
-          "faits": [
-            "Mardi 8 décembre, Ulrich Siegmund (AfD), 36 ans, a été élu ministre-président de Saxe-Anhalt au second tour avec 44 voix, après en avoir obtenu 41 au premier tour, une de moins que la majorité absolue. L'AfD ne compte que 39 élus : cinq voix sont venues d'autres formations, à bulletin secret.",
-            "L'AfD avait obtenu 43,8 % aux élections régionales du 6 septembre, mais aucun parti n'a accepté de gouverner avec elle et elle n'a pas de majorité au Parlement régional.",
-            "Le nouveau gouvernement, composé de huit hommes, annonce la résiliation du contrat avec l'audiovisuel public régional et des expulsions de personnes sans papiers. Deux de ses ministres sont mis en cause pour des liens passés avec la mouvance néonazie.",
-            "Friedrich Merz (CDU) a évoqué « une césure pour le pays » en assurant que les institutions étaient « vigilantes et bien armées ». Le collectif Widersetzen a réuni environ 1 500 manifestants devant le Parlement à Magdebourg, selon Public Sénat."
-          ],
-          "enjeu": "C'est la première fois depuis la Seconde Guerre mondiale qu'un parti d'extrême droite dirige une région allemande, ce qui fragilise le « cordon sanitaire » des partis traditionnels. En France, l'événement est scruté à cinq mois de la présidentielle, alors que le RN a pris ses distances avec l'AfD.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à combattre l'extrême droite par la mobilisation de rue et la lutte sociale, et attribue sa progression aux politiques d'austérité.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Après les régionales de septembre, Jean-Luc Mélenchon (LFI) a dénoncé une « catastrophique démonstration de l'aveuglement des politiques européennes centristes » ; Fabien Roussel (PCF) a parlé d'un « terrible bilan pour l'UE et ses traités ».",
-              "src": "RFI avec AFP, 6 septembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Après les régionales de septembre, Olivier Faure (PS) a jugé que « ce n'est plus un avertissement » mais « un ordre de mobilisation générale qu'il faut lancer ».",
-              "src": "RFI avec AFP, 6 septembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à un front commun des démocrates face à l'extrême droite en Europe et s'inquiète des menaces sur les libertés publiques, la presse et les minorités.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Après les régionales de septembre, Gabriel Attal (Renaissance) a parlé d'un « vrai signal d'alarme » dont il faut « tirer les enseignements ».",
-              "src": "BFMTV, cité par RFI, 6 septembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une Europe fondée sur l'État de droit et appelle les partis de gouvernement à ne jamais s'allier avec l'extrême droite.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans la montée de l'extrême droite européenne un avertissement pour les partis de gouvernement et plaide pour des réponses fermes sur l'immigration et la sécurité au sein de l'Europe.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant refuse habituellement toute alliance avec l'AfD, tout en estimant que sa progression traduit l'échec des politiques migratoires européennes.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) a déclaré en septembre que renouer avec l'AfD n'était « pas prévu », car « un certain nombre de désaccords » ont conduit le RN à prendre ses distances avec ce parti.",
-              "src": "RFI avec AFP, 5 septembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Après les régionales de septembre, Éric Zemmour (Reconquête) a parlé d'une « heure de vérité ».",
-              "src": "RFI avec AFP, 6 septembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « Nous avons écrit l'Histoire » : le candidat d'extrême droite Ulrich Siegmund élu à la tête du Land de Saxe-Anhalt en Allemagne",
-              "u": "https://www.publicsenat.fr/actualites/international/nous-avons-ecrit-lhistoire-le-candidat-dextreme-droite-ulrich-siegmund-elu-a-la-tete-du-land-de-saxe-anhalt-en-allemagne"
-            },
-            {
-              "t": "La Libre – La Saxe-Anhalt devient la première région allemande officiellement gouvernée par l'extrême droite depuis 1945",
-              "u": "https://www.lalibre.be/international/europe/2026/12/08/la-saxe-anhalt-devient-la-premiere-region-allemande-officiellement-gouvernee-par-lextreme-droite-depuis-1945-on-na-rien-appris-de-notre-histoire-4ILRNYY7IFFNRKCHBQGMS2IGNM/"
-            },
-            {
-              "t": "franceinfo – En Allemagne, le candidat de l'AfD Ulrich Siegmund élu à la tête de la Saxe-Anhalt",
-              "u": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-le-candidat-de-l-afd-ulrich-siegmund-elu-a-la-tete-de-la-saxe-anhalt-l-extreme-droite-dirigera-une-region-pour-la-premiere-fois-depuis-1945_8320014.html"
-            },
-            {
-              "t": "Yahoo Actualités (RFI) – Allemagne : la victoire de l'AfD en Saxe-Anhalt fait frémir la classe politique française",
-              "u": "https://fr.news.yahoo.com/allemagne-victoire-lafd-saxe-anhalt-223147513.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/Ulrich-Siegmund--scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Logement : le gouvernement renonce au veto des maires",
-          "texte": "Pour sauver son projet de loi après l'échec de la commission mixte paritaire, le ministre du Logement Vincent Jeanbrun propose d'abandonner le droit de veto encadré des maires sur l'attribution des logements sociaux et d'assouplir le calendrier d'interdiction de location des passoires thermiques. Le texte repasse en commission puis en séance à l'Assemblée, avant le Sénat en janvier.",
-          "src": {
-            "t": "LCP – Logements sociaux : le gouvernement veut « sacrifier » le droit de veto des maires pour faire adopter la loi logement",
-            "u": "https://lcp.fr/actualites/logements-sociaux-le-gouvernement-veut-sacrifier-le-droit-de-veto-des-maires-pour-faire"
-          }
-        },
-        {
-          "titre": "Présidentielle : Retailleau conteste les dates devant le Conseil constitutionnel",
-          "texte": "Bruno Retailleau (LR) demande d'avancer le scrutin aux 11 et 25 avril 2027, au lieu des 18 avril et 2 mai, en jugeant que les manifestations du 1er mai, la veille du second tour, menaceraient la « sincérité du scrutin ». Gérard Larcher et Louis Aliot (RN) partagent cet avis ; le gouvernement avait exclu tout changement.",
-          "src": {
-            "t": "Public Sénat – « Atteinte grave à la sincérité du scrutin » : Bruno Retailleau souhaite modifier les dates de l'élection présidentielle",
-            "u": "https://www.publicsenat.fr/actualites/politique/atteinte-grave-a-la-sincerite-du-scrutin-bruno-retailleau-souhaite-modifier-les-dates-de-lelection-presidentielle"
-          }
-        },
-        {
-          "titre": "Audiovisuel public : France Télévisions perd 47 millions au Sénat",
-          "texte": "Les sénateurs ont adopté 3,81 milliards d'euros de crédits pour l'audiovisuel public en 2027, contre 3,86 milliards en 2026, avec une baisse de 46,93 millions pour France Télévisions et de 2,43 millions pour Radio France. La gauche dénonce « un acharnement budgétaire ».",
-          "src": {
-            "t": "Public Sénat – Audiovisuel public : la majorité sénatoriale valide une baisse de 47 millions d'euros pour le budget de France TV",
-            "u": "https://www.publicsenat.fr/actualites/culture/audiovisuel-public-la-majorite-senatoriale-valide-une-baisse-de-47-millions-deuros-pour-le-budget-de-france-tv-la-gauche-denonce-une-asphyxie"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Mer. 9 déc.",
-          "t": "Conseil des ministres ; vote solennel du Sénat sur le budget de l'État, puis commission mixte paritaire à 21 h 30"
-        },
-        {
-          "d": "Jeu. 10 déc.",
-          "t": "Conseil d'administration d'EDF sur la décision finale d'investissement des EPR2 ; David Lisnard invité de France 2"
-        },
-        {
-          "d": "10-13 déc.",
-          "t": "Les adhérents écologistes votent sur l'accord avec LFI"
-        },
-        {
-          "d": "Ven. 11 déc.",
-          "t": "Examen des deux motions de censure sur le budget de la Sécu ; nouvelle lecture du budget de l'État à l'Assemblée, 49.3 attendu sur les recettes"
-        },
-        {
-          "d": "Sam. 12 déc.",
-          "t": "Appel à manifester à Paris contre la chaîne CNews"
-        },
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Meeting de David Lisnard à Lyon"
-        },
-        {
-          "d": "Lun. 14 déc.",
-          "t": "Examen de deux nouvelles motions de censure (recettes du budget de l'État, seconde partie du budget de la Sécu)"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen à Bruxelles"
         },
         {
           "d": "18-19 déc.",
