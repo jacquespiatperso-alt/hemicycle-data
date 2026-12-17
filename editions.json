@@ -92,7 +92,12 @@
               "t": "Ouest-France – Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets 2027",
               "u": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-les-deux-motions-de-censure-largement-rejetees-le-projet-de-loi-sur-le-financement-de-la-securite-sociale-est-adopte-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Pires%20beaune%2016%2012%2026.jpg?itok=Cktj_MVS",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-17-hommage-kolinka",
@@ -175,7 +180,12 @@
               "t": "Yahoo Actualités – Hommage à Ginette Kolinka : le RN réaffirme sa présence aux Invalides",
               "u": "https://fr.news.yahoo.com/hommage-%C3%A0-ginette-kolinka-rn-080723482.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_00983774_000003-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-17-le-pen-cassation-qpc",
@@ -258,7 +268,12 @@
               "t": "LCP – Procès du RN : Marine Le Pen pourrait être fixée sur son pourvoi début avril",
               "u": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01320414_000032-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-17-loi-logement",
@@ -329,7 +344,12 @@
               "t": "Sud Radio – De la rénovation urbaine aux passoires énergétiques, l’Assemblée adopte le projet de loi logement",
               "u": "https://www.sudradio.fr/societe/de-la-renovation-urbaine-aux-passoires-energetiques-lassemblee-adopte-le-projet-de-loi-logement"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/a3c944ce3722841b618089f6bcb553ba46af888f.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-17-loi-racisme-antisemitisme",
@@ -400,7 +420,12 @@
               "t": "Public Sénat – Le Sénat adopte à l’unanimité le projet de loi pour renforcer la lutte contre le racisme et l’antisémitisme",
               "u": "https://www.publicsenat.fr/actualites/parlementaire/le-senat-adopte-a-lunanimite-le-projet-de-loi-pour-renforcer-la-lutte-contre-le-racisme-et-lantisemitisme"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/43522204568-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-17-ukraine-zelensky-paris",
@@ -479,7 +504,12 @@
               "t": "AP via KSAT – Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
               "u": "https://www.ksat.com/news/world/2026/12/16/zelenskyy-seeks-european-backing-to-build-a-new-missile-defense-system-for-ukraine/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01329863_000033.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         }
       ],
       "breves": [
