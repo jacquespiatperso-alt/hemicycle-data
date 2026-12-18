@@ -1,6 +1,568 @@
 {
-  "updated": "2026-12-17T06:27:00+01:00",
+  "updated": "2026-12-18T06:26:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-18",
+      "label": "Vendredi 18 décembre 2026",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Les budgets 2027 doivent être définitivement adoptés ce vendredi, après les dernières motions de censure, tandis que la droite sénatoriale prépare un recours au Conseil constitutionnel. Hier, l’hommage national à Ginette Kolinka a été marqué par la présence contestée du RN, et François Bayrou a de nouveau été relaxé dans l’affaire des assistants du MoDem. Le gouvernement a aussi présenté un nouveau texte sur les réseaux sociaux avant 15 ans et déploie 70 000 policiers et gendarmes pour la mobilisation de samedi. À l’international, quatre Casques bleus ont été tués par un obus israélien en Syrie.",
+      "stories": [
+        {
+          "id": "2026-12-18-budget-adoption-definitive",
+          "rubrique": "Budget",
+          "titre": "Budget : dernières motions de censure ce vendredi, la droite sénatoriale prépare un recours au Conseil constitutionnel",
+          "chapo": "Sauf surprise, les budgets 2027 de l’État et de la Sécurité sociale seront définitivement adoptés aujourd’hui. La bataille se déplace déjà vers le Conseil constitutionnel.",
+          "faits": [
+            "Mercredi soir, Sébastien Lecornu a engagé la responsabilité du gouvernement sur les deux textes en lecture définitive, après leur rejet par le Sénat. Les motions de censure déposées par la gauche doivent être examinées ce vendredi 18 décembre.",
+            "Le RN a annoncé qu’il ne les voterait pas. Mercredi, les quatre motions précédentes n’avaient recueilli que 134 à 169 voix, loin des 288 nécessaires. Leur rejet vaudra adoption définitive des deux budgets.",
+            "La majorité sénatoriale de droite et du centre prépare une saisine du Conseil constitutionnel, une première sur une loi de finances depuis décembre 2023, selon Public Sénat. Elle vise notamment le plafonnement rétroactif de l’exonération des indemnités de rupture, la réduction de l’avantage fiscal des loueurs meublés et la résiliation des contrats photovoltaïques signés entre 2006 et 2010.",
+            "À gauche, les sénateurs socialistes réfléchissent aussi à un recours ; le délai de carence d’un an pour l’accès des étrangers aux prestations familiales pourrait être contesté. Le délai de saisine expire lundi, et la promulgation doit intervenir avant le 31 décembre."
+          ],
+          "enjeu": "Après des semaines de 49.3 et de censures repoussées, l’adoption de ce vendredi doit donner un budget au pays avant le 1er janvier. Mais une censure partielle par le Conseil constitutionnel pourrait faire tomber certaines économies, et la fracture entre le gouvernement et la majorité sénatoriale laisse des traces avant 2027.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement des budgets d’austérité imposés par le 49.3, qui font payer les salariés et les services publics, et appelle à la mobilisation sociale plutôt qu’aux seules motions de censure.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Édouard Bénard (PCF) estime que, avec ce budget de la Sécurité sociale, les travailleurs « ne sortiront qu’en déficit de protection » et soutient la censure du gouvernement.",
+              "src": "LCP, 16 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Christine Pirès Beaune (PS) déplore « l’absence de dialogue du gouvernement » ; les sénateurs socialistes étudient une saisine du Conseil constitutionnel.",
+              "src": "LCP et Public Sénat, 16 et 17 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "La sénatrice Ghislaine Senée (Les Écologistes) critique le délai de carence d’un an imposé aux étrangers pour toucher les prestations familiales, une mesure contestable selon la gauche au regard du préambule de 1946.",
+              "src": "Public Sénat, 17 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) défend l’adoption rapide des textes : « L’absence de budget, c’est mettre le monde agricole dans une situation particulièrement insupportable, insoutenable. »",
+              "src": "LCP, 16 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’adoption d’un budget pour préserver la stabilité du pays, tout en plaidant pour une meilleure association du Parlement et un effort plus partagé.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant estime habituellement qu’une censure coûterait plus cher que le budget lui-même et réclame une baisse plus nette de la dépense publique.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Christine Lavarde (LR), rapporteure générale au Sénat, reproche au gouvernement de changer les règles après coup et prévient qu’« une économie que le juge annule n’est pas une économie ».",
+              "src": "Public Sénat, 17 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Christophe Bentz (RN) dénonce « la fin de règne douloureuse d’un macronisme en échec total », mais son groupe ne votera pas les motions de censure et renvoie la sanction à l’élection présidentielle.",
+              "src": "LCP, 16 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des économies sur l’immigration, l’aide au développement et le train de vie de l’État, et rejette toute hausse d’impôts sur les ménages et les entreprises.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Budget 2027 : Sébastien Lecornu déclenche les deux derniers 49.3 de la séquence budgétaire",
+              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire"
+            },
+            {
+              "t": "Public Sénat – Budget 2027 : les mesures que les sénateurs s’apprêtent à contester devant le Conseil constitutionnel",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
+            },
+            {
+              "t": "LCP – Budget 2027 : les deux premières motions de censure de la journée rejetées",
+              "u": "https://lcp.fr/actualites/budget-2027-les-deux-premieres-motion-de-censure-de-la-journee-rejetees-le-budget-de-la"
+            },
+            {
+              "t": "LCP – Budget 2027 : impôts, retraites, santé, ce qui va changer pour vous l’année prochaine",
+              "u": "https://lcp.fr/actualites/budget-2027-impots-retraites-sante-ce-qui-va-changer-pour-vous-l-annee-prochaine-446923"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-hommage-kolinka",
+          "rubrique": "Société",
+          "titre": "Hommage à Ginette Kolinka : Macron dénonce le « point de détail », le RN présent malgré la famille",
+          "chapo": "Pour la première fois, la Nation a rendu un hommage national à une rescapée de la Shoah. La présence du RN, contre l’avis de la famille, a pesé sur la cérémonie.",
+          "faits": [
+            "Jeudi 17 décembre, Emmanuel Macron a présidé dans la cour d’honneur des Invalides l’hommage national à Ginette Kolinka, morte le 9 décembre à 101 ans, en présence d’environ 200 jeunes. Déportée à 19 ans à Auschwitz-Birkenau parce que juive, elle y avait perdu son père et son petit frère de 12 ans.",
+            "Le chef de l’État a dénoncé l’« offense insupportable faite aux victimes de la Shoah » par ceux qui ont voulu réduire les chambres à gaz à « un point de détail de l’histoire », formule de Jean-Marie Le Pen, et appelé à combattre l’antisémitisme « en bloc ».",
+            "Les présidents des groupes RN à l’Assemblée et au Sénat, Sébastien Chenu et Edwige Diaz, ont pris place en tribune officielle malgré l’opposition de la famille. Roman Kolinka, l’un des petits-fils, n’est pas venu, estimant qu’on lui « volait cet hommage ».",
+            "Étaient notamment présents Sébastien Lecornu, Yaël Braun-Pivet, Gérard Larcher, François Hollande, Édouard Philippe, Gabriel Attal, Élisabeth Borne et Yannick Jadot, ainsi que des élèves d’une école d’Argentan (Orne)."
+          ],
+          "enjeu": "L’hommage pose la question de la transmission de la mémoire de la Shoah quand disparaissent les derniers témoins. Il a aussi relancé le débat sur la place du RN dans les cérémonies républicaines, entre protocole et respect de la volonté des familles.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant associe habituellement la mémoire de la Shoah au combat antifasciste et dénonce toute normalisation de l’extrême droite, qu’il juge héritière des courants collaborationnistes.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) a jugé, à propos de la polémique sur la présence du RN : « C’est le dernier service que nous aura rendu Ginette Kolinka. »",
+              "src": "Ouest-France, 17 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la transmission de la mémoire de la Shoah à l’école et le respect de la volonté des familles lors des hommages, et refuse toute banalisation du RN.",
+              "src": ""
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) estime que « le RN ne respecte rien ni personne, pas même les morts ».",
+              "src": "Ouest-France, 17 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "La ministre Aurore Bergé (Renaissance) appelle à « respecter le souhait du fils, mais surtout son souhait à elle », rappelant l’aversion de Ginette Kolinka pour le RN.",
+              "src": "Ouest-France et Public Sénat, 17 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur l’unité de la Nation dans les hommages et sur le devoir de mémoire, tout en appelant les responsables politiques à la retenue dans ces moments.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect du protocole républicain lors des cérémonies nationales et l’engagement contre l’antisémitisme, en évitant d’en faire un terrain de polémique.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le devoir de mémoire et la lutte contre l’antisémitisme, et considère que les hommages nationaux doivent rester à l’écart des affrontements partisans.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) juge que le chef de l’État « ne comprend rien ni à la nation ni à la République » ; Jean-Philippe Tanguy (RN) affirme : « Nous rendons hommage à sa mémoire, nous n’avons pas à être mis de côté. »",
+              "src": "Ouest-France, 17 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement ce qu’il présente comme une instrumentalisation de la mémoire contre la droite nationale et met l’accent sur l’antisémitisme qu’il attribue à l’islamisme et à l’extrême gauche.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Hommage national à Ginette Kolinka : Emmanuel Macron dénonce « l’offense insupportable »",
+              "u": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un"
+            },
+            {
+              "t": "Ouest-France – Hommage national à Ginette Kolinka : Emmanuel Macron salue « une voix contre l’oubli »",
+              "u": "https://ouest-france.fr/culture/histoire/direct-hommage-national-a-ginette-kolinka-la-ceremonie-va-debuter-aux-invalides-en-presence-du-rn-d072125c-bd52-4732-bc02-a8b3217fea8e"
+            },
+            {
+              "t": "Public Sénat – Hommage national à Ginette Kolinka : « Regarde ces élèves que tu as fait grandir »",
+              "u": "https://www.publicsenat.fr/actualites/societe/hommage-national-a-ginette-kolinka-regarde-ces-eleves-que-tu-as-fait-grandir-vois-ce-que-tu-as-accompli-a-la-reparation-du-monde"
+            },
+            {
+              "t": "France 24 – La France a rendu hommage à Ginette Kolinka, « une voix contre l’oubli et le silence »",
+              "u": "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-bayrou-relaxe-appel",
+          "rubrique": "Justice",
+          "titre": "Assistants du MoDem : François Bayrou relaxé en appel, le parti condamné à 200 000 euros d’amende",
+          "chapo": "La cour d’appel de Paris confirme la relaxe de l’ancien Premier ministre, faute de preuves suffisantes, mais condamne le MoDem, l’UDF et plusieurs anciens responsables.",
+          "faits": [
+            "Jeudi 17 décembre, la cour d’appel de Paris a confirmé la relaxe de François Bayrou, prononcée en première instance en février 2024, en invoquant « l’absence de preuve suffisante ». Le parquet général avait requis deux ans de prison avec sursis, 50 000 euros d’amende et trois ans d’inéligibilité avec sursis.",
+            "Les anciens eurodéputés Thierry Cornillet, Bernard Lehideux et Jean-Luc Bennahmias sont condamnés pour détournement de fonds publics à 8 à 15 mois de prison avec sursis, assortis d’amendes et d’inéligibilité avec sursis. Trois anciens cadres, dont l’ex-garde des Sceaux Michel Mercier (20 mois avec sursis), le sont pour complicité.",
+            "Le MoDem et l’UDF sont condamnés pour complicité et recel de détournement de fonds publics à 200 000 et 100 000 euros d’amende.",
+            "François Bayrou parle d’une « victoire qui a un goût amer parce que ça fait dix ans que ça dure » et annonce un pourvoi en cassation contre la condamnation du parti."
+          ],
+          "enjeu": "La décision tombe au lendemain du calendrier fixé par la Cour de cassation pour le pourvoi de Marine Le Pen dans une affaire comparable d’assistants d’eurodéputés. Elle nourrit le débat politique sur l’égalité de traitement judiciaire à quatre mois de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans ces affaires la preuve que les grands partis ont utilisé l’argent public pour leur propre fonctionnement, et réclame une transparence totale du financement de la vie politique.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une justice ferme sur les atteintes à la probité des élus, tout en dénonçant ce qu’il présente comme une justice indulgente envers les responsables du camp présidentiel.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement son attachement à l’indépendance de la justice et à l’exemplarité des élus, en refusant de commenter les décisions au cas par cas.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un contrôle renforcé de l’usage des fonds publics par les partis et les élus, y compris au Parlement européen.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect des décisions de justice et la présomption d’innocence, et salue la relaxe d’un allié historique du président de la République.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) qualifie sa relaxe de « victoire » au « goût amer » après dix ans de procédure et annonce un pourvoi en cassation contre la condamnation du parti, qui a selon lui toujours respecté les règles.",
+              "src": "BFMTV et Ouest-France, 17 décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect des décisions de justice et l’exemplarité des responsables publics, sans commenter les affaires visant ses partenaires.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’indépendance de la justice tout en dénonçant, à l’occasion, ce qu’il juge être des lenteurs ou des incohérences dans le traitement des affaires politiques.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant oppose habituellement le sort judiciaire de Marine Le Pen à celui de François Bayrou dans des affaires comparables, et dénonce ce qu’il qualifie de justice à deux vitesses.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les pratiques des partis de gouvernement et ce qu’il présente comme une justice politisée, plus sévère envers la droite nationale.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Affaire des assistants d’eurodéputés du MoDem : François Bayrou à nouveau relaxé en appel, huit autres prévenus condamnés",
+              "u": "https://www.ouest-france.fr/politique/francois-bayrou/affaire-des-assistants-deurodeputes-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-22960da6-f9fb-11f1-8d3c-6c4c1e8f88a2"
+            },
+            {
+              "t": "France 24 – Affaire des assistants d’eurodéputés MoDem : François Bayrou à nouveau relaxé en appel",
+              "u": "https://www.france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel"
+            },
+            {
+              "t": "ici – Procès des assistants parlementaires du MoDem : François Bayrou à nouveau relaxé en appel",
+              "u": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/pau/proces-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-7785382"
+            },
+            {
+              "t": "franceinfo – François Bayrou à nouveau relaxé en appel dans l’affaire des assistants parlementaires d’eurodéputés du MoDem",
+              "u": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-mobilisation-19-decembre",
+          "rubrique": "Sécurité",
+          "titre": "Mobilisation du 19 décembre contre la vie chère : 70 000 policiers et gendarmes, manifestations interdites en centre-ville",
+          "chapo": "Deux mois après les pillages du 17 octobre, Laurent Nuñez juge la journée de samedi « à risque ». La CGT et les gilets jaunes contestent l’interdiction du défilé parisien.",
+          "faits": [
+            "Le ministre de l’Intérieur, Laurent Nuñez, a annoncé jeudi la mobilisation de 70 000 policiers et gendarmes samedi 19 décembre, avec le GIGN, le RAID et la BRI. Le dispositif sera maintenu dimanche en raison d’autres appels à rassemblement.",
+            "Il a demandé aux préfets d’interdire les manifestations dans les centres-villes et près des centres commerciaux. Il évoque des appels « inquiétants » à « tonalité insurrectionnelle » relayés sur les réseaux sociaux dans 70 villes, certains promettant un « Noël gratuit », et promet que les forces de l’ordre seront « intraitables ».",
+            "À Paris, la préfecture de police a interdit le parcours République-Nation et propose un rassemblement statique cours de Vincennes. La CGT et des organisations lycéennes et étudiantes ont saisi le tribunal administratif ; la coordination des gilets jaunes parle d’une « déclaration de guerre ».",
+            "Le 17 octobre, entre 565 000 et 800 000 personnes avaient manifesté contre la vie chère, avec des destructions et des pillages d’une ampleur rare en marge de certains cortèges."
+          ],
+          "enjeu": "Le gouvernement veut éviter une répétition des violences du 17 octobre en pleine période d’achats de Noël. Les syndicats y voient une atteinte au droit de manifester, alors que la colère contre la vie chère reste vive.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les mobilisations contre la vie chère, dénonce les interdictions de manifester comme une répression du mouvement social et appelle à la grève et à l’augmentation des salaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit de manifester, juge disproportionnées les interdictions et les dispositifs policiers massifs, et réclame le blocage des prix et la hausse des salaires.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit de manifester et la lutte contre la vie chère, tout en condamnant les violences et les pillages en marge des cortèges.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement les libertés publiques et le droit de manifester, s’inquiète des dispositifs de maintien de l’ordre jugés trop durs et plaide pour des mesures sociales contre la vie chère.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la fermeté face aux casseurs pour protéger les commerces et les manifestants pacifiques, tout en rappelant les mesures prises pour le pouvoir d’achat.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le maintien de l’ordre face aux violences, tout en appelant à entendre les inquiétudes sur le pouvoir d’achat et à garantir le droit de manifester.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une ligne de fermeté sur l’ordre public et le soutien aux forces de l’ordre, et juge légitime d’interdire des rassemblements à risque.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une fermeté totale face aux pillages et aux casseurs, le soutien aux forces de l’ordre et la protection des commerçants.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement à la fois la vie chère, qu’il impute à la politique du gouvernement, et les violences urbaines, et réclame une réponse pénale sévère contre les pilleurs.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une répression sévère des émeutes et des pillages, qu’il relie à l’insécurité et à l’immigration, et l’interdiction des rassemblements à risque.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Manifestations du samedi 19 décembre : Laurent Nuñez promet d’être « intraitable » face aux violences, 70 000 forces de l’ordre mobilisées",
+              "u": "https://ouest-france.fr/societe/manifestation/manifestations-du-samedi-19-decembre-laurent-nunez-promet-detre-intraitable-face-aux-violences-70-000-forces-de-lordre-mobilisees-f59172c2-fa23-11f1-8d3c-6c4c1e8f88a2"
+            },
+            {
+              "t": "Public Sénat – « On sera intraitable » : le dispositif policier prévu pour les mobilisations du 19 décembre",
+              "u": "https://www.publicsenat.fr/actualites/societe/on-sera-intraitable-le-dispositif-policier-prevu-pour-les-mobilisations-du-19-decembre"
+            },
+            {
+              "t": "Europe 1 – Manifestation du 19 décembre à Paris : les gilets jaunes dénoncent l’interdiction du parcours entre République et Nation",
+              "u": "https://www.europe1.fr/societe/manifestation-du-19-decembre-a-paris-les-gilets-jaunes-denoncent-linterdiction-du-parcours-entre-republique-et-nation-1260638"
+            },
+            {
+              "t": "Euronews – Manifestations du 19 décembre : le ministère de l’Intérieur annonce un dispositif massif",
+              "u": "https://fr.euronews.com/2026/12/17/manifestations-du-19-decembre-le-ministere-de-linterieur-annonce-un-dispositif-massif"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-reseaux-sociaux-moins-15-ans",
+          "rubrique": "Société",
+          "titre": "Réseaux sociaux : un nouveau projet de loi pour les moins de 15 ans, après la censure du Conseil constitutionnel",
+          "chapo": "Le gouvernement remet l’ouvrage sur le métier avec un texte plus ciblé, qui vise les plateformes aux fonctionnalités jugées addictives. Entrée en vigueur visée le 1er avril.",
+          "faits": [
+            "Le gouvernement a présenté jeudi 17 décembre en Conseil des ministres un nouveau projet de loi sur l’accès des mineurs aux réseaux sociaux. La loi adoptée en juillet avait été censurée en août par le Conseil constitutionnel, qui jugeait l’interdiction trop générale et attentatoire à la liberté d’expression.",
+            "Le texte vise les plateformes qui proposent au moins une fonctionnalité jugée addictive : lecture automatique des vidéos, défilement infini, interactions avec des comptes non acceptés, recommandation de comptes non suivis ou notifications non sollicitées. TikTok, Instagram, X et Facebook sont concernés ; les encyclopédies en ligne et les plateformes éducatives sont exclues.",
+            "L’accès serait interdit avant 13 ans et soumis à l’autorisation des parents entre 13 et 15 ans. Le contrôle reviendrait à l’Arcom et à la Commission européenne, avec des amendes pouvant atteindre 6 % du chiffre d’affaires mondial.",
+            "L’Assemblée doit examiner le texte à partir de la semaine du 18 janvier. La Commission européenne a donné son feu vert, en attendant son propre règlement, le « Kids Act ». Emmanuel Macron a commenté sur X : « On ne lâche rien. »"
+          ],
+          "enjeu": "L’exécutif veut faire aboutir avant la présidentielle une mesure populaire, tout en respectant les limites posées par le Conseil constitutionnel et le droit européen. Reste à savoir si le dispositif sera applicable et contrôlable face aux grandes plateformes.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en cause le modèle économique des grandes plateformes et leur captation de l’attention, plutôt que la responsabilité des jeunes et des familles, et se méfie des dispositifs de contrôle d’identité en ligne.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’emprise des grandes plateformes américaines sur les jeunes, tout en s’inquiétant des atteintes aux libertés et à la vie privée liées à la vérification d’âge.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la protection des mineurs face aux écrans et une régulation ferme des plateformes, en insistant sur la prévention et l’éducation au numérique.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’encadrement des fonctionnalités addictives et la régulation des plateformes, tout en restant attentif à la protection des données personnelles.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant porte habituellement l’interdiction des réseaux sociaux avant 15 ans, présentée par Emmanuel Macron comme une priorité de santé publique, et la régulation européenne des plateformes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la protection des enfants en ligne et la responsabilisation des plateformes, en privilégiant une approche européenne coordonnée.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’encadrement de l’usage des écrans par les mineurs et une régulation stricte des plateformes, avec une attention à l’applicabilité des mesures.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’interdiction des réseaux sociaux aux plus jeunes et la protection de l’enfance, tout en insistant sur le rôle et l’autorité des parents.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la protection des enfants face aux écrans, mais se montre réservé sur les dispositifs de contrôle jugés intrusifs et sur le rôle donné à Bruxelles.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant se dit habituellement favorable à la protection des enfants et au rôle des familles, mais méfiant envers une régulation européenne qu’il juge liberticide.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient le texte présenté en Conseil des ministres",
+              "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente"
+            },
+            {
+              "t": "Euronews – La France veut interdire les réseaux sociaux aux moins de 15 ans dès avril",
+              "u": "https://fr.euronews.com/2026/12/17/france-veut-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-des-avril"
+            },
+            {
+              "t": "franceinfo – Un nouveau projet de loi souhaite restreindre les usages des réseaux sociaux pour les moins de 15 ans",
+              "u": "https://www.franceinfo.fr/internet/reseaux-sociaux/un-nouveau-projet-de-loi-souhaite-restreindre-les-usages-des-reseaux-sociaux-pour-les-moins-de-15-ans_8333661.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-18-syrie-casques-bleus",
+          "rubrique": "International",
+          "titre": "Syrie : quatre Casques bleus népalais tués par un obus israélien sur le Golan, Paris demande une enquête",
+          "chapo": "Israël reconnaît une erreur et présente des excuses. La France rappelle que seule la force de l’ONU peut se trouver dans la zone de séparation.",
+          "faits": [
+            "Mercredi 16 décembre, quatre Casques bleus népalais de la Force des Nations unies chargée d’observer le désengagement (FNUOD) ont été tués par un obus d’artillerie israélien tombé sur une installation de l’ONU, dans la province syrienne de Qouneïtra, sur le plateau du Golan. Plusieurs autres ont été blessés.",
+            "L’armée israélienne a présenté des excuses, ce qu’elle fait rarement : selon ses premières conclusions, un obus tiré par une batterie de réservistes a dévié de sa cible. Le Premier ministre Gadi Eisenkot a exprimé de « profonds regrets » et ordonné une enquête.",
+            "Le Népal juge l’attaque « inacceptable », Damas dénonce une « violation flagrante du droit international » et l’Union européenne a salué l’ouverture d’une enquête.",
+            "Jeudi, le Quai d’Orsay a présenté ses condoléances, demandé une enquête et appelé au « strict respect de la souveraineté et de l’intégrité territoriale de la Syrie ». Il rappelle que toute présence militaire autre que celle de la FNUOD dans la zone de séparation viole l’accord de désengagement de 1974."
+          ],
+          "enjeu": "Depuis la chute de Bachar al-Assad en décembre 2024, l’armée israélienne est déployée dans la zone tampon du Golan. L’incident relance la question de la sécurité des Casques bleus, alors que la France est elle-même engagée au Liban voisin au sein de la Finul.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les opérations militaires israéliennes dans la région et l’occupation de territoires syriens, et réclame la fin du soutien occidental à ces opérations.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les frappes israéliennes hors de ses frontières comme des violations du droit international et réclame des sanctions et la protection des forces de l’ONU.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le multilatéralisme et la protection des Casques bleus, et demande que les responsabilités soient établies par une enquête indépendante.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit international et les missions de l’ONU, et appelle au retrait des forces étrangères des zones tampons et à la désescalade.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la ligne du Quai d’Orsay : respect de la souveraineté syrienne, sécurité du personnel de l’ONU et enquête sur les circonstances de l’incident.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le multilatéralisme, le rôle des Nations unies et la sécurité des Casques bleus, en soutenant les appels à la retenue.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la diplomatie française au Proche-Orient, l’attachement aux missions de l’ONU et le droit d’Israël à sa sécurité dans le respect du droit international.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit d’Israël à assurer sa sécurité face aux menaces venues de Syrie, tout en demandant la protection des forces de l’ONU.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l’accent sur la menace islamiste en Syrie et le droit d’Israël à se défendre, tout en défendant la sécurité des soldats engagés sous mandat de l’ONU.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement Israël face aux groupes islamistes et se montre critique envers l’efficacité des missions de l’ONU dans la région.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Yahoo Actualités – Ce que l’on sait de la mort de quatre Casques bleus après des frappes israéliennes en Syrie",
+              "u": "https://fr.news.yahoo.com/sport/l-sait-casques-bleus-tu%C3%A9s-080005590.html"
+            },
+            {
+              "t": "Euronews – Syrie : une frappe israélienne tue deux casques bleus népalais et fait 12 blessés",
+              "u": "https://fr.euronews.com/2026/12/16/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12-blesses"
+            },
+            {
+              "t": "i24NEWS – Quatre Casques bleus tués accidentellement par un obus israélien en Syrie : le Népal réclame une enquête",
+              "u": "https://i24news.tv/fr/actu/international/moyen-orient/artc-quatre-casques-bleus-tues-accidentellement-par-un-obus-israelien-en-syrie-le-nepal-reclame-une-enquete-rapide-et-approfondie"
+            },
+            {
+              "t": "SANA – La France appelle au respect de la souveraineté de la Syrie",
+              "u": "https://sana.sy/fr/syria-and-the-world/2349105/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "François Hollande fixe ses conditions à Raphaël Glucksmann",
+          "texte": "Sur BFMTV mercredi soir, François Hollande a indiqué qu’il déciderait fin janvier d’une candidature. Il y renoncerait si Raphaël Glucksmann réussit un « rassemblement large » et progresse nettement au-delà de ses 12 % actuels dans les sondages, estimant qu’il faudra dépasser 20 % pour accéder au second tour.",
+          "src": {
+            "t": "LCP – « Il faut qu’il y ait un rassemblement large » : François Hollande fixe ses conditions",
+            "u": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour"
+          }
+        },
+        {
+          "titre": "Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
+          "texte": "Sur Guadeloupe la 1ère, le candidat insoumis s’est dit surpris du refus de la Cour de cassation de transmettre les QPC de Marine Le Pen et a jugé que le calendrier judiciaire risquait de peser sur le vote, préférant que les questions politiques se règlent par les urnes.",
+          "src": {
+            "t": "LCP – Présidentielle 2027 : Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
+            "u": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au"
+          }
+        },
+        {
+          "titre": "Financement des partis : les surprises du rattachement 2027",
+          "texte": "Chaque parlementaire rattaché rapporte environ 37 400 euros d’aide publique à son parti. Faute d’atteindre les seuils requis, Nouvelle Énergie, le parti de David Lisnard, passe par une autre formation qui lui reverse les fonds de ses 12 élus, soit près de 450 000 euros, selon Public Sénat.",
+          "src": {
+            "t": "Public Sénat – 448 000 euros pour Nouvelle Énergie : les surprises du rattachement politique 2027",
+            "u": "https://www.publicsenat.fr/actualites/parlementaire/448-000-euros-pour-nouvelle-energie-le-parti-de-david-lisnard-renaud-muselier-qui-quitte-renaissance-les-surprises-du-rattachement-politique-2027"
+          }
+        },
+        {
+          "titre": "Ukraine : échange de prisonniers au Bélarus avant les trêves des fêtes",
+          "texte": "Kiev et Moscou ont procédé cette semaine à de nouveaux échanges de prisonniers à la frontière bélarusse, en présence des émissaires américains Steve Witkoff et Jared Kushner. Trois courtes trêves sont prévues : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+          "src": {
+            "t": "La DH – Guerre en Ukraine : trois courts cessez-le-feu décidés par des représentants ukrainiens, russes et américains",
+            "u": "https://www.dhnet.be/actu/monde/2026/12/16/guerre-en-ukraine-trois-courts-cessez-le-feu-decides-par-des-representants-ukrainiens-russes-et-americains-HE5FMCWQRNAVPB5TWEB2WKCNKU/"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Ven. 18 déc.",
+          "t": "Motions de censure sur la lecture définitive des budgets de l’État et de la Sécurité sociale, adoption définitive attendue"
+        },
+        {
+          "d": "Sam. 19 déc.",
+          "t": "Mobilisations contre la vie chère, rassemblement statique cours de Vincennes à Paris ; échéance initiale de la négociation sur les arrêts maladie"
+        },
+        {
+          "d": "Lun. 21 déc.",
+          "t": "Fin du délai de saisine du Conseil constitutionnel sur le budget"
+        },
+        {
+          "d": "Jeu. 24 déc.",
+          "t": "Début de la trêve de Noël en Ukraine (jusqu’au 26 décembre)"
+        },
+        {
+          "d": "Mer. 13 janv.",
+          "t": "Retour du projet de loi logement au Sénat"
+        },
+        {
+          "d": "Lun. 18 janv.",
+          "t": "Semaine d’examen à l’Assemblée du projet de loi sur les réseaux sociaux et les moins de 15 ans"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "label": "Jeudi 17 décembre 2026",
@@ -2968,495 +3530,6 @@
         {
           "d": "Jeu. 17 déc.",
           "t": "Conseil européen à Bruxelles et manifestation agricole contre les coupes dans la PAC ; fin du procès Bolloré"
-        },
-        {
-          "d": "Ven. 18 déc.",
-          "t": "Adoption définitive des budgets visée par le gouvernement"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "label": "Vendredi 11 décembre 2026",
-      "maj": "Mise à jour à 6 h 30",
-      "intro": "Journée budgétaire à l'Assemblée : les motions de censure sur la Sécu sont examinées ce matin, avant un nouveau 49.3 sur les recettes du budget de l'État, alourdi de 4 milliards d'économies. Jean-Luc Mélenchon est mis en cause pour des messages antisémites relayés sur ses comptes Facebook, et la Sécurité sociale selon David Lisnard divise la droite et le centre. EDF lance les six premiers EPR2. En Israël, Gadi Eisenkot succède à Benyamin Netanyahou.",
-      "stories": [
-        {
-          "id": "2026-12-11-budget-censure-secu-49-3-etat",
-          "rubrique": "Budget",
-          "titre": "Budget : la censure sur la Sécu examinée ce matin, un nouveau 49.3 attendu sur le budget de l'État",
-          "chapo": "Les députés examinent à partir de 9 h les deux motions de censure de la gauche sur le budget de la Sécurité sociale, que le RN ne votera pas. Dans la foulée, Sébastien Lecornu doit engager sa responsabilité sur les recettes du budget de l'État, alourdi de 4 milliards d'euros d'économies supplémentaires.",
-          "faits": [
-            "Deux motions de censure visent le 49.3 engagé mardi sur le budget de la Sécurité sociale : l'une déposée par des députés insoumis, écologistes et communistes, l'autre par les socialistes. Avec 574 sièges pourvus, la majorité requise est de 288 voix, alors que les quatre groupes de gauche comptent 193 députés.",
-            "Le RN a annoncé qu'il ne voterait pas ces motions, après avoir obtenu l'indexation de l'ensemble des pensions sur l'inflation ; leur rejet ne fait guère de doute.",
-            "Mercredi, le ministre de l'Économie Roland Lescure a abaissé la prévision de croissance à 0,2 % pour 2026 (contre 0,5 %) et à 0,5 % pour 2027 (contre 1 %). Jeudi, Sébastien Lecornu a annoncé 4 milliards d'euros d'économies supplémentaires pour tenir un déficit de 5 % du PIB en 2027, contre 5,4 % attendus cette année.",
-            "Le budget de l'État revient ce vendredi en nouvelle lecture à l'Assemblée, avec un 49.3 attendu sur la partie recettes. Les motions de censure correspondantes seraient examinées lundi 14 décembre ; le gouvernement vise une adoption définitive le 18 décembre.",
-            "Le gouvernement maintient le plafonnement à 1 000 euros (contre 4 439 euros) de l'abattement fiscal de 10 % des retraités, en promettant qu'aucun retraité aujourd'hui non imposable ne le deviendra. Selon Sud Radio, 43 des 47 députés LR et apparentés lui ont écrit pour demander l'abandon de la mesure."
-          ],
-          "enjeu": "La séance du matin devrait être sans surprise, mais le vrai test arrive lundi : le RN menace de censurer le budget de l'État si l'abattement des retraités n'est pas rétabli, et la contestation gagne aussi une partie de la droite. La révision de la croissance réduit encore les marges du gouvernement.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les budgets d'austérité, dénonce le 49.3 comme un passage en force et appelle à la mobilisation des salariés plutôt qu'aux négociations parlementaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Les députés LFI et communistes, cosignataires de la première motion, y dénoncent un « macronisme crépusculaire » et un « sous-financement chronique » de la Sécurité sociale.",
-              "src": "LCP, 9 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Dans leur motion, les députés socialistes reprochent au gouvernement un budget sans « une seule mesure de justice fiscale » et réclament notamment de renforcer la surtaxe sur les grandes entreprises.",
-              "src": "LCP, 9 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Les députés écologistes cosignent avec LFI et le PCF la motion de censure qui reproche au budget de la Sécu un sous-financement chronique de la protection sociale.",
-              "src": "LCP, 9 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, juge les 4 milliards d'économies supplémentaires indispensables : c'est selon lui « le seul moyen » de ramener le déficit à 5 % ; Roland Lescure (Renaissance) prévient que faire tomber le gouvernement serait « la crise de trop ».",
-              "src": "Public Sénat, 9 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le gouvernement sur le budget, plaide pour un compromis entre les groupes et juge indispensable le redressement des comptes publics.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une baisse plus marquée des dépenses publiques et la stabilité institutionnelle, et refuse en principe de s'associer à une censure qui priverait le pays de budget.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "43 des 47 députés LR et apparentés, dont Laurent Wauquiez et Michel Barnier, ont écrit à Sébastien Lecornu pour lui demander de renoncer au plafonnement de l'abattement fiscal des retraités.",
-              "src": "Sud Radio, 11 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Le RN ne votera pas les motions sur la Sécu ; Jean-Philippe Tanguy (RN) prévient toutefois que « si le gouvernement ne revoit pas sa copie », son groupe se garde « le droit de le censurer » sur le budget de l'État.",
-              "src": "Sud Radio, 11 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le niveau des prélèvements et des dépenses publiques, réclame des économies sur l'immigration et le train de vie de l'État, et appelle à censurer les budgets du gouvernement.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio – Budget : Lecornu devrait franchir une première haie mais reste menacé sur le budget de l'État",
-              "u": "https://www.sudradio.fr/societe/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-letat"
-            },
-            {
-              "t": "LCP – Motions de censure sur le budget de la Sécu : date d'examen, conditions pour renverser le gouvernement, scénarios possibles",
-              "u": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le"
-            },
-            {
-              "t": "Public Sénat – Le ministre de l'Économie annonce une prévision de croissance en baisse à 0,2 % en 2026 et 0,5 % en 2027",
-              "u": "https://www.publicsenat.fr/actualites/economie/le-ministre-de-leconomie-annonce-une-prevision-de-croissance-en-baisse-a-02-en-2026-et-05-en-2027"
-            },
-            {
-              "t": "franceinfo – Sébastien Lecornu annonce un effort supplémentaire de 4 milliards d'euros sur le budget 2027",
-              "u": "https://www.franceinfo.fr/economie/budget/budget-2027-sebastien-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros_8324154.html"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : le calendrier final des dernières séances au Parlement",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/cd5db73b44382d643446342e44eb1584423e3c1a.jpg",
-            "credit": "Sud Radio",
-            "alt": "Illustration de l'article de Sud Radio"
-          }
-        },
-        {
-          "id": "2026-12-11-melenchon-facebook-antisemitisme",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon : LFI plaide des « erreurs »",
-          "chapo": "Selon une enquête de Mediapart, deux comptes Facebook du candidat insoumis ont partagé depuis l'été une demi-douzaine de publications antisémites ou complotistes. LFI met en cause des erreurs de modérateurs, une explication contestée jusque dans la gauche.",
-          "faits": [
-            "Mediapart a révélé mercredi soir qu'environ six publications problématiques avaient été relayées par deux comptes Facebook de Jean-Luc Mélenchon ; la plupart ont été rapidement supprimées, mais certaines étaient encore en ligne jeudi.",
-            "Le cas principal date du 28 septembre : une publication du pape Léon XIV sur Gaza a été partagée avec, au-dessus, un texte antisémite de son auteur initial, resté en ligne environ neuf heures. D'autres partages concernent notamment une publication de François Asselineau (UPR) et un entretien de Laurent Ozon sur TV Libertés.",
-            "L'équipe du candidat attribue ces partages à des erreurs de manipulation de modérateurs bénévoles ou professionnels, affirme qu'« aucune de ces erreurs n'était malveillante » et dit avoir pris des mesures.",
-            "Jean-Luc Mélenchon s'est dit « triste » de voir Mediapart relayer, selon lui, une campagne d'accusation d'antisémitisme ; il devait s'exprimer jeudi soir sur sa chaîne YouTube."
-          ],
-          "enjeu": "L'affaire tombe alors que les adhérents écologistes votent jusqu'à dimanche sur un accord avec LFI et le ralliement à la candidature de Jean-Luc Mélenchon. Elle relance le débat sur l'antisémitisme dans la campagne, quelques semaines après les écrits attribués à Jordan Bardella.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l'antisémitisme comme le racisme, tout en refusant que la critique de la politique israélienne soit assimilée à de l'antisémitisme ; il se tient à distance de la campagne de LFI.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Manuel Bompard (LFI) juge « atterrant » que des erreurs soient présentées comme des partages volontaires et dénonce « une nouvelle campagne de dénigrement » contre LFI et son candidat.",
-              "src": "LCP et Euronews, 10 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Boris Vallaud (PS), président du groupe socialiste à l'Assemblée, ironise sur un antisémitisme « accidentel » et affirme que « la gauche, ça ne sera jamais ça ».",
-              "src": "LCP, 10 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) assure que son parti restera « très exigeant et vigilant » sur l'antisémitisme ; Yannick Jadot (Les Écologistes) dénonce de son côté un antisémitisme d'extrême droite relayé par Jean-Luc Mélenchon.",
-              "src": "LCP, 10 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Jean-René Cazeneuve (Renaissance) conteste la thèse de l'erreur : « 1 erreur, pourquoi pas. 6 erreurs, c'est un aveu. »",
-              "src": "LCP, 10 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant fait habituellement de la lutte contre l'antisémitisme une exigence républicaine et critique les ambiguïtés qu'il reproche à LFI sur ce sujet.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Nathalie Loiseau (Horizons) estime que l'antisémitisme « n'est pas une erreur, mais une faute » ; Charlotte Parmentier-Lecocq (Horizons), porte-parole d'Édouard Philippe, souhaite que ses électeurs voient « la haine et la violence qu'il propage ».",
-              "src": "LCP, 10 décembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant accuse habituellement LFI de complaisance envers l'antisémitisme et appelle les autres partis de gauche à rompre toute alliance avec Jean-Luc Mélenchon.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant reproche habituellement à LFI d'entretenir un antisémitisme lié au conflit au Proche-Orient et se présente comme un rempart, tout en étant lui-même mis en cause par les écrits attribués à Jordan Bardella.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant accuse habituellement LFI d'antisémitisme et de complaisance avec l'islamisme, et fait de l'opposition à Jean-Luc Mélenchon un axe de sa campagne.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "RTBF – Des publications antisémites et complotistes sur les réseaux de Jean-Luc Mélenchon : « des erreurs » se défend LFI",
-              "u": "https://www.rtbf.be/article/des-publications-antisemites-et-complotistes-sur-les-reseaux-de-jean-luc-melenchon-des-erreurs-se-defend-lfi-11828039"
-            },
-            {
-              "t": "LCP – Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites",
-              "u": "https://lcp.fr/actualites/mediapart-accuse-les-comptes-facebook-de-jean-luc-melenchon-d-avoir-partage-des"
-            },
-            {
-              "t": "Euronews – Des posts antisémites relayés sur les comptes de Jean-Luc Mélenchon, LFI plaide des « erreurs » de partage",
-              "u": "https://fr.euronews.com/2026/12/10/des-posts-antisemites-relayes-sur-les-comptes-de-jean-luc-melechon-lfi-plaide-des-erreurs-"
-            }
-          ],
-          "image": {
-            "u": "https://static-content.rtbf.be/article/image/1920x1080/d/8/f/b2340b261bd1be9eb2457e526080c48b.jpg",
-            "credit": "RTBF",
-            "alt": "Des publications antisémites et complotistes sur les réseaux de Jean-Luc Mélenchon : \"des erreurs\" se défend LFI"
-          }
-        },
-        {
-          "id": "2026-12-11-lisnard-securite-sociale-concurrence",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Sécurité sociale : la « mise en concurrence » prônée par David Lisnard fait débat jusque dans son camp",
-          "chapo": "Le candidat de Nouvelle Énergie, que certains sondages placent désormais en troisième position, évoque une mise en concurrence de l'assurance maladie sur le modèle néerlandais. Ses concurrents du centre et de la droite prennent leurs distances.",
-          "faits": [
-            "David Lisnard, maire de Cannes et candidat de Nouvelle Énergie, défend une « mise en concurrence, pas une suppression » de la Sécurité sociale, en s'inspirant du système néerlandais d'assureurs privés encadrés.",
-            "Son programme officiel n'est attendu qu'en janvier ; son porte-parole Thomas Elexhauser indique qu'il n'y a « pas de position affirmée à date », tandis que le député Guillaume Kasbarian, qui le soutient, parle d'une liberté de choix et non d'une privatisation.",
-            "Aux Pays-Bas, selon un rapport du Sénat de 2024, une vingtaine d'assureurs privés se partagent le marché, quatre couvrant 84 % de la population, avec une franchise obligatoire de 385 euros et une prime moyenne d'environ 150 euros par mois.",
-            "Interrogé jeudi, David Lisnard a par ailleurs assuré ne « croire absolument pas » à ce que porte le Rassemblement national, et exclu de gouverner avec Marine Le Pen."
-          ],
-          "enjeu": "Porté par sa percée dans les sondages, David Lisnard devient la cible de ses concurrents, qui font de la Sécurité sociale une ligne de partage. Le débat oppose une réforme libérale du financement de la santé à la défense du modèle de 1945.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une Sécurité sociale intégralement publique, financée par les cotisations et gérée par les salariés, et dénonce toute ouverture aux assureurs privés.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le principe du 100 % Sécu, avec un remboursement intégral des soins par l'assurance maladie, et dénonce toute privatisation de la protection sociale.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Olivier Faure (PS) prévient que les Français n'accepteront pas « que l'on détruise une par une » les conquêtes sociales héritées du Front populaire, en réponse au programme libéral de David Lisnard.",
-              "src": "AFP via DH, 7 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une Sécurité sociale publique et solidaire, et s'oppose à l'entrée des assureurs privés, accusée d'accroître les inégalités d'accès aux soins.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la Sécurité sociale publique tout en appelant à des réformes de son financement et à la maîtrise des dépenses de santé.",
-              "src": ""
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "François Bayrou (MoDem) critique la mise en concurrence avec des assureurs privés, qui menacerait selon lui les fondements de la société, et met en garde contre « l'ultralibéralisme ».",
-              "src": "LCP, 10 décembre 2026 ; BFMTV, 6 décembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) affirme ne pas vouloir « casser la Sécurité sociale ».",
-              "src": "LCP, 10 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) assure qu'il ne propose pas de « privatiser la Sécurité sociale » et dit avoir « des différences » avec David Lisnard, dont il se dit pourtant proche.",
-              "src": "LCP, 10 décembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant se pose habituellement en défenseur de la Sécurité sociale et des retraités face aux projets libéraux, tout en réclamant des économies sur la fraude sociale et l'aide médicale d'État.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une baisse des prélèvements et des économies ciblées sur la fraude et les étrangers, plutôt qu'une refonte du système d'assurance maladie.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Présidentielle 2027 : David Lisnard veut-il ou non privatiser la Sécurité sociale ?",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580"
-            },
-            {
-              "t": "DH (AFP) – Présidentielle : haro sur le libéral Lisnard, propulsé troisième homme",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
-            },
-            {
-              "t": "Ouest-France – Présidentielle 2027 : « Je ne crois absolument pas » à ce que porte le Rassemblement national, assure David Lisnard",
-              "u": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-compte-reclamer-4-milliards-deconomies-supplementaires-a-ses-ministres-a3148205-a723-445c-bc9c-27ae86903dae"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-09/David%20Lisnard_0.jpg?itok=MBi8BhY5",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-11-edf-epr2-decision-investissement",
-          "rubrique": "Énergie",
-          "titre": "Nucléaire : EDF donne son feu vert final aux six premiers EPR2, premier réacteur à Penly en 2038",
-          "chapo": "Deux jours après l'annonce de huit réacteurs supplémentaires par Emmanuel Macron, le conseil d'administration d'EDF a approuvé jeudi la décision finale d'investissement pour les six premiers EPR2, sous réserve de l'accord définitif de Bruxelles sur le financement.",
-          "faits": [
-            "Le conseil d'administration d'EDF a approuvé à l'unanimité, jeudi 10 décembre, la décision finale d'investissement pour six EPR2 : deux à Penly (Seine-Maritime), deux à Gravelines (Nord) et deux au Bugey (Ain). Il a aussi autorisé les études pour huit réacteurs supplémentaires.",
-            "Le devis s'élève à 72,8 milliards d'euros aux prix de 2020. EDF maintient une mise en service du premier réacteur de Penly en 2038, puis des suivants tous les 12 à 18 mois.",
-            "Le financement repose sur un prêt de la Caisse des dépôts couvrant environ 60 % du devis, garanti par l'État, à taux nul pendant la construction puis à 3 %, et sur un contrat pour différence de 40 ans avec un prix de référence d'environ 100 euros le mégawattheure.",
-            "La décision reste suspendue à l'autorisation formelle de la Commission européenne pour ces aides, et la garantie de l'État doit encore être votée dans la loi de finances pour 2027."
-          ],
-          "enjeu": "Le programme entre dans sa phase industrielle, mais son financement dépend encore de Bruxelles et d'un budget 2027 dont l'adoption n'est pas acquise. Coût et délais, après les dérives de Flamanville, restent au cœur du débat.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement une politique énergétique jugée dictée par les grands groupes et le marché ; une partie de ses composantes réclame la sortie du nucléaire et un service public de l'énergie sous contrôle des salariés.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Maxime Laisney (LFI) parle d'une « saison 2 du fiasco de Flamanville » et assure que LFI mettra fin au programme EPR2 si elle arrive au pouvoir.",
-              "src": "L'Insoumission, 8 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un mix associant la prolongation du parc existant et un fort développement des renouvelables, en insistant sur la maîtrise des coûts et le contrôle du Parlement sur les grands choix énergétiques.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) conteste le financement des nouveaux EPR2, met en cause leur coût et les délais des chantiers et juge l'éolien et le solaire plus rapides à déployer.",
-              "src": "LCI via L'EnerGeek, 9 décembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la relance du nucléaire engagée depuis 2022, présentée comme un levier de souveraineté énergétique, de compétitivité et de décarbonation, en complément des renouvelables.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un mix associant nucléaire et renouvelables, tout en demandant de la vigilance sur le coût pour les finances publiques et sur l'information du Parlement.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une relance ambitieuse du nucléaire, avec de nouveaux EPR en plus des six déjà prévus, sans renoncer aux renouvelables.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la construction de nouveaux réacteurs et la prolongation du parc, et reproche aux gouvernements passés d'avoir tardé, notamment avec la fermeture de Fessenheim.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la construction de nouveaux EPR et la modernisation du parc, financées en partie par la fin des aides à l'éolien, auquel il est hostile.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un vaste programme nucléaire au nom de l'indépendance nationale et réclame l'arrêt du développement de l'éolien.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "L'EnerGeek – Six EPR2 : EDF approuve l'investissement sous condition d'un feu vert européen",
-              "u": "https://lenergeek.com/2026/12/11/edf-epr2-six-reacteurs-investissement-10-decembre-2026/"
-            },
-            {
-              "t": "Ouest-France – Nucléaire : la Commission européenne valide 70 milliards d'aides aux six premiers réacteurs EPR 2, Emmanuel Macron en annonce huit de plus",
-              "u": "https://ouest-france.fr/environnement/nucleaire/nucleaire-la-commission-europeenne-valide-70-milliards-daides-aux-six-premiers-reacteurs-epr-2-emmanuel-macron-en-annonce-huit-de-plus-eaf1b268-f2e5-11f1-9da8-b471bf7a4477"
-            },
-            {
-              "t": "EDF – Le conseil d'administration d'EDF autorise la décision finale d'investissement pour les six premiers réacteurs du programme EPR2",
-              "u": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs"
-            },
-            {
-              "t": "L'EnerGeek – Huit nouveaux EPR2 : Marine Tondelier conteste leur financement",
-              "u": "https://lenergeek.com/2026/12/09/huit-epr2-financement-calendrier-marine-tondelier-lci/"
-            }
-          ],
-          "image": {
-            "u": "https://lenergeek.com/wp-content/uploads/2026/11/029c6cab-centrale-nucleaire-penly-vue-depuis-plage-1600x1066-1.jpg",
-            "credit": "L'EnerGeek",
-            "alt": "Centrale nucléaire de Penly au bord de la Manche, derrière une plage de galets et les falaises de Petit-Caux."
-          }
-        },
-        {
-          "id": "2026-12-11-israel-eisenkot-premier-ministre",
-          "rubrique": "International",
-          "titre": "Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahou",
-          "chapo": "La Knesset a accordé jeudi sa confiance au gouvernement minoritaire de l'ancien chef d'état-major, par 58 voix contre 50. Benyamin Netanyahou devient chef de l'opposition ; Emmanuel Macron appelle à un « nouveau chapitre » des relations franco-israéliennes.",
-          "faits": [
-            "Le Parlement israélien a investi jeudi 10 décembre le gouvernement de Gadi Eisenkot, 66 ans, par 58 voix contre 50. Sa coalition, de la gauche à la droite nationaliste en passant par le parti ultra-orthodoxe Judaïsme unifié de la Torah, n'atteint pas la majorité de 61 sièges.",
-            "Le gouvernement s'appuie sur le soutien extérieur du parti arabe Raam, dont les huit députés ont voté pour ; quatre élus de la coalition et l'ancien Premier ministre Naftali Bennett ont voté contre.",
-            "Gadi Eisenkot promet une commission d'enquête sur les attaques du 7 octobre 2023 dans les prochaines semaines, l'abrogation de lois de la réforme judiciaire et une nouvelle stratégie face au programme nucléaire iranien d'ici cinq mois.",
-            "Benyamin Netanyahou a prédit un effondrement rapide de la coalition. Emmanuel Macron a adressé ses « chaleureuses félicitations », comme Friedrich Merz et Ursula von der Leyen."
-          ],
-          "enjeu": "L'alternance ouvre une fenêtre pour relancer les relations entre Israël, la France et l'Union européenne, abîmées ces dernières années. Mais la fragilité de la coalition et la place des partis arabes pèseront sur sa capacité à agir, notamment à Gaza.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la politique israélienne envers les Palestiniens, quel que soit le gouvernement, et soutient les mobilisations de solidarité avec Gaza.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant estime habituellement qu'un changement de Premier ministre ne suffit pas, réclame des sanctions contre Israël et la fin de la colonisation, et soutient la reconnaissance pleine de l'État de Palestine.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la solution à deux États, soutient la reconnaissance de la Palestine et appelle à la fin de la colonisation, tout en affirmant la sécurité d'Israël.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le droit international, réclame des sanctions contre la colonisation et la protection des civils, et soutient la solution à deux États.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la ligne de l'exécutif : sécurité d'Israël, reconnaissance de l'État de Palestine, solution à deux États et relance d'un processus politique.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la diplomatie française en faveur de deux États et voit dans toute alternance une occasion de relancer le dialogue.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la sécurité d'Israël et la solution à deux États, en insistant sur la lutte contre le Hamas et la menace iranienne.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement l'accent sur la sécurité d'Israël et la lutte contre le terrorisme, et a critiqué la reconnaissance de l'État de Palestine par la France.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la lutte contre l'islamisme et le Hamas, se dit attaché à la sécurité d'Israël et a jugé prématurée la reconnaissance de l'État de Palestine.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant affiche habituellement un soutien marqué à Israël face au Hamas et à l'Iran, et rejette la reconnaissance de l'État de Palestine.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "L'essentiel – Gadi Eisenkot devient Premier ministre d'Israël après un vote de confiance",
-              "u": "https://www.lessentiel.lu/fr/story/proche-orient-gadi-eisenkot-nouveau-premier-ministre-d-israel-103683129"
-            },
-            {
-              "t": "franceinfo – Emmanuel Macron félicite le nouveau Premier ministre d'Israël Gadi Eisenkot",
-              "u": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/emmanuel-macron-felicite-le-nouveau-premier-ministre-d-israel-gadi-eisenkot-et-souhaite-que-s-ouvre-un-nouveau-chapitre-de-la-relation-franco-israelienne_8324265.html"
-            },
-            {
-              "t": "JNS – Knesset approves Eisenkot government, ousting Netanyahu",
-              "u": "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
-            }
-          ],
-          "image": {
-            "u": "https://image.lessentiel.lu/2026/12/10/44e5e2e8-c19c-4abf-bdbd-2a987d6222b4.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1024%2C682&s=a0803e3d3f2b11e64f4dc0f7e52dba53",
-            "credit": "L'essentiel",
-            "alt": "Illustration de l'article de L'essentiel"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "« Quoi qu'il m'arrive, merci » : Lecornu entretient le suspense",
-          "texte": "Devant le Sénat, mercredi, avant le vote du budget de l'État, Sébastien Lecornu a conclu par cette formule qui a nourri les spéculations sur son avenir à Matignon. Il a aussi promis un geste sur la CSG et ouvert la discussion sur le FCTVA des collectivités.",
-          "src": {
-            "t": "Public Sénat – Budget 2027 : « Quoi qu'il m'arrive, merci »… Sébastien Lecornu laisse planer le suspense sur son avenir à Matignon",
-            "u": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-quoi-quil-marrive-merci-sebastien-lecornu-laisse-planer-le-suspense-sur-son-avenir-a-matignon"
-          }
-        },
-        {
-          "titre": "Le PIB a reculé de 0,2 % au troisième trimestre",
-          "texte": "Ce recul mesuré par l'Insee explique la révision des prévisions du gouvernement : 0,2 % de croissance en 2026 et 0,5 % en 2027. Roland Lescure maintient l'objectif d'un déficit à 5 % du PIB l'an prochain.",
-          "src": {
-            "t": "Public Sénat – Le ministre de l'Économie annonce une prévision de croissance en baisse",
-            "u": "https://www.publicsenat.fr/actualites/economie/le-ministre-de-leconomie-annonce-une-prevision-de-croissance-en-baisse-a-02-en-2026-et-05-en-2027"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Ven. 11 déc.",
-          "t": "Motions de censure sur le budget de la Sécu à 9 h ; nouvelle lecture du budget de l'État à l'Assemblée, 49.3 attendu sur les recettes"
-        },
-        {
-          "d": "11-13 déc.",
-          "t": "Vote des adhérents écologistes sur l'accord avec LFI (jusqu'à dimanche 9 h)"
-        },
-        {
-          "d": "Sam. 12 déc.",
-          "t": "Appel à manifester à Paris contre la chaîne CNews"
-        },
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Meeting de David Lisnard à Lyon"
-        },
-        {
-          "d": "Lun. 14 déc.",
-          "t": "Motions de censure sur les recettes du budget de l'État et sur la seconde partie du budget de la Sécu"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen à Bruxelles ; nouvelle lecture du budget de la Sécu au Sénat ; manifestation agricole à Bruxelles"
         },
         {
           "d": "Ven. 18 déc.",
