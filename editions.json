@@ -88,7 +88,12 @@
               "t": "LCP – Budget 2027 : impôts, retraites, santé, ce qui va changer pour vous l’année prochaine",
               "u": "https://lcp.fr/actualites/budget-2027-impots-retraites-sante-ce-qui-va-changer-pour-vous-l-annee-prochaine-446923"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Lecornu.jpg?itok=c5_VPMa4",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-18-hommage-kolinka",
@@ -254,7 +259,12 @@
               "t": "franceinfo – François Bayrou à nouveau relaxé en appel dans l’affaire des assistants parlementaires d’eurodéputés du MoDem",
               "u": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.ici.fr/pikapi/images/312d7c46-02c8-4ab2-9e03-ac71d851484a/1200x630?webp=false",
+            "credit": "ici",
+            "alt": "Illustration de l'article de ici"
+          }
         },
         {
           "id": "2026-12-18-mobilisation-19-decembre",
@@ -337,7 +347,12 @@
               "t": "Euronews – Manifestations du 19 décembre : le ministère de l’Intérieur annonce un dispositif massif",
               "u": "https://fr.euronews.com/2026/12/17/manifestations-du-19-decembre-le-ministere-de-linterieur-annonce-un-dispositif-massif"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/03/95/62/1200x675_cmsv2_1bbf92c6-f836-53dd-a5c5-b0a64062f88b-10039562.jpg",
+            "credit": "Euronews",
+            "alt": "Manifestations du 19 décembre : le ministère de l'Intérieur annonce un dispositif massif"
+          }
         },
         {
           "id": "2026-12-18-reseaux-sociaux-moins-15-ans",
@@ -416,7 +431,12 @@
               "t": "franceinfo – Un nouveau projet de loi souhaite restreindre les usages des réseaux sociaux pour les moins de 15 ans",
               "u": "https://www.franceinfo.fr/internet/reseaux-sociaux/un-nouveau-projet-de-loi-souhaite-restreindre-les-usages-des-reseaux-sociaux-pour-les-moins-de-15-ans_8333661.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-10/jeune-femme-telephone-cellulaire.jpg?itok=RjRWe5-P",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-18-syrie-casques-bleus",
@@ -499,7 +519,12 @@
               "t": "SANA – La France appelle au respect de la souveraineté de la Syrie",
               "u": "https://sana.sy/fr/syria-and-the-world/2349105/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/66fc468b052f5495ad59bf866f741920c01392f71ef48842d80aee96662acc3d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F69c407a3fb5467a8b8830c3452f35d2a.jpg",
+            "credit": "Yahoo Actualités",
+            "alt": "Illustration de l'article de Yahoo Actualités"
+          }
         }
       ],
       "breves": [
