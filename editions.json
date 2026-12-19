@@ -1,6 +1,469 @@
 {
-  "updated": "2026-12-18T06:26:00+01:00",
+  "updated": "2026-12-19T06:26:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-19",
+      "label": "Samedi 19 décembre 2026",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Les budgets 2027 de l’État et de la Sécurité sociale sont définitivement adoptés, après le rejet des quatre dernières motions de censure ; le Conseil constitutionnel va être saisi de toutes parts. Le même jour, l’Insee a annoncé une dette publique à 119,6 % du PIB et la Banque de France prévoit un déficit de 5,4 % en 2027, au-dessus de l’objectif de 5 %. Dans la course à 2027, Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann, tandis que Marine Le Pen maintient son pourvoi en cassation au moment où une étude pointe un recul de l’image du RN. En Europe, l’Ukraine et la Moldavie ont ouvert les derniers volets de leurs négociations d’adhésion.",
+      "stories": [
+        {
+          "id": "2026-12-19-budget-adopte-conseil-constitutionnel",
+          "rubrique": "Budget",
+          "titre": "Budgets 2027 définitivement adoptés : la bataille passe au Conseil constitutionnel",
+          "chapo": "Les quatre dernières motions de censure ont été rejetées vendredi. La France aura un budget au 1er janvier, mais plusieurs mesures vont être contestées devant les Sages, y compris par le Premier ministre lui-même.",
+          "faits": [
+            "Vendredi 18 décembre, l’Assemblée nationale a rejeté les quatre motions de censure déposées par la gauche contre les 49.3 engagés en lecture définitive. Sur le budget de la Sécurité sociale, elles ont recueilli 119 et 149 voix ; sur celui de l’État, 120 et 142 voix, loin des 288 nécessaires.",
+            "Le RN n’a voté aucune de ces motions. Leur rejet vaut adoption définitive des deux textes, après sept recours au 49.3 et quatorze motions de censure déposées par la gauche depuis le 11 décembre, selon RFI.",
+            "Le budget vise un déficit public de 5 % du PIB en 2027, avec environ 47 milliards d’euros d’efforts nouveaux, dont deux tiers en hausses d’impôts. Le déficit de la Sécurité sociale doit passer de 22,3 milliards d’euros en 2026 à 13,7 milliards en 2027.",
+            "Les députés insoumis et socialistes ont annoncé saisir le Conseil constitutionnel, notamment sur le délai de carence d’un an pour l’accès des étrangers aux prestations familiales et le gel des APL et de la prime d’activité. La majorité sénatoriale et des députés Renaissance prévoient aussi des recours, et Sébastien Lecornu saisira lui-même les Sages sur la fiscalité rétroactive des indemnités de rupture."
+          ],
+          "enjeu": "Pour la première fois depuis la dissolution, les budgets sont adoptés avant le 1er janvier, ce qui évite une loi spéciale. Mais une censure partielle par le Conseil constitutionnel pourrait faire tomber certaines économies, et chaque camp se sert déjà du texte comme argument pour la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement des budgets d’austérité adoptés à coups de 49.3, qui font payer les salariés, les chômeurs et les services publics, et appelle à la mobilisation sociale plutôt qu’aux seules motions de censure.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI), président de la commission des Finances, dénonce des « coupes budgétaires » et un budget « fardeau légué au pays », estimant qu’une loi spéciale aurait suffi jusqu’à la présidentielle.",
+              "src": "AFP et RFI, 18 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Sandrine Runel (PS) dénonce un « budget d’austérité » pour la Sécurité sociale ; les députés socialistes saisiront le Conseil constitutionnel, notamment sur le délai de carence imposé aux étrangers.",
+              "src": "AFP et RFI, 18 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Alexis Corbière, député du groupe Écologiste et social, juge le budget « répressif et injuste », vote la censure et accuse l’exécutif de « compromission » avec le RN.",
+              "src": "Ouest-France et AFP, 18 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) défend un budget « sincère, solide », tout en reconnaissant que certaines réformes « peuvent être dures », et annonce saisir lui-même le Conseil constitutionnel sur les dispositions rétroactives.",
+              "src": "RFI et Ouest-France, 18 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’adoption d’un budget pour préserver la stabilité du pays et rassurer les marchés, tout en plaidant pour un effort mieux partagé et une meilleure association du Parlement.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Frédéric Valletoux (Horizons) annonce que son groupe ne censurera pas le gouvernement et laissera passer les deux budgets.",
+              "src": "Ouest-France, 18 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Gérard Larcher (LR), président du Sénat, dénonce une « rupture de confiance » avec le gouvernement ; à l’Assemblée, Nicolas Tryzna (LR) ne vote pas la censure tout en marquant son désaccord.",
+              "src": "RFI et Ouest-France, 18 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Matthias Renault (RN) juge que « c’est un mauvais budget », sans « économie structurelle », mais explique la non-censure par le risque d’une « attaque des marchés financiers » et les concessions obtenues sur les retraites.",
+              "src": "AFP, 18 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des économies sur l’immigration, l’aide au développement et le train de vie de l’État, et rejette les hausses d’impôts sur les ménages et les entreprises.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Le budget de la Sécurité sociale définitivement adopté après le rejet d’ultimes motions de censure",
+              "u": "https://lcp.fr/actualites/le-budget-de-la-securite-sociale-definitivement-adopte-apres-le-rejet-d-ultimes-motions"
+            },
+            {
+              "t": "Ouest-France – Budget 2027 : Sébastien Lecornu survit à toutes les motions de censure, les textes définitivement adoptés",
+              "u": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-face-a-quatre-ultimes-motions-de-censure-avant-de-clore-le-feuilleton-budgetaire-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+            },
+            {
+              "t": "La DH (AFP) – France : les budgets définitivement adoptés",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/france-les-budgets-definitivement-adoptes-UX7C2GLHCVAGVGKTRBBACGKCOI/"
+            },
+            {
+              "t": "RFI – France : le budget 2027 définitivement adopté au terme d’un long marathon",
+              "u": "https://www.shango.media/rfi-france-le-budget-2027-definitivement-adopte-au-terme-dun-long-marathon-12161603"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-dette-publique-deficit",
+          "rubrique": "Économie",
+          "titre": "Dette publique à 119,6 % du PIB : la cible de 5 % de déficit en 2027 jugée fragile",
+          "chapo": "Le jour de l’adoption du budget, l’Insee a publié un nouveau record d’endettement, et la Banque de France a prévu un déficit supérieur à l’objectif du gouvernement.",
+          "faits": [
+            "Selon l’Insee, la dette publique a atteint 3 631,2 milliards d’euros fin septembre, soit 119,6 % du PIB, contre 118,9 % au trimestre précédent. Elle a augmenté de 37,4 milliards d’euros en trois mois, une hausse portée par l’État (+45,2 milliards).",
+            "La France reste le troisième pays le plus endetté de l’Union européenne en part de PIB, derrière la Grèce et l’Italie. Le gouvernement prévoit une dette à 121,7 % du PIB en 2027.",
+            "La Banque de France table sur une croissance de 0,5 % en 2027 et de 0,2 % en 2026, et sur un déficit public de 5,4 % du PIB en 2027, au-dessus des 5 % inscrits dans le budget. Elle relève sa prévision d’inflation pour 2027 à 2,9 % et voit le chômage culminer à 8,4 %.",
+            "Le Haut Conseil des finances publiques, présidé par Amélie de Montchalin, estime de son côté que la cible de 5 % « pourrait être atteinte », mais souligne des risques surtout défavorables."
+          ],
+          "enjeu": "La crédibilité de la trajectoire budgétaire se joue auprès des marchés et des partenaires européens, alors que la croissance ralentit et que l’inflation repart avec le choc énergétique. Le niveau de la dette s’annonce comme un thème central de la campagne présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement que la dette sert de prétexte à l’austérité, dénonce le poids des intérêts versés aux créanciers et réclame de faire payer le capital et les grandes fortunes.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant conteste habituellement le discours alarmiste sur la dette, plaide pour une hausse des recettes par la taxation des plus riches et des superprofits, et refuse les coupes dans les services publics.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un redressement des comptes plus juste, appuyé sur la fiscalité des hauts patrimoines, et reproche au gouvernement des prévisions de croissance trop optimistes.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour distinguer la dette de fonctionnement des investissements dans la transition écologique, et pour une fiscalité accrue sur les plus hauts revenus et les activités polluantes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) invite ceux qui contestent les prévisions du budget à lire l’avis « indépendant » du Haut Conseil des finances publiques ; le ministre des Comptes publics David Amiel (Renaissance) assure : « On veut tenir les 5 %. »",
+              "src": "Public Sénat et Ouest-France, 18 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant fait habituellement du désendettement une priorité morale envers les générations futures et appelle à un effort partagé, incluant une contribution des plus aisés.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement la dette insoutenable et réclame une baisse nette et durable de la dépense publique plutôt que des hausses d’impôts.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Christine Lavarde (LR), rapporteure générale du budget au Sénat, juge la cible de 5 % de déficit « d’affichage » et s’interroge sur « sa sincérité ».",
+              "src": "AFP, 17 et 18 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant attribue habituellement la dérive de la dette à la politique menée depuis 2017 et propose des économies sur l’immigration, la contribution française à l’Union européenne et les agences de l’État.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des coupes massives dans la dépense publique, notamment sociale et migratoire, et une baisse des impôts pour relancer l’activité.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – La dette publique de la France explose à 119,6 % du PIB au troisième trimestre",
+              "u": "https://www.publicsenat.fr/actualites/economie/la-dette-publique-de-la-france-explose-a-1196-du-pib-au-troisieme-trimestre"
+            },
+            {
+              "t": "La DH (AFP) – La Banque de France prévoit une croissance de 0,5 % en 2027, et un déficit de 5,4 %",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/la-banque-de-france-prevoit-une-croissance-de-05-en-2027-et-un-deficit-de-54-Z24WIGUQIZDSFJBDY7CTIP2ECU/"
+            },
+            {
+              "t": "Public Sénat – Le Haut Conseil des finances publiques estime que la cible de 5 % de déficit en 2027 pourrait être atteinte",
+              "u": "https://www.publicsenat.fr/actualites/politique/le-haut-conseil-des-finances-publiques-estime-que-la-cible-de-5-de-deficit-en-2027-pourrait-etre-atteinte"
+            },
+            {
+              "t": "La DH (AFP) – France : la dette publique a augmenté à 119,6 % du PIB au troisième trimestre",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/france-la-dette-publique-a-augmente-a-1196-du-pib-au-troisieme-trimestre-FPS5C2ID25A3JMHBB6SJ4JFC7A/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-cazeneuve-soutient-glucksmann",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Bernard Cazeneuve soutient Raphaël Glucksmann et l’appelle à rassembler au-delà de la gauche",
+          "chapo": "L’ancien Premier ministre de François Hollande s’engage aux côtés du candidat social-démocrate, sans parler de ralliement, et plaide pour une « coalition des engagés » jusqu’à la droite modérée.",
+          "faits": [
+            "Vendredi 18 décembre, lors d’une conférence de presse commune à Paris, Bernard Cazeneuve a officialisé son soutien à Raphaël Glucksmann (Place publique) pour la présidentielle de 2027 : « Je suis là pour vous aider. » Il refuse le mot « ralliement », affirmant défendre cette ligne depuis 2022.",
+            "Il propose une « coalition des engagés », de la gauche réformiste à la droite modérée, pour éviter un affrontement entre le RN et LFI, et met en garde contre un programme qui dénigrerait le bilan de la gauche au pouvoir.",
+            "Raphaël Glucksmann, vainqueur de la primaire de la gauche non mélenchoniste, dit vouloir rassembler « à gauche et avec des personnalités du centre » et affirme que son but « n’est pas d’être premier à gauche mais de gagner ». Le maire de Saint-Ouen Karim Bouamrane s’était retiré en sa faveur le 3 décembre.",
+            "Bernard Cazeneuve a quitté le PS en 2022, au moment de l’accord de la Nupes. Selon Public Sénat, une partie des socialistes lui reproche sa proximité avec le centre droit, alors que François Hollande n’a pas fermé la porte à sa propre candidature."
+          ],
+          "enjeu": "Ce soutien conforte Raphaël Glucksmann comme candidat central de la gauche réformiste, mais l’ancre aussi davantage vers le centre. Reste à savoir si cette stratégie élargit son électorat ou ouvre un espace à François Hollande et à la gauche insoumise.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement toute alliance avec la social-démocratie et le centre, qu’il juge comptables des politiques libérales, et présente ses propres candidatures ouvrières.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Manuel Bompard (LFI) estime que ce rapprochement inscrit la candidature de Raphaël Glucksmann « dans la continuité du naufrage du quinquennat Hollande » et reproche à Bernard Cazeneuve la loi de 2017 qu’il relie à la hausse des morts après des refus d’obtempérer.",
+              "src": "X et AFP, 18 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) salue ce soutien et veut « rassembler le plus largement possible », pour sortir d’une logique « sectaire et clanique » ; il assure que François Hollande participera « à la réussite de ce rassemblement ».",
+              "src": "AFP et Public Sénat, 18 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’union de la gauche et des écologistes autour d’un programme de transition écologique et sociale, et se méfie d’une alliance orientée vers le centre.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement au dépassement du clivage gauche-droite et à un rassemblement des forces modérées face aux extrêmes, en revendiquant ce créneau central.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une coalition des forces modérées et pour le pluralisme, et se montre ouvert aux convergences avec la gauche réformiste.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une offre de centre droit autour de son propre candidat et juge que la gauche reste dépendante de ses divisions avec LFI.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement la gauche réformiste comme héritière du quinquennat Hollande et revendique pour la droite la place de principale alternative au RN.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos la gauche socialiste et le macronisme, qu’il présente comme un même « système », et se pose en seule alternative.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la gauche sous toutes ses formes, qu’il associe au laxisme migratoire et sécuritaire, et appelle à l’union des droites.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Présidentielle 2027 : « Je suis là pour vous aider », Bernard Cazeneuve pousse Raphaël Glucksmann au rassemblement au-delà de la gauche",
+              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche"
+            },
+            {
+              "t": "Boursorama (AFP) – Présidentielle : Cazeneuve rejoint Glucksmann, sur une ligne de « rassemblement large »",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large-b96c5ae4d9da5c8bd7906a52dd983c48"
+            },
+            {
+              "t": "La DH (AFP) – Présidentielle : Cazeneuve rejoint Glucksmann, sur une ligne de « rassemblement large »",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/presidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large-QOPJX3R6EZEMXJJZUIB3IWPXFQ/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-le-pen-pourvoi-sondage-rn",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Marine Le Pen maintient son pourvoi en cassation, une étude pointe un recul de l’image du RN",
+          "chapo": "La candidate du RN ne voit « aucune raison pour l’instant » de renoncer à son recours, examiné le 4 mars. Le même jour, une étude Verian pour Le Monde relève une première baisse de l’adhésion à ses idées depuis 2018.",
+          "faits": [
+            "Vendredi 18 décembre, en déplacement en Alsace, Marine Le Pen a déclaré ne voir « aucune raison pour l’instant » de retirer son pourvoi dans l’affaire des assistants d’eurodéputés du RN. En appel, sa peine d’inéligibilité a été ramenée de cinq ans à quinze mois, déjà purgés selon l’AFP.",
+            "Le pourvoi doit être examiné le 4 mars, avec une décision attendue début avril, à quelques semaines du premier tour. En cas de cassation, le jugement de première instance et ses cinq ans d’inéligibilité pourraient retrouver leurs effets jusqu’à un nouveau procès, selon une source proche de la Cour citée par l’AFP ; ses avocats vont demander un avis précis à la Cour.",
+            "Selon le baromètre Verian pour Le Monde (1 522 personnes, 11 au 14 décembre), l’adhésion aux idées du RN recule à 39 % (−3 points depuis janvier) et 48 % des Français jugent le parti dangereux pour la démocratie (+7 points).",
+            "Marine Le Pen reste en tête des intentions de vote au premier tour, entre 31,5 % et 35,5 % selon un sondage Ifop-Fiducial du 14 au 16 décembre. Jordan Bardella, qui nie être l’auteur de messages antisémites qui lui sont attribués, a porté plainte, ce qui a conduit à une enquête pour faux et usage de faux."
+          ],
+          "enjeu": "Le calendrier judiciaire pèse sur la candidature de la favorite des sondages jusqu’au printemps. L’étude suggère que les affaires récentes ont entamé l’image du parti, sans pour autant entamer à ce stade son avance dans les intentions de vote.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant considère habituellement le RN comme un ennemi des travailleurs et appelle à le combattre par la mobilisation sociale plutôt que par les tribunaux.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant combat habituellement le RN sur le terrain politique et social, tout en refusant que l’issue de l’élection soit tranchée par le calendrier judiciaire.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement que les élus doivent respecter la loi comme tous les citoyens et défend l’indépendance de la justice face aux critiques du RN.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’indépendance de la justice et la probité des élus, et présente le RN comme une menace pour les libertés et l’État de droit.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’indépendance de la justice et entend battre le RN dans les urnes en dénonçant son programme économique et ses positions européennes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement le respect dû aux décisions de justice et l’égalité de tous devant la loi, tout en souhaitant que le RN soit battu par les électeurs.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect des décisions de justice et cherche à convaincre les électeurs de droite tentés par le RN.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect des décisions de justice, tout en contestant l’exécution provisoire des peines d’inéligibilité, et se pose en alternative au RN à droite.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) affirme que son pourvoi « a de grandes chances d’entraîner la cassation » de l’arrêt et note que les juristes sont « en désaccord » sur les effets d’une cassation ; Jordan Bardella (RN) dément être l’auteur des messages qui lui sont prêtés.",
+              "src": "AFP, 18 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement un acharnement judiciaire contre les candidats nationaux, tout en se présentant comme une alternative plus ferme que le RN.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Pour la première fois depuis 2017, « la dynamique du RN s’enraye », pointe une étude d’opinion",
+              "u": "https://www.publicsenat.fr/actualites/politique/pour-la-premiere-fois-depuis-2017-la-dynamique-du-rn-senraye-pointe-une-etude-dopinion"
+            },
+            {
+              "t": "La DH (AFP) – Marine Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/proces-marine-le-pen-marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-HU44XDZOHRB45IKQTICYXES2MA/"
+            },
+            {
+              "t": "Parlons politique – Le RN inquiète sur la démocratie, mais conserve un socle électoral solide avant la présidentielle de 2027",
+              "u": "https://www.parlons-politique.fr/elections/le-rn-inquiete-sur-la-democratie-mais-conserve-un-socle-electoral-solide-avant-la-presidentielle-de-2027_33357/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-19-ukraine-moldavie-adhesion-ue",
+          "rubrique": "Europe",
+          "titre": "Adhésion à l’UE : l’Ukraine et la Moldavie ouvrent les derniers volets de négociation, agriculture comprise",
+          "chapo": "Après la levée des vetos hongrois et slovaque, les Vingt-Sept ont ouvert tous les chapitres restants. La France a obtenu des garanties sur la concurrence agricole.",
+          "faits": [
+            "Lors du Conseil européen du 17 décembre à Bruxelles, les Vingt-Sept ont accepté d’ouvrir les deux derniers groupes de chapitres des négociations d’adhésion de l’Ukraine et de la Moldavie, dont celui sur l’agriculture et la cohésion. Les ambassadeurs ont donné leur feu vert vendredi matin, avant une conférence d’adhésion sous présidence irlandaise.",
+            "Les derniers vetos sont tombés : celui de la Hongrie, après le départ de Viktor Orbán, et celui de la Slovaquie, selon l’AFP. Une fois ouverts, les chapitres ne peuvent être refermés qu’à l’unanimité.",
+            "La France, avec la Pologne, la Tchéquie et la Bulgarie, avait exprimé des réserves sur la concurrence agricole ukrainienne ; elle les a levées après l’ajout de garanties renforcées et de mesures transitoires dans le mandat de négociation, selon Euronews.",
+            "Kiev espère clore au moins sept chapitres en 2027 et conclure les négociations en 2027 ou 2028. L’adhésion exigera encore l’unanimité des États membres, l’accord du Parlement européen et des ratifications nationales ; le prêt européen de 45 milliards d’euros prévu pour 2027 reste bloqué par les discussions sur le budget de l’UE."
+          ],
+          "enjeu": "L’étape est surtout politique : elle ancre l’Ukraine dans l’Union malgré la guerre. En France, la concurrence agricole ukrainienne reste un sujet sensible, qui devrait s’inviter dans la campagne présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement à l’élargissement d’une Union qu’il juge au service des multinationales, et dénonce à la fois l’invasion russe et la course aux armements.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement à une adhésion rapide de l’Ukraine, en mettant en avant la concurrence agricole et le dumping social, tout en condamnant l’agression russe et en plaidant pour une issue diplomatique.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la perspective européenne de l’Ukraine face à la Russie, tout en demandant des protections pour les agriculteurs et le respect des critères d’État de droit.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’adhésion de l’Ukraine et de la Moldavie comme un choix géopolitique face à la Russie, en insistant sur la lutte anticorruption et la transition agricole.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’ancrage européen de l’Ukraine et de la Moldavie, en défendant une adhésion fondée sur le mérite et assortie de garanties pour l’agriculture française.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’élargissement comme une réponse stratégique à la Russie, à condition de réformer le fonctionnement de l’Union pour qu’elle reste gouvernable.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine face à la Russie, tout en se montrant prudent sur le calendrier d’adhésion et attentif aux intérêts agricoles français.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant se montre habituellement réservé sur une adhésion de l’Ukraine, qu’il juge prématurée, et préfère un partenariat renforcé protégeant les agriculteurs français.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement à l’entrée de l’Ukraine dans l’Union, qu’il juge menaçante pour l’agriculture française, et réclame un référendum sur tout nouvel élargissement.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement tout élargissement de l’Union, et plus encore à l’Ukraine, au nom de la souveraineté nationale et de la protection des agriculteurs.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – L’Ukraine veut conclure les négociations d’adhésion à l’UE d’ici 2028, selon son ambassadeur",
+              "u": "https://fr.euronews.com/2026/12/18/lukraine-veut-conclure-les-negociations-dadhesion-a-lue-dici-2028-selon-son-ambassadeur"
+            },
+            {
+              "t": "France 24 – Adhésion à l’Union européenne : l’Ukraine et la Moldavie franchissent une étape clé",
+              "u": "https://www.france24.com/fr/europe/20261218-adh%C3%A9sion-ue-union-europ%C3%A9enne-ukraine-moldavie-franchissent-%C3%A9tape-cl%C3%A9"
+            },
+            {
+              "t": "Yahoo Actualités (AFP) – Zelensky à Bruxelles : l’UE ouvre à l’Ukraine les derniers chapitres de ses négociations d’adhésion",
+              "u": "https://fr.news.yahoo.com/zelensky-%C3%A0-bruxelles-lue-ouvre-162741678.html"
+            },
+            {
+              "t": "Agra – Élargissement : l’UE s’apprête à ouvrir les négociations agricoles avec l’Ukraine et la Moldavie",
+              "u": "https://www.agra.fr/articles/elargissement-lue-sapprete-ouvrir-les-negociations-agricoles-avec-lukraine-et-la-moldavie"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Mobilisation du 19 décembre : plus de 500 messages supprimés à la demande du gouvernement",
+          "texte": "À la veille de la journée contre la vie chère classée « à haut risque », plus de 500 messages appelant à l’insurrection ont été retirés par les plateformes à la demande du ministère de l’Intérieur, et certains auteurs sont poursuivis. Laurent Nuñez a écarté toute suspension des réseaux sociaux ; 70 000 policiers et gendarmes sont mobilisés ce samedi et les manifestations sont interdites dans les centres-villes.",
+          "src": {
+            "t": "Public Sénat – Mobilisation du 19 décembre : comment le gouvernement a-t-il pu faire supprimer des messages à caractère insurrectionnel ?",
+            "u": "https://www.publicsenat.fr/actualites/politique/mobilisation-du-19-decembre-comment-le-gouvernement-a-t-il-pu-faire-supprimer-des-messages-a-caractere-insurrectionnel-sur-les-reseaux-sociaux"
+          }
+        },
+        {
+          "titre": "G7 : un plan d’action contre l’infiltration du crime organisé",
+          "texte": "Réunis à Paris vendredi, les ministres de l’Intérieur du G7 ont adopté un plan contre l’infiltration du crime organisé dans les institutions publiques et privées, à mettre en œuvre entre 2027 et 2029. Laurent Nuñez a cité les ports, aéroports et chaînes logistiques parmi les enjeux majeurs.",
+          "src": {
+            "t": "La DH (AFP) – G7 : les ministres de l’Intérieur unis contre l’infiltration du crime organisé",
+            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/g7-les-ministres-de-linterieur-unis-contre-linfiltration-du-crime-organise-TKNQPAQKXJGLFC3WUFA3LTEWMY/"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Sam. 19 déc.",
+          "t": "Mobilisations contre la vie chère ; manifestations interdites dans les centres-villes, rassemblement statique cours de Vincennes à Paris"
+        },
+        {
+          "d": "Dim. 20 déc.",
+          "t": "Dispositif de sécurité maintenu face à de nouveaux appels à rassemblement"
+        },
+        {
+          "d": "Lun. 21 déc.",
+          "t": "Fin du délai de saisine du Conseil constitutionnel sur les budgets 2027"
+        },
+        {
+          "d": "Jeu. 24 déc.",
+          "t": "Début de la trêve de Noël en Ukraine (jusqu’au 26 décembre)"
+        },
+        {
+          "d": "Mer. 13 janv.",
+          "t": "Retour du projet de loi logement au Sénat"
+        },
+        {
+          "d": "Lun. 18 janv.",
+          "t": "Semaine d’examen à l’Assemblée du projet de loi sur les réseaux sociaux et les moins de 15 ans"
+        },
+        {
+          "d": "Jeu. 4 mars",
+          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "label": "Vendredi 18 décembre 2026",
@@ -3150,411 +3613,6 @@
         {
           "d": "Jeu. 17 déc.",
           "t": "Conseil européen et manifestation agricole à Bruxelles ; fin du procès Bolloré ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
-        },
-        {
-          "d": "Ven. 18 déc.",
-          "t": "Adoption définitive des budgets visée par le gouvernement"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "label": "Samedi 12 décembre 2026",
-      "maj": "Mise à jour à 6 h 29",
-      "intro": "Le gouvernement Lecornu a franchi vendredi les motions de censure sur la Sécu, et le RN, après un geste sur l'impôt des retraités, renonce à censurer le budget de l'État. David Lisnard relance le débat sur la déchéance de nationalité, et une trentaine d'organisations manifestent aujourd'hui contre CNews. En Ukraine, deux courtes trêves de fin d'année sont annoncées, alors que les frappes russes ont fait 25 morts à Zaporijjia.",
-      "stories": [
-        {
-          "id": "2026-12-12-budget-censure-rn-49-3-recettes",
-          "rubrique": "Budget",
-          "titre": "Budget : Lecornu franchit la censure sur la Sécu, le RN renonce à censurer le budget de l'État",
-          "chapo": "Les deux motions de la gauche sur le budget de la Sécurité sociale ont été rejetées vendredi matin. L'après-midi, Sébastien Lecornu a engagé un nouveau 49.3 sur les recettes du budget de l'État, et le RN, satisfait d'un geste sur l'impôt des retraités, a annoncé qu'il ne le censurerait pas.",
-          "faits": [
-            "Vendredi matin, la motion de censure de LFI, des écologistes et des communistes a recueilli 125 voix et celle des socialistes 172, loin des 288 requises. Quatorze députés socialistes, dont François Hollande et Jérôme Guedj, n'ont pas voté la motion de leur propre groupe, selon LCP.",
-            "Sébastien Lecornu a ensuite engagé sa responsabilité sur la seconde partie du budget de la Sécu, puis sur la partie recettes du budget de l'État, en nouvelle lecture. La gauche a déposé quatre nouvelles motions, examinées lundi 14 décembre à partir de 9 h.",
-            "Le gouvernement maintient le plafonnement à 1 000 euros (contre 4 439) de l'abattement fiscal de 10 % des retraités, voté au Sénat, mais un amendement garantit qu'aucun retraité non imposable ne le deviendra l'an prochain ; environ 700 000 personnes seraient concernées selon MoneyVox. Le Premier ministre qualifie la mesure de « réversible ».",
-            "Jean-Philippe Tanguy (RN) a annoncé que son groupe ne déposerait pas de motion et ne voterait pas celles de la gauche. Sur X, Sébastien Lecornu a estimé que « la perspective d'une crise financière est, à cette heure, écartée ».",
-            "Le gouvernement vise toujours une adoption définitive des deux budgets le 18 décembre."
-          ],
-          "enjeu": "Sans les voix du RN, aucune censure ne peut aboutir : la chute du gouvernement avant Noël paraît désormais écartée. Reste le prix politique du compromis, la gauche accusant le gouvernement d'avoir négocié avec le RN, et le RN revendiquant une victoire pour les retraités à cinq mois de la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les budgets d'austérité, dénonce le recours au 49.3 et appelle les salariés à se mobiliser plutôt qu'à compter sur les votes de l'Assemblée.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI), président de la commission des Finances, a annoncé une nouvelle motion de censure et estime que le plafonnement de l'abattement fait entrer plus de 600 000 foyers dans l'impôt.",
-              "src": "Reuters via Boursorama ; 20 Minutes, 11 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "La députée socialiste Estelle Mercier dénonce un « passage en force » ; Boris Vallaud (PS) et 60 députés ont déposé une nouvelle motion de censure sur les recettes du budget de l'État.",
-              "src": "20 Minutes ; Libnanews, 11 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Cyrielle Chatelain, présidente du groupe écologiste, cosigne avec Mathilde Panot (LFI) et Stéphane Peu (PCF) les nouvelles motions de censure de la gauche sur les deux budgets.",
-              "src": "Libnanews, 11 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, se dit soulagé que la crise financière soit « écartée » et dénonce la « fuite en avant » de candidats à la présidentielle qui plaident pour la censure.",
-              "src": "20 Minutes, 11 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le gouvernement sur le budget, plaide pour le compromis entre les groupes et juge prioritaire de doter le pays d'un budget.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une baisse plus nette des dépenses publiques et la stabilité institutionnelle, et refuse en principe de s'associer à une censure qui priverait le pays de budget.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "43 des 47 députés LR et apparentés avaient demandé l'abandon du plafonnement de l'abattement des retraités ; le groupe ne s'est associé à aucune motion de censure.",
-              "src": "Sud Radio, 11 décembre 2026 ; LCP, 11 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jean-Philippe Tanguy (RN) assure avoir « obtenu gain de cause » sur les retraités, affirme qu'« il n'y a plus de ligne rouge » et résume : « Mieux vaut un mauvais budget que pas de budget du tout. »",
-              "src": "LCP, 11 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le niveau des impôts et des dépenses publiques, réclame des économies sur l'immigration et le train de vie de l'État, et appelle à censurer les budgets du gouvernement.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Budget de l'État : « pas de raison de censurer », annonce le député Jean-Philippe Tanguy (RN)",
-              "u": "https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn"
-            },
-            {
-              "t": "LCP – Budget de la Sécu : qui a voté, ou pas, les motions de censure de la gauche, rejetées par l'Assemblée nationale ?",
-              "u": "https://lcp.fr/actualites/budget-de-la-secu-qui-a-vote-ou-pas-les-motions-de-censure-de-la-gauche-rejetees-par-l"
-            },
-            {
-              "t": "Libnanews – Budgets 2027 : quatre motions de censure examinées lundi",
-              "u": "https://libnanews.com/budgets-2027-quatre-motions-de-censure-examinees-lundi/"
-            },
-            {
-              "t": "Boursorama (Reuters) – Lecornu consent un geste sur la fiscalité des retraités, sans céder au RN",
-              "u": "https://www.boursorama.com/impots/actualites/france-lecornu-consent-un-geste-sur-la-fiscalite-des-retraites-sans-ceder-au-rn-7d3f1b22d908bda51b7f9f11c42bf126"
-            },
-            {
-              "t": "MoneyVox – Abattement fiscal des retraités : ce que change l'amendement du 11 décembre présenté par le gouvernement",
-              "u": "https://www.moneyvox.fr/impot/actualites/111685/abattement-fiscal-des-retraites-ce-que-change-amendement-du-11-decembre-presente-par-le-gouvernement"
-            },
-            {
-              "t": "franceinfo – Budget de l'État : « La perspective d'une crise financière est, à cette heure, écartée », se satisfait Sébastien Lecornu",
-              "u": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Vid%C3%A9o%20%2824%29_edited.jpg?itok=ViA7rWgY",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-12-lisnard-decheance-nationalite",
-          "rubrique": "Présidentielle 2027",
-          "titre": "David Lisnard veut une « période d’essai » pour certains naturalisés, Raphaël Glucksmann lui répond",
-          "chapo": "Invité de « L'Heure de vérité » sur France 2, le candidat de Nouvelle Énergie s'est prononcé pour la déchéance de nationalité des binationaux récemment naturalisés auteurs de délits graves et répétés. Une mesure que Marine Le Pen a retirée de son programme.",
-          "faits": [
-            "Jeudi soir sur France 2, David Lisnard, maire de Cannes, a défendu la déchéance de nationalité pour les binationaux ayant récemment acquis la nationalité française et commis des délits « graves et répétés ». « Un multirécidiviste qui agresse dans la rue (...) il n'a rien à faire en France », a-t-il dit.",
-            "Interrogé sur une « période d'essai » pour les nouveaux Français, il a répondu « Pourquoi pas ? ». Le Code civil permet déjà de déchoir de leur nationalité des binationaux naturalisés, mais pour un nombre limité de crimes et délits, comme le terrorisme.",
-            "Le candidat veut aussi ramener à 60 000 par an le nombre de titres de séjour, réduire les visas étudiants et revenir sur « l'automaticité du regroupement familial », ce qui supposerait une révision de la Constitution.",
-            "Il refuse de classer Marine Le Pen à l'extrême droite, la qualifie de « social-étatiste » et exclut de gouverner avec elle. Selon le HuffPost, Marine Le Pen a renoncé à inscrire la déchéance de nationalité dans son programme."
-          ],
-          "enjeu": "Placé au coude-à-coude avec Jean-Luc Mélenchon derrière Marine Le Pen dans plusieurs sondages, David Lisnard durcit son discours sur l'immigration pour disputer l'électorat de droite au RN. Le sujet de la déchéance, qui avait divisé la gauche en 2016, revient au cœur de la campagne.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à toute déchéance de nationalité, qu'il juge discriminatoire envers les binationaux, et défend l'égalité des droits entre Français et étrangers.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement la déchéance de nationalité, y voit une rupture de l'égalité entre citoyens et dénonce une surenchère de la droite sur l'immigration.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) réplique qu'« il n'y a pas de Français en période d'essai » et que « quand on devient Français, on est Français ».",
-              "src": "Ouest-France ; 20 Minutes, 11 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement à la déchéance de nationalité, défend le droit du sol et l'accueil des étrangers, et critique les mesures qu'il juge stigmatisantes pour les binationaux.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant a renoncé à la déchéance de nationalité après l'échec de la révision constitutionnelle de 2016 et défend habituellement l'égalité entre tous les Français, avec des mesures d'expulsion ciblant les étrangers délinquants.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l'égalité entre les citoyens et met en garde contre les surenchères identitaires, tout en soutenant une politique migratoire plus ferme.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une politique migratoire plus stricte et une meilleure maîtrise des titres de séjour, sans faire de la déchéance de nationalité un axe de son programme.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un durcissement de la politique migratoire, la réduction des titres de séjour et l'extension de la déchéance de nationalité aux binationaux condamnés pour des faits graves.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant a longtemps porté la déchéance de nationalité des binationaux délinquants ; il met aujourd'hui en avant la priorité nationale et l'expulsion des étrangers condamnés plutôt que cette mesure.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la déchéance de nationalité pour les binationaux délinquants, la fin du droit du sol et un arrêt quasi total de l'immigration.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "DH (AFP) – Déchéance de nationalité pour les délinquants récemment naturalisés, Marine Le Pen : le candidat David Lisnard évoque plusieurs sujets sensibles",
-              "u": "https://www.dhnet.be/actu/monde/2026/12/10/decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-marine-le-pen-le-candidat-david-lisnard-se-livre-avant-les-elections-L5MOAXUAVNBW3OYMXEMOMT3YEE/"
-            },
-            {
-              "t": "HuffPost – David Lisnard veut la déchéance de nationalité que même Marine Le Pen ne veut plus défendre",
-              "u": "https://fr.news.yahoo.com/sport/david-lisnard-veut-d%C3%A9ch%C3%A9ance-nationalit%C3%A9-205837356.html"
-            },
-            {
-              "t": "Ouest-France – Présidentielle 2027 : « Il n'y a pas de Français en période d'essai », réplique Raphaël Glucksmann à David Lisnard",
-              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
-            }
-          ],
-          "image": {
-            "u": "https://www.dhnet.be/resizer/v2/ABQ6YJNJT5FUVOWDREC7LOKL6A.jpeg?auth=f2b66fbb7b3f5e417c5cd8f1816dc15c412533e88b472f4771fbdfa608f601cf&width=1200&height=630&quality=85&focal=384%2C256",
-            "credit": "DH (AFP)",
-            "alt": "Illustration de l'article de DH (AFP)"
-          }
-        },
-        {
-          "id": "2026-12-12-manifestation-cnews",
-          "rubrique": "Société",
-          "titre": "« Débranchons CNews » : une trentaine d’organisations manifestent ce samedi contre la chaîne",
-          "chapo": "Associations antiracistes, féministes, écologistes et syndicats appellent à manifester à Paris et dans une vingtaine de villes pour pousser l'Arcom à retirer à CNews sa fréquence sur la TNT. Le RN dénonce une atteinte à la liberté d'expression.",
-          "faits": [
-            "Une trentaine d'organisations, dont NousToutes, Attac, Les Soulèvements de la Terre et le collectif Désarmer Bolloré, réunies sous le nom de « CMort », appellent à manifester ce samedi 12 décembre à Paris et partout en France.",
-            "Elles demandent à l'Arcom de retirer à CNews son canal sur la TNT et de le réattribuer à une chaîne qui « respectera ses engagements », en accusant la chaîne de manquements répétés au pluralisme et de banaliser des propos racistes.",
-            "Une pétition pour l'arrêt de CNews, portée notamment par le groupe LFI, a dépassé un million de signatures, mais la commission des Affaires culturelles de l'Assemblée a refusé d'en débattre en séance à la mi-novembre.",
-            "La marche clôt une semaine d'actions contre le groupe Bolloré (4-13 décembre), alors que Vincent Bolloré est jugé à Paris jusqu'au 17 décembre pour corruption au Togo. Le 17 octobre, une centaine de personnes cagoulées avaient bloqué le siège de Lagardère News, qui abrite aussi le JDD ; 21 personnes avaient été interpellées."
-          ],
-          "enjeu": "Le débat oppose le respect des obligations de pluralisme imposées aux chaînes de la TNT à la liberté éditoriale. La décision appartient à l'Arcom, autorité indépendante, et l'affaire s'est invitée dans la campagne présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la concentration des médias entre les mains de grands patrons comme Vincent Bolloré et soutient les mobilisations contre les chaînes qu'il juge au service de l'extrême droite.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Le groupe LFI à l'Assemblée porte la pétition demandant l'arrêt de CNews, qui a dépassé le million de signatures.",
-              "src": "AFP via La Gazette France, 6 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pluralisme et l'indépendance des rédactions, plaide pour une loi contre la concentration des médias et pour un contrôle plus strict de l'Arcom, plutôt que pour la fermeture d'une chaîne.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement l'emprise du groupe Bolloré sur les médias et soutient les appels à un contrôle plus strict de l'Arcom sur le respect du pluralisme.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement que le contrôle des chaînes relève de l'Arcom, autorité indépendante, et défend la liberté de la presse tout en condamnant toute violence contre les journalistes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pluralisme des médias et l'indépendance des rédactions, et s'en remet à l'Arcom pour faire respecter les obligations des chaînes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté éditoriale et s'oppose à la fermeture d'une chaîne pour sa ligne, en laissant à l'Arcom le contrôle des obligations légales.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant s'oppose habituellement aux appels à fermer CNews, qu'il présente comme une atteinte à la liberté d'expression, et critique le traitement de l'information par l'audiovisuel public.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) estime que « quand on veut fermer une chaîne de télévision comme CNews, on est habité d'une tentation totalitaire » et accuse LFI de « frénésie accusatrice ».",
-              "src": "AFP via La Gazette France, 6 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement CNews comme l'une des rares chaînes pluralistes à ses yeux et dénonce les appels à la fermer comme une censure de la gauche.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Puremédias – « Débranchons CNews » : 30 associations appellent à manifester contre la chaîne le 12 décembre",
-              "u": "https://www.ozap.com/actu/debranchons-cnews-30-associations-appellent-a-manifester-contre-la-chaine-le-12-decembre-pour-faire-pression-sur-larcom/658144"
-            },
-            {
-              "t": "Politis – 12 décembre : une marche nationale contre CNews",
-              "u": "https://www.politis.fr/articles/2026/11/12-decembre-une-marche-nationale-contre-cnews/"
-            },
-            {
-              "t": "La Gazette France (AFP) – Bardella accuse LFI de « tentation totalitaire » en voulant fermer CNews",
-              "u": "https://www.lagazettefrance.fr/article/bardella-accuse-lfi-de-tentation-totalitaire-en-voulant-fermer-cnews"
-            },
-            {
-              "t": "Sud Radio – Le siège de CNews ciblé par des manifestants, 21 interpellations",
-              "u": "https://www.sudradio.fr/societe/le-siege-de-cnews-cible-par-des-manifestants-21-interpellations"
-            }
-          ],
-          "image": {
-            "u": "https://static1.ozap.com/uploads/0c/16/db/56/a00af845c1a6b8ed-1200x630-1.jpg",
-            "credit": "Puremédias",
-            "alt": "Illustration de l'article de Puremédias"
-          }
-        },
-        {
-          "id": "2026-12-12-ukraine-treves-zaporijjia",
-          "rubrique": "International",
-          "titre": "Ukraine : deux trêves de fin d’année annoncées, 25 morts dans des frappes russes à Zaporijjia",
-          "chapo": "Donald Trump annonce que Vladimir Poutine a accepté deux cessez-le-feu courts pour le Nouvel An et le Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Le même jour, des frappes russes sur des transports publics ont tué au moins 25 civils à Zaporijjia.",
-          "faits": [
-            "Selon le Kremlin et Donald Trump, une trêve s'appliquerait sur toute la ligne de front du 31 décembre au 2 janvier, puis du 6 au 8 janvier pour le Noël orthodoxe. Washington a aussi demandé une trêve les 24, 25 et 26 décembre, qui sera « examinée par les deux parties ».",
-            "Donald Trump annonce un échange de 3 404 prisonniers, 1 702 de chaque côté ; Moscou souhaite qu'il ait lieu les 15 et 16 décembre. Volodymyr Zelensky soutient le projet et y voit une occasion de négocier une paix durable.",
-            "Vendredi, deux frappes russes sur un bus et un taxi collectif ont tué au moins 25 civils à Zaporijjia, selon les autorités régionales. À Kiev, l'explosion d'une voiture a tué quatre militaires, dont le général Serguiï Sirtchenko ; le parquet parle d'« attaque terroriste ».",
-            "Emmanuel Macron a indiqué que Volodymyr Zelensky était « prêt » à respecter une trêve pour les fêtes et a demandé que Donald Trump l'invite au G20 en Floride la semaine prochaine, où la Russie sera représentée par Sergueï Lavrov."
-          ],
-          "enjeu": "Ces trêves de quelques jours constituent le premier geste concret depuis les discussions d'Abou Dhabi en novembre, mais les frappes se poursuivent. Pour Paris et les Européens, l'enjeu est de ne pas être tenus à l'écart d'une négociation menée entre Washington et Moscou.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement à la fois l'invasion russe et la course aux armements des puissances occidentales, et appelle à la solidarité avec les travailleurs des deux pays.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un cessez-le-feu et une conférence de paix sous l'égide de l'ONU, tout en condamnant l'agression russe et en restant réservé sur les livraisons d'armes.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement fermement l'Ukraine, réclame des garanties de sécurité solides et se méfie de tout accord conclu entre Washington et Moscou sans Kiev ni les Européens.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine, défend des sanctions renforcées contre la Russie et insiste pour que les Européens soient associés à toute négociation.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine et l'effort européen de défense, et défend une paix « juste et durable » négociée avec Kiev et les Européens autour de la table.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine et une Europe de la défense, et insiste sur le rôle de la diplomatie européenne dans toute sortie de crise.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'aide militaire à l'Ukraine et le renforcement de la défense européenne, et met en garde contre une paix imposée par la Russie.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l'Ukraine face à l'agression russe, tout en appelant à une diplomatie réaliste et à un effort accru de défense nationale.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement l'invasion russe mais s'oppose à l'envoi de troupes et à certaines livraisons d'armes, et plaide pour une négociation rapide afin d'éviter l'escalade.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à une paix négociée au plus vite, critique le coût de l'aide à l'Ukraine pour les Français et refuse toute implication militaire directe.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "France 24 (AFP) – Ukraine : 25 morts dans des frappes russes à Zaporijjia, quatre dans un attentat à Kiev",
-              "u": "https://www.france24.com/fr/info-en-continu/20261211-ukraine-25-morts-dans-des-frappes-russes-%C3%A0-zaporijjia-quatre-dans-un-attentat-%C3%A0-kiev"
-            },
-            {
-              "t": "Europe 1 (AFP) – Guerre en Ukraine : Donald Trump annonce deux trêves de courte durée",
-              "u": "https://www.europe1.fr/international/guerre-en-ukraine-donald-trump-annonce-deux-treves-de-courte-duree-1256456"
-            },
-            {
-              "t": "Boursorama (AFP) – Ukraine : 25 morts dans des frappes russes à Zaporijjia, quatre dans un attentat à Kiev",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/ukraine-25-morts-dans-des-frappes-russes-a-zaporijjia-quatre-dans-un-attentat-a-kiev-7f2034cc9d54726f848729266eca8ced"
-            }
-          ],
-          "image": {
-            "u": "https://s.france24.com/media/display/3493293c-f599-11f1-a00a-f11af202405b/w:1280/p:16x9/c89ae5921d3331d3d251d0b3102b6f6f3b3eda5f.jpg",
-            "credit": "France 24 (AFP)",
-            "alt": "Illustration de l'article de France 24 (AFP)"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Agriculture : les syndicats européens manifesteront jeudi à Bruxelles",
-          "texte": "Le Copa-Cogeca appelle à manifester le 17 décembre, à l'ouverture du sommet européen sur le budget de l'UE, contre les coupes prévues dans la PAC 2028-2034 : la Commission propose environ 300 milliards d'euros, contre 387 milliards actuellement. La France fait partie des pays qui veulent préserver ce budget.",
-          "src": {
-            "t": "L'Avenir – « L'agriculture approche d'un point de rupture » : une manifestation des syndicats agricoles à Bruxelles le 17 décembre",
-            "u": "https://www.lavenir.net/actu/belgique/2026/12/09/lagriculture-approche-dun-point-de-rupture-une-manifestation-des-syndicats-agricoles-a-bruxelles-le-17-decembre-XMWP5AXOWNFRBDS3SWCCCGKTUU/"
-          }
-        },
-        {
-          "titre": "Écologistes : fin du vote des adhérents sur l’accord avec LFI dimanche",
-          "texte": "Les adhérents des Écologistes votent jusqu'à dimanche 9 h sur l'accord avec LFI pour 2027 et le retrait de la candidature de Marine Tondelier. Selon Ouest-France, les militants s'attendent à un « petit oui » voté sans conviction.",
-          "src": {
-            "t": "Ouest-France – Accord Écologistes-LFI : les militants verts s’attendent à un « petit oui » voté sans conviction",
-            "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-accord-ecologistes-lfi-les-militants-verts-sattendent-a-un-petit-oui-vote-sans-conviction-b39331a6-f30e-11f1-af69-3079f260c458"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Sam. 12 déc.",
-          "t": "Marche « Débranchons CNews » à Paris et dans une vingtaine de villes"
-        },
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Résultat du vote des adhérents écologistes sur l'accord avec LFI ; meeting de David Lisnard à Lyon"
-        },
-        {
-          "d": "Lun. 14 déc.",
-          "t": "Quatre motions de censure examinées à l'Assemblée à partir de 9 h (budget de la Sécu et recettes du budget de l'État)"
-        },
-        {
-          "d": "15-16 déc.",
-          "t": "Échange de prisonniers entre la Russie et l’Ukraine souhaité par Moscou"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen à Bruxelles et manifestation agricole contre les coupes dans la PAC ; fin du procès Bolloré"
         },
         {
           "d": "Ven. 18 déc.",
