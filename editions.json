@@ -88,7 +88,12 @@
               "t": "RFI – France : le budget 2027 définitivement adopté au terme d’un long marathon",
               "u": "https://www.shango.media/rfi-france-le-budget-2027-definitivement-adopte-au-terme-dun-long-marathon-12161603"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Lecornu%2C%20Amiel%2C%20Panifous.jpg?itok=AJebDUa_",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-19-dette-publique-deficit",
@@ -171,7 +176,12 @@
               "t": "La DH (AFP) – France : la dette publique a augmenté à 119,6 % du PIB au troisième trimestre",
               "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/france-la-dette-publique-a-augmente-a-1196-du-pib-au-troisieme-trimestre-FPS5C2ID25A3JMHBB6SJ4JFC7A/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/dette-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-19-cazeneuve-soutient-glucksmann",
@@ -250,7 +260,12 @@
               "t": "La DH (AFP) – Présidentielle : Cazeneuve rejoint Glucksmann, sur une ligne de « rassemblement large »",
               "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/presidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large-QOPJX3R6EZEMXJJZUIB3IWPXFQ/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01330396_000046-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-19-le-pen-pourvoi-sondage-rn",
@@ -329,7 +344,12 @@
               "t": "Parlons politique – Le RN inquiète sur la démocratie, mais conserve un socle électoral solide avant la présidentielle de 2027",
               "u": "https://www.parlons-politique.fr/elections/le-rn-inquiete-sur-la-democratie-mais-conserve-un-socle-electoral-solide-avant-la-presidentielle-de-2027_33357/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/Bardella-1812-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-19-ukraine-moldavie-adhesion-ue",
@@ -412,7 +432,12 @@
               "t": "Agra – Élargissement : l’UE s’apprête à ouvrir les négociations agricoles avec l’Ukraine et la Moldavie",
               "u": "https://www.agra.fr/articles/elargissement-lue-sapprete-ouvrir-les-negociations-agricoles-avec-lukraine-et-la-moldavie"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/04/00/75/1200x675_cmsv2_33147025-c488-52d9-9d22-9bc432d139b0-10040075.jpg",
+            "credit": "Euronews",
+            "alt": "L'Ukraine veut conclure les négociations d'adhésion à l'UE d'ici 2028, selon son ambassadeur"
+          }
         }
       ],
       "breves": [
