@@ -1,6 +1,457 @@
 {
-  "updated": "2026-12-19T06:26:00+01:00",
+  "updated": "2026-12-20T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-20",
+      "label": "Dimanche 20 décembre 2026",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "La dixième journée contre la vie chère a réuni 73 000 manifestants selon le gouvernement, avec 662 interpellations, et Sébastien Lecornu inscrit la loi « casseurs-payeurs » à l’Assemblée en février. Les recours contre le budget 2027 doivent être déposés d’ici lundi soir, jusque dans le camp du Premier ministre. Dans la course à 2027, Édouard Philippe fait campagne dans le Nord face à la poussée de David Lisnard, et le gouvernement doit dire avant Noël s’il avance le scrutin d’une semaine. À l’international, l’Ukraine se prépare à trois trêves des fêtes.",
+      "stories": [
+        {
+          "id": "2026-12-20-bilan-19-decembre-casseurs-payeurs",
+          "rubrique": "Sécurité",
+          "titre": "Mobilisation du 19 décembre : 73 000 manifestants, 662 interpellations, la loi « casseurs-payeurs » à l’Assemblée en février",
+          "chapo": "La dixième journée contre la vie chère a moins mobilisé que les précédentes, sous un dispositif policier inédit. Sébastien Lecornu en a profité pour fixer le calendrier du texte qui ferait payer les dégradations aux fauteurs de troubles.",
+          "faits": [
+            "Samedi 19 décembre, le ministère de l’Intérieur a compté 73 000 manifestants en France, dont 5 500 à Paris ; l’Union étudiante en revendique plus de 100 000. Les journées d’octobre avaient réuni jusqu’à 550 000 personnes selon les autorités, et celle du 28 novembre 44 500.",
+            "70 000 policiers et gendarmes étaient mobilisés et les manifestations interdites dans de nombreux centres-villes. Laurent Nuñez a annoncé 662 interpellations, dont 163 à Paris selon la préfecture de police, et a parlé d’une journée « extrêmement compliquée » mais d’un dispositif qui a « parfaitement fonctionné ».",
+            "Des incidents ont été signalés à Rennes, Rouen, Nantes, Montpellier, Caen, Strasbourg et Nancy (tentatives d’intrusion dans un bâtiment scolaire et une agence France Travail), ainsi que des tentatives de pillage à Marseille selon le maire Benoît Payan. Plusieurs policiers ont été blessés.",
+            "Le soir même, Sébastien Lecornu a annoncé que le projet de loi « casseurs-payeurs », adopté fin octobre au Sénat, serait examiné par les députés en février, avant la fin de la session. Le texte prévoit une responsabilité solidaire des membres d’un groupe auteur de dégradations, plafonnée à 10 000 euros, et le Sénat y a ajouté la saisie de prestations sociales."
+          ],
+          "enjeu": "Le gouvernement veut montrer que l’ordre est tenu avant Noël, quand les organisations étudiantes promettent de reprendre la mobilisation après les vacances. L’examen du texte en février, juste avant la campagne présidentielle, rouvrira le débat entre sanction des casseurs et protection du droit de manifester.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la répression des mobilisations sociales et les interdictions de manifester, et appelle à amplifier la lutte contre la vie chère par la grève et la convergence des mouvements.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Aurélie Trouvé (LFI) dénonce la réponse du gouvernement : « Nous ne répondons pas à la colère sociale par des interdictions de manifester ou des coups de matraque ».",
+              "src": "BFMTV, 19 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Roger Vicot (PS), député de la commission des Lois, juge que la responsabilité solidaire prévue par le texte « casseurs-payeurs » est « une rupture complète avec le principe fondamental de l’individualisation de la peine ».",
+              "src": "Journal du Net, 27 octobre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "La sénatrice écologiste Anne Souyris qualifie le projet de loi « casseurs-payeurs » de « politique spectacle », destinée selon elle à afficher un retour à l’ordre.",
+              "src": "Journal du Net, 27 octobre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) remercie les forces de l’ordre, estime que « les commerçants doivent pouvoir travailler » et que « l’argent public est rare », et annonce l’examen du texte « casseurs-payeurs » à l’Assemblée en février.",
+              "src": "Ouest-France, 20 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le maintien de l’ordre public et la sanction des violences, tout en insistant sur le respect du droit de manifester et sur le dialogue avec les organisations sociales.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une ligne de fermeté face aux violences urbaines et soutient les mesures qui font supporter aux auteurs le coût des dégradations.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant, majoritaire au Sénat, où il a élargi le texte, défend habituellement le principe « casseur-payeur », la saisie des prestations des fauteurs de troubles et des interdictions de manifester individuelles.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement au gouvernement son laxisme face aux casseurs, réclame des sanctions pénales plus lourdes et met en avant la défense des commerçants et des forces de l’ordre.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une répression accrue des violences urbaines, l’interdiction des groupes qui les organisent et une réponse pénale immédiate contre les auteurs de pillages.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Manifestations du 19 décembre : un total de 662 interpellations en France",
+              "u": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-un-total-de-662-interpellations-en-france-annonce-laurent-nunez-90c87ac9-c15e-43d5-9335-ebc98875a123"
+            },
+            {
+              "t": "Ouest-France – Sébastien Lecornu annonce que le projet de loi « casseurs-payeurs » sera présenté en février à l’Assemblée",
+              "u": "https://www.ouest-france.fr/societe/securite/sebastien-lecornu-annonce-que-le-projet-de-loi-casseurs-payeurs-sera-presente-en-fevrier-a-lassemblee-550959e4-fbfb-11f1-ac39-07ca3283b1bc"
+            },
+            {
+              "t": "Infodujour – 19 décembre : 73 000 manifestants dans la rue, le commerce paralysé",
+              "u": "https://infodujour.fr/politique/etat/88693-19-decembre-autant-de-policiers-que-de-manifestants"
+            },
+            {
+              "t": "Journal du Net – Le Sénat examine le projet de loi « casseurs-payeurs »",
+              "u": "https://www.journaldunet.com/business/action-publique/1557203-le-senat-examine-le-projet-de-loi-casseurs-payeurs-soutenu-par-le-gouvernement/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-budget-saisines-conseil-constitutionnel",
+          "rubrique": "Budget",
+          "titre": "Budget 2027 : derniers recours avant lundi soir, les contrats solaires au cœur des saisines",
+          "chapo": "Le délai pour saisir le Conseil constitutionnel expire lundi 21 décembre. Même le groupe macroniste de l’Assemblée annonce un recours, contre la résiliation des anciens contrats photovoltaïques.",
+          "faits": [
+            "Les budgets de l’État et de la Sécurité sociale ont été définitivement adoptés vendredi 18 décembre, après le rejet des dernières motions de censure. Les parlementaires ont jusqu’à lundi 21 décembre pour saisir le Conseil constitutionnel, qui dispose ensuite d’un mois pour statuer.",
+            "Sur franceinfo samedi, Agnès Pannier-Runacher a annoncé que le groupe Ensemble pour la République attaquerait la résiliation des contrats d’achat d’électricité solaire signés entre 2006 et 2010. Environ 222 000 contrats sont concernés, dont 217 000 pour de petites installations, avec des résiliations étalées du 1er février au 1er novembre 2027.",
+            "La majorité sénatoriale LR et centriste prépare son propre recours, sur ces contrats, sur le plafonnement de l’exonération des indemnités de rupture et sur des amendements tardifs. Les élus de gauche visent notamment le délai de carence d’un an pour l’accès des étrangers aux prestations familiales, et Sébastien Lecornu saisira lui-même les Sages sur la rétroactivité fiscale des indemnités de rupture.",
+            "Sur franceinfo, le ministre de l’Économie Roland Lescure a défendu un budget qui maintient la cible de déficit à 5 % du PIB, en répondant aux critiques du Medef sur la surtaxe des grandes entreprises."
+          ],
+          "enjeu": "Une censure, même partielle, ferait tomber des recettes ou des économies au moment où l’Insee a annoncé une dette record. Le fait que le propre camp du Premier ministre conteste une mesure du texte montre combien ce budget, adopté sans vote, reste fragile.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement un budget d’austérité qui frappe les salariés et les étrangers, et considère que les recours juridiques ne remplacent pas la mobilisation sociale contre ces mesures.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI), président de la commission des Finances, dénonce des « coupes budgétaires » et un budget « fardeau légué au pays » ; les insoumis annoncent saisir le Conseil constitutionnel.",
+              "src": "AFP et RFI, 18 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Sandrine Runel (PS) dénonce un « budget d’austérité » pour la Sécurité sociale ; les députés socialistes saisiront les Sages, notamment sur le délai de carence imposé aux étrangers.",
+              "src": "AFP et RFI, 18 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "La sénatrice écologiste Ghislaine Senée espère une censure du délai de carence pour les prestations familiales des étrangers, contraire selon elle au préambule de la Constitution de 1946.",
+              "src": "Public Sénat, 17 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Agnès Pannier-Runacher (Renaissance) annonce la saisine du Conseil constitutionnel par son groupe contre la résiliation des contrats solaires : « C’est vraiment cette dimension rétroactive qui nous choque ».",
+              "src": "franceinfo, 19 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la sécurité juridique et la parole de l’État envers les épargnants et les agriculteurs, tout en soutenant l’adoption d’un budget pour préserver la stabilité du pays.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’objectif de réduction du déficit et la stabilité budgétaire, tout en se montrant attentif aux mesures qui pèsent sur les entreprises et les investisseurs.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Christine Lavarde (LR), rapporteure générale du budget au Sénat, annonce un recours centré sur les droits acquis : « Tout ce qui est remise en cause de la parole de l’État » sera visé.",
+              "src": "Public Sénat, 17 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Matthias Renault (RN) juge que « c’est un mauvais budget », sans « économie structurelle », tout en expliquant la non-censure par le risque d’une attaque des marchés financiers.",
+              "src": "AFP, 18 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des économies sur l’immigration et le train de vie de l’État plutôt que des hausses d’impôts, et soutient les mesures qui restreignent l’accès des étrangers aux prestations.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Budget 2027 : les mesures que les sénateurs s’apprêtent à contester devant le Conseil constitutionnel",
+              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
+            },
+            {
+              "t": "Tecsol – Contrats PV historiques : Agnès Pannier-Runacher annonce la saisine du Conseil constitutionnel",
+              "u": "https://tecsol-quotidien.fr/contrats-pv-historiques-agnes-pannier-runacher-annonce-la-saisine-du-conseil-constitutionnel/"
+            },
+            {
+              "t": "Les Énergies renouvelables – Budget 2027 adopté : ce qui change pour le photovoltaïque",
+              "u": "https://www.les-energies-renouvelables.eu/article/actualites/reglementations/budget-2027-adopte-photovoltaique-s06-s10-2982/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-philippe-nord-lisnard",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Dans le Nord, Édouard Philippe défend une campagne « d’ordre et de progrès » face à la poussée de David Lisnard",
+          "chapo": "Distancé dans les sondages par le candidat de Nouvelle Énergie, l’ancien Premier ministre assume une campagne sans promesse de rupture et revendique une « totale étanchéité » avec l’extrême droite.",
+          "faits": [
+            "Samedi 19 décembre, Édouard Philippe (Horizons) a enchaîné dans le Nord une rencontre avec des élus et des chefs d’entreprise à Lauwin-Planque, le marché de Douai et une réunion publique de plus de 300 personnes à Templeuve-en-Pévèle, accompagné du garde des Sceaux Gérald Darmanin.",
+            "Il y a défendu la fin des 35 heures par accords d’entreprise, la construction de 4 millions de logements en dix ans et la fin de la « surtransposition » des normes européennes, en refusant de « renverser la table » : « Une fois qu’on a renversé la table, il faut savoir où est-ce qu’on mange. »",
+            "Selon l’AFP, il est devancé dans les sondages par Jean-Luc Mélenchon et nettement par David Lisnard. Dans La Tribune Dimanche, il écarte toute « inimitié personnelle » envers le maire de Cannes, mais cite de « nombreuses » différences politiques et exige « une totale étanchéité avec l’extrême droite ».",
+            "Il tiendra un meeting à Arras le 14 janvier."
+          ],
+          "enjeu": "À quatre mois du premier tour, la bataille pour la place de premier candidat de la droite et du centre se joue entre une ligne de continuité gestionnaire et une promesse de rupture libérale. La question des alliances avec l’extrême droite devient la principale ligne de partage entre les deux hommes.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos les candidats de la droite et du centre, accusés de porter le même programme de recul social, notamment sur le temps de travail et les services publics.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Édouard Philippe comme le continuateur de la politique d’Emmanuel Macron et combat en particulier la remise en cause des 35 heures.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la fin des 35 heures et le programme économique de la droite, tout en insistant sur la nécessité d’un front républicain face à l’extrême droite.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement aux candidats de droite et du centre de reléguer l’écologie au second plan et critique la remise en cause des normes environnementales européennes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gérald Darmanin (Renaissance), ministre de la Justice, soutient Édouard Philippe et l’accompagnait dans le Nord, sans prendre la parole lors de la réunion publique ; Gabriel Attal maintient pour sa part sa propre candidature.",
+              "src": "AFP, 19 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) accuse David Lisnard de vouloir donner le « pouvoir » à « l’argent ».",
+              "src": "AFP, 19 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) veut « conserver l’essentiel » du modèle français et exige pour son camp « une totale étanchéité avec l’extrême droite », en citant de « nombreuses » différences avec David Lisnard.",
+              "src": "La Tribune Dimanche et AFP, 19-20 décembre 2026"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une ligne de fermeté régalienne et de baisse des dépenses publiques, et a plaidé pour une primaire afin de départager les candidats de la droite et du centre.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement les candidats de la droite et du centre comme des héritiers du macronisme et se pose en seule alternative, en rejetant le cordon sanitaire qu’ils lui opposent.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le refus d’une union des droites et plaide pour une alliance de tous les électeurs de droite, des modérés jusqu’à la droite nationale.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "AFP via Orange – Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans « renverser la table »",
+              "u": "https://actu.orange.fr/france/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-quot-renverser-la-table-quot-CNT000002uhZn5.html"
+            },
+            {
+              "t": "Sud Radio – Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans « renverser la table »",
+              "u": "https://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table"
+            },
+            {
+              "t": "Arab News en français (AFP) – Présidentielle : Édouard Philippe, l’imprévu Lisnard et la nouvelle guerre des droites",
+              "u": "https://www.arabnews.fr/france/pr%C3%A9sidentielle-%C3%A9douard-philippe-limpr%C3%A9vu-lisnard-et-la-nouvelle-guerre-des-droites-3000719"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-dates-presidentielle",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Dates de la présidentielle : décision attendue avant Noël, Mélenchon dénonce un risque de « chaos »",
+          "chapo": "Le gouvernement doit dire cette semaine s’il avance le scrutin d’une semaine, aux 11 et 25 avril. La droite, le centre et le RN y sont favorables, la gauche s’y oppose.",
+          "faits": [
+            "Le calendrier actuel prévoit un premier tour le 18 avril et un second le 2 mai 2027. Le ministre de l’Intérieur Laurent Nuñez a consulté une vingtaine de représentants de partis le 15 décembre et promis de trancher avant Noël.",
+            "L’option envisagée consiste à voter les 11 et 25 avril, pour éviter que le second tour tombe au lendemain des défilés du 1er-Mai et que les territoires d’outre-mer, qui votent la veille, se prononcent un jour férié. La Constitution impose un premier tour entre 20 et 35 jours avant la fin du mandat d’Emmanuel Macron, le 13 mai, ce qui ne laisse que le 11 ou le 18 avril.",
+            "Selon Europe 1, le RN, LR, Horizons, Renaissance et Nouvelle Énergie sont favorables au changement ; la gauche demande le maintien des dates prévues.",
+            "En meeting en Guadeloupe jeudi, Jean-Luc Mélenchon a jugé que l’élection était « menacée de chaos », en pointant aussi la décision de la Cour de cassation sur Marine Le Pen, attendue début avril après l’audience du 4 mars."
+          ],
+          "enjeu": "Avancer le vote raccourcit d’une semaine une campagne déjà bousculée et oblige les équipes à revoir leur logistique. Le choix de la date devient lui-même un sujet de campagne, chaque camp soupçonnant l’autre d’arrière-pensées.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant se méfie habituellement des changements de règles décidés par l’exécutif à l’approche d’un scrutin et met en avant le 1er-Mai comme journée de mobilisation des travailleurs, qui ne doit pas être présentée comme une menace.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) s’oppose au changement de dates : « Quand est-ce qu’on vote ? On ne sait pas », « Nous sommes menacés de chaos et ce n’est pas du tout le bon moment ».",
+              "src": "AFP, 18 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement que le calendrier électoral soit fixé tôt et de manière consensuelle, afin d’assurer l’égalité entre les candidats et la sincérité du scrutin.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant, allié à LFI pour la présidentielle, rejoint habituellement la gauche dans la défense de règles électorales stables et critique les décisions prises tardivement par l’exécutif.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Les représentants de Renaissance consultés place Beauvau se sont prononcés pour un scrutin les 11 et 25 avril, selon le compte rendu de la réunion.",
+              "src": "Europe 1, 16 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un calendrier électoral qui garantisse une participation maximale et une campagne apaisée, en recherchant le consensus entre les partis.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Les représentants d’Horizons, le parti d’Édouard Philippe, figurent parmi les formations favorables au vote les 11 et 25 avril.",
+              "src": "Europe 1, 16 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Les Républicains, dont le candidat est Bruno Retailleau, soutiennent l’avancement du scrutin aux 11 et 25 avril.",
+              "src": "Europe 1, 16 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Le Rassemblement national fait partie des partis qui se sont dits favorables à un scrutin les 11 et 25 avril lors de la consultation organisée par Laurent Nuñez.",
+              "src": "Europe 1, 16 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les manœuvres prêtées au pouvoir sur les règles électorales et réclame avant tout que tous les candidats puissent se présenter dans des conditions égales.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Europe 1 – Présidentielle 2027 : vers un avancement des dates du scrutin aux 11 et 25 avril ?",
+              "u": "https://www.europe1.fr/politique/presidentielle-2027-vers-un-avancement-des-dates-du-scrutin-aux-11-et-25-avril-le-ministre-de-linterieur-tranchera-avant-noel-1259396"
+            },
+            {
+              "t": "AFP via Boursorama – En meeting en Guadeloupe, Mélenchon s’inquiète de la bonne tenue de la présidentielle",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-en-guadeloupe-melenchon-s-inquiete-de-la-bonne-tenue-de-la-presidentielle-6cad5787b46b1a0d07b60390305aacb1"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-ukraine-treves-abou-dhabi",
+          "rubrique": "International",
+          "titre": "Ukraine : trois trêves des fêtes confirmées, Zelensky vise de nouveaux pourparlers à Abou Dhabi après le Nouvel An",
+          "chapo": "Après un échange de 1 002 prisonniers de chaque côté, Kiev espère transformer les pauses de Noël et du Nouvel An en cessez-le-feu durable. Les Européens réclament un arrêt complet des combats.",
+          "faits": [
+            "Selon le ministère russe de la Défense, trois trêves sont prévues : du 24 au 26 décembre pour le Noël catholique, du 31 décembre au 2 janvier pour le Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe.",
+            "Un échange de prisonniers sur deux jours, portant sur 1 002 personnes de chaque côté, vient de s’achever ; il avait été convenu lors des pourparlers d’Abou Dhabi des 10 et 11 novembre, et Kiev en attend un nouveau pendant les trêves.",
+            "Vendredi, Volodymyr Zelensky a jugé possible un nouveau cycle de négociations sous médiation américaine à Abou Dhabi après les fêtes, et souhaite prolonger la pause au-delà du 8 janvier, y compris en mer Noire.",
+            "Réunis le 16 décembre, les dirigeants européens ont appelé la Russie à un cessez-le-feu complet et inconditionnel et salué l’adoption d’un 22e paquet de sanctions."
+          ],
+          "enjeu": "Ces pauses coordonnées offrent une fenêtre diplomatique, mais rien ne garantit qu’elles déboucheront sur un arrêt durable des combats. Pour Paris, qui pilote avec Londres la coalition des volontaires, la question des garanties de sécurité redevient centrale si un accord se dessine.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une guerre entre puissances dont les peuples paient le prix, s’oppose aux livraisons d’armes et au réarmement, et appelle à la paix par la mobilisation des travailleurs des deux pays.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un cessez-le-feu rapide et une solution négociée sous l’égide de l’ONU, tout en condamnant l’agression russe et en refusant toute escalade.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement fermement l’Ukraine, demande que toute paix respecte sa souveraineté et défend le renforcement des sanctions et de l’aide militaire européenne.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine face à l’agression russe, réclame des sanctions renforcées sur l’énergie et la flotte fantôme russes et des garanties de sécurité solides.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une paix « juste et durable » qui ne récompense pas l’agression, des garanties de sécurité portées par la coalition des volontaires et le maintien de la pression sur Moscou.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine et une Europe de la défense plus forte, en insistant sur l’unité des Européens dans toute négociation avec la Russie.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien militaire durable à l’Ukraine et une hausse de l’effort de défense européen, en mettant en garde contre un accord conclu sans les Européens.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine et la souveraineté des États, tout en appelant à une diplomatie réaliste et à des garanties pour la sécurité de l’Europe.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à un cessez-le-feu et à des négociations, se montre réservé sur l’envoi de troupes françaises et l’adhésion rapide de l’Ukraine à l’Union européenne.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant prône habituellement une solution négociée rapide, s’oppose à toute implication militaire française et critique le coût pour la France de l’aide à l’Ukraine.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Anadolu – Zelenskyy says new round of Ukraine peace talks in Abu Dhabi possible after New Year",
+              "u": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year/4164141"
+            },
+            {
+              "t": "franceinfo – Guerre en Ukraine : l’armée russe confirme trois périodes de cessez-le-feu pendant les fêtes de fin d’année",
+              "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-l-armee-russe-confirme-trois-periodes-de-cessez-le-feu-pendant-les-fetes-de-fin-d-annee_8328846.html"
+            },
+            {
+              "t": "Conseil européen – Conclusions du 16 décembre 2026",
+              "u": "https://www.consilium.europa.eu/media/pfmelf4j/european-council-2026-12-16-en.pdf"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "TikTok condamné à 1,91 milliard d’euros d’amende par Bruxelles",
+          "texte": "La Commission européenne a infligé à TikTok la plus lourde amende prononcée à ce jour au titre du règlement sur les services numériques, pour la « conception addictive » de l’application (défilement infini, lecture automatique, notifications). Le réseau social doit présenter un plan d’action d’ici fin mai 2027 et annonce faire appel.",
+          "src": {
+            "t": "Ouest-France – TikTok écope d’une amende européenne record de 1,91 milliard d’euros",
+            "u": "https://www.ouest-france.fr/high-tech/tiktok/tiktok-ecope-dune-amende-europeenne-record-de-1-91-milliard-deuros-pour-sa-conception-addictive-le-reseau-social-annonce-faire-appel-c3f0a804-fa0b-11f1-bc35-f5b0b2963f67"
+          }
+        },
+        {
+          "titre": "Le commerce pénalisé par la journée du 19 décembre",
+          "texte": "Le dernier samedi avant Noël a été marqué par des centres-villes désertés à Lyon ou à Paris. Le président du syndicat de l’hôtellerie d’Île-de-France évoque des réservations en baisse de 30 %, et les petits commerçants rappellent qu’ils ne sont indemnisés qu’en cas de dégradations ou de pillages, pas pour la perte de clientèle.",
+          "src": {
+            "t": "Infodujour – 19 décembre : 73 000 manifestants dans la rue, le commerce paralysé",
+            "u": "https://infodujour.fr/politique/etat/88693-19-decembre-autant-de-policiers-que-de-manifestants"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Lun. 21 déc.",
+          "t": "Fin du délai de saisine du Conseil constitutionnel sur les budgets 2027"
+        },
+        {
+          "d": "Avant Noël",
+          "t": "Décision du gouvernement sur les dates de la présidentielle (18 avril ou 11 avril)"
+        },
+        {
+          "d": "Jeu. 24 déc.",
+          "t": "Début de la trêve de Noël en Ukraine (jusqu’au 26 décembre)"
+        },
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Trêve du Nouvel An en Ukraine (jusqu’au 2 janvier)"
+        },
+        {
+          "d": "Mer. 13 janv.",
+          "t": "Retour du projet de loi logement au Sénat"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Jeu. 4 mars",
+          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "label": "Samedi 19 décembre 2026",
@@ -3062,582 +3513,6 @@
         {
           "d": "Jeu. 17 déc.",
           "t": "Fin du procès Bolloré ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
-        },
-        {
-          "d": "Ven. 18 déc.",
-          "t": "Adoption définitive des budgets visée par le gouvernement"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "label": "Dimanche 13 décembre 2026",
-      "maj": "Mise à jour à 6 h 29",
-      "intro": "Roland Lescure détaille les 4 milliards d’économies supplémentaires, avant l’examen lundi des motions de censure. Emmanuel Macron achève sa tournée aux Antilles, où Jean-Luc Mélenchon fait campagne, pendant que Marine Le Pen est à Mayotte. Les écologistes rendent ce matin leur verdict sur l’accord avec LFI, David Lisnard réunit ses soutiens à Lyon, et la marche contre CNews a rassemblé plusieurs milliers de personnes. Trois ministères ont été visés par des cyberattaques, et le G20 s’ouvre lundi à Miami, sans l’Ukraine.",
-      "stories": [
-        {
-          "id": "2026-12-13-budget-lescure-4-milliards",
-          "rubrique": "Budget",
-          "titre": "Budget : Roland Lescure détaille les 4 milliards d’économies supplémentaires, la censure examinée lundi",
-          "chapo": "L’État et ses opérateurs porteront plus de la moitié de l’effort annoncé cette semaine, avec près de 4 800 suppressions de postes. Lundi, les députés examinent les motions de censure de la gauche, que le RN ne devrait pas voter.",
-          "faits": [
-            "Dans un entretien au Parisien publié samedi, le ministre de l’Économie Roland Lescure indique que « plus de la moitié de l’effort de 4 milliards reposera sur l’État et ses opérateurs », ce qui porte l’effort sur les dépenses de l’État à 11 milliards d’euros, selon l’AFP.",
-            "Le gouvernement prévoit de supprimer 1 800 postes dans l’administration centrale et 3 000 chez les opérateurs de l’État, contre 800 et 1 200 dans le plan initial d’octobre. Tous les ministères sont concernés, sauf l’Enseignement supérieur, l’Éducation nationale et l’Agriculture.",
-            "Côté recettes, l’impôt sur les bénéfices des grandes entreprises rapporterait 700 millions d’euros de plus, et la révision de contrats dans les énergies renouvelables doit dégager 1 milliard. Le plafonnement à 1 000 euros (contre 4 439) de l’abattement de 10 % des retraités est maintenu ; selon le ministre, « aucun des 660 000 retraités concernés ne rentrera dans l’impôt », pour un coût de 100 millions d’euros.",
-            "Les motions de censure déposées après les 49.3 sur les recettes du budget de l’État et sur la seconde partie du budget de la Sécu sont examinées lundi 14 décembre. Si elles sont rejetées, deux nouveaux 49.3 sont attendus sur les dépenses ; le gouvernement vise une adoption définitive le 18 décembre, pour un déficit de 5 % du PIB en 2027."
-          ],
-          "enjeu": "Le gouvernement mise sur l’abstention du RN pour faire passer ses deux budgets avant Noël. Le choix de faire porter l’effort sur les effectifs de l’État ouvre un nouveau front avec les syndicats de fonctionnaires et une partie de la gauche, tandis que la droite réclame davantage d’économies.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les budgets d’austérité, les suppressions de postes dans les services publics et les concessions faites aux entreprises, et appelle à la mobilisation des salariés plutôt qu’aux motions parlementaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI), président de la commission des Finances, a annoncé une motion de censure et estime que ces budgets « ne font qu’aggraver la situation », avec plus de coupes et plus de récession.",
-              "src": "MoneyVox, 11 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "La députée Estelle Mercier (PS) dénonce un « passage en force » du gouvernement, qui compte selon elle sur la « clémence » du Rassemblement national pour faire adopter le budget.",
-              "src": "MoneyVox, 11 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement des budgets jugés injustes et défavorables à la transition écologique, et réclame davantage de recettes sur les plus hauts patrimoines plutôt que des coupes dans les services publics.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le député Denis Masséglia (Renaissance) défend l’adoption du texte en estimant qu’un budget imparfait vaut mieux que pas de budget du tout.",
-              "src": "MoneyVox, 11 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le gouvernement sur le budget, insiste sur la réduction du déficit et plaide pour une contribution plus juste des plus hauts revenus.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’adoption du budget, défend une baisse plus marquée des dépenses publiques et met en garde contre les hausses d’impôts.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Le député Nicolas Ray (LR) juge que le budget aurait nécessité « plus d’économies », mais indique que son groupe le soutient.",
-              "src": "MoneyVox, 11 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jean-Philippe Tanguy (RN) revendique des « avancées », dont la réindexation des pensions, et demande au gouvernement d’« annuler » la mesure sur l’abattement des retraités, sans évoquer la censure.",
-              "src": "MoneyVox, 11 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies massives sur l’immigration, l’aide au développement et la bureaucratie, et rejette toute hausse d’impôts.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Budget 2027 : le gouvernement souhaite supprimer environ 4 800 postes dans l’administration centrale et les opérateurs de l’État",
-              "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-gouvernement-souhaite-supprimer-environ-4-800-postes-dans-ladministration-centrale-et-les-operateurs-de-letat-22cbaa98-f662-11f1-a42a-9e0dd52ecb90"
-            },
-            {
-              "t": "Boursorama (AFP) – Budget : l’État et ses opérateurs à nouveau à contribution, détaille Lescure",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/budget-l-etat-et-ses-operateurs-a-nouveau-a-contribution-detaille-lescure-6cfa47b781bf092f30bc78b544abd5a9"
-            },
-            {
-              "t": "MoneyVox – Budget 2027 : Lecornu dégaine un 49.3 sur la partie recettes du PLF, au cœur d’un bras de fer avec le RN",
-              "u": "https://www.moneyvox.fr/impot/actualites/111687/budget-2027-lecornu-degaine-un-493-sur-la-partie-recettes-du-plf-au-coeur-un-bras-de-fer-avec-le-rn"
-            },
-            {
-              "t": "La Libre (AFP) – « Plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros reposera sur l’État",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-reposera-sur-letat-WVFXDJZWEVHIVJ4AJM3NBXYULE/"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWJhNzcyMjAxZDYxZDA4YzNjOWE3NzgxZTVkYmIzODE?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b3ba4ced8c2e9883b7b8afa87dbd012264d616a6afd7e479ef621dcfdb1bfb66",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-13-outre-mer-macron-melenchon-le-pen",
-          "rubrique": "Outre-mer",
-          "titre": "Antilles et Mayotte : Macron dresse son bilan, Mélenchon et Le Pen y font campagne",
-          "chapo": "Emmanuel Macron achève ce dimanche à Saint-Martin une tournée de trois jours aux Antilles, marquée par un mea culpa et des annonces sur le narcotrafic et l’eau. Jean-Luc Mélenchon est en Martinique, Marine Le Pen à Mayotte.",
-          "faits": [
-            "En Martinique vendredi, Emmanuel Macron, qui n’était pas revenu aux Antilles depuis huit ans, a reconnu des résultats « pas à la hauteur », notamment sur les sargasses et l’eau en Guadeloupe. Contre le narcotrafic, il a annoncé une brigade nautique de la police aux frontières au port de Martinique, des radars au sud de la Guadeloupe et de nouveaux scanners dans les grands ports, après la saisie le 3 décembre de 7 tonnes de cocaïne en haute mer par la Marine nationale.",
-            "Samedi en Guadeloupe, il a inauguré le nouveau CHU des Abymes (716 millions d’euros financés par l’État) et confirmé 20 millions d’euros pour la régie de l’eau créée au 1er janvier. Il s’est dit favorable à une opération d’intérêt national sur les réseaux d’eau, à finaliser lors d’une réunion à l’Élysée le 15 janvier.",
-            "Jean-Luc Mélenchon (LFI), arrivé vendredi en Martinique, tient un meeting ce dimanche au Robert puis une réunion publique jeudi à Capesterre-Belle-Eau (Guadeloupe). En 2022, il avait obtenu au premier tour 53 % en Martinique et 56 % en Guadeloupe.",
-            "Marine Le Pen (RN) est arrivée samedi à Mayotte, où elle avait réalisé en 2022 son meilleur score du premier tour (43 %). Elle y a mis l’accent sur l’immigration en provenance des Comores, qu’elle décrit comme « une forme d’accaparement du territoire par le nombre », et doit visiter l’hôpital ce dimanche avant une réunion publique."
-          ],
-          "enjeu": "À quatre mois de la présidentielle, les outre-mer, où Jean-Luc Mélenchon et Marine Le Pen ont réalisé leurs meilleurs scores en 2022, deviennent un terrain de campagne. Pour le chef de l’État, la tournée sert de bilan sur l’eau, la vie chère et la sécurité, des dossiers que ses successeurs devront reprendre.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la vie chère, l’héritage colonial et le scandale du chlordécone, et soutient les mouvements sociaux et syndicaux locaux plutôt que les annonces gouvernementales.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) a souhaité à Emmanuel Macron « bonne chance pour sa tournée d’excuses » et décrit les Antilles comme « une sorte de loupe » de la situation de l’Hexagone ; LFI réclame l’indemnisation de toutes les victimes du chlordécone.",
-              "src": "AFP via La Libre, 12 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un rattrapage des investissements publics outre-mer, notamment dans l’eau et la santé, et des évolutions institutionnelles négociées avec les élus locaux.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant les dégâts du chlordécone, l’adaptation aux sargasses et au changement climatique, et réclame des investissements massifs dans les réseaux d’eau.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le bilan de l’exécutif outre-mer, en mettant en avant les investissements de l’État comme le nouveau CHU de Guadeloupe et le renforcement de la lutte contre le narcotrafic.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’action de l’exécutif outre-mer et plaide pour une plus grande différenciation des politiques publiques selon les territoires.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une réponse ferme contre le narcotrafic et une meilleure efficacité des investissements de l’État dans les territoires ultramarins.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un renforcement des moyens régaliens outre-mer, une lutte accrue contre l’immigration irrégulière à Mayotte et une remise en cause du droit du sol dans ce département.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) accuse Jean-Luc Mélenchon de vouloir « larguer » les outre-mer et d’« organiser le largage » de Mayotte, en ajoutant : « Sa position est claire, la mienne est exactement à l’inverse ». Elle appelle à « élever la voix » face au gouvernement comorien.",
-              "src": "AFP via La Libre, 12 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement la suppression du droit du sol à Mayotte, l’arrêt de l’immigration en provenance des Comores et des sanctions contre les pays qui refusent de reprendre leurs ressortissants.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Outremers360 – En Guadeloupe, Emmanuel Macron annonce 20 millions d’euros pour la régie de l’eau et inaugure le nouveau CHU",
-              "u": "https://outremers360.com/bassin-atlantique-appli/en-guadeloupe-emmanuel-macron-annonce-20-millions-deuros-pour-la-regie-de-leau-pour-securiser-a-long-terme-les-problematiques-de-leau-et-inaugure-le-nouveau-chu"
-            },
-            {
-              "t": "Boursorama (AFP) – « Nous l’emporterons » : Macron annonce de nouveaux moyens contre le narcotrafic aux Antilles",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-cb6bd17cf2cb0e0da442d2f71423deec"
-            },
-            {
-              "t": "La Libre (AFP) – Depuis Mayotte, Le Pen joue sa carte immigration et le match à distance avec Mélenchon",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/depuis-mayotte-le-pen-joue-sa-carte-immigration-et-le-match-a-distance-avec-melenchon-SHVBBPSC3RAF5BP2JSGEBQXUVE/"
-            },
-            {
-              "t": "La Libre (AFP) – Présidentielle : Mélenchon est arrivé en Martinique pour lancer son étape antillaise",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/"
-            },
-            {
-              "t": "Sud Radio (AFP) – Sept tonnes de cocaïne saisies dans l’Atlantique, « coup majeur porté aux narcotrafiquants » selon Macron",
-              "u": "https://www.sudradio.fr/societe/sept-tonnes-de-cocaine-saisies-dans-latlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron"
-            }
-          ],
-          "image": {
-            "u": "https://odm360-public-files.s3-eu-west-1.amazonaws.com/wp-media/uploads/thumbnails/2026/12/1200/thumb_1200x630-UNE-OM360-Dec2026-16-6b1d9f9fe09e3.jpeg",
-            "credit": "Outremers360",
-            "alt": "Illustration de l'article de Outremers360"
-          }
-        },
-        {
-          "id": "2026-12-13-ecologistes-verdict-lisnard-lyon",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Les écologistes rendent leur verdict sur l’accord avec LFI, David Lisnard réunit ses soutiens à Lyon",
-          "chapo": "Le résultat du vote des adhérents écologistes sur le ralliement à Jean-Luc Mélenchon est attendu ce dimanche à 10 h. Le même jour, David Lisnard tient à Lyon le premier grand meeting de sa campagne.",
-          "faits": [
-            "Un peu plus de 12 000 adhérents des Écologistes étaient appelés à voter de jeudi 9 h à dimanche 9 h sur l’accord avec LFI, qui prévoit le retrait de Marine Tondelier, créditée de 1 à 2 % des intentions de vote, au profit de Jean-Luc Mélenchon, environ 18 %. Le résultat sera annoncé lors d’une conférence de presse à 10 h.",
-            "L’accord prévoit 95 circonscriptions pour les écologistes aux législatives et leur participation au gouvernement en cas de victoire. L’ancien maire de Grenoble Éric Piolle a voté pour ; la députée Dominique Voynet et Léa Balage El Mariky, directrice de campagne de Marine Tondelier, ont voté contre, selon l’AFP.",
-            "David Lisnard (Nouvelle Énergie) attend plus de 12 000 personnes à Lyon, autant que Raphaël Glucksmann à Paris une semaine plus tôt. Son parti revendique près de 200 000 adhérents et plus de 1 000 maires et parlementaires, et le candidat a reçu le soutien du député Nicolas Metzdorf et de l’ancien ministre Guillaume Kasbarian.",
-            "Sur France 2, il a proposé de réduire la dépense publique de 200 milliards d’euros sur le quinquennat, en affirmant : « soit on redresse les comptes publics, soit on ne versera plus les retraites »."
-          ],
-          "enjeu": "Un « oui » des adhérents écologistes réduirait le nombre de candidats à gauche et conforterait Jean-Luc Mélenchon, mais un vote serré fragiliserait Marine Tondelier. À droite, David Lisnard cherche à s’imposer comme l’alternative au duel annoncé entre Marine Le Pen et Jean-Luc Mélenchon, au détriment de Bruno Retailleau.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement les alliances électorales avec des partis qu’il juge réformistes et présente ses propres candidats, tout en combattant les programmes de baisse des dépenses sociales.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’union autour de son candidat sur la base de son programme et présente l’accord avec les écologistes comme un élargissement de sa coalition.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) a critiqué la « période d’essai » pour certains naturalisés évoquée par David Lisnard, en répliquant qu’« il n’y a pas de Français en période d’essai ».",
-              "src": "Ouest-France, 11 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) assure que l’accord « ne renie en rien nos combats écologistes, ni sur l’Europe, ni sur l’Ukraine », reconnaît un choix qui « n’était pas facile » et prévient que si les adhérents votent contre, « alors on ne la fera pas ».",
-              "src": "AFP via La Libre, 13 décembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement le duel annoncé entre Marine Le Pen et Jean-Luc Mélenchon comme un danger et appelle à rassembler les électeurs du centre, alors que certains de ses anciens responsables rejoignent David Lisnard.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un candidat central capable d’éviter un second tour entre les deux extrêmes et met en garde contre les programmes de rupture budgétaire.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une forte réduction de la dépense publique et la recherche d’une candidature commune du centre et de la droite pour 2027.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une baisse importante de la dépense publique et une ligne ferme sur l’immigration, et voit dans la candidature de David Lisnard une concurrence directe pour son propre candidat.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) a ironisé sur David Lisnard : « Le système croit avoir trouvé son nouveau Macron ». Le RN a aussi vivement critiqué sa phrase sur les retraites.",
-              "src": "AFP via La Libre, 13 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’alliance entre écologistes et insoumis et appelle à l’union des droites sur une ligne centrée sur l’immigration et l’identité.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio (AFP) – Coalition Mélenchon-écologistes : les militants tranchent",
-              "u": "https://www.sudradio.fr/societe/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente"
-            },
-            {
-              "t": "Ouest-France – Présidentielle 2027 : « Il n’y a pas de Français en période d’essai », réplique Raphaël Glucksmann à David Lisnard",
-              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-il-ny-a-pas-de-francais-en-periode-dessai-replique-raphael-glucksmann-a-david-lisnard-62c009a0-f568-11f1-b219-3f5f3696a494"
-            },
-            {
-              "t": "La Libre (AFP) – Présidentielle : après « L’Heure de vérité », Lisnard compte ses troupes à Lyon",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/"
-            },
-            {
-              "t": "La Libre (AFP) – Pour ou contre un ralliement à Mélenchon ? Les Écologistes dans l’attente",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/pour-ou-contre-un-ralliement-a-melenchon-les-ecologistes-dans-lattente-TDWORTOGWNGATFT524TT6IWGAM/"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/fe20f2cc64163a494c6ea193ce735d020c056692.jpg",
-            "credit": "Sud Radio (AFP)",
-            "alt": "Illustration de l'article de Sud Radio (AFP)"
-          }
-        },
-        {
-          "id": "2026-12-13-marche-cnews",
-          "rubrique": "Société",
-          "titre": "Plusieurs milliers de manifestants contre CNews, tensions près du siège de la chaîne",
-          "chapo": "À l’appel d’une coalition d’environ 90 organisations, des cortèges ont défilé samedi à Paris et dans plusieurs villes pour demander le retrait de la fréquence de CNews. La chaîne rejette les accusations.",
-          "faits": [
-            "À Paris, le cortège est parti des Invalides vers le quartier de Javel, où se trouvent les locaux de CNews ; il a réuni entre 3 000 et 4 000 personnes selon les organisateurs, cités par le JDD. Une source policière attendait 2 000 à 4 000 participants. Plusieurs centaines de personnes ont aussi défilé à Marseille, et des rassemblements étaient prévus à Lyon, Nice, Nancy, Aurillac et Aubenas.",
-            "Selon le JDD, des poubelles ont été incendiées rue Frémicourt et les forces de l’ordre ont demandé aux manifestants de se disperser pour laisser intervenir les pompiers ; une partie du cortège a tenu un sit-in face à un barrage policier près des locaux de la chaîne.",
-            "La coalition « CMort » réunit notamment NousToutes, Attac, Les Soulèvements de la Terre et des sections de SUD et de la CGT. Reporters sans frontières a demandé à l’Arcom de suspendre CNews pendant un mois ; depuis 2017, le régulateur a adressé à la chaîne 12 mises en demeure et 11 sanctions financières, pour un total de 830 000 euros, selon l’AFP.",
-            "CNews conteste que ses programmes alimentent la haine et indique être en lien avec la préfecture de police pour protéger ses salariés et ses locaux. Une pétition pour l’arrêt de la chaîne a dépassé un million de signatures sur le site de l’Assemblée."
-          ],
-          "enjeu": "Le débat oppose les défenseurs d’un contrôle plus strict du pluralisme sur les chaînes de la TNT et ceux qui y voient une atteinte à la liberté de la presse. La décision appartient à l’Arcom, alors que Vincent Bolloré est jugé à Paris jusqu’au 17 décembre dans une affaire de corruption au Togo.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les mobilisations contre les médias du groupe Bolloré, qu’il accuse de diffuser des idées d’extrême droite, et réclame la fin de la concentration des médias entre les mains de grands patrons.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant soutient la pétition pour l’arrêt de CNews, qu’il accuse de manquements répétés au pluralisme, et réclame une loi contre la concentration des médias.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement un renforcement des pouvoirs de l’Arcom et des règles anticoncentration, et a soutenu la demande de débat en séance sur la pétition visant CNews.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la ligne éditoriale de CNews et la concentration des médias, et appelle l’Arcom à faire respecter les obligations de pluralisme.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le rôle de régulateur de l’Arcom et l’indépendance des rédactions, tout en refusant que le Parlement décide de l’avenir d’une chaîne.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un renforcement de l’indépendance des rédactions et de la régulation, sans fermeture de chaîne décidée sous la pression politique.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté de la presse et le rôle de l’Arcom, et se montre réservé face aux appels à fermer une chaîne.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) avait salué le refus de débattre de la pétition à l’Assemblée en affirmant que « la liberté de la presse ne se défend pas à la carte », quelles que soient les opinions des médias.",
-              "src": "Le JDD, 11 novembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) avait parlé d’une « petite victoire de la démocratie et de la liberté » face à une « délirante pétition d’extrême gauche appelant à la censure de CNews ».",
-              "src": "Le JDD, 11 novembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement CNews, qu’il présente comme une chaîne pluraliste, et dénonce les appels à sa fermeture comme une atteinte à la liberté d’expression.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Le JDD – Slogans hostiles, feux de poubelles : des milliers de manifestants défilent à Paris pour réclamer la fermeture de CNews",
-              "u": "https://www.lejdd.fr/Societe/slogans-hostiles-feux-de-poubelles-des-milliers-de-manifestants-defilent-a-paris-pour-reclamer-la-fermeture-de-cnews-191193"
-            },
-            {
-              "t": "Le JDD – Appel à fermer CNews : la droite salue le rejet de la pétition à l’Assemblée",
-              "u": "https://www.lejdd.fr/politique/lextreme-gauche-ne-sera-jamais-larbitre-des-opinions-de-retailleau-a-bardella-la-droite-salue-le-rejet-de-la-petition-anti-cnews-a-lassemblee-188376"
-            },
-            {
-              "t": "La Libre (AFP) – « Pas de fréquence pour la haine » : plusieurs milliers de manifestants contre CNews",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/manifestations-pour-debrancher-cnews-dans-plusieurs-villes-de-france-samedi-ISEPEAGPNFD4THKMJHU7JKYSRQ/"
-            }
-          ],
-          "image": {
-            "u": "https://static.lejdd.fr/lmnr/var/jdd/public/media/image/2026/11/11/11/sipa_01313113_000009.jpg?VersionId=aM1o7YCe9tSh5y3CPVflYmrBg_RarueO",
-            "credit": "Le JDD",
-            "alt": "Illustration de l'article de Le JDD"
-          }
-        },
-        {
-          "id": "2026-12-13-cyberattaques-ministeres",
-          "rubrique": "Sécurité",
-          "titre": "Cyberattaques : trois ministères touchés en une semaine, dont la direction du Trésor à Bercy",
-          "chapo": "Les ministères de la Santé et du Travail, puis la direction générale du Trésor, ont reconnu samedi avoir été visés par des intrusions informatiques. Aucun vol de données n’a été identifié à ce stade.",
-          "faits": [
-            "Selon un communiqué de Bercy daté du 11 décembre et rendu public samedi, des attaquants ont exploité dans la nuit du 9 au 10 décembre « une récente faille critique » liée à un logiciel de Microsoft, non précisé, pour pénétrer le système d’information de la direction générale du Trésor. Plusieurs services ont été coupés « de manière préventive pour la durée des investigations ».",
-            "Le cabinet de Roland Lescure assure qu’« à ce stade, on n’a pas identifié de vols de données » et que l’attaque ne peut pas se propager à tout Bercy. La direction du Trésor gère notamment la trésorerie et la dette de l’État, via l’Agence France Trésor.",
-            "Les ministères de la Santé et du Travail ont détecté le dimanche 6 décembre une attaque contre une plateforme d’hébergement utilisée par certaines applications. Une cellule de crise a été activée avec l’appui de l’Anssi ; les services essentiels restent opérationnels et aucune revendication de vol n’a été faite. Aucun lien entre les deux attaques n’a été établi.",
-            "Jeudi, la Cnil a mis en demeure la DGFiP pour « de nombreux manquements », après deux intrusions survenues cet été dans les systèmes fiscaux ; la DGFiP a confirmé qu’environ 700 000 particuliers et professionnels et environ 200 000 comptes cadastraux avaient été concernés."
-          ],
-          "enjeu": "La succession d’attaques relance la question de la sécurité des systèmes de l’État et de sa dépendance aux logiciels américains. Le gouvernement devra montrer que les mesures annoncées après les fuites de l’été suffisent à protéger les données des contribuables et des assurés.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les suppressions de postes et le recours aux prestataires privés dans la fonction publique, qu’il juge responsables de la fragilité des services de l’État.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour la souveraineté numérique, la sortie des logiciels des grandes entreprises américaines dans l’administration et le recours aux logiciels libres.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement plus de moyens pour l’Anssi et une meilleure transparence du gouvernement envers les citoyens dont les données sont exposées.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les logiciels libres et des solutions européennes, et critique la dépendance de l’administration aux grands groupes numériques américains.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant le renforcement de l’Anssi et la transposition de la directive européenne NIS 2 pour protéger les administrations et les entreprises.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une stratégie européenne de cybersécurité et un cloud souverain pour les données sensibles de l’État.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la cybersécurité comme enjeu de défense nationale et soutient une hausse des moyens consacrés à la protection des systèmes publics.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les failles de l’administration dans la protection des données et réclame des sanctions plus lourdes contre les cybercriminels.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Après les fuites de données fiscales de l’été, le député Guillaume Bigot (RN) avait reproché au gouvernement son « opacité » et demandé pourquoi les contribuables concernés n’avaient pas été alertés plus tôt.",
-              "src": "Assemblée nationale, question écrite publiée le 18 août 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la faiblesse de l’État face aux cyberattaques et réclame une souveraineté numérique nationale.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "L’essentiel (AFP) – Cyberattaques à Bercy : la direction du Trésor visée après le Fisc",
-              "u": "https://www.lessentiel.lu/fr/story/france-piratages-en-serie-a-bercy-apres-le-fisc-la-direction-du-tresor-103684288"
-            },
-            {
-              "t": "Le JDD – Cyberattaque : la direction générale du Trésor à son tour ciblée",
-              "u": "https://www.lejdd.fr/Societe/apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-dune-cyberattaque-191172"
-            },
-            {
-              "t": "Enerzine – Bercy frappé à son tour, le Trésor coupe plusieurs services après une faille Microsoft",
-              "u": "https://www.enerzine.com/cyberattaque-bercy-tresor-faille-microsoft/202439-2026-12"
-            },
-            {
-              "t": "Assemblée nationale – Question n° 17757 : Vol de données à Bercy : opacité gouvernementale et failles de sécurité",
-              "u": "https://questions.assemblee-nationale.fr/q17/17-17757QE.htm"
-            }
-          ],
-          "image": {
-            "u": "https://image.lessentiel.lu/2026/12/12/ab6e67fd-3fa8-45a3-8539-0f32b0e7fc35.avif?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C1024%2C576&s=320c5501e57ad1dc7872d502bb90f417",
-            "credit": "L’essentiel (AFP)",
-            "alt": "Illustration de l'article de L’essentiel (AFP)"
-          }
-        },
-        {
-          "id": "2026-12-13-g20-miami",
-          "rubrique": "International",
-          "titre": "G20 de Miami : les dirigeants chez Trump, sans Zelensky, Poutine attendu en visioconférence",
-          "chapo": "Le sommet s’ouvre lundi dans le golf de Donald Trump à Doral, en Floride. Emmanuel Macron y arrive ce dimanche soir, après avoir demandé en vain que l’Ukraine soit invitée.",
-          "faits": [
-            "Le G20 se tient lundi 14 et mardi 15 décembre au Trump National Doral, près de Miami ; le dîner des dirigeants est prévu lundi soir à Mar-a-Lago. La Maison-Blanche assure que le sommet est organisé « à prix coûtant » dans cette propriété gérée par les fils du président.",
-            "Donald Trump a affirmé samedi que Vladimir Poutine participerait « par Zoom », la Russie étant aussi représentée par Sergueï Lavrov. Volodymyr Zelensky n’est pas invité : « M. Zelensky n’est pas un membre du G20 », a dit le président américain. L’Afrique du Sud a été exclue et le prince héritier saoudien a annulé sa venue.",
-            "Emmanuel Macron avait demandé jeudi que Volodymyr Zelensky soit invité ; un conseiller de l’Élysée a jugé l’absence de l’Ukraine « difficile à comprendre et à accepter », selon le Kyiv Independent. Moscou et Kiev ont donné leur accord à deux courtes trêves de fin d’année et à un échange de prisonniers, dont les dates restent à fixer.",
-            "Washington tempère les attentes : Xi Jinping dînera avec Donald Trump mardi, sans annonce prévue, alors que la trêve commerciale entre les deux pays expire le 10 janvier. Un accord avec le Vietnam doit être signé lundi."
-          ],
-          "enjeu": "Pour la France et les Européens, l’enjeu est d’éviter que les trêves de fin d’année soient négociées sans l’Ukraine. Le sommet teste aussi la place du G20 face à une présidence américaine qui choisit ses invités et ramène l’ordre du jour aux seules questions économiques.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement à la fois l’invasion russe et les grandes puissances réunies au G20, qu’il accuse de défendre les intérêts des multinationales plutôt que ceux des peuples.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une conférence de paix sous l’égide de l’ONU et critique l’alignement des Européens sur Washington, tout en condamnant l’agression russe.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un soutien sans faille à l’Ukraine et refuse toute négociation sur son avenir menée sans les Ukrainiens et les Européens.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine, réclame des sanctions renforcées contre la Russie et critique la diplomatie personnelle de Donald Trump.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la ligne de l’Élysée, qui réclame la présence de l’Ukraine à toute discussion sur un cessez-le-feu et défend le rôle des Européens dans les négociations.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une Europe unie et autonome face aux États-Unis et à la Russie, et un soutien durable à l’Ukraine.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine et une hausse de l’effort de défense européen, et se montre méfiant envers les initiatives de Donald Trump vis-à-vis de Moscou.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine tout en appelant à une diplomatie réaliste, et défend le dialogue avec Washington pour éviter un accord défavorable aux Européens.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant se dit habituellement favorable à une paix négociée rapidement, refuse l’envoi de troupes françaises et critique l’alignement sur les positions de Bruxelles.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une sortie rapide du conflit par la négociation et pour une diplomatie fondée sur les seuls intérêts nationaux français.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Kyiv Independent – Macron calls for Zelensky to be invited to G20 summit in Miami",
-              "u": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/"
-            },
-            {
-              "t": "La Libre (AFP) – Les dirigeants du G20 arrivent à Miami pour un sommet dans le golf privé de Trump",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/les-dirigeants-du-g20-arrivent-a-miami-pour-un-sommet-dans-le-golf-prive-de-trump-VAURV27EE5A7LATZVBKLDSF4JE/"
-            },
-            {
-              "t": "La Libre (AFP) – Washington tempère les attentes avant le G20",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/12/washington-tempere-les-attentes-avant-le-g20-VW6EAU4JWNFY3F2WWFELLK4Q74/"
-            },
-            {
-              "t": "La Libre (Belga) – Trump affirme que Poutine participera au sommet du G20 par visioconférence",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/trump-affirme-que-poutine-participera-au-sommet-du-g20-par-visioconference-Y7OLFYQSYFHJNHNYFGAQ2TPCUQ/"
-            }
-          ],
-          "image": {
-            "u": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2305354130_20261212-105037_20261212-105348.jpg",
-            "credit": "Kyiv Independent",
-            "alt": "Illustration de l'article de Kyiv Independent"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Narcotrafic : 7 tonnes de cocaïne saisies dans l’Atlantique",
-          "texte": "La Marine nationale a intercepté le 3 décembre, en haute mer, un navire de pêche sans pavillon transportant 201 ballots, soit 7 021 kg de cocaïne. C’est la dixième et la plus importante saisie de l’année par les forces armées aux Antilles ; Emmanuel Macron y voit « un coup majeur porté aux narcotrafiquants ».",
-          "src": {
-            "t": "Sud Radio (AFP) – Sept tonnes de cocaïne saisies dans l’Atlantique",
-            "u": "https://www.sudradio.fr/societe/sept-tonnes-de-cocaine-saisies-dans-latlantique-coup-majeur-porte-aux-narcotrafiquants-selon-macron"
-          }
-        },
-        {
-          "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
-          "texte": "Âgée de 19 ans, Shana Mendes a été élue samedi soir Miss France 2027. Elle représentait la région Nord-Pas-de-Calais.",
-          "src": {
-            "t": "La Libre (AFP) – Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
-            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/13/shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027-WLEZQCOLYRBD5BHLVAPE2OYICI/"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Dim. 13 déc.",
-          "t": "Résultat du vote des écologistes sur l’accord avec LFI (10 h) ; meeting de David Lisnard à Lyon ; meeting de Jean-Luc Mélenchon au Robert (Martinique) ; Emmanuel Macron à Saint-Martin ; Marine Le Pen à Mayotte"
-        },
-        {
-          "d": "Lun. 14 déc.",
-          "t": "Motions de censure sur le budget de l’État et la seconde partie du budget de la Sécu à l’Assemblée ; ouverture du G20 à Doral (Floride)"
-        },
-        {
-          "d": "Mar. 15 déc.",
-          "t": "Fin du G20 et dîner entre Donald Trump et Xi Jinping"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Conseil européen et manifestation agricole à Bruxelles ; fin du procès Bolloré ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
         },
         {
           "d": "Ven. 18 déc.",
