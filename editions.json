@@ -88,7 +88,12 @@
               "t": "Journal du Net – Le Sénat examine le projet de loi « casseurs-payeurs »",
               "u": "https://www.journaldunet.com/business/action-publique/1557203-le-senat-examine-le-projet-de-loi-casseurs-payeurs-soutenu-par-le-gouvernement/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://infodujour.fr/wp-content/uploads/2026/12/laurent-nunez-ministre-interieu-capture-BFMTV.jpg",
+            "credit": "Infodujour",
+            "alt": "Illustration de l'article de Infodujour"
+          }
         },
         {
           "id": "2026-12-20-budget-saisines-conseil-constitutionnel",
@@ -167,7 +172,12 @@
               "t": "Les Énergies renouvelables – Budget 2027 adopté : ce qui change pour le photovoltaïque",
               "u": "https://www.les-energies-renouvelables.eu/article/actualites/reglementations/budget-2027-adopte-photovoltaique-s06-s10-2982/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01203115_000006-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-20-philippe-nord-lisnard",
@@ -246,7 +256,12 @@
               "t": "Arab News en français (AFP) – Présidentielle : Édouard Philippe, l’imprévu Lisnard et la nouvelle guerre des droites",
               "u": "https://www.arabnews.fr/france/pr%C3%A9sidentielle-%C3%A9douard-philippe-limpr%C3%A9vu-lisnard-et-la-nouvelle-guerre-des-droites-3000719"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Fafp-news%2F2491d279-c6d4-4c4b-b0af-a6e870286e9d.jpg?format=1200x630&facedetect=1&quality=85",
+            "credit": "AFP via Orange",
+            "alt": "Illustration de l'article de AFP via Orange"
+          }
         },
         {
           "id": "2026-12-20-dates-presidentielle",
@@ -321,7 +336,12 @@
               "t": "AFP via Boursorama – En meeting en Guadeloupe, Mélenchon s’inquiète de la bonne tenue de la présidentielle",
               "u": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-en-guadeloupe-melenchon-s-inquiete-de-la-bonne-tenue-de-la-presidentielle-6cad5787b46b1a0d07b60390305aacb1"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/a/6/7/a67e0e7d61cd89af319db036e7c77f0c-1200x800.jpg",
+            "credit": "AFP via Boursorama",
+            "alt": "Jean-Luc Mélenchon, candidat LFI à la présidentfielle, lors d'un meeting à Capesterre-Belle-Eau, le 17 décembre 2026 en Guadeloupe ( AFP / Carla Bernhardt )"
+          }
         },
         {
           "id": "2026-12-20-ukraine-treves-abou-dhabi",
@@ -400,7 +420,12 @@
               "t": "Conseil européen – Conclusions du 16 décembre 2026",
               "u": "https://www.consilium.europa.eu/media/pfmelf4j/european-council-2026-12-16-en.pdf"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/18/thumbs_b_c_ab38ff3973eaff34bad39b245b4f7d96.jpg",
+            "credit": "Anadolu",
+            "alt": "Zelenskyy says new round of Ukraine peace talks in Abu Dhabi possible after New Year"
+          }
         }
       ],
       "breves": [
