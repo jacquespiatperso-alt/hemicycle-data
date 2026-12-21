@@ -92,7 +92,12 @@
               "t": "BFMTV via Dailymotion – « Il faut prévenir s’il y a des menaces précises », affirme Jean-Philippe Tanguy",
               "u": "https://www.dailymotion.com/video/xc703qe"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWJlODM3MzkyNzA0M2U4YTc3NzI1ZjM3YzE0MTM5ZjI?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ddbf1f3a8f242b7241be937e830f2fd6c1de521b07e5baae431ddb6c0c98e22a",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-21-lyceen-tours-lbd",
@@ -180,7 +185,12 @@
               "t": "Quizz du Berger – LBD et maintien de l’ordre : les positions des candidats 2027",
               "u": "https://www.quizz-du-berger.com/question-politique/maintien-ordre-lbd-manifestations-france"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGIwY2IxY2JiOTM2NTk4ZjE3NmJhOGIwNjYyMjc0NTc?width=1260&height=708&focuspoint=52%2C21&cropresize=1&client_id=bpeditorial&sign=7e7b4e55d8fb7e52fc90de129c42f57a2b1a8e56fae9fd4fe5c02b171a150df9",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-21-sondage-pigasse",
@@ -267,7 +277,12 @@
               "t": "CNews – « Je serai toujours loyale à Éric Zemmour » : Sarah Knafo dément un rapprochement avec David Lisnard",
               "u": "https://www.cnews.fr/france/2026-12-20/je-serai-toujours-loyale-eric-zemmour-sarah-knafo-dement-un-rapprochement-avec"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/60d86366194968680ce6b82a4016a5a6edc199ec5baadd528701f4f6a9e50ddd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Farticle.bfmtv.com%2Fff8dc279fad8982b6fb24e47ee4977bf.jpg",
+            "credit": "Yahoo Actualités",
+            "alt": "Illustration de l'article de Yahoo Actualités"
+          }
         },
         {
           "id": "2026-12-21-grippe-urgences-noel",
@@ -350,7 +365,12 @@
               "t": "Assemblée nationale – Compte rendu de la première séance du mardi 15 décembre 2026",
               "u": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-15-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.pourquoidocteur.fr/media/article/istock-1916792670-1797502542.jpg",
+            "credit": "Pourquoi Docteur",
+            "alt": "Illustration de l'article de Pourquoi Docteur"
+          }
         },
         {
           "id": "2026-12-21-macron-liban-finul",
@@ -433,7 +453,12 @@
               "t": "The Times of Israël – Le Conseil de sécurité adopte une résolution visant à poursuivre le retrait de la Finul",
               "u": "https://fr.timesofisrael.com/le-conseil-de-securite-de-lonu-adopte-une-resolution-visant-a-poursuivre-le-retrait-de-la-finul/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         }
       ],
       "breves": [
@@ -1644,7 +1669,12 @@
               "t": "France 24 – La France a rendu hommage à Ginette Kolinka, « une voix contre l’oubli et le silence »",
               "u": "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmFhZWU0OTNiMDlkODhjZWNmOWE3N2RkNjc2NGUwZmE?width=1260&height=708&focuspoint=50%2C50&cropresize=1&client_id=bpeditorial&sign=2cd8f82a9b4330022af0c5fe0c9b1261033fc5b0f1148ba4d2bb01e9b8c0a414",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-18-bayrou-relaxe-appel",
