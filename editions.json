@@ -93,7 +93,12 @@
               "t": "Politique Matin – Interviews politiques du 21 décembre 2026 : les faits marquants",
               "u": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-12/1404%20OFF%20conseil%20constitutionnel_frame_59.jpeg?itok=sV_2zUtV",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-22-soldes-carburants-commercants",
@@ -172,7 +177,12 @@
               "t": "Capital via Head Topics – Prix du gazole : Lecornu prolonge la baisse des carburants jusqu’à fin février",
               "u": "https://fr.headtopics.com/news/prix-du-gazole-lecornu-prolonge-la-baisse-des-carburants-90940654"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Farticles6medias%2F6f2%2F0a0%2Fb57477b660288bb0c0b9c5dd82%2Fsoldes-980x450.jpg?format=1200x630&facedetect=1&quality=85",
+            "credit": "L’Express via Orange",
+            "alt": "Illustration de l'article de L’Express via Orange"
+          }
         },
         {
           "id": "2026-12-22-projet-attentat-protocole",
@@ -259,7 +269,12 @@
               "t": "Yahoo Actualités – Nihilisme violent, LFI ciblée… Ce que l’on sait de l’attentat déjoué par la DGSI",
               "u": "https://fr.news.yahoo.com/nihilisme-violent-lfi-cibl%C3%A9e-lon-173245573.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2022-04/Bompard%20point%20presse%20QG.jpg?itok=4L6yhGSu",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-22-lisnard-centre-droite",
@@ -346,7 +361,12 @@
               "t": "Politique Matin – Interviews politiques du 21 décembre 2026 : les faits marquants",
               "u": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.21news.be/wp-content/uploads/2026/12/photoglue-1797859866790.png",
+            "credit": "21 News",
+            "alt": "Illustration de l'article de 21 News"
+          }
         },
         {
           "id": "2026-12-22-macron-beyrouth-apres-finul",
@@ -429,7 +449,12 @@
               "t": "Élysée – Déplacement auprès des forces françaises déployées au Liban",
               "u": "https://www.elysee.fr/emmanuel-macron/2026/12/21/deplacement-aupres-des-forces-francaises-deployees-au-liban"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         }
       ],
       "breves": [
