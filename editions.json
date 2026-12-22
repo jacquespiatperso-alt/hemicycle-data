@@ -1,6 +1,502 @@
 {
-  "updated": "2026-12-21T06:30:37+01:00",
+  "updated": "2026-12-22T06:26:10+01:00",
   "editions": [
+    {
+      "date": "2026-12-22",
+      "label": "Mardi 22 décembre 2026",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Le Conseil constitutionnel a jusqu’au 31 décembre pour trancher les recours déposés de tous bords contre les budgets 2027. Sébastien Lecornu prolonge les soldes d’hiver et la baisse des carburants, tandis que le parquet antiterroriste promet de mieux informer les partis menacés. Dans la course à l’Élysée, David Lisnard divise le centre. À l’international, Emmanuel Macron est à Beyrouth pour préparer l’après-Finul.",
+      "stories": [
+        {
+          "id": "2026-12-22-budget-recours-conseil-constitutionnel",
+          "rubrique": "Budget",
+          "titre": "Budgets 2027 : de la gauche à la droite, les recours s’accumulent devant le Conseil constitutionnel",
+          "chapo": "Le délai de saisine a expiré lundi. Insoumis, socialistes, écologistes, communistes, sénateurs LR et centristes, mais aussi 83 députés du socle gouvernemental contestent plusieurs mesures des textes adoptés le 18 décembre. Les Sages doivent rendre leur décision d’ici au 31 décembre.",
+          "faits": [
+            "Les budgets de l’État et de la Sécurité sociale ont été adoptés définitivement le 18 décembre, après un recours au 49.3. Les parlementaires avaient jusqu’à lundi pour saisir le Conseil constitutionnel, qui doit se prononcer d’ici au 31 décembre, selon LCP.",
+            "Les députés insoumis, rejoints par des élus écologistes et du groupe GDR, ont déposé leur recours dès vendredi ; les députés socialistes et les sénateurs LR et centristes ont suivi lundi matin. Un recours de 83 députés, dont Gabriel Attal et des élus LR, MoDem et Horizons, a aussi été déposé lundi, d’après l’AFP.",
+            "Tous contestent le plafonnement à 48 060 euros, dès 2026, de la part des indemnités de licenciement et de rupture conventionnelle exonérée d’impôt sur le revenu, une mesure jugée rétroactive. Sébastien Lecornu avait annoncé vendredi qu’il saisirait lui-même les Sages sur ce point.",
+            "La résiliation anticipée des contrats d’achat d’électricité solaire signés entre 2006 et 2010 est elle aussi visée par tous les recours. Le gouvernement chiffre leur coût à environ 1,8 milliard d’euros par an ; le Sénat s’y était opposé par 341 voix contre 0.",
+            "Côté Sécurité sociale, la gauche demande la censure de la « taxe lapin », qui permettrait aux soignants de faire payer aux patients un rendez-vous manqué ou annulé trop tard. La fiscalité des meublés de tourisme est également contestée."
+          ],
+          "enjeu": "Une censure partielle obligerait le gouvernement à revoir certaines recettes à quelques jours de l’entrée en vigueur des textes. Le fait que des députés du socle gouvernemental attaquent eux-mêmes une mesure de leur propre budget illustre la fragilité de la coalition à quatre mois de la présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement les budgets d’austérité dans leur ensemble et considère que les recours juridiques ne remplacent pas la mobilisation des salariés contre la vie chère.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Les députés de La France insoumise, avec ceux du groupe communiste et ultramarin GDR, ont saisi le Conseil constitutionnel dès vendredi, en contestant notamment la fiscalité des indemnités de licenciement et la « taxe lapin ».",
+              "src": "Sud Ouest via Head Topics, 21 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les députés socialistes ont déposé lundi leur propre recours, qui vise notamment le plafonnement de l’exonération des indemnités de rupture et la « taxe lapin », jugée dissuasive pour les patients modestes.",
+              "src": "AFP via Boursorama, 21 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Les députés écologistes se sont joints au recours des insoumis et contestent en particulier la « taxe lapin » et la résiliation anticipée des anciens contrats solaires.",
+              "src": "AFP via Boursorama, 21 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Agnès Pannier-Runacher (Ensemble pour la République) a déposé deux saisines : « Nous contestons le fait de fiscaliser des ruptures conventionnelles de manière rétroactive », dit-elle, et la fin des contrats solaires, qui touche plus de 220 000 personnes, est « absolument inacceptable ».",
+              "src": "LCP, 21 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Des députés MoDem figurent parmi les 83 signataires du recours mené par Gabriel Attal, qui estime que des salariés n’auraient pas signé de rupture conventionnelle s’ils avaient connu ces règles, des décisions « sans retour ».",
+              "src": "AFP via Boursorama, 21 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Des députés Horizons ont cosigné le recours des 83 députés contre la fiscalisation rétroactive des indemnités de rupture, au nom de la sécurité juridique des salariés concernés.",
+              "src": "AFP via Boursorama, 21 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Les groupes LR et Union centriste du Sénat ont déposé une saisine commune, jugeant la loi de finances « bien loin du texte équilibré voté par le Sénat », notamment sur les contrats solaires et les meublés.",
+              "src": "LCP, 21 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Edwige Diaz (RN) défend le choix de ne pas avoir censuré le budget et promet de revenir, si Marine Le Pen est élue, sur la baisse du plafond de l’abattement fiscal des retraités.",
+              "src": "LCI, via Politique Matin, 21 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la pression fiscale et la dépense publique, et accuse les budgets successifs de faire peser l’effort sur les classes moyennes et les épargnants.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Budget : et maintenant, la balle revient au Conseil constitutionnel",
+              "u": "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217"
+            },
+            {
+              "t": "Boursorama (AFP) – Budget 2027 : de la gauche à la droite, les recours se multiplient devant le Conseil constitutionnel",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/budget-2027-de-la-gauche-a-la-droite-les-recours-se-multiplient-devant-le-conseil-constitutionnel-0a1adb9fbf71b2036aba96c35dae8e3d"
+            },
+            {
+              "t": "Sud Ouest via Head Topics – Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel",
+              "u": "https://fr.headtopics.com/news/budget-2027-la-gauche-et-la-droite-saisissent-le-conseil-90933445"
+            },
+            {
+              "t": "Économie Matin – Photovoltaïque : ces anciens contrats à 1,8 milliard d’euros que le Sénat refuse de sacrifier",
+              "u": "https://www.economiematin.fr/photovoltaique-cout-aides-publiques-contrats-senat-budget-2027"
+            },
+            {
+              "t": "Politique Matin – Interviews politiques du 21 décembre 2026 : les faits marquants",
+              "u": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-soldes-carburants-commercants",
+          "rubrique": "Économie",
+          "titre": "Soldes prolongés d’une semaine, baisse des carburants étendue à fin février : Lecornu veut soutenir commerçants et automobilistes",
+          "chapo": "Après des week-ends de manifestations contre la vie chère qui ont vidé les centres-villes, le Premier ministre allonge les soldes d’hiver. Il prolonge aussi d’un mois la vente à prix coûtant de gazole tiré des stocks stratégiques.",
+          "faits": [
+            "Sébastien Lecornu a annoncé lundi sur X que les soldes d’hiver, qui débutent le 6 janvier, dureront cinq semaines au lieu de quatre. Un arrêté du ministre du Commerce, Serge Papin, doit être signé avant Noël.",
+            "Selon CCI France, citée par Les Échos, le chiffre d’affaires des commerces a chuté de 40 % le samedi 19 décembre par rapport au dernier samedi avant Noël de l’an passé. De nombreuses boutiques ont réduit leur activité ou fermé ces samedis de mobilisation.",
+            "Le même jour, après une réunion avec les distributeurs à Bercy, le Premier ministre a prolongé jusqu’à fin février, au lieu de fin janvier, la baisse des prix à la pompe. Depuis le 1er novembre, l’État vend à prix coûtant dix millions de barils de gazole de ses stocks stratégiques.",
+            "Au 16 décembre, le gazole coûtait en moyenne 1,946 euro le litre, contre 2,374 euros fin octobre, avant la libération des stocks, selon les chiffres repris par MCE TV (Ouest-France). La baisse des cours du pétrole y contribue aussi."
+          ],
+          "enjeu": "Le gouvernement cherche à désamorcer la colère contre la vie chère sans rouvrir le budget tout juste adopté. Ces mesures ponctuelles reportent la question de l’après-février, quand les stocks stratégiques ne pourront plus amortir les prix.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement ces mesures dérisoires face à la vie chère et réclame l’indexation des salaires sur les prix et le contrôle des marges des grands groupes pétroliers et de la distribution.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le blocage des prix des carburants et des produits de première nécessité, et une hausse des salaires plutôt que des mesures commerciales temporaires.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour des aides ciblées sur les ménages modestes et les travailleurs qui dépendent de leur voiture, et pour une taxation des superprofits des pétroliers.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les mesures qui baissent le prix des énergies fossiles sans condition et défend des aides à la mobilité tournées vers les transports collectifs et la sobriété.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) affirme que « les carburants sont sous les 2 €/L grâce à la libération de nos stocks stratégiques », loin des « 3 € annoncés par certains », et veut « prolonger la baisse jusqu’à fin février ».",
+              "src": "MCE TV (Ouest-France), 21 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les mesures de soutien au commerce de proximité et aux centres-villes, tout en insistant sur la maîtrise de la dépense publique.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le soutien aux commerçants touchés par les troubles et la fermeté face aux violences en marge des manifestations, en privilégiant des aides temporaires et chiffrées.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une baisse durable des taxes sur les carburants et des mesures de soutien aux commerçants victimes des dégradations, financées par des économies.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement une baisse de la TVA sur l’énergie et les carburants à 5,5 %, et juge insuffisantes les mesures temporaires du gouvernement.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une baisse massive des taxes sur les carburants et dénonce la fiscalité pesant sur les automobilistes et les petits commerçants.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "L’Express via Orange – Soldes d’hiver : Sébastien Lecornu annonce une prolongation d’une semaine pour soutenir les commerçants",
+              "u": "https://actu.orange.fr/france/soldes-d-hiver-sebastien-lecornu-annonce-une-prolongation-de-leur-duree-d-une-semaine-pour-soutenir-les-commercants-l-express-via-6medias-CNT000002uilMv.html"
+            },
+            {
+              "t": "MCE TV (Ouest-France) – Les prix des carburants restent sous les 2 euros le litre jusqu’à fin février",
+              "u": "https://mcetv.ouest-france.fr/2026/carburants-baisse-prix-prolongee-fin-fevrier/"
+            },
+            {
+              "t": "Capital via Head Topics – Prix du gazole : Lecornu prolonge la baisse des carburants jusqu’à fin février",
+              "u": "https://fr.headtopics.com/news/prix-du-gazole-lecornu-prolonge-la-baisse-des-carburants-90940654"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-projet-attentat-protocole",
+          "rubrique": "Justice",
+          "titre": "Projet d’attentat : le parquet antiterroriste relativise le ciblage de LFI et promet un protocole d’information des partis",
+          "chapo": "Les insoumis n’ont « pas été ciblés en tant que tels », selon le procureur Olivier Christen, qui annonce une procédure pour prévenir partis et candidats visés. LFI, partie civile, accuse le ministre de l’Intérieur de « minimiser » la menace ; le RN dit que des siens étaient aussi visés.",
+          "faits": [
+            "Sur franceinfo lundi, le procureur national antiterroriste Olivier Christen a jugé le passage à l’acte « pas imminent » mais « envisageable à relativement court terme ». Selon lui, il n’y a « pas eu réellement de cible précise » : ni repérage, ni filature, ni recherche d’adresses.",
+            "Le siège de LFI, une mosquée ou une synagogue ont été évoqués comme « lieux d’intérêt » dans les échanges des deux suspects, âgés de 17 et 18 ans, mis en examen le 21 novembre pour association de malfaiteurs terroriste et écroués. Ils contestent avoir voulu passer à l’acte.",
+            "Le parquet indique qu’un seul suspect a envoyé des menaces de mort, sur les réseaux sociaux, à des élus LFI et RN et au média Frontières ; ce volet a été confié au parquet de Versailles. Olivier Christen annonce, avec la DGSI, un « protocole d’information » des partis et des candidats.",
+            "La France insoumise s’est constituée partie civile pour avoir accès au dossier. Laurent Nuñez avait estimé dimanche qu’on n’avait « pas à prévenir, évidemment, toutes les personnes qui peuvent être concernées »."
+          ],
+          "enjeu": "À quatre mois de la présidentielle, l’affaire pose la question de la règle d’information des responsables politiques menacés, que la justice promet désormais de formaliser. Elle nourrit aussi un affrontement sur la lecture de la menace, entre ceux qui parlent d’ultradroite et ceux qui insistent sur le « nihilisme violent » de très jeunes suspects.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la montée des violences d’extrême droite contre les organisations de gauche et appelle à une riposte collective plutôt qu’à s’en remettre à l’État.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI) estime que Laurent Nuñez a été « en dessous de tout » et que le parti « aurait dû être prévenu par un juge d’instruction ». Manon Aubry (LFI) dit avoir découvert l’affaire par la presse et demande l’accès au dossier.",
+              "src": "LCP et Politique Matin, 21 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Olivier Faure (PS) a exprimé sa solidarité avec La France insoumise et estime que « l’ultra droite est une menace permanente ».",
+              "src": "Yahoo Actualités, 20 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) a apporté son soutien à LFI, décrit « une société qui se clive et se fragilise » et demande au gouvernement « une réponse à la hauteur ».",
+              "src": "Yahoo Actualités, 20 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement toute violence visant des élus, quel que soit leur camp, et défend l’action des services antiterroristes ainsi que le secret des enquêtes en cours.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les menaces contre les élus et appelle à l’apaisement du débat public, en insistant sur la protection de toutes les formations politiques.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une réponse pénale ferme aux violences contre les élus et le renforcement des moyens du renseignement et de la justice antiterroriste.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement davantage de moyens pour le renseignement et des sanctions plus lourdes en matière de terrorisme, y compris pour les mineurs, et condamne les menaces contre les élus.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) remercie les services de renseignement et les enquêteurs et affirme que des personnalités du RN étaient aussi visées. Edwige Diaz (RN) demande pourquoi la presse a été informée avant les personnes concernées.",
+              "src": "AFP via Boursorama, 21 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement une fermeté accrue contre le terrorisme et l’abaissement de l’excuse de minorité, tout en se disant lui aussi régulièrement visé par des menaces.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Projet terroriste contre le siège de La France insoumise : quels dispositifs de protection pour nos responsables politiques ?",
+              "u": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection"
+            },
+            {
+              "t": "Actu17 – Projet d’attaque terroriste : les Insoumis « pas ciblés en tant que tels », assure le procureur antiterroriste",
+              "u": "https://actu17.fr/enquetes/projet-d-attaque-terroriste-les-insoumis-pas-cibles-en-tant-que-tels-assure-le-procureur-antiterroriste.html"
+            },
+            {
+              "t": "Boursorama (AFP) – Projet d’attentat : Nuñez accusé par LFI de « minimiser », des personnalités RN ont aussi été menacées",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/projet-d-attentat-nunez-accuse-par-lfi-de-minimiser-des-personnalites-rn-ont-aussi-ete-menacees-2c15cbc6885768c0a7f3488918bc2315"
+            },
+            {
+              "t": "Politique Matin – Interviews politiques du 21 décembre 2026 : les faits marquants",
+              "u": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
+            },
+            {
+              "t": "Yahoo Actualités – Nihilisme violent, LFI ciblée… Ce que l’on sait de l’attentat déjoué par la DGSI",
+              "u": "https://fr.news.yahoo.com/nihilisme-violent-lfi-cibl%C3%A9e-lon-173245573.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-lisnard-centre-droite",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Présidentielle : David Lisnard courtisé par l’UDI, attaqué par François Bayrou et le RN",
+          "chapo": "Le maire de Cannes, installé en troisième homme de la campagne, divise le centre et la droite. Hervé Marseille n’exclut pas de le soutenir, tandis que le président du MoDem l’accuse d’ouvrir la porte à l’extrême droite.",
+          "faits": [
+            "Invité du Grand Jury dimanche, le président de l’UDI, Hervé Marseille, n’exclut pas de soutenir David Lisnard (Nouvelle Énergie) : « Il y a une certaine forme de volontarisme, de dynamique, de rupture qui plaît ». Il juge toutefois certaines propositions « un peu décapantes ».",
+            "Le Nouveau Centre d’Hervé Morin s’est rallié la semaine dernière ; le député Charles de Courson et l’ancien ministre Guillaume Kasbarian ont aussi rejoint le candidat.",
+            "Le 17 décembre sur BFMTV, François Bayrou l’a accusé d’être « ultralibéral » et d’« ouvrir la porte à une entente avec l’extrême droite ». David Lisnard lui a répondu sur X : « Il faut partir maintenant ». En cause notamment : son projet d’ouvrir l’Assurance maladie à la concurrence et de supprimer la carte scolaire en ville.",
+            "Un sondage Odoxa du 8 décembre le donnait vainqueur de Marine Le Pen au second tour, par 53 % contre 47 %. D’autres enquêtes le placent au coude-à-coude avec Jean-Luc Mélenchon pour la qualification."
+          ],
+          "enjeu": "La percée de David Lisnard rebat les cartes du centre et de la droite, entre ralliements et rejets. Pour le RN comme pour les macronistes, il devient un adversaire à cibler, tandis que LR cherche encore comment se positionner face à lui.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans les programmes de dérégulation et de privatisation partielle de la protection sociale une offensive contre les acquis des travailleurs.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les projets d’ouverture de la Sécurité sociale au privé et de fin de la carte scolaire comme une remise en cause des services publics et de l’égalité.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les propositions libérales de privatisation partielle de l’Assurance maladie et défend la mixité scolaire et un modèle social solidaire.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement aux programmes centrés sur la dérégulation de négliger l’urgence climatique et de fragiliser les services publics.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "David Amiel (Renaissance), ministre du Budget, estime que le projet de David Lisnard se résume à « la loi du plus fort ».",
+              "src": "Le Parisien, cité par 21 News, 21 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) accuse David Lisnard d’être « ultralibéral » et de vouloir « renverser le modèle français et d’ouvrir la porte à une entente avec l’extrême droite ».",
+              "src": "BFMTV, 17 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) critique les propositions de David Lisnard sur la Sécurité sociale, notamment l’ouverture à des organismes privés, et sur la suppression de la carte scolaire.",
+              "src": "21 News, 21 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "François-Xavier Bellamy (LR) se dit confiant dans un rapprochement entre Bruno Retailleau et David Lisnard.",
+              "src": "CNews et Europe 1, via Politique Matin, 21 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Andréa Kotarac (RN) présente la candidature de David Lisnard comme la continuation de la ligne macroniste et conteste qu’elle menace Marine Le Pen, qui lui reprochait le 15 décembre « la liberté du renard dans le poulailler ».",
+              "src": "RTL, 21 décembre 2026, et AFP, 15 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les convergences économiques libérales avec la droite et plaide pour une union des droites, tout en revendiquant l’antériorité de ses positions sur l’identité.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Europe 1 – « Il faut partir maintenant » : accusé de connivence avec l’extrême droite, David Lisnard cible directement François Bayrou",
+              "u": "https://www.europe1.fr/politique/il-faut-partir-maintenant-accuse-de-connivence-avec-lextreme-droite-david-lisnard-cible-directement-francois-bayrou-1262132"
+            },
+            {
+              "t": "21 News – Pendant que Bayrou s’attaque à David Lisnard, le président de l’UDI envisage de le soutenir",
+              "u": "https://www.21news.be/pendant-que-bayrou-sattaque-a-david-lisnard-le-president-de-ludi-envisage-de-le-soutenir/"
+            },
+            {
+              "t": "Boursorama (AFP) – « Un renard dans un poulailler » : Le Pen attaque Lisnard et sa « radicalité »",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/un-renard-dans-un-poulailler-le-pen-attaque-lisnard-et-sa-radicalite-7e4759b6a8ebfd8442e8bcc10b1b472a"
+            },
+            {
+              "t": "Public Sénat – Sondage exclusif : David Lisnard donné gagnant au second tour à 53 % contre 47 % pour Marine Le Pen",
+              "u": "https://www.publicsenat.fr/actualites/politique/sondage-exclusif-david-lisnard-donne-gagnant-au-second-tour-a-53-des-voix-contre-47-pour-marine-le-pen"
+            },
+            {
+              "t": "Politique Matin – Interviews politiques du 21 décembre 2026 : les faits marquants",
+              "u": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-macron-beyrouth-apres-finul",
+          "rubrique": "International",
+          "titre": "Au Liban, Emmanuel Macron plaide pour une « nouvelle mission multinationale » après la Finul",
+          "chapo": "Devant les Casques bleus français, le président a appelé à éviter un « vide sécuritaire » au sud du Liban. Il est reçu ce mardi à Beyrouth par Joseph Aoun, sous pression du Hezbollah, qui refuse d’être désarmé.",
+          "faits": [
+            "Lundi, sur la base de Deir Kifa, Emmanuel Macron a partagé son huitième dîner de Noël avec des troupes, devant près de 600 militaires. Il a rendu hommage aux soldats français morts au Liban, plus de 150 depuis 1978, dont deux tués en avril 2026.",
+            "Il a plaidé pour une « nouvelle mission multinationale » d’appui à l’armée libanaise après le retrait progressif de la Finul, qui commence le 31 décembre, ainsi que pour une mission européenne de formation. Le retrait israélien et le désarmement du Hezbollah sont, selon lui, la « condition d’une sécurité durable ».",
+            "Le chef de l’État doit rencontrer le président Joseph Aoun ce mardi vers 13 h 15 à Beyrouth avant de rentrer à Paris, selon l’AFP. C’est sa quatrième visite officielle au Liban ; le financement et les partenaires de la future mission restent flous.",
+            "Israël conditionne son retrait de zones du sud du Liban au désarmement du Hezbollah, qui a réuni dimanche une manifestation massive à Beyrouth contre ce désarmement."
+          ],
+          "enjeu": "Paris veut garder un rôle central au Liban au moment où la force de l’ONU, dont la France est un pilier depuis 1978, se retire. La proposition d’une nouvelle mission reste à bâtir, avec des partenaires et un financement encore inconnus.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les interventions militaires des grandes puissances au Proche-Orient, dont la France, et condamne les bombardements israéliens au nom de la solidarité entre les peuples.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement des sanctions contre Israël, le respect de la souveraineté du Liban et un rôle central de l’ONU dans le règlement du conflit.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la souveraineté du Liban, le maintien d’une présence internationale sous mandat de l’ONU, le retrait israélien et le désarmement du Hezbollah.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit international et les missions de l’ONU, demande l’arrêt des frappes israéliennes et une solution diplomatique régionale.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la politique d’Emmanuel Macron au Liban : appui à l’armée libanaise, désarmement du Hezbollah et retrait des troupes israéliennes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, a réclamé à Jérusalem « l’arrêt des bombardements et le retrait des forces israéliennes » du sud du Liban.",
+              "src": "AFP, 20 décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’engagement des armées françaises au service de la stabilité du Liban et le monopole de l’État libanais sur les armes.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les liens historiques entre la France et le Liban, la protection des chrétiens d’Orient et la fermeté à l’égard du Hezbollah et de l’Iran.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant rend habituellement hommage aux soldats français engagés à l’étranger, dénonce le Hezbollah et l’influence iranienne, et défend la souveraineté libanaise.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la lutte d’Israël contre le Hezbollah, met l’accent sur la défense des chrétiens du Liban et s’interroge sur l’utilité des missions de l’ONU.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre (AFP) – Macron attendu à Beyrouth pour soutenir le président libanais, sous pression",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/22/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-2LM375AKFNAR7IX744Q4XOVI2Q/"
+            },
+            {
+              "t": "Yahoo Actualités – Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
+              "u": "https://fr.news.yahoo.com/au-liban-emmanuel-macron-appelle-184438353.html"
+            },
+            {
+              "t": "Ouest-France – Aux côtés des soldats français au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale »",
+              "u": "https://www.ouest-france.fr/politique/emmanuel-macron/aux-cotes-des-soldats-francais-au-liban-emmanuel-macron-appelle-au-deploiement-dune-nouvelle-mission-multinationale-apres-la-finul-9b468796-fd64-11f1-ac39-07ca3283b1bc"
+            },
+            {
+              "t": "Élysée – Déplacement auprès des forces françaises déployées au Liban",
+              "u": "https://www.elysee.fr/emmanuel-macron/2026/12/21/deplacement-aupres-des-forces-francaises-deployees-au-liban"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Dates de la présidentielle : l’attente se prolonge",
+          "texte": "La ministre déléguée Éléonore Caroit a demandé lundi que le calendrier soit confirmé rapidement pour organiser le vote à l’étranger, sans trancher entre les options du 11 et du 18 avril. Manon Aubry (LFI) s’oppose à tout changement, en invoquant les tracts déjà imprimés et les salles réservées.",
+          "src": {
+            "t": "Politique Matin – Interviews politiques du 21 décembre 2026 : les faits marquants",
+            "u": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
+          }
+        },
+        {
+          "titre": "Blocages de lycées : LR veut faire payer les casseurs",
+          "texte": "François-Xavier Bellamy (LR) réclame des sanctions financières contre les auteurs de blocages d’établissements, avec une possible responsabilité des parents, et l’accélération du texte « casseur-payeur ».",
+          "src": {
+            "t": "Politique Matin – Interviews politiques du 21 décembre 2026 : les faits marquants",
+            "u": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
+          }
+        },
+        {
+          "titre": "Photovoltaïque : 1,8 milliard d’euros par an en jeu",
+          "texte": "Les anciens contrats solaires de 2006-2010 représentent 5 % de la production solaire mais 60 % des aides publiques à la filière, selon le gouvernement. Certains rémunèrent l’électricité plus de 500 euros le mégawattheure, contre environ 30 euros sur le marché en 2025.",
+          "src": {
+            "t": "Économie Matin – Photovoltaïque : ces anciens contrats à 1,8 milliard d’euros que le Sénat refuse de sacrifier",
+            "u": "https://www.economiematin.fr/photovoltaique-cout-aides-publiques-contrats-senat-budget-2027"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Mar. 22 déc.",
+          "t": "Emmanuel Macron reçu à Beyrouth par le président libanais Joseph Aoun"
+        },
+        {
+          "d": "Mer. 23 déc.",
+          "t": "Espagne : ouverture de la nouvelle législature après les élections anticipées du 29 novembre"
+        },
+        {
+          "d": "Jeu. 24 déc.",
+          "t": "Début de la trêve de Noël en Ukraine (jusqu’au 26 décembre)"
+        },
+        {
+          "d": "Dim. 27 déc.",
+          "t": "Élection présidentielle anticipée en Serbie"
+        },
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines"
+        },
+        {
+          "d": "Mer. 13 janv.",
+          "t": "Retour du projet de loi logement au Sénat"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Jeu. 4 mars",
+          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "label": "Lundi 21 décembre 2026",
@@ -3112,498 +3608,6 @@
         {
           "d": "Sam. 19 déc.",
           "t": "Échéance initiale de la négociation sur les arrêts maladie"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "label": "Mardi 15 décembre 2026",
-      "maj": "Mise à jour à 6 h 31",
-      "intro": "Les quatre motions de censure de la gauche ont échoué lundi, et Sébastien Lecornu a dégainé deux nouveaux 49.3 sur les dépenses, où il a réintroduit la résiliation des anciens contrats solaires qui révolte les agriculteurs. Gabriel Attal enterre la primaire du bloc central, tandis que François Bayrou espère de nouveaux candidats. À Nîmes, la procureure chargée de l’enquête sur la mort de Valentin est menacée de mort, et au G20, les Européens ont fait bloc face à Vladimir Poutine.",
-      "stories": [
-        {
-          "id": "2026-12-15-budget-49-3-depenses",
-          "rubrique": "Budget",
-          "titre": "Budget : quatre motions de censure rejetées, Lecornu dégaine deux nouveaux 49.3 sur les dépenses",
-          "chapo": "Les volets « recettes » du budget de l’État et de la Sécurité sociale sont adoptés après le rejet des quatre motions de la gauche, que le RN n’a pas votées. Le gouvernement a aussitôt engagé sa responsabilité sur les dépenses, et une nouvelle série de motions sera examinée mercredi.",
-          "faits": [
-            "Lundi, sur la Sécurité sociale, la motion des Insoumis, écologistes et communistes a recueilli 130 voix et celle des socialistes 172. Sur les recettes du budget de l’État, elles ont obtenu 125 et 166 voix, loin des 288 nécessaires.",
-            "Dans la foulée, Sébastien Lecornu a engagé la responsabilité du gouvernement sur la partie « dépenses » du budget de la Sécu, puis sur la seconde partie et l’ensemble du projet de loi de finances. Deux nouvelles motions ont été déposées, par 118 et 61 députés.",
-            "Ces motions doivent être examinées mercredi matin. Le gouvernement vise ensuite un aller-retour au Sénat, d’ultimes 49.3 et une adoption définitive le vendredi 18 décembre.",
-            "Selon l’AFP, le texte prévoit 11 milliards d’euros d’économies sur l’État et 7 milliards sur les entreprises ; les pensions restent indexées sur l’inflation, et la hausse de 6,5 milliards du budget de la défense est ralentie de 250 millions."
-          ],
-          "enjeu": "Faute de majorité, le gouvernement fait passer chaque bloc par le 49.3, et sa survie dépend de l’abstention du RN, qui dit avoir obtenu le maintien de l’indexation des pensions. La gauche dénonce un « pacte de non-censure », à quatre mois de la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement des budgets d’austérité et les suppressions de postes dans les services publics, et estime que seule la mobilisation des salariés peut changer la donne.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI), président de la commission des Finances, s’en prend au gouvernement : « Je ne connais pas plus faux-cul que quelqu’un qui négocie avec le Rassemblement national depuis des semaines ».",
-              "src": "AFP via Boursorama, 14 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "La députée Dieynaba Diop (PS) accuse le gouvernement de céder « aux revendications du Rassemblement national » et dénonce « un pacte de non-censure » entre l’exécutif et le RN.",
-              "src": "LCP, 14 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marie Pochon (Les Écologistes) estime que le gouvernement n’avait pas besoin du 49.3 puisqu’il avait, selon elle, « le soutien de l’extrême droite » pour faire passer son texte.",
-              "src": "LCP, 14 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) défend le recours au 49.3 et estime que « les chantages à la censure sont nombreux » à quelques semaines d’élections présidentielles ou législatives.",
-              "src": "AFP via Boursorama, 14 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le gouvernement sur le budget, insiste sur la réduction du déficit et plaide pour une contribution plus juste des plus hauts revenus.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’adoption d’un budget pour éviter l’instabilité, tout en réclamant une baisse plus marquée des dépenses publiques.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Philippe Juvin (LR), rapporteur général du budget à l’Assemblée, juge que « la solution, elle est de baisser la dépense publique et de favoriser la croissance ».",
-              "src": "AFP via Boursorama, 14 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Joëlle Mélin (RN) confirme que son groupe ne votera pas la censure, en citant l’abandon de la désindexation partielle des retraites ; Jean-Philippe Tanguy (RN) accuse le gouvernement d’avoir mené le pays « au seuil de la plus grave crise financière ».",
-              "src": "LCP et AFP, 14 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies massives sur l’immigration, l’aide au développement et le fonctionnement de l’État, et rejette toute hausse d’impôts.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Budget 2027 : les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 déclenchés par le gouvernement",
-              "u": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
-            },
-            {
-              "t": "Boursorama (AFP) – Budgets : les motions de censure s’enchaînent sans succès, Lecornu finalise sa copie",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6"
-            },
-            {
-              "t": "Libnanews – Budget 2027 : nouveau 49.3 après le rejet de deux motions de censure",
-              "u": "https://libnanews.com/budget-2027-nouveau-49-3-apres-le-rejet-de-deux-motions-de-censure/"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Marie%20Pochon.jpg?itok=bGddlQrI",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-15-photovoltaique-contrats",
-          "rubrique": "Énergie",
-          "titre": "Contrats solaires : le gouvernement rétablit leur résiliation dans le 49.3, les agriculteurs dénoncent une « trahison »",
-          "chapo": "Supprimée à l’unanimité par le Sénat, la fin anticipée des anciens contrats d’achat d’électricité photovoltaïque revient dans le texte sur lequel Sébastien Lecornu a engagé sa responsabilité. Des agriculteurs manifestent dans plusieurs départements.",
-          "faits": [
-            "La mesure vise les contrats d’achat dits « S06-S10 », signés entre 2006 et 2010 à des tarifs très supérieurs aux prix actuels. Environ 222 000 contrats sont concernés ; le gouvernement attend près de 1,8 milliard d’euros d’économies, selon Sébastien Lecornu.",
-            "Le 6 décembre, le Sénat avait supprimé ces dispositions par 341 voix contre 0. Le gouvernement les a réintroduites lundi dans le texte soumis au 49.3, avec une résiliation échelonnée : au plus tard le 1er février 2027 pour les installations de 500 kWc et plus, le 1er juillet pour celles de 100 à 500 kWc, le 1er novembre pour les plus petites.",
-            "Les installations de moins de 100 kWc pourront signer un nouveau contrat plafonné à 100 euros le mégawattheure. Les exploitations agricoles de moins de 250 kWc pourront garder un tarif allant jusqu’à leur tarif initial, sur certificat du préfet.",
-            "Dimanche et lundi, la FDSEA et les Jeunes Agriculteurs ont manifesté dans le Tarn-et-Garonne, et un rassemblement a été organisé à Angers. Neuf organisations, dont le Medef et l’Union française de l’électricité, avaient demandé le retrait de la mesure."
-          ],
-          "enjeu": "Le gouvernement invoque des aides jugées contraires au droit européen et une « chasse aux rentes ». Agriculteurs, collectivités et filière solaire y voient une remise en cause de la parole de l’État, sur des investissements souvent financés par l’emprunt.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les rentes privées financées par l’argent public, tout en défendant les petits paysans face aux décisions prises sans concertation.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une planification publique de l’énergie et le soutien aux petits producteurs, et dénonce les économies faites au détriment du monde agricole.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "La députée Océane Godard (PS) demande le retrait de la résiliation anticipée des quelque 222 000 contrats et affirme que « la parole donnée par l’État doit être tenue ».",
-              "src": "Dijon Actualités, 9 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Le sénateur Daniel Salmon (Les Écologistes) estime que le gouvernement « franchit un cap » en s’attaquant de façon rétroactive à des contrats en cours.",
-              "src": "Public Sénat, 7 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Le ministre de l’Économie Roland Lescure (Renaissance) défend la mesure : certains contrats prévoient des prix de 300 à 500 euros le mégawattheure, et sans elle un futur gouvernement pourrait devoir réclamer le remboursement d’aides jugées illégales.",
-              "src": "Public Sénat, 7 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la sécurité juridique des engagements de l’État et la protection des revenus agricoles, tout en soutenant l’effort de réduction des dépenses.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la chasse aux dépenses inefficaces, mais insiste sur la stabilité des règles pour les investisseurs et les entreprises.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Le groupe LR au Sénat, qui a voté la suppression de la mesure, rappelle qu’« une parole donnée doit être respectée » ; le rapporteur Jean-François Husson (LR) avait jugé la proposition « lunaire ».",
-              "src": "Public Sénat, 7 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "La sénatrice Manon Bouquin (Union nationale pour les territoires, groupe RN-UDR) défend le respect de la parole donnée aux agriculteurs et propose de réduire les crédits de soutien aux nouvelles énergies renouvelables.",
-              "src": "Les Énergies renouvelables, 3 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les subventions aux énergies renouvelables, mais se pose en défenseur des agriculteurs face aux décisions de l’État.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Photovoltaïques : le Sénat supprime la possibilité pour l’État de résilier avant leur terme d’anciens contrats d’achat d’électricité solaire",
-              "u": "https://www.publicsenat.fr/actualites/politique/photovoltaiques-le-senat-supprime-la-possibilite-pour-letat-de-resilier-avant-leur-terme-danciens-contrats-dachat-delectricite-solaire"
-            },
-            {
-              "t": "La Dépêche via Head Topics – Agriculteurs en colère contre la révision des contrats photovoltaïques dans le Tarn-et-Garonne",
-              "u": "https://fr.headtopics.com/news/agriculteurs-en-colere-contre-la-revision-des-contrats-90732626"
-            },
-            {
-              "t": "Gossement Avocats – PLF 2027 : le Gouvernement rétablit la mesure de résiliation des contrats d’achat photovoltaïques dits « S06-S10 »",
-              "u": "https://www.gossement-avocats.com/blog/plf-2027-le-gouvernement-retablit-la-mesure-de-resiliation-des-contrats-dachat-photovoltaiques-dits-s06-s10-et-engage-sa-responsabilite-sur-la-seconde-partie-du-projet-de-loi-de-fina/"
-            },
-            {
-              "t": "Connaissance des énergies (AFP) – Budget : lettre à Macron du Medef et de fédérations pour protester contre la fin d’engagements sur le solaire",
-              "u": "https://www.connaissancedesenergies.org/afp/budget-lettre-a-macron-du-medef-et-de-federations-pour-protester-contre-la-fin-dengagements-sur-le-solaire-261204"
-            },
-            {
-              "t": "Les Énergies renouvelables – Contrats solaires S06-S10 : le Sénat défend la parole de l’État",
-              "u": "https://www.les-energies-renouvelables.eu/article/actualites/reglementations/contrats-solaires-2006-2010-au-senat-meme-les-critiques-des-renouvelables-defendent-la-parole-de-letat-2841/"
-            },
-            {
-              "t": "Dijon Actualités – Contrats photovoltaïques : la députée Océane Godard s’oppose à la résiliation anticipée de 222 000 contrats",
-              "u": "https://dijon-actualites.fr/2026/12/09/contrats-photovoltaiques-la-deputee-de-cote-dor-oceane-godard-soppose-a-la-resiliation-anticipee-de-222-000-contrats/"
-            }
-          ],
-          "image": {
-            "u": "https://i.headtopics.com/images/2026/12/14/ladepechedumidi/agriculteurs-en-colere-contre-la-revision-des-cont-agriculteurs-en-colere-contre-la-revision-des-cont-12D63EC24D277F58D8DC7BC097681869-16x9.webp",
-            "credit": "La Dépêche via Head Topics",
-            "alt": "Agriculteurs en colère contre la révision des contrats photovoltaïques dans le Tarn-et-Garonne"
-          }
-        },
-        {
-          "id": "2026-12-15-attal-primaire-centre",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Gabriel Attal enterre la primaire et maintient sa candidature, François Bayrou espère de « nouveaux candidats » au centre",
-          "chapo": "« Les égos ont tué la primaire », juge le candidat Renaissance, qui promet d’aller « jusqu’au bout ». Le président du MoDem, lui, attend une « prise de conscience » en janvier, alors que David Lisnard bouscule la droite et le centre.",
-          "faits": [
-            "Dans Le Figaro lundi, Gabriel Attal prend acte de l’absence de primaire de la droite et du centre, qu’il réclamait depuis le 28 octobre, et dit garder « sa liberté totale ». Il exclut de se rallier à Édouard Philippe, qui avait refusé ce mode de départage.",
-            "« On a vu ces dernières semaines qu’on peut tout perdre comme Édouard Philippe et tout gagner comme David Lisnard », ajoute-t-il, au lendemain du meeting lyonnais du maire de Cannes, qui a revendiqué 15 000 personnes.",
-            "Sur RTL, François Bayrou (MoDem) estime qu’il y aura « des candidats nouveaux » en janvier, sans en nommer et sans se présenter lui-même, et souligne ses « différences très importantes » avec la « proposition ultralibérale » de David Lisnard.",
-            "Yaël Braun-Pivet (Renaissance) a déclaré sur France 2 qu’il lui serait « impossible de voter » pour David Lisnard. Côté LR, des soutiens de Bruno Retailleau n’écartent pas un ralliement au maire de Cannes."
-          ],
-          "enjeu": "À quatre mois du premier tour, le bloc central reste éclaté entre plusieurs candidats, tandis que David Lisnard s’impose comme le troisième homme dans les sondages récents. La question d’un rassemblement, ou d’un nouvel entrant, reste ouverte jusqu’au dépôt des parrainages.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos les candidats de la droite et du centre, qu’il présente comme les défenseurs des mêmes politiques patronales.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI), en meeting en Martinique, accuse David Lisnard de vouloir démanteler la Sécurité sociale et oppose au programme du maire de Cannes la défense de la protection sociale.",
-              "src": "franceinfo, 14 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement les divisions du bloc central comme la preuve de l’épuisement du macronisme et se pose en alternative de gauche réformiste.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant reproche habituellement aux candidats de la droite et du centre de reléguer la transition écologique au second plan de leurs programmes.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) estime que « les égos ont tué la primaire », dit garder « sa liberté totale » et maintient sa candidature.",
-              "src": "Le Figaro, cité par Europe 1, 14 décembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "François Bayrou (MoDem) pense qu’« il y aura des candidats nouveaux » au centre en janvier et juge que les différences avec David Lisnard « sont très importantes ».",
-              "src": "RTL, cité par LCP, 14 décembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Christophe Béchu (Horizons), codirecteur de campagne d’Édouard Philippe, reconnaît « un moment Lisnard », tandis que l’entourage du candidat met en avant ses différences avec le maire de Cannes sur la Sécurité sociale et l’école.",
-              "src": "Europe 1, 14 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Othman Nasrou et François-Xavier Bellamy (LR), soutiens de Bruno Retailleau, n’écartent pas un ralliement à David Lisnard et soulignent leurs convergences avec lui.",
-              "src": "Europe 1, 14 décembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement les divisions de la droite et du centre comme un jeu d’appareils et se pose en seule alternative crédible au « système ».",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une union des droites incluant Reconquête et juge que les candidats du bloc central ne peuvent pas rompre avec le bilan sortant.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Europe 1 – Présidentielle : Gabriel Attal prend acte de l’absence de primaire et entend « maintenir » sa candidature",
-              "u": "https://www.europe1.fr/politique/presidentielle-gabriel-attal-prend-acte-de-labsence-de-primaire-et-entend-maintenir-sa-candidature-1258004"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : François Bayrou espère de « nouveaux candidats » au centre en janvier",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier"
-            },
-            {
-              "t": "franceinfo – Présidentielle 2027 : Gabriel Attal acte l’impossibilité d’une primaire de la droite et du centre",
-              "u": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html"
-            },
-            {
-              "t": "Public Sénat – Primaire de la droite et du centre : Gabriel Attal dénonce une « situation bloquée »",
-              "u": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/AFP__20260930__HL_NGUYONNET_3312483__v1__HighRes__FrancePoliticsModemMeetingIsleSurL.jpg?itok=BrQp5BdE",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-15-nimes-valentin-procureure",
-          "rubrique": "Justice",
-          "titre": "Mort de Valentin à Nîmes : la procureure menacée de mort, après une marche d’ultradroite interdite",
-          "chapo": "Une semaine après la mort d’un agent municipal de 22 ans, tué de deux coups de couteau, la magistrate qui a écarté « à ce stade » le caractère raciste du meurtre reçoit des menaces. Le pôle national de lutte contre la haine en ligne est saisi.",
-          "faits": [
-            "Valentin, 22 ans, a été tué dans la nuit du 5 au 6 décembre dans le centre de Nîmes, après une altercation née de moqueries envers une jeune femme, selon le parquet. Deux jeunes de 18 ans ont été mis en examen pour meurtre et complicité de meurtre et placés en détention provisoire.",
-            "La procureure Cécile Gensac a indiqué que l’enquête ne permettait pas, à ce stade, de retenir un caractère raciste, et a détaillé les antécédents judiciaires de la victime. Elle fait depuis l’objet d’insultes et de menaces de mort ; le pôle national de lutte contre la haine en ligne du parquet de Paris a été saisi.",
-            "Dimanche, environ 500 personnes ont défilé à Nîmes à l’appel de groupes d’ultradroite, malgré l’interdiction de la préfecture confirmée par le tribunal administratif et l’opposition de la famille, selon l’AFP. Le maire Vincent Bouget a dénoncé des slogans « haineux ».",
-            "Le sénateur LR du Gard Laurent Burgoa a annoncé qu’il saisirait ce mardi les ministres de la Justice et de l’Intérieur, Gérald Darmanin et Laurent Nuñez."
-          ],
-          "enjeu": "L’affaire est devenue un sujet politique national, entre ceux qui y voient le signe d’une insécurité grandissante et ceux qui dénoncent une récupération par l’ultradroite. Les menaces contre une magistrate relancent aussi la question de la protection des juges.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la montée des groupes d’extrême droite et appelle à une riposte antifasciste unitaire dans la rue.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Vincent Bouget (PCF), maire de Nîmes, dénonce une « récupération indigne et inacceptable » et des « slogans haineux » lors de la marche interdite de dimanche.",
-              "src": "HuffPost, 14 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement les menaces contre les magistrats et demande la dissolution des groupuscules violents, tout en réclamant que la justice fasse toute la lumière sur les crimes.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’instrumentalisation des faits divers par l’extrême droite et défend l’indépendance de la justice face aux pressions.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement le respect dû à l’autorité judiciaire et soutient l’interdiction des rassemblements jugés à risque pour l’ordre public.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à l’apaisement, au respect du travail de la justice et à la fermeté contre les violences et les menaces.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une ligne de fermeté sur la sécurité tout en condamnant les menaces visant les magistrats et les élus.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Le sénateur Laurent Burgoa (LR) juge « inadmissibles » les événements de dimanche, qu’il dit « orchestrés par l’extrême droite », et saisit les ministres de la Justice et de l’Intérieur.",
-              "src": "franceinfo, 14 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jordan Bardella (RN) a rencontré les parents de Valentin et rappelle qu’il a été tué à coups de couteau, « en pleine rue », en rentrant de soirée.",
-              "src": "X, 12 décembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Éric Zemmour (Reconquête) s’est dit aux côtés de la famille de Valentin, en reprenant la crainte de son père que son fils n’ait « jamais droit à un hommage national ».",
-              "src": "X, 7 décembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Actu17 – Mort de Valentin à Nîmes : le parquet écarte à ce stade tout caractère raciste",
-              "u": "https://actu17.fr/enquetes/mort-de-valentin-a-nimes-le-parquet-ecarte-a-ce-stade-tout-caractere-raciste-et-devoile-le-passe-judiciaire-de-la-victime.html"
-            },
-            {
-              "t": "HuffPost – La procureure de Nîmes menacée de mort pour avoir révélé les antécédents judiciaires de Valentin",
-              "u": "https://fr.news.yahoo.com/sport/procureure-n%C3%AEmes-menac%C3%A9e-mort-avoir-150336304.html"
-            },
-            {
-              "t": "BFMTV – Meurtre de Valentin à Nîmes : une marche non autorisée rassemble des centaines de personnes",
-              "u": "https://fr.news.yahoo.com/meurtre-valentin-%C3%A0-n%C3%AEmes-marche-180333667.html"
-            },
-            {
-              "t": "franceinfo – Mort de Valentin à Nîmes : un sénateur du Gard va saisir deux ministres après la tenue d’un rassemblement d’ultradroite",
-              "u": "https://www.franceinfo.fr/faits-divers/police/mort-de-valentin-a-nimes-un-senateur-du-gard-va-saisir-deux-ministres-apres-la-tenue-d-un-rassemblement-d-ultradroite-pourtant-interdit_8328705.html"
-            }
-          ],
-          "image": {
-            "u": "https://actu17.fr/medias/2026/12/valentin_081226.webp",
-            "credit": "Actu17",
-            "alt": "Illustration de l'article de Actu17"
-          }
-        },
-        {
-          "id": "2026-12-15-g20-poutine-europeens",
-          "rubrique": "International",
-          "titre": "G20 : Poutine nie toute « invasion » de l’Ukraine, les Européens font bloc, Trump reçoit Xi ce soir",
-          "chapo": "Invité en visioconférence par Donald Trump, le président russe a défendu sa guerre devant le sommet de Doral. Emmanuel Macron et ses homologues européens l’ont appelé à y mettre fin, tandis que le président américain renvoie dos à dos Moscou et Kiev.",
-          "faits": [
-            "Lundi, Vladimir Poutine a affirmé qu’« il ne s’agit pas d’une invasion de l’Ukraine par les troupes russes » et dénoncé les sanctions occidentales. Sergueï Lavrov représentait la Russie sur place ; Volodymyr Zelensky n’était pas invité.",
-            "Le Britannique Andy Burnham a appelé Vladimir Poutine à « mettre fin à cette guerre dès maintenant », soutenu par Friedrich Merz, Emmanuel Macron, Giorgia Meloni et le Canadien Mark Carney. Friedrich Merz a interpellé Sergueï Lavrov sur le nombre de soldats russes « sacrifiés ».",
-            "Donald Trump a jugé la guerre « ridicule », évoqué une troisième courte trêve pendant les fêtes et lancé qu’« il faut être deux pour danser le tango ». Il a signé des accords commerciaux avec l’Inde et le Vietnam.",
-            "Le sommet s’achève ce mardi par une session sur l’intelligence artificielle, puis un dîner entre Donald Trump et Xi Jinping, leur quatrième rencontre de l’année. Un communiqué commun restait incertain lundi soir."
-          ],
-          "enjeu": "Le sommet met en lumière l’écart entre les Européens, qui veulent maintenir la pression sur Moscou, et un président américain soucieux de garder le contact avec Vladimir Poutine. Pour la France, il s’agit d’éviter qu’une issue au conflit se négocie sans l’Ukraine ni l’Europe.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le G20 comme un club des grandes puissances et renvoie dos à dos les impérialismes américain et russe.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une solution diplomatique en Ukraine sous l’égide de l’ONU et critique l’alignement de la France sur Washington.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un soutien ferme à l’Ukraine et juge inacceptable que Vladimir Poutine dispose d’une tribune quand Kiev n’est pas invité.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine face à la Russie et demande un durcissement des sanctions, notamment sur les hydrocarbures russes.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Emmanuel Macron, fondateur de Renaissance, a demandé à Vladimir Poutine de faire le seul geste qui compte selon lui : « mettre fin à la guerre qu’il a déclarée ».",
-              "src": "France 24 (AFP), 14 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une Europe unie dans son soutien à l’Ukraine et le multilatéralisme face aux décisions unilatérales des grandes puissances.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un soutien constant à l’Ukraine et un renforcement de la défense européenne face à l’imprévisibilité américaine.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine tout en appelant à une diplomatie française indépendante et réaliste face aux États-Unis et à la Chine.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à une issue négociée en Ukraine, se montre réservé sur l’escalade de l’aide militaire et met en avant les intérêts économiques français.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement une approche réaliste des relations avec la Russie et met en avant la souveraineté nationale face aux organisations internationales.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "France 24 – G20 : face à l’intransigeance de Vladimir Poutine sur l’Ukraine, les Européens font front",
-              "u": "https://fr.news.yahoo.com/g20-face-%C3%A0-lintransigeance-vladimir-225105215.html"
-            },
-            {
-              "t": "Boursorama (AFP) – Trump préside un sommet du G20 marqué par l’intervention de Poutine",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/trump-preside-un-sommet-du-g20-marque-par-l-intervention-de-poutine-32aced58bbe3b95ef4addd76358c2114"
-            },
-            {
-              "t": "Boursorama (Reuters) – Les dirigeants européens font bloc contre Poutine au sommet du G20",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/les-dirigeants-europeens-font-bloc-contre-poutine-au-sommet-du-g20-6ca6ec29b6bae4c55d6af87a0024b118"
-            }
-          ],
-          "image": {
-            "u": "https://s.yimg.com/lo/mysterio/api/684cf8575bb092ba4a5c392bd52daea99812cfac2621e65d366147b75f1a6627/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Ffrance_24_french_articles_972%2F5317b6f00b564c55c83cbbb4ddb6d09f.jpg_up.jpg",
-            "credit": "France 24",
-            "alt": "Illustration de l'article de France 24"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Présidentielle : les partis consultés ce mardi sur les dates du scrutin",
-          "texte": "À la demande d’Emmanuel Macron, le ministre de l’Intérieur Laurent Nuñez reçoit les formations politiques place Beauvau pour une nouvelle consultation. Le premier tour est fixé au 18 avril et le second au 2 mai ; plusieurs candidats souhaitent avancer le vote d’une semaine.",
-          "src": {
-            "t": "Public Sénat – Emmanuel Macron a demandé à Laurent Nuñez d’organiser de nouvelles consultations sur les dates de la présidentielle",
-            "u": "https://www.publicsenat.fr/actualites/politique/emmanuel-macron-a-demande-a-laurent-nunez-dorganiser-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle"
-          }
-        },
-        {
-          "titre": "Après Mayotte, Marine Le Pen à La Réunion",
-          "texte": "La candidate du RN a entamé lundi un déplacement de trois jours à La Réunion, après deux jours à Mayotte consacrés à l’immigration et à l’eau potable. Jean-Luc Mélenchon poursuit de son côté sa tournée aux Antilles, avec une réunion publique jeudi en Guadeloupe.",
-          "src": {
-            "t": "Outremers 360 – Marine Le Pen en déplacement à Mayotte et à La Réunion mi-décembre",
-            "u": "https://outremers360.com/bassin-indien-appli/marine-le-pen-en-deplacement-a-mayotte-et-a-la-reunion-mi-decembre"
-          }
-        },
-        {
-          "titre": "Ukraine : Kiev dénonce les « mensonges » de Poutine au G20",
-          "texte": "Après l’intervention du président russe en visioconférence, les autorités ukrainiennes ont dénoncé un discours mensonger. Volodymyr Zelensky, absent du sommet, a remercié depuis Kiev les dirigeants qui ont soutenu l’Ukraine.",
-          "src": {
-            "t": "Le Temps – Live: war against Ukraine, Kyiv denounces Vladimir Putin’s lies after his address to the G20",
-            "u": "https://www.letemps.ch/en/world/live-war-against-ukraine-kyiv-denounces-vladimir-putin-s-lies-after-his-address-to-the-g20"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Mar. 15 déc.",
-          "t": "Consultation des partis sur les dates de la présidentielle place Beauvau ; fin du G20 et dîner entre Donald Trump et Xi Jinping ; Marine Le Pen à La Réunion"
-        },
-        {
-          "d": "Mer. 16 déc.",
-          "t": "Motions de censure sur les 49.3 « dépenses » à l’Assemblée (matin), puis nouveaux 49.3 attendus"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Nouvelle lecture du budget de la Sécu au Sénat ; fin du procès Bolloré ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
-        },
-        {
-          "d": "Ven. 18 déc.",
-          "t": "Adoption définitive des budgets visée par le gouvernement"
         }
       ]
     }
