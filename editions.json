@@ -73,10 +73,6 @@
           },
           "sources": [
             {
-              "t": "La DH (AFP) – Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU/"
-            },
-            {
               "t": "LCP – Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
               "u": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la"
             },
@@ -87,13 +83,12 @@
             {
               "t": "LCP – Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
               "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
+            },
+            {
+              "t": "La DH (AFP) – Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU/"
             }
-          ],
-          "image": {
-            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
-            "credit": "La DH (AFP)",
-            "alt": "Illustration de l'article de La DH (AFP)"
-          }
+          ]
         },
         {
           "id": "2026-12-23-cocaine-ofast",
@@ -161,23 +156,18 @@
           },
           "sources": [
             {
-              "t": "La DH (AFP) – La France traverse « une crise » de la cocaïne avec une nouvelle année record de saisies",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/la-france-traverse-une-crise-de-la-cocaine-avec-une-nouvelle-annee-record-de-saisies-6PQHLFNDJBEOLG6PR6WJMK2BYY/"
-            },
-            {
               "t": "Politique Matin – Cocaïne : moins de dix réseaux tiennent tête à l’État français",
               "u": "https://www.politiquematin.fr/cocaine-reseaux-importation-france-ofast"
             },
             {
               "t": "Outremers 360 – Narcotrafic : 84,3 tonnes de cocaïne saisies en France en 2025, contre 53,5 tonnes en 2024",
               "u": "https://outremers360.com/bassin-atlantique-appli/narcotrafic-84-3-tonnes-de-cocaine-saisies-en-france-en-2025-contre-53-5-tonnes-en-2024"
+            },
+            {
+              "t": "La DH (AFP) – La France traverse « une crise » de la cocaïne avec une nouvelle année record de saisies",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/la-france-traverse-une-crise-de-la-cocaine-avec-une-nouvelle-annee-record-de-saisies-6PQHLFNDJBEOLG6PR6WJMK2BYY/"
             }
-          ],
-          "image": {
-            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
-            "credit": "La DH (AFP)",
-            "alt": "Illustration de l'article de La DH (AFP)"
-          }
+          ]
         },
         {
           "id": "2026-12-23-rsf-melenchon-medias",
@@ -417,23 +407,18 @@
           },
           "sources": [
             {
-              "t": "La DH (AFP) – Bombardements russes meurtriers en Ukraine à quelques heures de la trêve de Noël",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/bombardements-russes-meurtriers-en-ukraine-a-quelques-heures-de-la-treve-de-noel-3ICTG4HEWNBEVF7PFPMI2CAUB4/"
-            },
-            {
               "t": "LCP – Accusé de se faire le « porte-parole du Kremlin », Jean-Luc Mélenchon réplique sur l’Ukraine",
               "u": "https://lcp.fr/actualites/accuse-de-se-faire-le-porte-parole-du-kremlin-jean-luc-melenchon-replique-sur-l-ukraine"
+            },
+            {
+              "t": "La DH (AFP) – Bombardements russes meurtriers en Ukraine à quelques heures de la trêve de Noël",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/bombardements-russes-meurtriers-en-ukraine-a-quelques-heures-de-la-treve-de-noel-3ICTG4HEWNBEVF7PFPMI2CAUB4/"
             },
             {
               "t": "La DH (AFP) – Volodymyr Zelensky « prêt » à respecter une trêve à Noël, selon Macron",
               "u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/invasion-de-lukraine-volodymyr-zelensky-pret-a-respecter-une-treve-a-noel-selon-macron-ARUKI7OCZBGGPBYQGOLJ7LOJP4/"
             }
-          ],
-          "image": {
-            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
-            "credit": "La DH (AFP)",
-            "alt": "Illustration de l'article de La DH (AFP)"
-          }
+          ]
         }
       ],
       "breves": [
