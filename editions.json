@@ -88,7 +88,12 @@
               "t": "LCP – Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
               "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
+            "credit": "La DH (AFP)",
+            "alt": "Illustration de l'article de La DH (AFP)"
+          }
         },
         {
           "id": "2026-12-23-cocaine-ofast",
@@ -167,7 +172,12 @@
               "t": "Outremers 360 – Narcotrafic : 84,3 tonnes de cocaïne saisies en France en 2025, contre 53,5 tonnes en 2024",
               "u": "https://outremers360.com/bassin-atlantique-appli/narcotrafic-84-3-tonnes-de-cocaine-saisies-en-france-en-2025-contre-53-5-tonnes-en-2024"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
+            "credit": "La DH (AFP)",
+            "alt": "Illustration de l'article de La DH (AFP)"
+          }
         },
         {
           "id": "2026-12-23-rsf-melenchon-medias",
@@ -246,7 +256,12 @@
               "t": "LCP – Presse présidentielle : ce qu’il faut retenir du grand oral des candidats à l’Élysée",
               "u": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/3/7/a/37abad16103223b21ea1896c293f4207-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "Le candidat LFI à la présidentielle Jean-Luc Mélenchon à Paris le 7 décembre 2026 ( AFP / LOU BENOIST )"
+          }
         },
         {
           "id": "2026-12-23-canal-cinema-tva",
@@ -329,7 +344,12 @@
               "t": "Politique Matin – Interviews politiques du 22 décembre 2026 : les faits marquants",
               "u": "https://www.politiquematin.fr/invites-politiques-22-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-02/Maxime%20Saada%20nie%20toute%20intervention%20de%20Vincent%20Bollor%C3%A9%20sur%20les%20programmes.jpg?itok=PK8Ll1Nj",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-23-ukraine-treve-noel",
@@ -408,7 +428,12 @@
               "t": "La DH (AFP) – Volodymyr Zelensky « prêt » à respecter une trêve à Noël, selon Macron",
               "u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/invasion-de-lukraine-volodymyr-zelensky-pret-a-respecter-une-treve-a-noel-selon-macron-ARUKI7OCZBGGPBYQGOLJ7LOJP4/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
+            "credit": "La DH (AFP)",
+            "alt": "Illustration de l'article de La DH (AFP)"
+          }
         }
       ],
       "breves": [
