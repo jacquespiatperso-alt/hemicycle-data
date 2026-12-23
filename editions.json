@@ -1,6 +1,473 @@
 {
-  "updated": "2026-12-22T06:26:10+01:00",
+  "updated": "2026-12-23T06:26:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-23",
+      "label": "Mercredi 23 décembre 2026",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Amine Kessaci, figure marseillaise de la lutte contre le narcotrafic, quitte Les Écologistes pour Raphaël Glucksmann. L’Office antistupéfiants parle de « crise » de la cocaïne, le directeur de RSF accuse Jean-Luc Mélenchon de faire la guerre aux médias, et Canal+ menace de rompre ses accords avec le cinéma. À l’international, l’Ukraine est frappée à quelques heures de la trêve de Noël.",
+      "stories": [
+        {
+          "id": "2026-12-23-kessaci-glucksmann",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Amine Kessaci quitte Les Écologistes et rallie Raphaël Glucksmann",
+          "chapo": "Opposé à l’accord passé avec La France insoumise, l’adjoint au maire de Marseille, figure de la lutte contre le narcotrafic, rejoint le candidat soutenu par le PS et Place publique. La trésorière du parti écologiste démissionne elle aussi.",
+          "faits": [
+            "Amine Kessaci, 23 ans, quatrième adjoint au maire de Marseille et président de Marseille Habitat, a annoncé lundi soir sur X son départ des Écologistes, dont il était porte-parole national.",
+            "Il conteste l’accord de coalition avec La France insoumise pour la présidentielle, approuvé le 13 décembre par 67 % des adhérents écologistes. Il dit ne pouvoir « ni la partager, ni l’incarner », en invoquant notamment l’Europe et les engagements internationaux.",
+            "Mardi, il a fait visiter la cité de la Paternelle, dans les quartiers Nord de Marseille, à Raphaël Glucksmann, avant d’annoncer son soutien au candidat social-démocrate.",
+            "La trésorière nationale des Écologistes, Samia Lakehal, a aussi démissionné pour rejoindre la campagne de Raphaël Glucksmann. L’ancien candidat écologiste Yannick Jadot l’avait déjà fait en quittant le parti."
+          ],
+          "enjeu": "Le ralliement fragilise l’accord entre Les Écologistes et LFI, déjà contesté par un tiers des adhérents. Raphaël Glucksmann, qui a reçu le soutien de Bernard Cazeneuve la semaine dernière, cherche à se poser en recours d’une gauche non insoumise.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant considère habituellement les recompositions entre partis de gauche comme des jeux d’appareil électoraux et présente sa propre candidature comme une alternative de classe.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’union autour de Jean-Luc Mélenchon comme la seule voie pour qualifier la gauche au second tour, et voit dans ces départs des choix individuels minoritaires.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) salue un « cadeau de Noël pour les Français » et un soutien qui montre selon lui la force d’une « ligne claire, sans compromission ».",
+              "src": "AFP, 22 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "La direction du parti défend habituellement l’accord avec LFI comme un choix collectif validé par les adhérents, qui permet de peser dans un rassemblement large de la gauche.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement les divisions de la gauche comme la preuve de son incapacité à gouverner et met en garde contre l’alliance avec LFI.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à un rassemblement central et voit dans les tensions à gauche autour de LFI le signe d’une recomposition au profit des modérés.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les alliances avec LFI et se pose en rempart contre les extrêmes, en appelant les électeurs modérés de gauche à le rejoindre.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’accord entre écologistes et insoumis comme une dérive radicale de la gauche et en souligne les contradictions.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement les querelles de la gauche comme des luttes de pouvoir et se pose en seule alternative crédible aux macronistes.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant décrit habituellement la gauche comme divisée et en perte de repères, et appelle à l’union des droites face à elle.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La DH (AFP) – Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU/"
+            },
+            {
+              "t": "LCP – Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
+              "u": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la"
+            },
+            {
+              "t": "Le Singulier (AFP) – Amine Kessaci claque la porte des Écologistes et rallie Glucksmann",
+              "u": "https://lesinguliersete.fr/amine-kessaci-claque-la-porte-des-ecologistes-et-rallie-glucksmann/"
+            },
+            {
+              "t": "LCP – Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+              "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-cocaine-ofast",
+          "rubrique": "Sécurité",
+          "titre": "Cocaïne : l’Office antistupéfiants parle de « crise » après une nouvelle année record",
+          "chapo": "Les saisies ont plus que triplé en deux ans et le niveau de 2025 se maintient en 2026. Selon l’Ofast, moins de dix réseaux contrôlent la quasi-totalité des arrivages en France.",
+          "faits": [
+            "Dimitri Zoulas, chef de l’Office antistupéfiants (Ofast), a présenté mardi son rapport annuel sur l’état de la menace : « Ce n’est pas une augmentation, c’est une crise. »",
+            "Les saisies de cocaïne sont passées d’environ 24 tonnes en 2023 à 54 tonnes en 2024 puis 84 tonnes en 2025. Les chiffres provisoires de 2026 indiquent un niveau comparable, avec moins de saisies en mer et davantage à terre.",
+            "Selon l’Ofast, le nombre de consommateurs de cocaïne est passé de 600 000 en 2017 à 1,1 million en 2023, et le marché des drogues de 2,3 milliards d’euros en 2010 à 7 milliards en 2023. Le prix de gros est tombé de 25 000 à 15 000 euros le kilo entre juin et septembre 2025.",
+            "Plus de 200 000 personnes participeraient au trafic. L’Ofast décrit des « super-importateurs », majoritairement français et souvent installés à l’étranger, liés aux cartels sud-américains."
+          ],
+          "enjeu": "Le rapport relance le débat sur l’efficacité de la loi narcotrafic de juin 2025 et du parquet national anticriminalité organisée, en place depuis janvier 2026. La question des moyens et de la prévention devrait peser dans la campagne présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans le trafic un produit de la misère sociale et de l’abandon des quartiers populaires, et critique les réponses uniquement répressives.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une approche centrée sur les gros trafiquants, le blanchiment et la présence des services publics dans les quartiers, et débat de la légalisation du cannabis.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour davantage de moyens d’enquête, la lutte contre le blanchiment et une politique de prévention et de santé publique.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la prévention, la réduction des risques et la lutte contre l’argent sale, et soutient la légalisation encadrée du cannabis.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la loi narcotrafic, le nouveau parquet spécialisé et les saisies record comme preuves d’une action de l’État qui s’intensifie.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le renforcement des moyens judiciaires et la coopération internationale contre les réseaux d’importation.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une réponse pénale plus ferme et des moyens accrus pour la police et la justice face à la criminalité organisée.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une « submersion » par le narcotrafic et réclame des peines alourdies, des prisons de haute sécurité et la fermeté contre les consommateurs.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant lie habituellement le trafic à l’insécurité et à l’immigration, et réclame des moyens massifs pour les forces de l’ordre et des peines plus lourdes.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant décrit habituellement la situation comme une perte de contrôle du territoire et réclame une politique répressive maximale, y compris contre les consommateurs.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La DH (AFP) – La France traverse « une crise » de la cocaïne avec une nouvelle année record de saisies",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/la-france-traverse-une-crise-de-la-cocaine-avec-une-nouvelle-annee-record-de-saisies-6PQHLFNDJBEOLG6PR6WJMK2BYY/"
+            },
+            {
+              "t": "Politique Matin – Cocaïne : moins de dix réseaux tiennent tête à l’État français",
+              "u": "https://www.politiquematin.fr/cocaine-reseaux-importation-france-ofast"
+            },
+            {
+              "t": "Outremers 360 – Narcotrafic : 84,3 tonnes de cocaïne saisies en France en 2025, contre 53,5 tonnes en 2024",
+              "u": "https://outremers360.com/bassin-atlantique-appli/narcotrafic-84-3-tonnes-de-cocaine-saisies-en-france-en-2025-contre-53-5-tonnes-en-2024"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-rsf-melenchon-medias",
+          "rubrique": "Médias",
+          "titre": "Le directeur de RSF accuse Jean-Luc Mélenchon d’avoir « déclaré la guerre aux médias »",
+          "chapo": "Dans une tribune au Figaro, Thibaut Bruttin recense plus de quarante messages du candidat insoumis visant des journalistes et des médias en deux mois. Jean-Luc Mélenchon revendique, lui, un droit de critique.",
+          "faits": [
+            "Thibaut Bruttin, directeur général de Reporters sans frontières, estime mardi dans une tribune publiée sur le site du Figaro que Jean-Luc Mélenchon « a manifestement déclaré la guerre aux médias ».",
+            "Il a recensé « plus de 40 » messages du candidat LFI sur X visant des médias en deux mois, notamment Libération, Le Monde, BFMTV et Le Courrier picard, et lui reproche de « remettre en cause la probité de la presse ».",
+            "Le responsable de RSF s’inquiète surtout de l’accumulation de ces attaques au moment où des reporters sont pris à partie lors de manifestations, et lance : « halte au feu ! ».",
+            "Interrogé début décembre, Jean-Luc Mélenchon avait parlé d’un « dialogue » et affirmé qu’« il n’y a pas d’autorité dans la République qu’on ne puisse critiquer »."
+          ],
+          "enjeu": "La relation entre candidats et presse devient un thème de campagne, alors que la sécurité des journalistes sur le terrain inquiète les rédactions. Pour LFI, la critique des médias fait partie du débat démocratique ; pour ses détracteurs, elle expose les journalistes.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la concentration des médias entre les mains de grands groupes privés, tout en défendant la liberté de la presse.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) parle d’un « dialogue » avec les médias et affirme qu’« il n’y a pas d’autorité dans la République qu’on ne puisse critiquer ». Au grand oral de la presse présidentielle, il a proposé de « briser les monopoles culturalo-journalistiques » et de créer un conseil de déontologie.",
+              "src": "AFP et LCP, 7 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) promet d’être un président qui « respecte scrupuleusement les libertés publiques », cite la liberté de la presse parmi ses priorités et critique l’attitude de Jean-Luc Mélenchon.",
+              "src": "LCP, 7 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le pluralisme et l’indépendance des rédactions face aux grands actionnaires, et la protection des journalistes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) estime que « la communication ne peut pas remplacer l’information » et refuse de considérer les influenceurs comme des journalistes.",
+              "src": "LCP, 7 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement au respect du travail journalistique et à l’apaisement du débat public.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) décrit une relation « institutionnelle » entre le président et la presse et juge les journalistes « indispensables » au débat public.",
+              "src": "LCP, 7 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) qualifie Jean-Luc Mélenchon de « candidat qui menace le plus la liberté de la presse ».",
+              "src": "LCP, 7 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) promet aux journalistes « une liberté totale » et deux conférences de presse présidentielles par an, en estimant que le président ne doit pas « choisir ses journalistes ».",
+              "src": "LCP, 7 décembre 2026"
+            },
+            "ed": {
+              "type": "declare",
+              "texte": "Éric Zemmour (Reconquête) réclame « la privatisation totale » de l’audiovisuel public, qu’il qualifie de « machine de propagande de la gauche », et veut donner aux influenceurs les mêmes droits que les journalistes.",
+              "src": "LCP, 7 décembre 2026"
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (AFP) – Selon le directeur général de RSF, Mélenchon a « déclaré la guerre aux médias »",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/selon-le-directeur-general-de-rsf-melenchon-a-declare-la-guerre-aux-medias-37ee6a362b48dae6797de74628075dfa"
+            },
+            {
+              "t": "La Gazette France – Selon le directeur général de RSF, Mélenchon a « déclaré la guerre aux médias »",
+              "u": "https://www.lagazettefrance.fr/article/selon-le-directeur-general-de-rsf-melenchon-a-declare-la-guerre-aux-medias"
+            },
+            {
+              "t": "LCP – Presse présidentielle : ce qu’il faut retenir du grand oral des candidats à l’Élysée",
+              "u": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-canal-cinema-tva",
+          "rubrique": "Culture",
+          "titre": "Hausse de la TVA : Canal+ menace de rompre ses accords de financement du cinéma",
+          "chapo": "Le premier financeur du cinéma français réagit au doublement de la TVA sur la télévision payante inscrit dans le budget 2027. L’accord signé en juillet prévoyait près d’un milliard d’euros sur cinq ans.",
+          "faits": [
+            "Canal+ a annoncé lundi par courrier aux organisations du cinéma qu’il envisage de faire jouer l’article 21 de ses accords de financement, qui permet leur résiliation en cas de hausse de la TVA sur la télévision payante. La procédure prévoit trente jours de concertation ; le groupe propose une rencontre dans la seconde quinzaine de janvier.",
+            "Le budget 2027, adopté par 49.3, porte la TVA applicable aux chaînes payantes de 10 % à 20 %, le taux des plateformes comme Netflix, à compter du 1er janvier, pour un gain attendu d’environ 300 millions d’euros par an. Députés et sénateurs avaient rejeté la mesure, rétablie par le gouvernement. Canal+ en estime le coût à 200 millions d’euros par an pour lui.",
+            "L’accord en vigueur jusqu’en 2027 engage Canal+ jusqu’à 170 millions d’euros par an ; celui signé en juillet prévoit en moyenne 196 millions par an de 2028 à 2032.",
+            "Le 14 décembre, le groupe dirigé par Maxime Saada, dont Vincent Bolloré est le premier actionnaire, dénonçait « l’hostilité persistante » du gouvernement."
+          ],
+          "enjeu": "Le financement du cinéma français dépend largement de Canal+. Le bras de fer avec le gouvernement, sur fond de débats sur l’influence de Vincent Bolloré dans les médias, pourrait peser sur la production dès 2027.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’emprise des grands groupes privés sur la culture et défend un financement public de la création.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l’influence de Vincent Bolloré sur les médias et la culture, et voit dans cette menace un chantage d’un groupe privé envers l’État.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’exception culturelle et le système de financement du cinéma, et s’inquiète de la dépendance du secteur à un seul acteur privé.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le pluralisme et la diversité culturelle, et appelle à réduire la dépendance du cinéma aux grands groupes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la hausse de TVA comme une mesure d’équité fiscale avec les plateformes, tout en affirmant son attachement au modèle de financement du cinéma.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement au dialogue entre l’État et les diffuseurs pour préserver l’exception culturelle française.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en garde contre les hausses d’impôts qui fragilisent les entreprises et plaide pour une sortie négociée.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les hausses de fiscalité et leurs conséquences sur les abonnés et l’emploi dans la filière.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Laurent Jacobelli (RN), chargé de la création culturelle dans la campagne, promet de revenir sur la hausse de TVA sur les abonnements aux chaînes payantes et de maintenir le soutien à la production française.",
+              "src": "France Inter, via Politique Matin, 22 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement aux hausses d’impôts et défend les médias privés face à ce qu’il présente comme l’hostilité du pouvoir.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Résiliation de ses accords de financement par le groupe Canal+ : le cinéma français menacé ?",
+              "u": "https://lcp.fr/actualites/resiliation-de-ses-accords-de-financement-par-le-groupe-canal-le-cinema-francais-menace"
+            },
+            {
+              "t": "Puremédias (AFP) – Maxime Saada menace de résilier les accords de financement du cinéma français après la hausse de la TVA",
+              "u": "https://www.ozap.com/actu/un-impact-financier-estime-a-200-millions-deuros-par-an-maxime-saada-menace-de-resilier-les-accords-de-financement-du-cinema-francais-apres-la-hausse-de-la-tva/658582"
+            },
+            {
+              "t": "Politique Matin – TVA sur Canal+ : le gouvernement passe outre le Parlement et fragilise le financement du cinéma",
+              "u": "https://www.politiquematin.fr/tva-canal-plus-gouvernement-parlement-budget-cinema"
+            },
+            {
+              "t": "Politique Matin – Interviews politiques du 22 décembre 2026 : les faits marquants",
+              "u": "https://www.politiquematin.fr/invites-politiques-22-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-ukraine-treve-noel",
+          "rubrique": "International",
+          "titre": "Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+          "chapo": "Kiev et Zaporijjia ont été visées dans la nuit, avant la première des trois trêves négociées sous médiation américaine. Elle doit débuter ce mercredi soir pour 48 heures.",
+          "faits": [
+            "À Kiev, une « attaque balistique » a fait au moins une morte et onze blessés selon les secours, et perturbé l’électricité, le chauffage et l’eau dans certains quartiers, selon le maire Vitali Klitschko.",
+            "À Zaporijjia, au moins six personnes ont été tuées et neuf blessées, dont un enfant, selon le Service ukrainien des situations d’urgence. Volodymyr Zelensky accuse Moscou de vouloir couper la ville en deux.",
+            "Après une médiation américaine, Kiev et Moscou ont convenu de trêves à Noël, au Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe. La première doit commencer mercredi à 22 h 01, heure de Paris, et durer 48 heures.",
+            "Le maire de Moscou affirme de son côté que 27 drones ukrainiens ont été abattus à l’approche de la capitale russe depuis minuit."
+          ],
+          "enjeu": "Ces trêves sont un test de la volonté russe de négocier. Pour la France, qui pousse pour un cessez-le-feu durable et des garanties de sécurité pour l’Ukraine, leur respect conditionne la suite des discussions.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une guerre entre puissances impérialistes, s’oppose aux livraisons d’armes et réclame la paix par l’action des peuples.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) a estimé que la population du Donbass « a le droit de savoir si elle veut être Ukrainienne ou Russe », tout en affirmant n’avoir jamais voulu « envisager une cession territoriale en Ukraine ».",
+              "src": "LCP, 10 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) accuse Jean-Luc Mélenchon d’avoir validé la propagande de Vladimir Poutine sur le Donbass, et la socialiste Chloé Ridel juge un référendum « une erreur ».",
+              "src": "LCP, 10 novembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine, réclame des sanctions renforcées contre la Russie et une défense européenne commune.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Emmanuel Macron (Renaissance) a rapporté que Volodymyr Zelensky était « prêt » à une trêve à Noël et jugé qu’une confirmation russe serait « une formidable avancée ».",
+              "src": "AFP, 11 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, a reproché à Jean-Luc Mélenchon de s’être « fait le porte-parole du Kremlin » sur l’Ukraine.",
+              "src": "RTL, cité par LCP, 10 novembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’effort d’aide militaire à l’Ukraine et le renforcement de la défense européenne.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine face à l’agression russe, tout en insistant sur la priorité donnée aux capacités de défense françaises.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à un cessez-le-feu négocié, refuse l’envoi de troupes françaises et met en avant le coût de la guerre pour les Français.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à la fin rapide du conflit par la négociation et s’oppose à toute implication militaire accrue de la France.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La DH (AFP) – Bombardements russes meurtriers en Ukraine à quelques heures de la trêve de Noël",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/bombardements-russes-meurtriers-en-ukraine-a-quelques-heures-de-la-treve-de-noel-3ICTG4HEWNBEVF7PFPMI2CAUB4/"
+            },
+            {
+              "t": "LCP – Accusé de se faire le « porte-parole du Kremlin », Jean-Luc Mélenchon réplique sur l’Ukraine",
+              "u": "https://lcp.fr/actualites/accuse-de-se-faire-le-porte-parole-du-kremlin-jean-luc-melenchon-replique-sur-l-ukraine"
+            },
+            {
+              "t": "La DH (AFP) – Volodymyr Zelensky « prêt » à respecter une trêve à Noël, selon Macron",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/invasion-de-lukraine-volodymyr-zelensky-pret-a-respecter-une-treve-a-noel-selon-macron-ARUKI7OCZBGGPBYQGOLJ7LOJP4/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Liban : les adieux de Macron, « sans regret »",
+          "texte": "Au terme de sa quatrième visite officielle au Liban, Emmanuel Macron a dit mardi n’avoir « aucun regret » sur sa politique libanaise. Reçu par Joseph Aoun, il a plaidé pour une nouvelle mission multinationale afin d’éviter un « vide sécuritaire » après le départ de la Finul, qui commence le 31 décembre.",
+          "src": {
+            "t": "La DH (AFP) – Macron fait ses adieux au Liban, sans « regret »",
+            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-2LM375AKFNAR7IX744Q4XOVI2Q/"
+          }
+        },
+        {
+          "titre": "Serbie : le bilan de l’explosion de Baric passe à 20 morts",
+          "texte": "L’explosion du 12 décembre à l’usine d’explosifs Prva Iskra, près de Belgrade, a fait au moins 20 morts et quelque 1 800 blessés. Selon le New York Times, des drones lancés sur ordre de la Russie pourraient être en cause, ce que dément le Kremlin. L’UE se dit « profondément préoccupée ».",
+          "src": {
+            "t": "La DH (AFP) – Explosions en Serbie : le bilan passe à 20 morts, la Russie nie toute implication",
+            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/explosions-en-serbie-le-bilan-passe-a-20-morts-la-russie-nie-toute-implication-2656SQU3UNEMLCVH4F2DSLCYDU/"
+          }
+        },
+        {
+          "titre": "Énergie : le RN promet une TVA à 5,5 %",
+          "texte": "Le porte-parole du RN Andréa Kotarac a redit mardi vouloir ramener la TVA sur l’énergie de 20 % à 5,5 %, financée selon lui par environ 7 milliards d’euros d’économies sur les agences de l’État, les régions et le soutien à l’éolien. Le ministre des Comptes publics David Amiel maintient l’objectif de 5 % de déficit en 2027.",
+          "src": {
+            "t": "Politique Matin – Interviews politiques du 22 décembre 2026 : les faits marquants",
+            "u": "https://www.politiquematin.fr/invites-politiques-22-decembre-2026"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Mer. 23 déc.",
+          "t": "Ukraine : début de la trêve de Noël à 22 h 01 (heure de Paris), pour 48 heures"
+        },
+        {
+          "d": "Dim. 27 déc.",
+          "t": "Élection présidentielle anticipée en Serbie"
+        },
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
+        },
+        {
+          "d": "Mer. 13 janv.",
+          "t": "Retour du projet de loi logement au Sénat"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Jeu. 4 mars",
+          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "label": "Mardi 22 décembre 2026",
@@ -3152,487 +3619,6 @@
         {
           "d": "Mer. 13 janv.",
           "t": "Retour du projet de loi logement au Sénat"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "label": "Mercredi 16 décembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Dernière ligne droite pour le budget : les motions de censure sur les dépenses sont examinées ce matin, sur une copie qui relève l’abattement des retraités et les donations exonérées. L’hommage national à Ginette Kolinka, jeudi, tourne à la polémique autour de la présence du RN, contre l’avis de la famille. Le gouvernement refuse les hausses de péages prêtées à Vinci, et le ministre du Travail se dit prêt à prolonger la négociation sur les arrêts maladie. À Bruxelles, les Vingt-Sept désignent ce soir le successeur de Christine Lagarde à la BCE et réaffirment leur soutien à l’Ukraine.",
-      "stories": [
-        {
-          "id": "2026-12-16-budget-censure-depenses",
-          "rubrique": "Budget",
-          "titre": "Budget : dernières motions de censure ce matin sur les dépenses, la copie finale du gouvernement dévoilée",
-          "chapo": "Les députés examinent ce mercredi les motions déposées contre les 49.3 sur les dépenses et l’ensemble des deux budgets. Faute de voix du RN, elles devraient échouer, et les textes partiront au Sénat dans l’après-midi, avant une adoption définitive visée vendredi.",
-          "faits": [
-            "Une motion ne pouvant être votée moins de 48 heures après son dépôt, les motions déposées lundi contre les 49.3 sur les dépenses du budget de la Sécurité sociale et du budget de l’État sont examinées ce mercredi matin. Il faut 288 voix pour renverser le gouvernement.",
-            "Si elles sont rejetées, les textes sont adoptés en nouvelle lecture et transmis au Sénat, qui les examine à partir de 16 h 30. Ils reviendront ensuite à l’Assemblée pour une lecture définitive, avec deux derniers 49.3, soit sept au total, selon LCP.",
-            "La copie du gouvernement vise un déficit de 5 % du PIB en 2027, contre 5,4 % en 2026. Les pensions restent indexées sur l’inflation, et le plafond de l’abattement fiscal de 10 % des retraités passe de 4 439 à 1 000 euros, avec un mécanisme pour éviter que de nouveaux retraités deviennent imposables.",
-            "Le texte relève à 70 000 euros le plafond des donations familiales exonérées, supprime la limite d’âge de 80 ans des donateurs, durcit la surtaxe sur les très grandes entreprises et porte de 10 % à 20 % la TVA sur la télévision payante.",
-            "La résiliation anticipée de contrats de soutien au photovoltaïque signés entre 2006 et 2010 est maintenue, ainsi qu’un prélèvement exceptionnel de 3,3 milliards d’euros sur les avoirs en déshérence gérés par la Caisse des dépôts."
-          ],
-          "enjeu": "Le RN ayant annoncé qu’il ne censurerait pas, Sébastien Lecornu devrait obtenir ses budgets avant Noël, pour une promulgation avant le 31 décembre après saisine du Conseil constitutionnel. La gauche dénonce un budget d’austérité négocié avec l’extrême droite, quand la droite réclame encore moins de dépenses.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement des budgets d’austérité financés par les salariés et les services publics, et juge que les motions de censure ne remplacent pas la mobilisation sociale.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI), président de la commission des Finances, accuse le gouvernement de négocier « avec le Rassemblement national depuis des semaines » et dénonce 4 milliards d’euros de coupes supplémentaires.",
-              "src": "AFP et Ouest-France, 11 et 14 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "La députée Dieynaba Diop (PS) reproche au gouvernement de céder « aux revendications du Rassemblement national » et parle d’un « pacte de non-censure » entre l’exécutif et le RN.",
-              "src": "LCP, 14 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marie Pochon (Les Écologistes) juge que le gouvernement n’avait pas besoin du 49.3, puisqu’il disposait selon elle du « soutien de l’extrême droite » pour faire passer ses textes.",
-              "src": "LCP, 14 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) défend la hausse du plafond des donations exonérées, qu’il présente comme un « vrai pacte entre générations ».",
-              "src": "LCP, 15 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’adoption d’un budget pour éviter l’instabilité, tout en plaidant pour une contribution plus juste des plus hauts revenus et des grandes fortunes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Frédéric Valletoux (Horizons) estime qu’« il n’y aurait pas d’option plus coûteuse que de censurer ce gouvernement ».",
-              "src": "Ouest-France, 11 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Philippe Juvin (LR), rapporteur général du budget, estime que « la solution, elle est de baisser la dépense publique et de favoriser la croissance ».",
-              "src": "AFP, 14 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jean-Philippe Tanguy (RN) affirme qu’« il n’y a pas de raison de censurer, compte tenu des victoires » obtenues par son parti, notamment sur l’indexation des pensions ; Olivier Fayssat (UDR) annonce que son groupe ne votera pas la censure.",
-              "src": "Ouest-France, 11 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies sur l’immigration, l’aide au développement et le train de vie de l’État, et rejette toute hausse d’impôts sur les ménages et les entreprises.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Budget 2027 : déficit, retraités, donations… Ce que contient la copie que le gouvernement veut faire adopter via le 49.3",
-              "u": "https://lcp.fr/actualites/budget-2027-deficit-retraites-donations-ce-que-contient-la-copie-que-le-gouvernement"
-            },
-            {
-              "t": "LCP – Budget 2027 : entre 49.3 et motions de censure, quel calendrier pour la fin de la séquence budgétaire ?",
-              "u": "https://lcp.fr/actualites/budget-2027-entre-493-et-motions-de-censure-quel-calendrier-pour-la-fin-de-la-sequence"
-            },
-            {
-              "t": "Ouest-France – Budget 2027 : le risque de censure du gouvernement s’éloigne",
-              "u": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-le-risque-de-censure-du-gouvernement-seloigne-sebastien-lecornu-estime-que-la-crise-financiere-aussi-3a2a244b-3215-43e7-a137-c7b0f21eb158"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-01/lecornu%20assemblee.jpg?itok=BfpXJwiO",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-16-kolinka-hommage-rn",
-          "rubrique": "Société",
-          "titre": "Hommage national à Ginette Kolinka : le RN maintient sa venue malgré la famille, Macron en appelle à la « décence »",
-          "chapo": "La famille de la rescapée d’Auschwitz-Birkenau, morte le 9 décembre à 101 ans, s’oppose à la présence du Rassemblement national à la cérémonie prévue jeudi aux Invalides. Le parti confirme qu’il sera là, et la polémique gagne toute la classe politique.",
-          "faits": [
-            "Ginette Kolinka, déportée à 19 ans, qui a témoigné toute sa vie de la Shoah, est morte le 9 décembre à 101 ans. Emmanuel Macron, qui l’a qualifiée de « conscience d’un siècle », présidera jeudi matin un hommage national aux Invalides.",
-            "Sa belle-fille, Hélène Kolinka, affirme que « l’extrême droite, elle ne voulait pas en entendre parler ». La famille s’oppose à la présence de représentants du RN et envisage de ne pas assister à la cérémonie s’ils viennent. En novembre, Ginette Kolinka avait dit sur RTL qu’elle ne voterait jamais pour Marine Le Pen.",
-            "Marine Le Pen confirme la venue du RN : « Un hommage national ne peut pas se faire en excluant une partie de la nation ». Elle reconnaît avoir « eu tort » de s’abstenir lors de certains hommages passés (le RN s’était retiré, à la demande des familles, pour Robert Badinter en 2024 et Marc Bloch en juin) et annonce que son parti assistera désormais à tous les hommages nationaux.",
-            "Depuis le G20 de Miami, Emmanuel Macron a jugé « normal », au nom du protocole, que le RN soit invité, tout en estimant que « l’esprit de décence et la dignité devraient conduire chacun à réfléchir »."
-          ],
-          "enjeu": "La cérémonie pose la question de la place du RN dans les rituels de la mémoire nationale, entre l’invitation protocolaire des groupes parlementaires et le souhait des familles. À quatre mois de la présidentielle, le RN y voit une question de reconnaissance, ses adversaires un enjeu moral.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’extrême droite comme l’héritière des courants collaborationnistes et appelle à la combattre dans la rue plutôt qu’à lui reconnaître une place dans les cérémonies.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI) indique que si la famille ne se rend pas à la cérémonie, LFI « suivrait leur souhait » et s’abstiendrait aussi d’y aller.",
-              "src": "RMC, via AFP, 15 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Olivier Faure (PS) dénonce « une profanation de sa mémoire », et Raphaël Glucksmann (Place publique) juge « profondément inacceptable » la présence de l’extrême droite à cet hommage.",
-              "src": "AFP et Ouest-France, 15 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à respecter la volonté des familles des victimes et des résistants, et refuse toute banalisation de l’extrême droite dans les commémorations.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "La députée Violette Spillebout (Renaissance) estime que « sur le plan moral, on est heurté » par la présence annoncée du RN.",
-              "src": "franceinfo, 15 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le caractère rassembleur des hommages nationaux et appelle chacun à la retenue et au respect des familles endeuillées.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) juge qu’« il ne [lui] paraît pas insupportable d’écouter ce que dit la famille ».",
-              "src": "BFMTV, via Ouest-France, 15 décembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect du protocole républicain et la solennité des hommages nationaux, tout en appelant à éviter les polémiques partisanes autour des morts.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) juge « normal » que son parti soit présent et ajoute « Nous avons eu tort » de ne pas l’être par le passé ; Sébastien Chenu (RN) assure que le RN s’inclinera devant sa mémoire, « ça ne l’oblige pas à nous aimer ».",
-              "src": "AFP et Ouest-France, 15 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement ce qu’il considère comme une instrumentalisation de la mémoire contre la droite nationale et défend la présence de tous les élus aux cérémonies officielles.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Hommage à Ginette Kolinka : le RN défend sa présence, Emmanuel Macron en appelle à la « décence »",
-              "u": "https://www.ouest-france.fr/culture/histoire/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-emmanuel-macron-en-appelle-a-la-decence-182cc366-f8d7-11f1-8d3c-6c4c1e8f88a2"
-            },
-            {
-              "t": "Boursorama (AFP) – Hommage à Ginette Kolinka : le RN défend sa présence, Macron en appelle à la « décence »",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-macron-en-appelle-a-la-decence-303d05b85ce998ea35dcfb5208de1512"
-            },
-            {
-              "t": "Orange Actualités (L’Express) – Hommage national à Ginette Kolinka : sa famille ne veut pas de la présence du RN",
-              "u": "https://actu.orange.fr/france/hommage-national-a-ginette-kolinka-sa-famille-ne-veut-pas-de-la-presence-du-rn-l-express-via-6medias-CNT000002uh652.html"
-            },
-            {
-              "t": "franceinfo – « Sur le plan moral, on est heurté » par la présence du RN, estime Violette Spillebout",
-              "u": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-sur-le-plan-moral-on-est-heurte-par-la-presence-du-rn-estime-violette-spillebout_8330772.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.boursorama.com/static/i/content/images/3/7/9/379a610224ca3c23673bfeef6098fafe-1200x800.jpg",
-            "credit": "Boursorama (AFP)",
-            "alt": "Photo de Ginette Kolinka, rescapée française de la Shoah, prise à Paris le 15 novembre 2024 ( AFP / JOEL SAGET )"
-          }
-        },
-        {
-          "id": "2026-12-16-peages-vinci",
-          "rubrique": "Économie",
-          "titre": "Péages : le gouvernement refuse les hausses de 30 à 60 % prêtées à Vinci et maintient 2,5 %",
-          "chapo": "Après la révélation de grilles tarifaires qui feraient bondir le prix de certains trajets, l’exécutif assure que la hausse moyenne sera limitée à 2,5 % au 1er février. En toile de fond, Vinci conteste la hausse d’une taxe sur les autoroutes prévue dans le budget 2027.",
-          "faits": [
-            "Selon Le Parisien, Vinci Autoroutes a proposé pour 2027 des hausses de 30 % à 60 % sur certains trajets : Paris-Bordeaux passerait de 60,90 à 79,50 euros, Aix-Nice de 21,20 à 34,70 euros. Le groupe n’a ni confirmé ni démenti ces chiffres.",
-            "Le ministre des Transports, Philippe Tabarot, a affirmé mardi à l’Assemblée que la hausse moyenne sera de 2,5 % au 1er février 2027, sous l’inflation de référence de 3,4 %, et que « le gouvernement ne cédera ni aux menaces, ni aux pressions ».",
-            "Le budget 2027 prévoit de relever la taxe sur l’exploitation des infrastructures de transport de longue distance : selon l’association des sociétés d’autoroutes, elle passerait de 4,6 % à 12,2 % du chiffre d’affaires pour les concessionnaires les plus rentables. L’État en attend environ 800 millions d’euros de plus par an.",
-            "Le président de Vinci Autoroutes, Nicolas Notebaert, dit qu’il appliquera la décision de l’État mais qu’« on irait en justice » si la taxe est votée sans compensation. Il propose plutôt d’allonger d’environ un an les concessions, qui arrivent à échéance entre 2032 et 2036."
-          ],
-          "enjeu": "Le bras de fer relance le débat sur les concessions autoroutières, privatisées en 2006, dont l’Autorité de régulation des transports évaluait en 2022 le taux de rentabilité interne entre 7,9 % et 9,4 % pour les réseaux de Vinci. Il pèsera sur l’avenir des contrats, qui expirent à partir de 2032, et sur le prix payé par les automobilistes.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement l’expropriation sans indemnité des sociétés d’autoroutes et la gratuité des infrastructures financées par les usagers depuis des décennies.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Sylvain Carrière (LFI) avance une marge de 71 % sur les autoroutes de Vinci et 3 milliards d’euros de dividendes, juge « ridicule » le chantage du groupe et plaide pour la nationalisation des autoroutes.",
-              "src": "AFP via MoneyVox, 15 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une reprise en main publique des concessions à leur échéance et une taxation des surprofits des sociétés d’autoroutes.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une renationalisation des autoroutes et l’affectation de leurs recettes au financement du rail et des transports collectifs.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "David Amiel (Renaissance), ministre des Comptes publics, juge « évidemment inacceptables » les menaces de Vinci et qualifie la hausse évoquée d’« indécence invraisemblable ».",
-              "src": "TF1 et franceinfo, via AFP, 15 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une meilleure régulation des concessions et un partage plus équitable de leurs bénéfices entre l’État, les sociétés et les usagers.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect des contrats de concession tout en appelant l’État à mieux négocier leur renouvellement à l’échéance.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Philippe Tabarot (LR), ministre des Transports, estime que « les chiffres agités par Vinci sont délirants et cette méthode est profondément indécente ».",
-              "src": "Assemblée nationale, via AFP, 15 décembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant promet habituellement une baisse des péages et une renationalisation des autoroutes, présentées comme une mesure de pouvoir d’achat pour les automobilistes.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les automobilistes face à ce qu’il décrit comme un matraquage fiscal et routier, et critique les privatisations conduites par l’État.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Les tarifs des péages d’autoroutes vont-ils flamber de 30 %, voire de 60 % sur certains trajets en 2027 ?",
-              "u": "https://www.ouest-france.fr/economie/transports/autoroute/les-tarifs-des-peages-dautoroutes-vont-ils-flamber-de-30-pourcent-voire-60-pourcent-sur-certains-trajets-en-2027-vinci-laisse-planer-la-menace-4317c24a-f7a3-11f1-a42a-9e0dd52ecb90"
-            },
-            {
-              "t": "Orange Actualités (AFP) – Autoroutes : le gouvernement ferme face aux « menaces » de Vinci, agacé par la fiscalité",
-              "u": "https://actu.orange.fr/economie/autoroutes-le-gouvernement-ferme-face-aux-quot-menaces-quot-de-vinci-agace-par-la-fiscalite-CNT000002uhdZJ.html"
-            },
-            {
-              "t": "MoneyVox (AFP) – Autoroutes : le ministre des Transports dénonce les tarifs « délirants » des péages voulus par Vinci",
-              "u": "https://www.moneyvox.fr/votre-argent/actualites/111741/autoroutes-le-ministre-des-transports-denonce-les-tarifs-delirants-des-peages-voulus-par-vinci"
-            }
-          ],
-          "image": {
-            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Fafp-news%2F31a45fcc-6a92-4ced-ac62-00074b6720e7.jpg?format=1200x630&facedetect=1&quality=85",
-            "credit": "Orange Actualités (AFP)",
-            "alt": "Illustration de l'article de Orange Actualités (AFP)"
-          }
-        },
-        {
-          "id": "2026-12-16-arrets-maladie",
-          "rubrique": "Social",
-          "titre": "Arrêts maladie : Jean-Pierre Farandou prêt à laisser janvier aux partenaires sociaux, le plafond au Smic en suspens",
-          "chapo": "Syndicats et patronat, qui devaient trouver un milliard d’euros d’économies sur les arrêts de travail d’ici au 19 décembre, demandent plus de temps. Le ministre du Travail se dit prêt à accorder un mois supplémentaire, sous condition.",
-          "faits": [
-            "Lancée le 29 octobre, la négociation doit dégager un milliard d’euros d’économies en année pleine sur l’indemnisation des arrêts maladie. Le ministre du Travail, Jean-Pierre Farandou, avait fixé l’échéance au 19 décembre ; la dernière séance prévue s’est tenue lundi 14 décembre.",
-            "Selon Le Monde, syndicats et patronat cherchaient à formuler une demande commune de délai. Mardi sur France 2, Jean-Pierre Farandou s’est dit prêt à leur laisser le mois de janvier, à condition de recevoir un courrier montrant leur volonté d’aboutir.",
-            "Faute d’accord, le gouvernement n’exclut pas d’abaisser par décret le plafond des indemnités journalières de 1,4 à 1 Smic. Le plafond avait déjà été ramené de 1,8 à 1,4 Smic en avril 2025.",
-            "Le patronat réclame des jours de carence obligatoires dans le privé, sur le modèle de la fonction publique ; les syndicats les refusent sans contreparties en matière de prévention, de conditions de travail et de prévoyance."
-          ],
-          "enjeu": "Le gouvernement veut éviter une mesure imposée, après la censure en 2022 d’un dispositif comparable par le Conseil constitutionnel. Pour les salariés au-dessus du Smic, l’issue de la négociation pèsera directement sur le montant perçu en cas d’arrêt.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement toute baisse de l’indemnisation des arrêts maladie comme une attaque contre les salariés malades, et rejette le principe même d’une négociation sur ce terrain.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant s’oppose habituellement aux jours de carence et à la baisse des indemnités journalières, et attribue la hausse des arrêts à la dégradation des conditions de travail.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le dialogue social et refuse que les économies reposent sur les salariés malades, en insistant sur la prévention et la santé au travail.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la santé au travail, l’épuisement professionnel et la prévention, et s’oppose à une réduction des droits des salariés en arrêt.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une maîtrise des dépenses d’indemnités journalières par la responsabilisation de tous les acteurs, en privilégiant un accord entre partenaires sociaux.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement la négociation entre partenaires sociaux et une réforme équilibrée, qui protège les salariés les plus modestes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour des réformes structurelles de l’Assurance maladie, dont une meilleure maîtrise des arrêts de travail, au nom du redressement des comptes sociaux.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’instauration de jours de carence dans le privé et une lutte renforcée contre les abus, au nom de l’équité avec la fonction publique.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant s’oppose habituellement aux mesures qui réduisent le pouvoir d’achat des salariés malades, tout en réclamant une lutte accrue contre la fraude sociale.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement l’accent sur la lutte contre la fraude et les abus aux prestations sociales, plutôt que sur une baisse générale des droits.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Arrêts maladie : syndicats de salariés et patronat veulent un nouveau délai pour négocier",
-              "u": "https://www.ouest-france.fr/sante/arrets-maladie-syndicats-de-salaries-et-patronat-veulent-un-nouveau-delai-pour-negocier-c762e9a6-f6d3-11f1-b219-3f5f3696a494"
-            },
-            {
-              "t": "TPE Actu – Arrêt maladie : jusqu’à 337 € d’IJ en moins sur 30 jours ?",
-              "u": "https://tpeactu.fr/2026/12/14/arret-maladie-indemnites-journalieres-plafond-smic-simulateur/"
-            },
-            {
-              "t": "Politique Matin – Arrêts maladie : Jean-Pierre Farandou prêt à un délai",
-              "u": "https://www.politiquematin.fr/jean-pierre-farandou-france-2-arrets-maladie-15-decembre-2026"
-            },
-            {
-              "t": "Politique Matin – Arrêts maladie : négociation sous tension pour 1 milliard d’économies",
-              "u": "https://www.politiquematin.fr/negociation-arrets-maladie-syndicats-patronat-2026"
-            }
-          ],
-          "image": {
-            "u": "https://tpeactu.fr/wp-content/uploads/2026/09/arrets-maladie-indemnites-journalieres.jpg",
-            "credit": "TPE Actu",
-            "alt": "Illustration de l'article de TPE Actu"
-          }
-        },
-        {
-          "id": "2026-12-16-conseil-europeen-bce-ukraine",
-          "rubrique": "Europe",
-          "titre": "Conseil européen : Pablo Hernández de Cos à la tête de la BCE, Laurence Boone au directoire, soutien réaffirmé à l’Ukraine",
-          "chapo": "Les dirigeants de l’Union se retrouvent ce mercredi soir à Bruxelles pour un sommet resserré. Ils doivent nommer le successeur de Christine Lagarde et adopter des conclusions renforçant la pression sur la Russie.",
-          "faits": [
-            "Le Conseil européen doit désigner l’Espagnol Pablo Hernández de Cos, directeur général de la Banque des règlements internationaux et ancien gouverneur de la Banque d’Espagne, à la présidence de la BCE à partir du 8 février 2027, pour un mandat de huit ans, après le départ anticipé de Christine Lagarde.",
-            "La Française Laurence Boone, ancienne secrétaire d’État chargée de l’Europe, doit entrer au directoire le 4 janvier 2027, et l’économiste allemand Markus Brunnermeier le 1er juin. Le conseil des gouverneurs de la BCE n’a pas émis d’objection.",
-            "La lettre d’invitation d’António Costa prévoit aussi des conclusions réaffirmant le « soutien ferme » de l’UE à l’Ukraine et renforçant la pression sur la Russie, ainsi qu’un dîner avec le Premier ministre indien Narendra Modi.",
-            "En marge du G20 de Miami, le chancelier allemand Friedrich Merz a affirmé mardi que l’Ukraine, l’Europe et les États-Unis étaient prêts à des pourparlers de paix avec Moscou à Abou Dhabi ou en Suisse, et a fait état de l’adoption d’un 22e paquet de sanctions européennes."
-          ],
-          "enjeu": "La nouvelle équipe de la BCE fixera la politique monétaire de la zone euro pendant huit ans, alors que la dette française est scrutée par les marchés. Sur l’Ukraine, les Européens cherchent à peser dans d’éventuelles négociations, selon la formule de Friedrich Merz : « rien sur l’Europe sans l’Europe ».",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la BCE comme une institution au service des marchés financiers et s’oppose à la militarisation de l’Union européenne.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement l’indépendance de la BCE et ses choix monétaires, et plaide pour une solution diplomatique en Ukraine plutôt que pour l’escalade des sanctions.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un engagement européen fort aux côtés de l’Ukraine et une BCE attentive à l’emploi autant qu’à l’inflation.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine, réclame des sanctions plus dures contre Moscou et souhaite que la BCE intègre le climat dans sa politique monétaire.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Emmanuel Macron, fondateur de Renaissance, a salué « un trio de personnalités équilibré » pour la BCE et l’« action déterminante » de Christine Lagarde.",
-              "src": "RFI, 26 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une Europe plus intégrée, une BCE indépendante et un soutien européen uni à l’Ukraine.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un soutien constant à l’Ukraine, un renforcement de la défense européenne et le sérieux budgétaire attendu par les institutions européennes.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine et une BCE garante de la stabilité monétaire, tout en défendant la place des États face à Bruxelles.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la BCE et les nominations faites à Bruxelles, appelle à une issue négociée en Ukraine et se montre réservé sur les sanctions coûteuses pour la France.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement le fonctionnement des institutions européennes, défend la souveraineté monétaire et prône une approche réaliste envers la Russie.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "RFI – L’Espagnol Pablo Hernandez de Cos va être nommé président de la Banque centrale européenne",
-              "u": "https://fr.news.yahoo.com/lespagnol-pablo-hernandez-cos-va-152559082.html"
-            },
-            {
-              "t": "Ukrinform – EU leaders to reaffirm support for Ukraine, agree on tougher pressure on Russia at Dec 16 summit",
-              "u": "https://www.ukrinform.net/rubric-polytics/4195235-eu-leaders-to-reaffirm-support-for-ukraine-agree-on-tougher-pressure-on-russia-at-dec-16-summit.html"
-            },
-            {
-              "t": "Ukrinform – Ukraine, Europe and U.S. ready for talks with Russia at any time in UAE or Switzerland, Merz says",
-              "u": "https://www.ukrinform.net/rubric-polytics/4195586-ukraine-europe-and-us-ready-for-talks-with-russia-at-any-time-in-uae-or-switzerland-merz.html"
-            },
-            {
-              "t": "BCE – La BCE adopte des avis sur la nomination de son futur président et de deux membres du directoire",
-              "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.fr.html"
-            },
-            {
-              "t": "Conseil de l’UE – European Council of 16 December 2026 : invitation letter by President António Costa",
-              "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/"
-            }
-          ],
-          "image": {
-            "u": "https://s.yimg.com/lo/mysterio/api/b4256440b1289b90dfb6f1b2416247a00ecd22481bbec7f762853af16cb54b92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Frfi_475%2F72d2a7c5f0289a7cdf7249f217936872.jpg_up.jpg",
-            "credit": "RFI",
-            "alt": "Illustration de l'article de RFI"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Présidentielle : les partis consultés sur un vote avancé d’une semaine",
-          "texte": "Laurent Nuñez a reçu mardi les formations politiques sur les dates du scrutin, fixées au 18 avril et au 2 mai. Le RN, le PS, Horizons et LR sont favorables à un décalage d’une semaine, soit les 11 et 25 avril, quand LFI refuse de « changer les règles du jeu ». La décision est attendue fin janvier ou début février.",
-          "src": {
-            "t": "Euronews – Présidentielle 2027 : Nuñez reçoit les partis pour discuter des dates du scrutin",
-            "u": "https://fr.euronews.com/2026/12/15/presidentielle-2027-pourquoi-les-dates-de-lelection-pourraient-etre-avancees"
-          }
-        },
-        {
-          "titre": "Canal+ : la TVA sur la télévision payante doublée",
-          "texte": "La copie budgétaire du gouvernement porte de 10 % à 20 % la TVA sur la télévision payante, pour un rendement estimé à 300 millions d’euros, dont la moitié pour l’État. Le groupe Canal+ dénonce « l’hostilité persistante » de l’exécutif.",
-          "src": {
-            "t": "LCP – Budget 2027 : déficit, retraités, donations… Ce que contient la copie que le gouvernement veut faire adopter via le 49.3",
-            "u": "https://lcp.fr/actualites/budget-2027-deficit-retraites-donations-ce-que-contient-la-copie-que-le-gouvernement"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Mer. 16 déc.",
-          "t": "Motions de censure sur les 49.3 « dépenses » à l’Assemblée (matin), puis nouvelle lecture des budgets au Sénat à 16 h 30 ; Conseil européen à Bruxelles (BCE, Ukraine)"
-        },
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Hommage national à Ginette Kolinka aux Invalides ; réunion publique de Jean-Luc Mélenchon en Guadeloupe"
-        },
-        {
-          "d": "Ven. 18 déc.",
-          "t": "Dernières motions de censure et adoption définitive des budgets visée par le gouvernement"
-        },
-        {
-          "d": "Sam. 19 déc.",
-          "t": "Échéance initiale de la négociation sur les arrêts maladie"
         }
       ]
     }
