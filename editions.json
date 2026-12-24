@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T06:27:00+01:00",
+  "updated": "2026-12-24T06:29:00+01:00",
   "editions": [
     {
       "date": "2026-12-24",
       "label": "Jeudi 24 décembre 2026",
-      "maj": "Mise à jour à 6 h 27",
+      "maj": "Mise à jour à 6 h 29",
       "intro": "L’Élysée avance la présidentielle d’une semaine : le premier tour aura lieu le 11 avril et le second le 25 avril, au grand dam de LFI et des écologistes. Bercy gèle 10,9 milliards d’euros de crédits pour 2027, Stellantis met son usine de Rennes à l’arrêt tout le mois de février, et Laurent Nuñez renforce la sécurité des fêtes face à une menace terroriste jugée très élevée. À l’international, la France évacue 43 Palestiniens de Gaza, sur fond de controverse autour de la visite de Jean-Noël Barrot.",
       "stories": [
         {
@@ -254,10 +254,6 @@
           },
           "sources": [
             {
-              "t": "La DH (AFP) – Stellantis suspend la production dans deux usines françaises en février, inquiétude des syndicats",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-MSENE6XEHZCRNDJVKAHFPKJP7E/"
-            },
-            {
               "t": "7 Jours – Stellantis à Rennes : six semaines d’arrêt sur les deux premiers mois de 2027",
               "u": "https://www.7jours.fr/actualites/stellantis-pause-usine/"
             },
@@ -268,13 +264,12 @@
             {
               "t": "Le Singulier – Stellantis gèle deux usines françaises en février et les salariés voient rouge",
               "u": "https://lesinguliersete.fr/stellantis-gele-deux-usines-francaises-en-fevrier-et-les-salaries-voient-rouge/"
+            },
+            {
+              "t": "La DH (AFP) – Stellantis suspend la production dans deux usines françaises en février, inquiétude des syndicats",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-MSENE6XEHZCRNDJVKAHFPKJP7E/"
             }
-          ],
-          "image": {
-            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
-            "credit": "La DH (AFP)",
-            "alt": "Illustration de l'article de La DH (AFP)"
-          }
+          ]
         },
         {
           "id": "2026-12-24-securite-fetes-menace",
@@ -422,10 +417,6 @@
           },
           "sources": [
             {
-              "t": "La Libre (AFP) – Gaza : 43 Palestiniens évacués avec l’aide de la France",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/conflit-israelo-palestinien-gaza-43-palestiniens-evacues-avec-laide-de-la-france-TAJJX6KAVZFPDFTHP2AFSWARII/"
-            },
-            {
               "t": "Le Petit Journal (AFP) – Barrot dit être entré à Gaza, une première pour un chef de la diplomatie depuis 2023",
               "u": "https://lepetitjournal.com/expat-politique/actualites/barrot-dit-etre-entre-gaza-une-premiere-pour-un-chef-de-la-diplomatie-depuis-2023-463236"
             },
@@ -444,13 +435,12 @@
             {
               "t": "Diplomatie.gouv.fr – « France Inter » : entretien de Jean-Noël Barrot (extraits)",
               "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/france-inter-entretien-de-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-extraits"
+            },
+            {
+              "t": "La Libre (AFP) – Gaza : 43 Palestiniens évacués avec l’aide de la France",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/conflit-israelo-palestinien-gaza-43-palestiniens-evacues-avec-laide-de-la-france-TAJJX6KAVZFPDFTHP2AFSWARII/"
             }
-          ],
-          "image": {
-            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
-            "credit": "La Libre (AFP)",
-            "alt": "Illustration de l'article de La Libre (AFP)"
-          }
+          ]
         }
       ],
       "breves": [
