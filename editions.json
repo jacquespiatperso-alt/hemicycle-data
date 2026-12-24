@@ -1,6 +1,506 @@
 {
-  "updated": "2026-12-23T06:26:00+01:00",
+  "updated": "2026-12-24T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-24",
+      "label": "Jeudi 24 décembre 2026",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "L’Élysée avance la présidentielle d’une semaine : le premier tour aura lieu le 11 avril et le second le 25 avril, au grand dam de LFI et des écologistes. Bercy gèle 10,9 milliards d’euros de crédits pour 2027, Stellantis met son usine de Rennes à l’arrêt tout le mois de février, et Laurent Nuñez renforce la sécurité des fêtes face à une menace terroriste jugée très élevée. À l’international, la France évacue 43 Palestiniens de Gaza, sur fond de controverse autour de la visite de Jean-Noël Barrot.",
+      "stories": [
+        {
+          "id": "2026-12-24-presidentielle-dates-avancees",
+          "rubrique": "Présidentielle 2027",
+          "titre": "La présidentielle avancée d’une semaine : premier tour le 11 avril, second tour le 25 avril",
+          "chapo": "Après une nouvelle consultation des partis, l’Élysée renonce au calendrier du 18 avril et du 2 mai, jugé trop proche du 1er-Mai. La droite et le centre saluent la décision, La France insoumise et les écologistes dénoncent un changement en cours de partie.",
+          "faits": [
+            "Dans un communiqué publié mercredi 23 décembre vers 16 heures, l’Élysée a fixé le premier tour de l’élection présidentielle au dimanche 11 avril 2027 et le second au dimanche 25 avril, au lieu des 18 avril et 2 mai arrêtés en Conseil des ministres le 1er juillet.",
+            "Dans plusieurs territoires d’outre-mer (Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française), le vote aura lieu les samedis 10 et 24 avril, en raison du décalage horaire.",
+            "La décision fait suite à de nouvelles consultations des forces politiques menées par le ministre de l’Intérieur, Laurent Nuñez. Selon Ouest-France, un second tour le 2 mai aurait imposé de mobiliser les agents municipaux le 1er-Mai et compliqué le respect du silence électoral.",
+            "Le décret de convocation des électeurs doit paraître fin janvier 2027. La collecte des parrainages commencera le lendemain de sa publication.",
+            "Selon Ouest-France, le ministère a refusé la demande de La France insoumise de relever le plafond des dépenses de campagne."
+          ],
+          "enjeu": "Avancer le scrutin d’une semaine raccourcit d’autant la campagne et la collecte des parrainages, ce que les petits candidats et LFI jugent pénalisant. Le gouvernement assure que ces dates ne bougeront plus, mais le décret de janvier reste l’acte qui fixera officiellement le calendrier.",
+          "positions": {
+            "eg": {
+              "type": "declare",
+              "texte": "Nathalie Arthaud (LO) ironise sur la crainte du 1er-Mai et appelle à manifester ce jour-là quelle que soit la date du scrutin. Anasse Kazib (Révolution permanente) y voit « un obstacle de plus à la participation des petits candidats ».",
+              "src": "Ouest-France, 23 décembre 2026"
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) dénonce une « situation insupportable » et s’interroge sur les parrainages et les frais déjà engagés. Manuel Bompard (LFI) parle d’« un mépris pour nos règles démocratiques » et réclame une campagne nationale d’information.",
+              "src": "Ouest-France, 23 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "L’équipe de Raphaël Glucksmann (Place publique) prend acte d’un « ajustement pertinent ». Le Parti socialiste reproche de son côté à l’exécutif d’improviser sur le calendrier.",
+              "src": "Ouest-France, 23 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) dénonce un « bricolage » et un second tour en pleines vacances scolaires de la zone B. Elle affirme que l’exécutif « devra assumer » son « amateurisme ».",
+              "src": "Ouest-France, 23 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "À la veille de l’annonce, le porte-parole du gouvernement Mathieu Lefèvre (Renaissance) estimait qu’« il n’y a pas de bonne date » et relevait l’absence d’unanimité entre les forces politiques consultées.",
+              "src": "LCP, 22 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Erwan Balanant (MoDem) jugeait « assez dérangeant » que des électeurs d’outre-mer et du continent américain aient à voter dès le 1er mai avec l’ancien calendrier, en pleine journée de manifestations.",
+              "src": "MCE TV (Ouest-France), 23 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "L’entourage d’Édouard Philippe (Horizons) juge la décision « bonne » et rappelle que le candidat plaidait pour ce changement « depuis le début ».",
+              "src": "Ouest-France, 23 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR), qui réclamait ce changement depuis des mois, salue la décision : « Mieux vaut tard que jamais ». François-Xavier Bellamy (LR) rappelle que l’interdiction de s’exprimer la veille du scrutin aurait coïncidé avec le 1er-Mai.",
+              "src": "MCE TV (Ouest-France), 23 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Jean-Philippe Tanguy (RN) se dit favorable au changement, tout en indiquant avoir déjà réservé des salles pour l’ancien calendrier. Yoann Gillet (RN) dénonce l’« amateurisme » de l’exécutif.",
+              "src": "Ouest-France et MCE TV, 23 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la gestion du calendrier électoral par l’exécutif et dit vouloir garantir l’accès des candidats hors des grands partis au scrutin.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Présidentielle 2027 : l’Élysée a avancé les dates du scrutin aux 11 et 25 avril, Jean-Luc Mélenchon dénonce « une situation insupportable »",
+              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-a-avance-les-dates-du-scrutin-aux-11-et-25-avril-jean-luc-melenchon-denonce-une-situation-insupportable-8393151d-a7db-45e3-9e4b-7c72cbc202e8"
+            },
+            {
+              "t": "La Libre (AFP) – Les dates de la présidentielle avancées aux 11 et 25 avril",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-GPBLL5U66FCJBDKKLQN23QELHQ/"
+            },
+            {
+              "t": "MCE TV – Présidentielle 2027 avancée au 11 avril : Mélenchon dénonce une situation « insupportable »",
+              "u": "https://mcetv.ouest-france.fr/2026/presidentielle-2027-avancee-11-avril-reactions/"
+            },
+            {
+              "t": "LCP – Les dates définitives de l’élection présidentielle connues dans les prochains jours",
+              "u": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours"
+            },
+            {
+              "t": "info.gouv.fr – Présidentielle 2027 : les dates officielles",
+              "u": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
+            },
+            {
+              "t": "AMF – L’élection présidentielle se déroulera finalement les 11 et 25 avril",
+              "u": "https://www.amf.asso.fr/documents-election-presidentielle-se-deroulera-finalement-les-11-25-avril/43470"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-budget-gel-credits",
+          "rubrique": "Budget",
+          "titre": "Budget 2027 : Bercy gèle 10,9 milliards d’euros de crédits avant la présidentielle",
+          "chapo": "Une circulaire porte le taux de mise en réserve des crédits des ministères à 6,5 % et reporte les grands engagements après l’élection. Le président LFI de la commission des finances dénonce une modification du budget « en catimini ».",
+          "faits": [
+            "Une circulaire de la direction du budget datée du lundi 21 décembre, envoyée au nom du ministre de l’Action et des Comptes publics David Amiel, porte le taux de mise en réserve des crédits hors dépenses de personnel de 5,5 % en 2026 à 6,5 % en 2027.",
+            "La réserve initiale atteindrait 10,9 milliards d’euros, contre environ 9 milliards en 2026, selon Bercy. D’autres gels restent possibles en cours d’année.",
+            "Les ministères doivent reporter après la présidentielle leurs engagements structurants. Les programmes d’armement en sont exemptés si ce report présente « un risque majeur pour la défense nationale » ; l’aide publique au développement et le soutien au nouveau nucléaire ne sont pas concernés, et les prestations sociales bénéficient d’un taux réduit de 0,5 %.",
+            "Le taux reste inférieur aux 8 % fixés fin 2016 pour le budget 2017, autre année d’élection présidentielle. Le budget 2027 vise un déficit public de 5 % du PIB, une cible que le Haut Conseil des finances publiques juge « affectée de risques surtout défavorables »."
+          ],
+          "enjeu": "Le gouvernement veut laisser des marges au futur exécutif et sécuriser la cible de déficit. L’opposition y voit une manière de modifier après coup un budget adopté par le 49.3, alors que le Conseil constitutionnel doit encore se prononcer sur ce texte d’ici au 31 décembre.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les gels et annulations de crédits comme une austérité qui frappe d’abord les services publics et leurs agents.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Éric Coquerel (LFI), président de la commission des finances de l’Assemblée, dénonce une « annonce en catimini qui modifie sensiblement le budget » et parle d’un « rabot conservatoire » qui s’ajoute aux coupes déjà votées.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement les gels de crédits décidés sans débat parlementaire et réclame que les économies ne pèsent pas sur l’école, l’hôpital et les collectivités.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant s’inquiète habituellement des gels de crédits qui touchent la transition écologique et demande de protéger les dépenses pour le climat.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "La circulaire envoyée au nom de David Amiel (Renaissance) justifie la réserve par les imprévus et la volonté de laisser au gouvernement issu de l’élection « les marges de manœuvre utiles » ; Bercy parle de « rendre des comptes bien tenus ».",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la maîtrise des comptes publics et la prudence budgétaire, tout en demandant que le Parlement soit associé aux décisions qui modifient le budget voté.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement nécessaire de tenir les dépenses de l’État et plaide pour des économies plus fortes que celles décidées jusqu’ici.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une baisse plus nette des dépenses publiques et soutient les mesures qui sécurisent la trajectoire de déficit.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une gestion budgétaire qu’il juge insincère et réclame des économies sur d’autres postes que les services publics du quotidien.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à réduire fortement les dépenses de l’État, en ciblant notamment l’immigration et les aides qu’il juge inutiles.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Budget 2027 : le gouvernement renforce le gel des crédits des ministères avant l’élection présidentielle",
+              "u": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election"
+            },
+            {
+              "t": "Europe 1 – Budget 2027 : le gouvernement renforce le gel de crédits avant la présidentielle",
+              "u": "https://www.europe1.fr/economie/budget-2027-le-gouvernement-renforce-le-gel-de-credits-avant-la-presidentielle-1263185"
+            },
+            {
+              "t": "Econostrum (Yahoo Actualités) – « Coup de rabot dans le dos » : Bercy bloque 11 milliards d’euros supplémentaires pour les ministères pour 2027",
+              "u": "https://fr.news.yahoo.com/coup-rabot-dos-bercy-bloque-130800270.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-stellantis-rennes-sochaux",
+          "rubrique": "Industrie",
+          "titre": "Stellantis arrête son usine de Rennes tout le mois de février, Sochaux aussi touché",
+          "chapo": "Le constructeur prolonge les arrêts de production dans deux de ses cinq usines françaises d’assemblage. Les syndicats parlent d’un « coup de massue » et s’inquiètent pour l’emploi.",
+          "faits": [
+            "L’usine de Rennes-La Janais, qui assemble le Citroën C5 Aircross, sera fermée du 1er au 28 février 2027. Elle est déjà à l’arrêt du 15 décembre au 18 janvier. L’annonce a été faite mardi en CSE extraordinaire et confirmée mercredi par la direction.",
+            "À Sochaux (Doubs), qui produit les Peugeot 3008 et 5008, la fermeture de fin d’année va du 18 décembre au 11 janvier, et un arrêt de huit jours est ajouté en février. Mulhouse, Poissy et Hordain reprennent début janvier.",
+            "Les salariés sont indemnisés à 84 % du salaire net dans le cadre d’un accord d’activité partielle de longue durée. Stellantis invoque un marché européen en mutation et une concurrence intense ; son action a perdu près de 70 % depuis le début de l’année.",
+            "Le ministre délégué à l’Industrie, Sébastien Martin, indique que le groupe lui a confirmé vouloir développer trois nouveaux modèles Peugeot électriques à Mulhouse."
+          ],
+          "enjeu": "Ces arrêts relancent les inquiétudes sur l’avenir du site rennais, alors que Stellantis discute avec le chinois Dongfeng d’une coentreprise qui pourrait y produire à partir de 2028. Ils interrogent aussi la capacité de la politique industrielle française et européenne à protéger les usines automobiles.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les arrêts de production comme le prix payé par les salariés pour préserver les profits des actionnaires, et défend l’interdiction des licenciements.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement que l’État conditionne ses aides aux constructeurs au maintien de l’emploi et envisage des prises de participation publiques dans les sites menacés.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Sébastien Sémeril (PS), vice-président de Rennes Métropole, et Laurence Fortin, vice-présidente de la Région Bretagne, s’inquiètent pour l’emploi intérimaire et les sous-traitants et demandent la mise en œuvre rapide de la préférence industrielle européenne.",
+              "src": "7 Jours, 23 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une reconversion accompagnée de l’industrie automobile vers l’électrique et des véhicules plus petits produits en Europe.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les investissements obtenus pour l’électrification des usines françaises et la stratégie européenne de soutien à l’industrie.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à une politique industrielle européenne plus protectrice et au dialogue social pour préserver les sites français.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la compétitivité des sites français par la baisse des charges de production et une stratégie industrielle européenne assumée.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la fin programmée du moteur thermique en 2035 et réclame plus de souplesse dans les règles européennes sur l’automobile.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’interdiction des moteurs thermiques en 2035 et la concurrence chinoise, et réclame un protectionnisme national pour l’automobile.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant attribue habituellement les difficultés de l’automobile aux normes européennes et appelle à revenir sur la fin du moteur thermique.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La DH (AFP) – Stellantis suspend la production dans deux usines françaises en février, inquiétude des syndicats",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-MSENE6XEHZCRNDJVKAHFPKJP7E/"
+            },
+            {
+              "t": "7 Jours – Stellantis à Rennes : six semaines d’arrêt sur les deux premiers mois de 2027",
+              "u": "https://www.7jours.fr/actualites/stellantis-pause-usine/"
+            },
+            {
+              "t": "Rennes Infos Autrement – Stellantis Rennes : l’usine à l’arrêt durant tout le mois de février",
+              "u": "https://www.rennes-infos-autrement.fr/stellantis-rennes-lusine-a-larret-durant-tout-le-mois-de-fevrier/"
+            },
+            {
+              "t": "Le Singulier – Stellantis gèle deux usines françaises en février et les salariés voient rouge",
+              "u": "https://lesinguliersete.fr/stellantis-gele-deux-usines-francaises-en-fevrier-et-les-salaries-voient-rouge/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-securite-fetes-menace",
+          "rubrique": "Sécurité",
+          "titre": "Menace terroriste « particulièrement élevée » : Laurent Nuñez renforce la sécurité des fêtes",
+          "chapo": "Dans un télégramme aux préfets, le ministre de l’Intérieur demande de mieux protéger les églises et les rassemblements de Noël, et réclame la « plus grande fermeté » pour la nuit du Nouvel An.",
+          "faits": [
+            "Mardi 22 décembre, Laurent Nuñez a demandé aux préfets de renforcer les mesures de sécurité pour les fêtes, en invoquant un « niveau particulièrement élevé et actuel de la menace terroriste », selon un télégramme consulté par l’AFP.",
+            "Il cite l’attentat raciste commis dans les Yvelines le 23 octobre, de récents appels d’organisations terroristes à des attaques isolées en France pendant les fêtes et les tensions internationales. Il demande de sécuriser en priorité les lieux de culte chrétiens et les rassemblements de Noël.",
+            "Le ministre rappelle que 843 faits antichrétiens ont été recensés en France en 2025, soit 9 % de plus qu’en 2024.",
+            "Pour le réveillon du Nouvel An, il souligne que les mouvements de contestation sociale, en recul depuis plusieurs semaines, « conservent néanmoins une réelle capacité de mobilisation ». Dans un ajout manuscrit, il demande de ne « tolérer aucun débordement » face aux violences urbaines."
+          ],
+          "enjeu": "Le gouvernement doit concilier la protection des célébrations religieuses et festives avec le maintien de l’ordre, alors que la contestation sociale de l’automne n’est pas éteinte. La consigne de fermeté pour le 31 décembre risque de raviver le débat sur l’usage de la force par la police.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’usage de la menace terroriste pour justifier un durcissement du maintien de l’ordre face aux mouvements sociaux.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant reconnaît habituellement la nécessité de protéger les lieux de culte, mais critique l’amalgame entre menace terroriste et contestation sociale et réclame un encadrement plus strict des forces de l’ordre.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la protection des lieux de culte et des rassemblements, tout en demandant un maintien de l’ordre proportionné lors des manifestations.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant appuie habituellement la sécurisation des célébrations mais s’inquiète des restrictions aux libertés publiques et des tensions entre police et jeunesse.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les consignes de vigilance de l’Intérieur et met en avant les moyens supplémentaires accordés aux forces de l’ordre.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les mesures de vigilance face au terrorisme et insiste sur la protection égale de tous les cultes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une ligne d’ordre et de fermeté face aux violences urbaines et soutient le renforcement des moyens de sécurité.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement plus de fermeté contre le terrorisme islamiste et les violences urbaines, et alerte régulièrement sur la hausse des actes antichrétiens.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant lie habituellement la menace terroriste à l’islamisme et à l’immigration, et dénonce la hausse des actes antichrétiens comme insuffisamment prise en compte.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la protection des églises et du patrimoine chrétien et réclame des mesures d’expulsion et de fermeture de lieux jugés radicaux.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio (AFP) – Mesures de sécurité renforcées pour les fêtes de fin d’année",
+              "u": "https://www.sudradio.fr/societe/mesures-de-securite-renforcees-pour-les-fetes-de-fin-dannee"
+            },
+            {
+              "t": "Bourse Direct (AFP) – Mesures de sécurité renforcées pour les fêtes de fin d’année",
+              "u": "https://www.boursedirect.fr/fr/actualites/categorie/politique/mesures-de-securite-renforcees-pour-les-fetes-de-fin-d-annee-afp-e4636b449b2e8ff91253055a27ed9d56bf1c505c"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-gaza-barrot-evacuation",
+          "rubrique": "International",
+          "titre": "Gaza : la France évacue 43 Palestiniens, l’entrée « symbolique » de Jean-Noël Barrot contestée",
+          "chapo": "Deux jours après son court passage au point de Kerem Shalom avec un convoi humanitaire, le chef de la diplomatie française annonce l’évacuation de 43 Palestiniens liés à la France. À gauche, plusieurs élus contestent le récit de sa visite.",
+          "faits": [
+            "Lundi 21 décembre, Jean-Noël Barrot a accompagné sept camions de tentes au point de passage de Kerem Shalom et dit être entré de quelques mètres dans la bande de Gaza, une première pour un ministre étranger des Affaires étrangères depuis octobre 2023. Des sources israéliennes affirment qu’il est resté du côté israélien du terminal ; le Quai d’Orsay et l’ambassadeur d’Israël en France maintiennent qu’il est bien entré.",
+            "Mercredi sur France Inter, il a annoncé l’évacuation de 43 Palestiniens ayant des liens avec la France, dont 16 mineurs et un journaliste de Radio France. Ils s’ajoutent à 773 personnes évacuées lors de quatre opérations précédentes avec l’appui de la France.",
+            "Il a aussi annoncé d’autres convois, avec près de 90 tonnes d’aide française et des ambulances, et démenti toute levée des sanctions envisagées contre Israël.",
+            "Selon l’AFP, l’accès de la bande de Gaza reste interdit aux journalistes étrangers, et Israël dément avoir bloqué l’aide humanitaire."
+          ],
+          "enjeu": "Paris tente de renouer avec le nouveau gouvernement israélien de Gadi Eisenkot pour obtenir un meilleur accès humanitaire, sans renoncer à la pression sur la colonisation en Cisjordanie. La controverse sur la réalité de la visite fragilise ce pari diplomatique.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le soutien des gouvernements occidentaux à Israël et réclame la fin de toute coopération militaire et diplomatique avec lui.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Danièle Obono (LFI) accuse sur X le ministre d’avoir menti sur son entrée à Gaza, et Rima Hassan (LFI) relaie une publication selon laquelle il aurait été « humilié » par Israël.",
+              "src": "HuffPost, 22 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "L’eurodéputée Chloé Ridel (PS) qualifie l’épisode de « mascarade ».",
+              "src": "HuffPost, 22 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des sanctions contre le gouvernement israélien, la suspension de l’accord d’association UE-Israël et un accès humanitaire sans entrave à Gaza.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la ligne diplomatique de l’exécutif, qui associe aide humanitaire, reconnaissance de l’État palestinien et dialogue avec Israël.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, dit avoir facilité l’évacuation de 43 Palestiniens, assure n’avoir « pas parlé de levée de sanctions » et lie les décisions françaises aux actes du gouvernement israélien.",
+              "src": "France Inter, 23 décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’action diplomatique de la France pour l’aide humanitaire à Gaza, en insistant sur le désarmement du Hamas et la sécurité d’Israël.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la libération des otages et le désarmement du Hamas, et critique la reconnaissance de l’État palestinien jugée prématurée.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l’accent sur la lutte contre le Hamas et sur le risque de voir le conflit importer des tensions en France.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant affiche habituellement son soutien à Israël face au Hamas et critique les initiatives diplomatiques françaises en faveur des Palestiniens.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre (AFP) – Gaza : 43 Palestiniens évacués avec l’aide de la France",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/conflit-israelo-palestinien-gaza-43-palestiniens-evacues-avec-laide-de-la-france-TAJJX6KAVZFPDFTHP2AFSWARII/"
+            },
+            {
+              "t": "Le Petit Journal (AFP) – Barrot dit être entré à Gaza, une première pour un chef de la diplomatie depuis 2023",
+              "u": "https://lepetitjournal.com/expat-politique/actualites/barrot-dit-etre-entre-gaza-une-premiere-pour-un-chef-de-la-diplomatie-depuis-2023-463236"
+            },
+            {
+              "t": "The Times of Israel – Jean-Noël Barrot entre « symboliquement » à Gaza, une première depuis le 7-Octobre",
+              "u": "https://fr.timesofisrael.com/jean-noel-barrot-entre-symboliquement-a-gaza-une-premiere-depuis-le-7-octobre/amp/"
+            },
+            {
+              "t": "HuffPost (Yahoo Actualités) – Jean-Noël Barrot a-t-il vraiment été à Gaza ? Voici ce que l’on sait",
+              "u": "https://fr.news.yahoo.com/sport/jean-no%C3%ABl-barrot-t-vraiment-150100821.html"
+            },
+            {
+              "t": "i24NEWS – « Je n’ai pas parlé de levée de sanctions » : Jean-Noël Barrot met en garde le gouvernement Eisenkot",
+              "u": "https://www.i24news.tv/fr/actu/france/artc-je-n-ai-pas-parle-de-levee-de-sanctions-jean-noel-barrot-met-en-garde-le-gouvernement-eisenkot"
+            },
+            {
+              "t": "Diplomatie.gouv.fr – « France Inter » : entretien de Jean-Noël Barrot (extraits)",
+              "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/france-inter-entretien-de-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-extraits"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Ukraine : la trêve de Noël est entrée en vigueur",
+          "texte": "Le cessez-le-feu de 48 heures négocié sous l’égide des États-Unis a commencé mercredi à 22 heures (heure de Paris), après une journée de frappes russes qui ont fait au moins douze morts et privé 330 000 foyers de Kiev d’électricité. Il doit durer jusqu’à vendredi soir ; deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe.",
+          "src": {
+            "t": "Swissinfo (AFP) – Ukraine : début d’une trêve après une journée de frappes massives",
+            "u": "https://swissinfo.ch/fre/ukraine:-d%C3%A9but-d'une-tr%C3%AAve-apr%C3%A8s-une-journ%C3%A9e-de-frappes-massives/92586955"
+          }
+        },
+        {
+          "titre": "Carte de presse : un suspect de 19 ans interpellé après le vol de données",
+          "texte": "Un jeune homme de 19 ans a été interpellé mardi à Tours dans l’enquête sur la cyberattaque visant la Commission de la carte d’identité des journalistes professionnels. Les données personnelles de 156 839 comptes (identité, coordonnées, photos) ont été dérobées ; le SNJ parle d’une fuite « sans précédent dans la profession ».",
+          "src": {
+            "t": "La Libre (AFP) – Un suspect interpellé pour la cyberattaque de la Commission de la carte de presse",
+            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-AW3566IFCJELDPLHAUFYRY3SLU/"
+          }
+        },
+        {
+          "titre": "Mélenchon veut une police « profondément rééduquée »",
+          "texte": "Dans un entretien au Grand Continent, le candidat insoumis estime que la police doit être « profondément rééduquée et réorganisée », dénonce des « abus impunis » et qualifie de « loi permis de tuer » le texte sur la présomption d’usage légal des armes, tout en jugeant que « la loi est impuissante sans la force qui la protège ».",
+          "src": {
+            "t": "LCP – État de droit : Jean-Luc Mélenchon estime que la police « doit être profondément rééduquée »",
+            "u": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
+          }
+        },
+        {
+          "titre": "Liban : la mobilisation du Hezbollah s’intensifie",
+          "texte": "Les partisans du Hezbollah ont bloqué mercredi plusieurs axes de Beyrouth, dont la route de l’aéroport, pour protester contre la décision du gouvernement de saisir une juridiction spéciale après une saisie d’explosifs. Le Premier ministre Nawaf Salam accuse ces actions de « semer les germes de la discorde ».",
+          "src": {
+            "t": "La Libre (AFP) – Liban : la mobilisation du Hezbollah s’intensifie, routes bloquées et fumées à Beyrouth",
+            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/liban-la-mobilisation-du-hezbollah-sintensifie-routes-bloquees-et-fumees-a-beyrouth-MG6VF4WP7NF5FKFYDN7OQT7XMM/"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Ven. 25 déc.",
+          "t": "Ukraine : fin de la trêve de Noël à 22 h (heure de Paris)"
+        },
+        {
+          "d": "Dim. 27 déc.",
+          "t": "Élection présidentielle anticipée en Serbie"
+        },
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban ; trêve du Nouvel An en Ukraine (jusqu’au 2 janvier)"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
+        },
+        {
+          "d": "Mer. 13 janv.",
+          "t": "Retour du projet de loi logement au Sénat"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Fin janv.",
+          "t": "Publication du décret de convocation des électeurs et ouverture de la collecte des parrainages"
+        },
+        {
+          "d": "Jeu. 4 mars",
+          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "label": "Mercredi 23 décembre 2026",
@@ -3096,554 +3596,6 @@
         {
           "d": "Lun. 18 janv.",
           "t": "Semaine d’examen à l’Assemblée du projet de loi sur les réseaux sociaux et les moins de 15 ans"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "label": "Jeudi 17 décembre 2026",
-      "maj": "Mise à jour à 6 h 27",
-      "intro": "Les budgets franchissent une nouvelle salve de motions de censure, mais le Sénat les rejette dans un climat de défiance avec Sébastien Lecornu, avant un vote final vendredi. Ce matin, l’hommage national à Ginette Kolinka s’ouvre aux Invalides avec un RN présent malgré l’opposition de la famille. La Cour de cassation fixe le calendrier du pourvoi de Marine Le Pen, l’Assemblée adopte la loi logement et le Sénat vote à l’unanimité le texte contre le racisme et l’antisémitisme. À l’international, Volodymyr Zelensky était à Paris pour un bouclier antimissile européen.",
-      "stories": [
-        {
-          "id": "2026-12-17-budget-lecture-definitive",
-          "rubrique": "Budget",
-          "titre": "Budget : la censure échoue encore, le Sénat claque la porte, adoption définitive visée vendredi",
-          "chapo": "Les quatre motions de censure de la gauche ont été rejetées mercredi, faute de voix du RN. Le Sénat a rejeté les deux budgets en nouvelle lecture, sur fond de clash entre Sébastien Lecornu et la majorité sénatoriale. Les deux derniers 49.3 ouvrent la voie à un vote final vendredi.",
-          "faits": [
-            "Mercredi matin, les quatre motions de censure déposées contre les 49.3 sur les dépenses ont été rejetées : 145 et 169 voix sur le budget de la Sécurité sociale, 134 et 167 voix sur le budget de l’État, loin des 288 nécessaires, selon LCP.",
-            "Adoptés en nouvelle lecture, les deux textes ont été rejetés dans l’après-midi par le Sénat, au moyen d’une question préalable, sans réexamen des articles.",
-            "Pendant les questions au gouvernement, les sénateurs centristes puis LR ont quitté l’hémicycle. Ils reprochent au gouvernement d’avoir écarté la copie du Sénat, qui visait un déficit de 5,1 % du PIB, et de rétablir 5,4 milliards d’euros d’efforts demandés aux collectivités. Sébastien Lecornu a dénoncé une « hypocrisie permanente » et un « spectacle de Noël ».",
-            "Le Premier ministre a engagé en soirée la responsabilité du gouvernement sur chacun des deux textes en lecture définitive. Les motions de censure de la gauche seront examinées vendredi ; le RN a annoncé qu’il ne les voterait pas."
-          ],
-          "enjeu": "Sauf surprise, les budgets seront définitivement adoptés vendredi, puis soumis au Conseil constitutionnel en vue d’une promulgation avant le 31 décembre. La fin de séquence laisse une relation dégradée avec la droite sénatoriale, Gérard Larcher parlant de « rupture de confiance », à quatre mois de la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement des budgets d’austérité qui pèsent sur les salariés et les services publics, et estime que les motions de censure ne remplacent pas la mobilisation sociale.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Édouard Bénard (PCF) lance au gouvernement : « Vous sortirez à 5 % de déficit, félicitations » ; au Sénat, Pascal Savoldelli (PCF) dénonce « un budget des droites au pluriel ».",
-              "src": "LCP et Public Sénat, 16 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Christine Pirès Beaune (PS) déplore « l’absence de dialogue du gouvernement » et assure que la gauche ne censure pas « par principe ou même par plaisir ».",
-              "src": "LCP et Ouest-France, 16 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Le sénateur Thomas Dossus (Les Écologistes) accuse le gouvernement d’avoir « érigé l’extrême droite en interlocuteur privilégié » pour faire passer ses budgets.",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Anne Genetet (Renaissance) répond aux auteurs des motions qu’« il est facile de dire non » ; Sébastien Lecornu (Renaissance) renvoie les parlementaires à leurs responsabilités.",
-              "src": "LCP et Ouest-France, 16 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’adoption d’un budget pour éviter l’instabilité, tout en demandant une meilleure association du Parlement et une contribution plus juste des hauts revenus.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant juge habituellement qu’une censure coûterait plus cher au pays que le budget lui-même, et plaide pour une baisse plus franche de la dépense publique.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Au Sénat, Christine Lavarde (LR) estime que « ce gouvernement n’écoute personne, ni les malades, ni le Parlement », et Mathieu Darnaud (LR) juge que « l’essentiel n’y est pas ».",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Christophe Bentz (RN) affirme : « Aux Français, nous proposons mieux qu’une censure : une sanction, une élection » ; Jean-Philippe Tanguy (RN) juge qu’il faut laisser passer ce budget pour pouvoir le changer ensuite.",
-              "src": "LCP et Ouest-France, 16 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies sur l’immigration, l’aide au développement et le train de vie de l’État, et rejette toute hausse d’impôts sur les ménages et les entreprises.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Budget 2027 : les quatre motions de censure rejetées, deux nouveaux 49.3 attendus ce soir",
-              "u": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir"
-            },
-            {
-              "t": "Public Sénat – Au Sénat, la majorité de droite et du centre rejette en nouvelle lecture « un budget qui ignore de bout en bout le travail du Parlement »",
-              "u": "https://www.publicsenat.fr/actualites/politique/au-senat-la-majorite-de-droite-et-du-centre-rejette-en-nouvelle-lecture-un-budget-qui-ignore-de-bout-en-bout-le-travail-du-parlement"
-            },
-            {
-              "t": "Public Sénat – Budget : coup de colère au Sénat, LR et centristes quittent l’hémicycle pendant les questions d’actualité au gouvernement",
-              "u": "https://www.publicsenat.fr/actualites/parlementaire/budget-colere-de-la-majorite-senatoriale-lr-et-centristes-quittent-lhemicycle-pendant-les-questions-dactualite-au-gouvernement"
-            },
-            {
-              "t": "Public Sénat – Sébastien Lecornu dénonce « l’hypocrisie permanente » de la majorité sénatoriale",
-              "u": "https://www.publicsenat.fr/actualites/politique/exclu-public-senat-sebastien-lecornu-denonce-lhypocrisie-permanente-de-la-majorite-senatoriale-apres-leur-petit-spectacle-de-noel"
-            },
-            {
-              "t": "Ouest-France – Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets 2027",
-              "u": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-les-deux-motions-de-censure-largement-rejetees-le-projet-de-loi-sur-le-financement-de-la-securite-sociale-est-adopte-216683b4-b696-4ce9-a63a-5e3e639aa2a6"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Pires%20beaune%2016%2012%2026.jpg?itok=Cktj_MVS",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-17-hommage-kolinka",
-          "rubrique": "Société",
-          "titre": "Hommage national à Ginette Kolinka ce matin aux Invalides, le RN présent malgré la famille",
-          "chapo": "Emmanuel Macron préside ce jeudi matin l’hommage national à l’une des dernières rescapées d’Auschwitz-Birkenau. Le RN maintient sa venue, contre le souhait de la famille et malgré l’appel du chef de l’État à la « décence ».",
-          "faits": [
-            "Ginette Kolinka est morte la semaine dernière à 101 ans. Déportée à 19 ans à Auschwitz-Birkenau, elle a consacré des décennies à témoigner, notamment auprès des élèves.",
-            "Sa famille a fait savoir, par l’AFP, qu’elle s’opposait à la présence de représentants du RN, la défunte ne voulant pas entendre parler de l’extrême droite. En novembre, sur RTL, Ginette Kolinka avait dit qu’elle ne voterait jamais pour Marine Le Pen.",
-            "Marine Le Pen répond qu’« un hommage national ne peut pas se faire en excluant une partie de la nation » et reconnaît que le RN a « eu tort » de ne pas assister aux hommages à Marc Bloch et à Robert Badinter. Le parti sera désormais présent à tous les hommages nationaux.",
-            "Emmanuel Macron a jugé l’invitation du RN conforme au protocole républicain, tout en appelant à « l’esprit de décence et la dignité ». Charles Alloncle, porte-parole de Marine Le Pen, a qualifié ces propos de « profondément indécents » et confirmé la venue du parti."
-          ],
-          "enjeu": "La cérémonie se tient dans un climat rare pour un hommage national. Le RN veut y affirmer sa place dans l’arc républicain, quand ses adversaires mettent en avant la volonté de la famille et la mémoire de la déportée.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant refuse habituellement toute présence de l’extrême droite dans les cérémonies mémorielles et appelle à la mobilisation contre ce qu’il considère comme sa banalisation.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) estime que le RN cherche « une respectabilité qu’il ne mérite pas » et que « la réprobation, peut-être muette » d’un grand nombre suffira à marquer le moment.",
-              "src": "AFP via Blick, 16 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Olivier Faure (PS) juge que la présence du RN profane la mémoire de Ginette Kolinka ; Raphaël Glucksmann (Place publique) la trouve « profondément inacceptable ».",
-              "src": "Ouest-France, 16 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect de la volonté des familles lors des hommages et refuse toute normalisation de l’extrême droite dans les moments de mémoire nationale.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "La députée Violette Spillebout (Renaissance) estime que « sur le plan moral, on est heurté » par la présence du RN à l’hommage.",
-              "src": "franceinfo, décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant l’unité nationale lors des hommages, tout en insistant sur le respect dû aux familles et à la mémoire des victimes de la Shoah.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) a jugé qu’il n’était pas insupportable d’écouter ce que dit la famille de Ginette Kolinka.",
-              "src": "Ouest-France, citant BFMTV, 16 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Pierre-Henri Dumont (LR), porte-parole de Bruno Retailleau, lance : « On ne fait pas de la politique sur le dos des morts. »",
-              "src": "franceinfo, décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) refuse qu’un hommage national exclue « une partie de la nation » ; Sébastien Chenu (RN) assure que le parti honorera sa mémoire, même si cela « ne l’oblige pas à nous aimer ».",
-              "src": "Ouest-France, 15 et 16 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant conteste habituellement la mise à l’écart de partis de droite lors des cérémonies officielles, au nom de l’unité nationale et du pluralisme.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Hommage à Ginette Kolinka : le RN défend sa présence, Emmanuel Macron en appelle à la « décence »",
-              "u": "https://www.ouest-france.fr/culture/histoire/hommage-a-ginette-kolinka-le-rn-defend-sa-presence-emmanuel-macron-en-appelle-a-la-decence-182cc366-f8d7-11f1-8d3c-6c4c1e8f88a2"
-            },
-            {
-              "t": "Public Sénat – Hommage national à Ginette Kolinka : l’analyse de l’historien Jean Garrigues sur la présence du RN",
-              "u": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-le-rn-ne-peut-pas-accepter-aux-yeux-de-lopinion-publique-detre-tenu-a-lecart-de-larc-republicain-analyse-l"
-            },
-            {
-              "t": "Blick – Jean-Luc Mélenchon fustige la présence du RN à l’hommage à Ginette Kolinka",
-              "u": "https://blick.ch/fr/monde/france/kolinka-jean-luc-melenchon-fustige-la-presence-du-rn-a-lhommage/v074eeg"
-            },
-            {
-              "t": "Yahoo Actualités – Hommage à Ginette Kolinka : le RN réaffirme sa présence aux Invalides",
-              "u": "https://fr.news.yahoo.com/hommage-%C3%A0-ginette-kolinka-rn-080723482.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_00983774_000003-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-17-le-pen-cassation-qpc",
-          "rubrique": "Justice",
-          "titre": "Procès du RN : la Cour de cassation écarte les QPC de Marine Le Pen, son pourvoi examiné le 4 mars",
-          "chapo": "La Cour de cassation a refusé mercredi de saisir le Conseil constitutionnel. Marine Le Pen devrait être fixée sur son pourvoi vers le 1er avril, un peu plus de deux semaines avant le premier tour de la présidentielle.",
-          "faits": [
-            "Mercredi 16 décembre, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les onze questions prioritaires de constitutionnalité déposées dans l’affaire des assistants d’eurodéputés du FN, les jugeant irrecevables ou non sérieuses.",
-            "Selon la défense, l’article du Code pénal sur le détournement de fonds publics vise les personnes « chargées d’une mission de service public » sans mentionner les eurodéputés, ce qui le rendrait trop imprécis.",
-            "En appel, en juillet, Marine Le Pen a été condamnée à un an de prison sous bracelet électronique et à 15 mois d’inéligibilité ferme. Son pourvoi sera examiné le 4 mars 2027, pour une décision attendue autour du 1er avril ; le premier tour est fixé au 18 avril.",
-            "Elle peut renoncer à son pourvoi jusqu’au 4 mars, ce qui rendrait sa condamnation définitive, une hypothèse qu’elle a envisagée selon BFMTV."
-          ],
-          "enjeu": "Le calendrier permet une décision avant le scrutin, mais les juristes divergent sur l’effet du pourvoi sur son inéligibilité. La question pourrait in fine revenir au Conseil constitutionnel, chargé d’arrêter la liste des candidats.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’usage de l’argent public par les partis, tout en estimant que le combat contre l’extrême droite doit se mener d’abord dans la rue et dans les urnes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant affirme habituellement préférer battre le RN dans les urnes plutôt que devant les tribunaux, tout en rappelant que la loi doit s’appliquer à tous les élus.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’indépendance de la justice et l’application des peines d’inéligibilité aux élus condamnés pour atteinte à la probité.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’indépendance des magistrats et des règles strictes de probité pour les responsables publics, sans traitement de faveur pour les candidats.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement le respect dû aux décisions de justice et à l’indépendance des magistrats, et s’abstient de commenter les procédures en cours.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant, dont le président François Bayrou est lui-même jugé en appel dans une affaire d’assistants parlementaires, insiste habituellement sur la présomption d’innocence et le respect des procédures.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à respecter les décisions de justice et dit préférer affronter ses adversaires sur le terrain électoral.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’autorité de la justice, tout en s’interrogeant sur l’exécution provisoire des peines d’inéligibilité avant un jugement définitif.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) a dit à l’AFP qu’il ne fallait pas aller trop vite et, sur BFMTV, qu’elle ferait campagne « avec un boulet au pied » s’il le fallait pour sauver son pays.",
-              "src": "Actu17 et BFMTV, 16 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement une intervention des juges dans le jeu électoral et plaide pour que les électeurs choisissent librement leurs candidats.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
-              "u": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite"
-            },
-            {
-              "t": "Actu17 – Marine Le Pen : la Cour de cassation rejette ses QPC, son pourvoi sera examiné le 4 mars",
-              "u": "https://actu17.fr/justice/marine-le-pen-la-cour-de-cassation-rejette-ses-qpc-son-pourvoi-sera-examine-le-4-mars.html"
-            },
-            {
-              "t": "BFMTV via Yahoo – Procès du RN : la QPC soulevée par Marine Le Pen rejetée par la Cour de cassation",
-              "u": "https://fr.news.yahoo.com/proces-rn-qpc-soulevee-marine-211811397.html"
-            },
-            {
-              "t": "LCP – Procès du RN : Marine Le Pen pourrait être fixée sur son pourvoi début avril",
-              "u": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01320414_000032-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-17-loi-logement",
-          "rubrique": "Logement",
-          "titre": "Logement : l’Assemblée adopte le projet de loi en nouvelle lecture, sans veto des maires sur les HLM",
-          "chapo": "Rénovation urbaine, location des passoires thermiques, relogement prioritaire : le projet de loi de Vincent Jeanbrun a été adopté mercredi par les députés. Le gouvernement a renoncé au point qui bloquait l’accord avec le Sénat.",
-          "faits": [
-            "Mercredi 16 décembre, l’Assemblée a adopté en nouvelle lecture le projet de loi « relance et décentralisation du logement », avec le soutien du camp gouvernemental, de la droite et des socialistes. Le RN s’est abstenu, LFI a voté contre.",
-            "Le texte lance un troisième programme de rénovation urbaine (Anru 3), doté d’une enveloppe initiale de 5 milliards d’euros, et facilite la reconstruction des logements détruits par les incendies de l’été en Gironde, dans les Landes et dans le Var.",
-            "Il élargit l’avantage fiscal pour l’achat de logements anciens à rénover puis louer, et assouplit l’interdiction de louer les passoires énergétiques : un propriétaire pourra remettre son bien en location s’il engage des travaux. À titre expérimental, des collectivités volontaires pourront gérer le relogement des ménages prioritaires au titre du Dalo.",
-            "Le gouvernement a renoncé au droit de veto des maires sur l’attribution des logements sociaux, qui avait fait échouer la commission mixte paritaire début décembre. Le texte retourne au Sénat à partir du 13 janvier."
-          ],
-          "enjeu": "Le gouvernement espère une adoption rapide d’un texte censé relancer la construction en pleine crise du logement. L’assouplissement sur les passoires énergétiques inquiète les associations de locataires, qui craignent des travaux mal garantis.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement un vaste programme public de logements sociaux, la réquisition des logements vides et un blocage des loyers, et rejette les avantages fiscaux aux investisseurs.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Shéhérazade Bentorki (LFI) accuse le gouvernement de « chantage » en associant des mesures pour les quartiers populaires à une niche fiscale pour les investisseurs.",
-              "src": "Sud Radio (AFP), 16 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Iñaki Echaniz (PS) justifie le vote de son groupe par les avancées obtenues : « Quand on peut prendre, on prend. »",
-              "src": "Sud Radio (AFP), 16 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’interdiction progressive de louer les passoires énergétiques, avec des aides à la rénovation, et une hausse de la construction de logements sociaux.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une politique de l’offre pour relancer la construction, avec des incitations fiscales à l’investissement locatif et une simplification des normes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour davantage de pouvoirs aux élus locaux en matière de logement et pour un soutien à l’accession à la propriété.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant prône habituellement une décentralisation de la politique du logement vers les maires et une simplification des règles d’urbanisme.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pouvoir des maires sur l’attribution des logements sociaux et l’assouplissement des contraintes pesant sur les propriétaires bailleurs.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Le député Frédéric Falcon (RN) estime que le texte « passe à côté » des grands enjeux de la réforme du logement.",
-              "src": "Sud Radio (AFP), 16 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la priorité nationale dans l’attribution des logements sociaux et la fin des contraintes de rénovation énergétique pour les propriétaires.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio – De la rénovation urbaine aux passoires énergétiques, l’Assemblée adopte le projet de loi logement",
-              "u": "https://www.sudradio.fr/societe/de-la-renovation-urbaine-aux-passoires-energetiques-lassemblee-adopte-le-projet-de-loi-logement"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/a3c944ce3722841b618089f6bcb553ba46af888f.jpg",
-            "credit": "Sud Radio",
-            "alt": "Illustration de l'article de Sud Radio"
-          }
-        },
-        {
-          "id": "2026-12-17-loi-racisme-antisemitisme",
-          "rubrique": "Société",
-          "titre": "Racisme et antisémitisme : le Sénat adopte à l’unanimité le projet de loi d’Aurore Bergé",
-          "chapo": "Amendes doublées, circonstance aggravante élargie, retrait de contenus en ligne : les sénateurs ont voté à l’unanimité mardi soir le texte porté par la ministre. Ils ont écarté les articles touchant à la loi de 1881 sur la liberté de la presse.",
-          "faits": [
-            "Le Sénat a adopté à l’unanimité, mardi 15 décembre en fin de soirée, le projet de loi de lutte contre le racisme et l’antisémitisme porté par Aurore Bergé, ministre déléguée chargée de la Lutte contre les discriminations. Il succède à la proposition de loi « Yadan », retirée de l’ordre du jour de l’Assemblée en avril.",
-            "Le texte étend la circonstance aggravante de discrimination aux délits punis d’une simple amende et aux contraventions, avec un doublement de l’amende, et élargit les possibilités pour les associations de se constituer partie civile.",
-            "Les sénateurs ont créé une circonstance aggravante pour le harcèlement sexuel motivé par l’orientation sexuelle ou l’identité de genre, supprimé le caractère obligatoire de l’inéligibilité pour certains délits et rejeté les articles modifiant la loi de 1881, dont la responsabilité pénale des entreprises de presse.",
-            "Ils ont refusé d’étendre la plateforme Pharos aux discours de haine en ligne, mais permis au juge d’ordonner le retrait d’un contenu, et non plus seulement la fermeture d’un site."
-          ],
-          "enjeu": "Le vote unanime contraste avec les débats sur la loi de 1881, que le Sénat a voulu préserver. Le texte doit encore passer à l’Assemblée, où la question de la presse et des réseaux sociaux risque de revenir.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant combat habituellement le racisme et l’antisémitisme par la mobilisation militante et se méfie des lois pénales qui pourraient restreindre la liberté d’expression politique.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Le sénateur Gabriel Amard (LFI) regrette que la réponse se limite au Code pénal : « Des plafonds d’amende doublés, des peines complémentaires, toujours la même réponse ».",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Hussein Bourgi (PS) a fait adopter la circonstance aggravante pour le harcèlement lié à l’orientation sexuelle ou à l’identité de genre, estimant qu’une loi « doit évoluer avec son temps ».",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Anne Souyris (Les Écologistes) juge le texte modeste et interpelle le gouvernement sur la régulation de CNews, en demandant combien de sanctions il faudra encore.",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Aurore Bergé (Renaissance) dit avoir voulu « un projet de loi de cohésion nationale » ; le sénateur Benjamin Huin (Renaissance) a fait adopter le retrait de contenus en ligne sur décision du juge.",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement un renforcement de la lutte contre les discriminations et l’antisémitisme, dans le respect des libertés publiques et de la liberté de la presse.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant appuie habituellement un durcissement des sanctions contre les actes racistes et antisémites et une meilleure régulation des contenus haineux en ligne.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Francis Szpiner (LR) regrette le rejet de l’article sur la presse et déplore qu’« être négationniste, antisémite ou raciste ne coûte pas cher pénalement ».",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "La sénatrice Carine Leroy (RN) affirme que la lutte contre le racisme et l’antisémitisme « exige de la clarté, du courage et de la constance » et accuse LFI de complaisance envers l’antisémitisme.",
-              "src": "Public Sénat, 16 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement l’accent sur l’antisémitisme qu’il attribue à l’islamisme et à l’extrême gauche, et se méfie des lois encadrant la liberté d’expression.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Le Sénat adopte à l’unanimité le projet de loi pour renforcer la lutte contre le racisme et l’antisémitisme",
-              "u": "https://www.publicsenat.fr/actualites/parlementaire/le-senat-adopte-a-lunanimite-le-projet-de-loi-pour-renforcer-la-lutte-contre-le-racisme-et-lantisemitisme"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/43522204568-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-17-ukraine-zelensky-paris",
-          "rubrique": "International",
-          "titre": "Ukraine : Zelensky à Paris pour un bouclier antimissile européen, Macron répond à Trump",
-          "chapo": "Reçu mercredi à l’Élysée, le président ukrainien a fait le point sur l’intercepteur Freyja, développé avec neuf pays européens. Emmanuel Macron a jugé « inappropriée » l’idée, avancée par Donald Trump, que Kiev ne voudrait pas la paix.",
-          "faits": [
-            "Volodymyr Zelensky a été reçu mercredi 16 décembre par Emmanuel Macron pour faire le point sur Freyja, un intercepteur de missiles balistiques développé par l’industriel ukrainien Fire Point, avec la coalition antibalistique créée en juillet par neuf pays européens, dont la France, et l’Ukraine.",
-            "Le système doit réduire la dépendance de Kiev aux intercepteurs américains Patriot, en pénurie. Un premier essai est annoncé début 2027, pour une mise en service visée fin 2027, selon un responsable français cité par AP.",
-            "Donald Trump a affirmé cette semaine que Vladimir Poutine voulait un accord de paix, contrairement à Volodymyr Zelensky. Sans le nommer, Emmanuel Macron a jugé cette idée « inappropriée » : « S’il y a un pays qui veut la paix, c’est l’Ukraine. »",
-            "Le président français demande que la trêve de Noël devienne « un armistice durable » et appelle les pays qui le peuvent à fournir des intercepteurs à Kiev. Il affirme que plus de 2 000 civils ukrainiens ont été tués en trois mois, un record selon lui."
-          ],
-          "enjeu": "Écartés du G20 de Miami, où la Russie était représentée, les Européens cherchent à peser sur les négociations menées par Washington. Le projet Freyja vise aussi à bâtir une capacité de défense européenne moins dépendante des États-Unis.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant s’oppose habituellement à la guerre comme aux livraisons d’armes, qu’il associe aux intérêts des industriels de l’armement, et renvoie dos à dos les grandes puissances impliquées.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une conférence de paix sous l’égide de l’ONU et se montre réservé sur l’escalade militaire, tout en condamnant l’invasion russe.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement fermement l’Ukraine, l’aide militaire européenne et une défense européenne plus autonome face aux choix de Donald Trump.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine et l’effort militaire européen, et réclame des sanctions renforcées contre la Russie, notamment sur ses hydrocarbures.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le soutien militaire à l’Ukraine, une paix qui ne soit pas une capitulation et le développement d’une industrie de défense européenne.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appuie habituellement le soutien à Kiev et la construction d’une souveraineté européenne en matière de défense, dans le cadre de l’Union.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’aide à l’Ukraine et la hausse des dépenses de défense, en insistant sur la nécessité pour l’Europe de moins dépendre des États-Unis.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine face à l’agression russe, tout en insistant sur les intérêts nationaux et sur le coût de l’aide pour les finances publiques.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine dans sa défense tout en refusant l’envoi de troupes françaises, et prône une issue négociée rapide au conflit.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une paix négociée rapide, critique le coût de l’aide à l’Ukraine et refuse toute implication militaire directe de la France.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « S’il y a un pays qui veut la paix, c’est l’Ukraine » : le tacle d’Emmanuel Macron à Donald Trump",
-              "u": "https://www.publicsenat.fr/actualites/international/sil-il-y-a-un-pays-qui-veut-la-paix-cest-lukraine-le-tacle-demmanuel-macron-a-donald-trump"
-            },
-            {
-              "t": "Ouest-France – Guerre en Ukraine : défense antibalistique, nouvelles aides… Ce qu’il faut retenir des déclarations d’Emmanuel Macron et Volodymyr Zelensky",
-              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-defense-antibalistique-nouvelles-aides-ce-quil-faut-retenir-des-declarations-demmanuel-macron-et-volodymyr-zelensky-b474b3ba-f949-11f1-8d3c-6c4c1e8f88a2"
-            },
-            {
-              "t": "AP via KSAT – Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
-              "u": "https://www.ksat.com/news/world/2026/12/16/zelenskyy-seeks-european-backing-to-build-a-new-missile-defense-system-for-ukraine/"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01329863_000033.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Assistants du MoDem : François Bayrou fixé ce jeudi en appel",
-          "texte": "La cour d’appel de Paris rend ce jeudi sa décision dans l’affaire des assistants d’eurodéputés du MoDem. Relaxé en première instance, François Bayrou était rejugé sur appel du parquet, qui a requis deux ans de prison avec sursis, 50 000 euros d’amende et trois ans d’inéligibilité avec sursis.",
-          "src": {
-            "t": "Euronews – Assistants parlementaires du MoDem : deux ans d’emprisonnement avec sursis requis contre François Bayrou",
-            "u": "https://fr.euronews.com/2026/09/28/assistants-parlementaires-du-modem-deux-ans-demprisonnement-avec-sursis-requis-contre-fran"
-          }
-        },
-        {
-          "titre": "Sondage : David Lisnard troisième personnalité préférée, Édouard Philippe recule",
-          "texte": "Selon le baromètre Odoxa-Mascaret réalisé les 9 et 10 décembre, David Lisnard recueille 29 % d’adhésion, derrière Marine Le Pen (35 %) et Jordan Bardella (32 %). Édouard Philippe tombe à 22 %, et le maire de Cannes le devance désormais auprès des sympathisants de droite et du centre (66 % contre 55 %).",
-          "src": {
-            "t": "Public Sénat – Sondage : la cote de popularité de David Lisnard continue de progresser, Édouard Philippe fait le chemin inverse",
-            "u": "https://www.publicsenat.fr/actualites/politique/sondage-la-cote-de-popularite-de-david-lisnard-continue-de-progresser-edouard-philippe-fait-le-chemin-inverse"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Jeu. 17 déc.",
-          "t": "Hommage national à Ginette Kolinka aux Invalides (matin) ; arrêt de la cour d’appel dans l’affaire des assistants du MoDem ; meeting de Jean-Luc Mélenchon en Guadeloupe"
-        },
-        {
-          "d": "Ven. 18 déc.",
-          "t": "Motions de censure sur la lecture définitive des budgets, puis adoption définitive visée"
-        },
-        {
-          "d": "Sam. 19 déc.",
-          "t": "Échéance initiale de la négociation sur les arrêts maladie"
-        },
-        {
-          "d": "Mer. 13 janv.",
-          "t": "Retour du projet de loi logement au Sénat"
         }
       ]
     }
