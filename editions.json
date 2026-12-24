@@ -97,7 +97,12 @@
               "t": "AMF – L’élection présidentielle se déroulera finalement les 11 et 25 avril",
               "u": "https://www.amf.asso.fr/documents-election-presidentielle-se-deroulera-finalement-les-11-25-avril/43470"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzY1NWJmMTI3MzJkOGU5ZjMyMWViNjljYzQyZjM3OWQ?width=1260&height=708&focuspoint=50%2C50&cropresize=1&client_id=bpeditorial&sign=fd7186537d0cc3cab9c74a3ef2a9a2c2cef46fa69ae9d8dce2698b7b156bc36a",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-24-budget-gel-credits",
@@ -176,7 +181,12 @@
               "t": "Econostrum (Yahoo Actualités) – « Coup de rabot dans le dos » : Bercy bloque 11 milliards d’euros supplémentaires pour les ministères pour 2027",
               "u": "https://fr.news.yahoo.com/coup-rabot-dos-bercy-bloque-130800270.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-09/Bercy.jpg?itok=eHgCE419",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-24-stellantis-rennes-sochaux",
@@ -259,7 +269,12 @@
               "t": "Le Singulier – Stellantis gèle deux usines françaises en février et les salariés voient rouge",
               "u": "https://lesinguliersete.fr/stellantis-gele-deux-usines-francaises-en-fevrier-et-les-salaries-voient-rouge/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.dhnet.be/resizer/v2/7VMUDRERRBCZFHIRPIT3OFNCE4.png?auth=e26ec744f03e936804ed79e7aebfa711f3f6ad9ee4d8768a59ebacc7229c4737&width=1200&height=630&quality=85&smart=true",
+            "credit": "La DH (AFP)",
+            "alt": "Illustration de l'article de La DH (AFP)"
+          }
         },
         {
           "id": "2026-12-24-securite-fetes-menace",
@@ -334,7 +349,12 @@
               "t": "Bourse Direct (AFP) – Mesures de sécurité renforcées pour les fêtes de fin d’année",
               "u": "https://www.boursedirect.fr/fr/actualites/categorie/politique/mesures-de-securite-renforcees-pour-les-fetes-de-fin-d-annee-afp-e4636b449b2e8ff91253055a27ed9d56bf1c505c"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/184523a2682c7ce1ed81934b551a0a441fce1568.jpg",
+            "credit": "Sud Radio (AFP)",
+            "alt": "Illustration de l'article de Sud Radio (AFP)"
+          }
         },
         {
           "id": "2026-12-24-gaza-barrot-evacuation",
@@ -425,7 +445,12 @@
               "t": "Diplomatie.gouv.fr – « France Inter » : entretien de Jean-Noël Barrot (extraits)",
               "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/france-inter-entretien-de-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-extraits"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         }
       ],
       "breves": [
