@@ -269,7 +269,12 @@
               "t": "La DH (AFP) – Stellantis suspend la production dans deux usines françaises en février, inquiétude des syndicats",
               "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-MSENE6XEHZCRNDJVKAHFPKJP7E/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.7jours.fr/app/uploads/sites/9/2026/12/usine-stellantis-rennes-la-janais-C5-aircross-gris.jpg",
+            "credit": "7 Jours",
+            "alt": "Un Citroën C5 Aircross produit à La Janais."
+          }
         },
         {
           "id": "2026-12-24-securite-fetes-menace",
@@ -440,7 +445,12 @@
               "t": "La Libre (AFP) – Gaza : 43 Palestiniens évacués avec l’aide de la France",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/conflit-israelo-palestinien-gaza-43-palestiniens-evacues-avec-laide-de-la-france-TAJJX6KAVZFPDFTHP2AFSWARII/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/faa27e1c0635e0a183e28eb94663c5b4771b120a1dc9417d2b723cdec4fc33a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F2a5e215f45e7abebca575c06f3215d5d.jpg",
+            "credit": "HuffPost (Yahoo Actualités)",
+            "alt": "Illustration de l'article de HuffPost (Yahoo Actualités)"
+          }
         }
       ],
       "breves": [
