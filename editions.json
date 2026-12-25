@@ -1,6 +1,402 @@
 {
-  "updated": "2026-12-24T06:29:00+01:00",
+  "updated": "2026-12-25T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-25",
+      "label": "Vendredi 25 décembre 2026",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "Journée de Noël calme sur le front politique, mais la campagne ne prend pas de vacances. Le RN propose de priver de subventions les associations qui donnent une consigne de vote, pendant que les candidats rivalisent de jeux et d’applications pour s’inviter aux repas de famille. La grippe met les urgences sous pression, avec un pic attendu pendant les fêtes. À l’international, la trêve de Noël tient globalement en Ukraine et les Européens réclament un cessez-le-feu jusqu’au 8 janvier.",
+      "stories": [
+        {
+          "id": "2026-12-25-rn-subventions-associations",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Le RN veut priver de subventions les associations qui donnent une consigne de vote",
+          "chapo": "Sur France 2, le porte-parole de la campagne de Marine Le Pen propose de couper les aides publiques aux associations qui appellent à voter pour ou contre le Rassemblement national. Il demande aussi à l’État de rembourser les frais causés aux candidats par le changement de calendrier.",
+          "faits": [
+            "Jeudi 24 décembre, sur France 2, Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, a estimé qu’une association appelant à voter pour ou contre le RN devrait perdre ses subventions publiques, tout en restant libre de poursuivre son activité.",
+            "Il a assuré que le financement de la lutte contre la pauvreté et de l’aide au logement serait maintenu. Selon Politique Matin, il n’a précisé ni qui jugerait ces appels, ni pour combien de temps une association serait privée d’aides.",
+            "La proposition prolonge celle de Marine Le Pen, qui avait déclaré le 16 novembre sur LCI : « Nous voulons arrêter de subventionner les associations politisées », en qualifiant la Ligue des droits de l’homme de « ramassis de gauchistes » et en excluant de toucher aux Restos du cœur.",
+            "Le même jour, Andréa Kotarac a demandé que l’État prenne en charge les frais supplémentaires des candidats liés à l’avancée de la présidentielle aux 11 et 25 avril (salles réservées, acomptes versés), sans avancer de montant."
+          ],
+          "enjeu": "La question du financement public des associations engagées dans le débat électoral s’installe dans la campagne, alors que de nombreux acteurs associatifs s’inquiètent des intentions du RN. Reste à savoir comment une telle règle serait définie et contrôlée, et si elle résisterait au principe de liberté d’association.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté d’expression et d’action des associations et des collectifs militants, et considère que leur financement ne doit pas dépendre de leurs prises de position politiques.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) s’était opposé en novembre au projet de Marine Le Pen de ne plus subventionner les associations qu’elle qualifie de « politisées ».",
+              "src": "Ouest-France, 17 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) avait répliqué à Marine Le Pen en lui demandant « Quelles associations ? », pour qu’elle précise lesquelles seraient visées par la suppression des subventions.",
+              "src": "Ouest-France, 17 novembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le soutien public aux associations environnementales et de défense des droits, qu’il présente comme des contre-pouvoirs indispensables à la vie démocratique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) avait lui aussi interpellé Marine Le Pen : « Quelles associations ? », en lui demandant de nommer les structures dont elle entend couper les financements.",
+              "src": "Ouest-France, 17 novembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant se montre habituellement attaché à la liberté associative et au rôle des corps intermédiaires, tout en défendant une évaluation de l’usage des fonds publics.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un contrôle de l’efficacité de la dépense publique, y compris des subventions, sans remettre en cause la liberté d’association.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement un contrôle plus strict des subventions versées aux associations, notamment au regard du respect des principes républicains, tout en défendant la liberté associative.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Andréa Kotarac, porte-parole de la campagne de Marine Le Pen (RN), juge qu’une association appelant à voter pour ou contre le RN doit perdre ses subventions, et veut que l’État paie les frais causés par le nouveau calendrier.",
+              "src": "France 2, 24 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement la suppression des subventions aux associations qu’il juge militantes, en particulier dans le domaine de l’immigration, et une réduction générale de ces financements.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Marine Le Pen veut couper les subventions des associations « politisées » : le projet polémique du RN jugé « dangereux »",
+              "u": "https://www.ouest-france.fr/politique/marine-le-pen/marine-le-pen-veut-couper-les-subventions-des-associations-politisees-le-projet-polemique-du-rn-juge-dangereux-81a66486-e25d-11f1-a3b1-0c6de532ce7d"
+            },
+            {
+              "t": "Entrevue – Présidentielle avancée : Andréa Kotarac veut que l’État paie les frais supplémentaires des candidats",
+              "u": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-avancee-andrea-kotarac-veut-que-letat-paie-les-frais/"
+            },
+            {
+              "t": "Politique Matin – Andréa Kotarac sur France 2 veut conditionner les subventions",
+              "u": "https://www.politiquematin.fr/andrea-kotarac-france-2-subventions-associations-vote-rn-24-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-candidats-repas-de-noel",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Cahier de jeux, chatbot, banquet : les candidats s’invitent aux repas de Noël",
+          "chapo": "À moins de quatre mois du premier tour, les équipes de campagne transforment les fêtes en terrain de conquête. Jeux de cartes, applications et intelligence artificielle doivent aider les militants à défendre leur candidat à table.",
+          "faits": [
+            "L’équipe de Raphaël Glucksmann diffuse un « cahier de Noël » de 24 pages (mots croisés, bingo des repas de famille, quiz, horoscope militant), chaque jeu étant accompagné de propositions du candidat sur l’école, l’Europe, les salaires ou l’écologie.",
+            "La France insoumise propose en PDF gratuit un jeu des sept familles, « Convainquez vos parents ! », avec 42 cartes d’arguments et de données. Gabriel Attal lance un chatbot baptisé « Joël » et un jeu sur téléphone, « Le Noël du futur », où le joueur prend dix décisions sur quatre Noëls, de 2026 à 2029.",
+            "L’équipe d’Édouard Philippe a conçu l’application « À table ! », dans laquelle l’utilisateur défend le programme d’Horizons face à des profils caricaturaux comme « le tonton sceptique ».",
+            "Le RN a misé sur un banquet de Noël à Colmar, le 18 décembre, avec quelque 2 000 participants selon l’AFP. Une centaine de personnes ont manifesté à l’appel du collectif « Colmar Résistance »."
+          ],
+          "enjeu": "Avec un premier tour avancé au 11 avril, la campagne officielle sera courte et les fêtes offrent un rare moment de discussions politiques en famille. Ces outils visent surtout à mobiliser les militants et à toucher des électeurs encore indécis.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant privilégie habituellement le militantisme de terrain, dans les entreprises et les quartiers, et se montre critique envers les campagnes centrées sur la communication et les outils numériques.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Mathilde Panot (LFI) avait appelé début décembre les jeunes à « convaincre leurs parents et leurs grands-parents », avant de préciser qu’il ne s’agissait pas de boycotter les repas de famille.",
+              "src": "Euronews, 22 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) avait lancé lors de son meeting du 6 décembre : « Pendant les fêtes de Noël, surtout n’annulez pas vos dîners de famille. Ne les pourrissez pas non plus. »",
+              "src": "Euronews, 22 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la mobilisation citoyenne et les campagnes de proximité, en insistant sur les thèmes du climat et de la justice sociale dans le débat public.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "L’équipe de Gabriel Attal (Renaissance) présente son chatbot en affirmant que « Joël a réponse à tout ce qui revient chaque année autour de la table ».",
+              "src": "Euronews, 22 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une campagne fondée sur le débat apaisé et le rassemblement au-delà des clivages, et valorise le dialogue plutôt que l’affrontement.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "L’équipe d’Édouard Philippe (Horizons) explique que son application « À table ! » doit permettre de « prendre un peu de recul et faciliter la discussion » pendant les fêtes.",
+              "src": "Euronews, 22 décembre 2026"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant mise habituellement sur les réunions publiques et l’implantation locale de ses élus pour faire campagne, en mettant en avant l’ordre et le travail.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "À Colmar, Marine Le Pen (RN) a dénoncé des « fatwas imbéciles contre la fête et l’amitié » et jugé que « la joie est une chose trop sérieuse pour être confiée aux pisse-vinaigre de l’extrême gauche ».",
+              "src": "AFP (Bourse Direct), 18 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les traditions de Noël comme marqueur d’identité nationale et s’appuie largement sur les réseaux sociaux pour mobiliser ses soutiens.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Euronews – Présidentielle française : comment les candidats tentent de s’inviter aux repas de famille",
+              "u": "https://fr.euronews.com/2026/12/22/presidentielle-francaise-comment-les-candidats-tentent-de-sinviter-aux-repas-de-famille"
+            },
+            {
+              "t": "France 24 – Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël",
+              "u": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi"
+            },
+            {
+              "t": "Bourse Direct (AFP) – À Colmar, Le Pen s’en prend à LFI et dénonce des « fatwas » contre les banquets",
+              "u": "https://www.boursedirect.fr/fr/actualites/categorie/politique/a-colmar-le-pen-s-en-prend-a-lfi-et-denonce-des-fatwas-contre-les-banquets-afp-ae5fd1d8ad22bb578ef9a4d9389056d091c3cbda"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-grippe-urgences-noel",
+          "rubrique": "Santé",
+          "titre": "Grippe : les urgences sous pression, le pic attendu pendant les fêtes",
+          "chapo": "Les passages aux urgences pour grippe ont encore augmenté de 32 % la semaine dernière. Santé publique France et l’Institut Pasteur situent le pic le plus probable entre Noël et le Nouvel An.",
+          "faits": [
+            "Selon Santé publique France (bulletin du 23 décembre), les passages aux urgences pour grippe ou syndrome grippal ont augmenté de 32 % entre le 14 et le 20 décembre, soit 2 718 de plus que la semaine précédente, après une hausse de 64 % du 7 au 13 décembre.",
+            "Au 16 décembre, douze des treize régions de l’Hexagone étaient en phase épidémique, la Corse en pré-épidémie ; Mayotte est en épidémie depuis la mi-octobre. Le virus dominant est le A(H1N1).",
+            "Les projections de l’Institut Pasteur et de Santé publique France donnent 50 % de probabilité au pic national dans la semaine du 21 au 27 décembre, et 25 % dans la suivante. Au 30 novembre, 46,5 % des 65 ans et plus du régime général étaient vaccinés contre la grippe.",
+            "Les recours aux urgences pour Covid-19 n’augmentent plus, et la bronchiolite se stabilise. Santé publique France juge les niveaux globaux comparables ou inférieurs à ceux des trois saisons précédentes, mais des services signalent de fortes tensions, comme à Rodez, selon le syndicat AMUF."
+          ],
+          "enjeu": "La période des fêtes, avec moins de médecins de ville disponibles et des services en effectifs réduits, est la plus délicate pour l’hôpital. Le manque de lits d’aval, souligné par les urgentistes, relance le débat sur les moyens de l’hôpital public.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les fermetures de lits et le manque de personnel à l’hôpital public, qu’il attribue aux politiques d’économies, et réclame des embauches massives.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Marie Mesmeur (LFI) attribuait en janvier la saturation des urgences aux coupes budgétaires dans la santé et à la fermeture de 43 000 lits en dix ans, plutôt qu’à la seule grippe hivernale.",
+              "src": "Ouest-France, 21 janvier 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Le député Aurélien Rousseau (apparenté socialiste), ancien ministre de la Santé, jugeait mi-décembre la campagne de vaccination contre la grippe trop peu visible à la télévision et à la radio.",
+              "src": "Caducée, 17 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la prévention et la santé environnementale, et réclame davantage de moyens et de lits pour l’hôpital public face aux épidémies hivernales.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la vaccination des publics fragiles, le recours au médecin traitant ou au 15 avant les urgences, et les moyens déjà engagés pour l’hôpital.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une meilleure organisation territoriale des soins et une coopération renforcée entre la médecine de ville et l’hôpital.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une réorganisation du système de santé et une meilleure efficacité de la dépense, avec davantage d’autonomie pour les établissements.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la bureaucratie hospitalière et réclame de redéployer les moyens vers les soignants, tout en encourageant la vaccination des plus fragiles.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la dégradation de l’hôpital et les déserts médicaux, et promet un plan d’urgence pour l’hôpital financé par d’autres économies.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la gestion du système de santé et met en avant la réduction de la bureaucratie et des dépenses qu’il juge non prioritaires.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio – Grippe, Covid, bronchiolite : les urgences au bord de la saturation avant les fêtes",
+              "u": "https://www.sudradio.fr/societe/grippe-covid-bronchiolite-les-urgences-au-bord-de-la-saturation-avant-les-fetes"
+            },
+            {
+              "t": "SantéMatin – Grippe : 2 718 passages aux urgences supplémentaires en une semaine, à la veille de Noël",
+              "u": "https://www.santematin.fr/grippe-urgences-hausse-semaine-51-noel-2026"
+            },
+            {
+              "t": "Caducée – Grippe, Covid et bronchiolite : la pression monte aux urgences avant Noël",
+              "u": "https://www.caducee.net/actualite-medicale/17030/grippe-covid-et-bronchiolite-la-pression-monte-aux-urgences-avant-noel.html"
+            },
+            {
+              "t": "La Revue du Praticien – Grippe : le pic la semaine de Noël",
+              "u": "https://www.larevuedupraticien.fr/article/grippe-le-pic-la-semaine-de-noel"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-ukraine-treve-noel",
+          "rubrique": "International",
+          "titre": "Ukraine : la trêve de Noël globalement respectée, les Européens réclament un cessez-le-feu jusqu’au 8 janvier",
+          "chapo": "Kiev et Moscou s’accusent de violations, mais le cessez-le-feu de 48 heures tient pour l’essentiel. Les dirigeants européens, dont Emmanuel Macron, y voient une « opportunité unique » d’aller vers une paix durable.",
+          "faits": [
+            "Entrée en vigueur mercredi 23 décembre à 22 heures (heure de Paris), la trêve doit s’achever ce vendredi à la même heure. Selon Kiev comme Moscou, elle tient globalement : la Défense russe accuse l’Ukraine de 346 violations, l’armée ukrainienne en recense une centaine côté russe.",
+            "Volodymyr Zelensky propose de la prolonger au moins jusqu’au Noël orthodoxe, le 7 janvier. Le Kremlin indique qu’une extension n’a pas été discutée ; deux autres trêves de 48 heures sont prévues, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+            "Jeudi, les présidents de la Commission et du Conseil européens et les dirigeants de la France, de l’Allemagne, du Royaume-Uni, de l’Italie et de la Pologne ont appelé à « un cessez-le-feu total et continu, sur terre, dans les airs et en mer » jusqu’au 8 janvier, et se sont dits prêts à participer à des négociations avec les États-Unis, l’Ukraine et la Russie.",
+            "La veille, des frappes russes sur Kiev avaient fait une dizaine de morts et touché le bâtiment du CICR. « Le cynisme de la Russie n’a aucune limite », avait réagi Emmanuel Macron. La Belgique a par ailleurs transféré jeudi à l’Ukraine la propriété de dix F-16."
+          ],
+          "enjeu": "Ces trêves successives servent de test à une désescalade plus durable, alors que les négociations sous égide américaine n’ont pas progressé. Les Européens veulent s’assurer d’une place à la table des discussions.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’invasion russe tout en s’opposant à l’envoi d’armes et au réarmement de l’Europe, qu’il juge profitables aux industriels de la défense.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) assure qu’il continuerait d’aider l’Ukraine face à la Russie ; l’accord LFI-écologistes condamne l’invasion et défend « l’intangibilité des frontières de l’Ukraine ».",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) plaide pour la saisie des avoirs russes gelés au profit de l’Ukraine et pour un « grand emprunt collectif européen de 500 milliards » afin de réarmer l’Europe.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Dans leur accord avec LFI, Les Écologistes affirment que « tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine » et que la paix devra être acceptée par le peuple ukrainien.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) défend la poursuite de l’aide, estimant que « soutenir l’Ukraine, c’est investir pour la France », et veut mobiliser les avoirs russes gelés.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’aide à l’Ukraine et une défense européenne plus intégrée, et appuie les initiatives diplomatiques menées par l’exécutif.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) juge que l’Ukraine a vocation à rejoindre l’OTAN, veut l’arrimer à l’Union européenne et estime que la France doit prendre toute sa part dans le soutien à Kiev.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) estime que les négociations ne s’ouvriront que lorsque Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner », et veut maintenir l’aide à son niveau actuel.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) veut mettre fin à l’aide à l’Ukraine, hors aide matérielle ou humanitaire ponctuelle (« Nous n’en avons plus les moyens »), et propose une conférence pour la paix à Paris.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "ed": {
+              "type": "declare",
+              "texte": "Éric Zemmour (Reconquête) juge que « l’Ukraine, ce n’est pas la guerre de la France », tout en voulant maintenir les livraisons d’armes françaises, utiles selon lui à l’industrie nationale.",
+              "src": "LCP, 23 décembre 2026"
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Guerre en Ukraine : le cessez-le-feu de Noël plutôt respecté, Zelensky souhaite prolonger cette trêve",
+              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-plutot-respecte-zelensky-souhaite-prolonger-cette-treve-le-point-sur-la-nuit-2f3db12a-0005-11f2-83ca-55352d6cd7ec"
+            },
+            {
+              "t": "Boursorama (AFP) – Guerre en Ukraine : la trêve de Noël est une « occasion unique » d’aller vers « un cessez-le-feu total et continu »",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/guerre-en-ukraine-la-treve-de-noel-est-une-occasion-unique-d-aller-vers-un-cessez-le-feu-total-et-continu-plaident-les-grands-pays-europeens-1386583e7ff7d05a535508bdc673e99d"
+            },
+            {
+              "t": "Ouest-France – Guerre en Ukraine : début de la trêve de Noël, Macron dénonce « le cynisme » russe",
+              "u": "https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924"
+            },
+            {
+              "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
+              "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Hervé Marseille demande à David Lisnard de préciser ses alliés",
+          "texte": "Sur France Inter, le président de l’UDI a demandé au maire de Cannes avec quels alliés il gouvernerait et comment il obtiendrait une majorité à l’Assemblée. Il souhaite une, au plus deux candidatures entre Marine Le Pen et Jean-Luc Mélenchon, et dit qu’il se décidera fin janvier ou début février.",
+          "src": {
+            "t": "Politique Matin – Hervé Marseille sur France Inter demande des précisions à Lisnard",
+            "u": "https://www.politiquematin.fr/herve-marseille-france-inter-lisnard-majorite-24-decembre-2026"
+          }
+        },
+        {
+          "titre": "Grève à Noël sur la ligne Marseille-Nice",
+          "texte": "Un mouvement social chez Transdev, qui exploite depuis 2025 les TER ZOU! entre Marseille et Nice, perturbe le trafic les 24 et 25 décembre : 13 trains sur 31 supprimés jeudi selon SUD-Rail, qui dénonce des mois de négociations infructueuses sur les salaires et les conditions de travail.",
+          "src": {
+            "t": "franceinfo – Une grève chez Transdev perturbe les trains de la ligne Marseille-Nice les 24 et 25 décembre",
+            "u": "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html"
+          }
+        },
+        {
+          "titre": "Liban : le Hezbollah suspend ses manifestations pour Noël",
+          "texte": "Le mouvement chiite a annoncé une pause dans sa mobilisation les 24 et 25 décembre, « par égard » pour ses concitoyens, et prévenu qu’elle reprendrait après la fête. La veille, des blocages de plus de six heures avaient paralysé de grands axes de Beyrouth, où le principal sapin du centre-ville a été incendié.",
+          "src": {
+            "t": "La Libre (Belga) – Liban : le Hezbollah annonce la suspension des manifestations pour Noël",
+            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel-RTQUQ5FUSZERNG27QCPFJRUX34/"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Ven. 25 déc.",
+          "t": "Ukraine : fin de la trêve de Noël à 22 h (heure de Paris)"
+        },
+        {
+          "d": "Dim. 27 déc.",
+          "t": "Élection présidentielle anticipée en Serbie"
+        },
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban ; trêve du Nouvel An en Ukraine (jusqu’au 2 janvier)"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
+        },
+        {
+          "d": "Mer. 13 janv.",
+          "t": "Retour du projet de loi logement au Sénat"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Fin janv.",
+          "t": "Publication du décret de convocation des électeurs et ouverture de la collecte des parrainages"
+        },
+        {
+          "d": "Jeu. 4 mars",
+          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "label": "Jeudi 24 décembre 2026",
@@ -3029,598 +3425,6 @@
         {
           "d": "Jeu. 4 mars",
           "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "label": "Vendredi 18 décembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Les budgets 2027 doivent être définitivement adoptés ce vendredi, après les dernières motions de censure, tandis que la droite sénatoriale prépare un recours au Conseil constitutionnel. Hier, l’hommage national à Ginette Kolinka a été marqué par la présence contestée du RN, et François Bayrou a de nouveau été relaxé dans l’affaire des assistants du MoDem. Le gouvernement a aussi présenté un nouveau texte sur les réseaux sociaux avant 15 ans et déploie 70 000 policiers et gendarmes pour la mobilisation de samedi. À l’international, quatre Casques bleus ont été tués par un obus israélien en Syrie.",
-      "stories": [
-        {
-          "id": "2026-12-18-budget-adoption-definitive",
-          "rubrique": "Budget",
-          "titre": "Budget : dernières motions de censure ce vendredi, la droite sénatoriale prépare un recours au Conseil constitutionnel",
-          "chapo": "Sauf surprise, les budgets 2027 de l’État et de la Sécurité sociale seront définitivement adoptés aujourd’hui. La bataille se déplace déjà vers le Conseil constitutionnel.",
-          "faits": [
-            "Mercredi soir, Sébastien Lecornu a engagé la responsabilité du gouvernement sur les deux textes en lecture définitive, après leur rejet par le Sénat. Les motions de censure déposées par la gauche doivent être examinées ce vendredi 18 décembre.",
-            "Le RN a annoncé qu’il ne les voterait pas. Mercredi, les quatre motions précédentes n’avaient recueilli que 134 à 169 voix, loin des 288 nécessaires. Leur rejet vaudra adoption définitive des deux budgets.",
-            "La majorité sénatoriale de droite et du centre prépare une saisine du Conseil constitutionnel, une première sur une loi de finances depuis décembre 2023, selon Public Sénat. Elle vise notamment le plafonnement rétroactif de l’exonération des indemnités de rupture, la réduction de l’avantage fiscal des loueurs meublés et la résiliation des contrats photovoltaïques signés entre 2006 et 2010.",
-            "À gauche, les sénateurs socialistes réfléchissent aussi à un recours ; le délai de carence d’un an pour l’accès des étrangers aux prestations familiales pourrait être contesté. Le délai de saisine expire lundi, et la promulgation doit intervenir avant le 31 décembre."
-          ],
-          "enjeu": "Après des semaines de 49.3 et de censures repoussées, l’adoption de ce vendredi doit donner un budget au pays avant le 1er janvier. Mais une censure partielle par le Conseil constitutionnel pourrait faire tomber certaines économies, et la fracture entre le gouvernement et la majorité sénatoriale laisse des traces avant 2027.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement des budgets d’austérité imposés par le 49.3, qui font payer les salariés et les services publics, et appelle à la mobilisation sociale plutôt qu’aux seules motions de censure.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Édouard Bénard (PCF) estime que, avec ce budget de la Sécurité sociale, les travailleurs « ne sortiront qu’en déficit de protection » et soutient la censure du gouvernement.",
-              "src": "LCP, 16 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Christine Pirès Beaune (PS) déplore « l’absence de dialogue du gouvernement » ; les sénateurs socialistes étudient une saisine du Conseil constitutionnel.",
-              "src": "LCP et Public Sénat, 16 et 17 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "La sénatrice Ghislaine Senée (Les Écologistes) critique le délai de carence d’un an imposé aux étrangers pour toucher les prestations familiales, une mesure contestable selon la gauche au regard du préambule de 1946.",
-              "src": "Public Sénat, 17 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) défend l’adoption rapide des textes : « L’absence de budget, c’est mettre le monde agricole dans une situation particulièrement insupportable, insoutenable. »",
-              "src": "LCP, 16 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’adoption d’un budget pour préserver la stabilité du pays, tout en plaidant pour une meilleure association du Parlement et un effort plus partagé.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant estime habituellement qu’une censure coûterait plus cher que le budget lui-même et réclame une baisse plus nette de la dépense publique.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR), rapporteure générale au Sénat, reproche au gouvernement de changer les règles après coup et prévient qu’« une économie que le juge annule n’est pas une économie ».",
-              "src": "Public Sénat, 17 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Christophe Bentz (RN) dénonce « la fin de règne douloureuse d’un macronisme en échec total », mais son groupe ne votera pas les motions de censure et renvoie la sanction à l’élection présidentielle.",
-              "src": "LCP, 16 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies sur l’immigration, l’aide au développement et le train de vie de l’État, et rejette toute hausse d’impôts sur les ménages et les entreprises.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Budget 2027 : Sébastien Lecornu déclenche les deux derniers 49.3 de la séquence budgétaire",
-              "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire"
-            },
-            {
-              "t": "Public Sénat – Budget 2027 : les mesures que les sénateurs s’apprêtent à contester devant le Conseil constitutionnel",
-              "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
-            },
-            {
-              "t": "LCP – Budget 2027 : les deux premières motions de censure de la journée rejetées",
-              "u": "https://lcp.fr/actualites/budget-2027-les-deux-premieres-motion-de-censure-de-la-journee-rejetees-le-budget-de-la"
-            },
-            {
-              "t": "LCP – Budget 2027 : impôts, retraites, santé, ce qui va changer pour vous l’année prochaine",
-              "u": "https://lcp.fr/actualites/budget-2027-impots-retraites-sante-ce-qui-va-changer-pour-vous-l-annee-prochaine-446923"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Lecornu.jpg?itok=c5_VPMa4",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-18-hommage-kolinka",
-          "rubrique": "Société",
-          "titre": "Hommage à Ginette Kolinka : Macron dénonce le « point de détail », le RN présent malgré la famille",
-          "chapo": "Pour la première fois, la Nation a rendu un hommage national à une rescapée de la Shoah. La présence du RN, contre l’avis de la famille, a pesé sur la cérémonie.",
-          "faits": [
-            "Jeudi 17 décembre, Emmanuel Macron a présidé dans la cour d’honneur des Invalides l’hommage national à Ginette Kolinka, morte le 9 décembre à 101 ans, en présence d’environ 200 jeunes. Déportée à 19 ans à Auschwitz-Birkenau parce que juive, elle y avait perdu son père et son petit frère de 12 ans.",
-            "Le chef de l’État a dénoncé l’« offense insupportable faite aux victimes de la Shoah » par ceux qui ont voulu réduire les chambres à gaz à « un point de détail de l’histoire », formule de Jean-Marie Le Pen, et appelé à combattre l’antisémitisme « en bloc ».",
-            "Les présidents des groupes RN à l’Assemblée et au Sénat, Sébastien Chenu et Edwige Diaz, ont pris place en tribune officielle malgré l’opposition de la famille. Roman Kolinka, l’un des petits-fils, n’est pas venu, estimant qu’on lui « volait cet hommage ».",
-            "Étaient notamment présents Sébastien Lecornu, Yaël Braun-Pivet, Gérard Larcher, François Hollande, Édouard Philippe, Gabriel Attal, Élisabeth Borne et Yannick Jadot, ainsi que des élèves d’une école d’Argentan (Orne)."
-          ],
-          "enjeu": "L’hommage pose la question de la transmission de la mémoire de la Shoah quand disparaissent les derniers témoins. Il a aussi relancé le débat sur la place du RN dans les cérémonies républicaines, entre protocole et respect de la volonté des familles.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant associe habituellement la mémoire de la Shoah au combat antifasciste et dénonce toute normalisation de l’extrême droite, qu’il juge héritière des courants collaborationnistes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) a jugé, à propos de la polémique sur la présence du RN : « C’est le dernier service que nous aura rendu Ginette Kolinka. »",
-              "src": "Ouest-France, 17 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la transmission de la mémoire de la Shoah à l’école et le respect de la volonté des familles lors des hommages, et refuse toute banalisation du RN.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) estime que « le RN ne respecte rien ni personne, pas même les morts ».",
-              "src": "Ouest-France, 17 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "La ministre Aurore Bergé (Renaissance) appelle à « respecter le souhait du fils, mais surtout son souhait à elle », rappelant l’aversion de Ginette Kolinka pour le RN.",
-              "src": "Ouest-France et Public Sénat, 17 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur l’unité de la Nation dans les hommages et sur le devoir de mémoire, tout en appelant les responsables politiques à la retenue dans ces moments.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect du protocole républicain lors des cérémonies nationales et l’engagement contre l’antisémitisme, en évitant d’en faire un terrain de polémique.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le devoir de mémoire et la lutte contre l’antisémitisme, et considère que les hommages nationaux doivent rester à l’écart des affrontements partisans.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) juge que le chef de l’État « ne comprend rien ni à la nation ni à la République » ; Jean-Philippe Tanguy (RN) affirme : « Nous rendons hommage à sa mémoire, nous n’avons pas à être mis de côté. »",
-              "src": "Ouest-France, 17 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement ce qu’il présente comme une instrumentalisation de la mémoire contre la droite nationale et met l’accent sur l’antisémitisme qu’il attribue à l’islamisme et à l’extrême gauche.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Hommage national à Ginette Kolinka : Emmanuel Macron dénonce « l’offense insupportable »",
-              "u": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un"
-            },
-            {
-              "t": "Ouest-France – Hommage national à Ginette Kolinka : Emmanuel Macron salue « une voix contre l’oubli »",
-              "u": "https://ouest-france.fr/culture/histoire/direct-hommage-national-a-ginette-kolinka-la-ceremonie-va-debuter-aux-invalides-en-presence-du-rn-d072125c-bd52-4732-bc02-a8b3217fea8e"
-            },
-            {
-              "t": "Public Sénat – Hommage national à Ginette Kolinka : « Regarde ces élèves que tu as fait grandir »",
-              "u": "https://www.publicsenat.fr/actualites/societe/hommage-national-a-ginette-kolinka-regarde-ces-eleves-que-tu-as-fait-grandir-vois-ce-que-tu-as-accompli-a-la-reparation-du-monde"
-            },
-            {
-              "t": "France 24 – La France a rendu hommage à Ginette Kolinka, « une voix contre l’oubli et le silence »",
-              "u": "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmFhZWU0OTNiMDlkODhjZWNmOWE3N2RkNjc2NGUwZmE?width=1260&height=708&focuspoint=50%2C50&cropresize=1&client_id=bpeditorial&sign=2cd8f82a9b4330022af0c5fe0c9b1261033fc5b0f1148ba4d2bb01e9b8c0a414",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-18-bayrou-relaxe-appel",
-          "rubrique": "Justice",
-          "titre": "Assistants du MoDem : François Bayrou relaxé en appel, le parti condamné à 200 000 euros d’amende",
-          "chapo": "La cour d’appel de Paris confirme la relaxe de l’ancien Premier ministre, faute de preuves suffisantes, mais condamne le MoDem, l’UDF et plusieurs anciens responsables.",
-          "faits": [
-            "Jeudi 17 décembre, la cour d’appel de Paris a confirmé la relaxe de François Bayrou, prononcée en première instance en février 2024, en invoquant « l’absence de preuve suffisante ». Le parquet général avait requis deux ans de prison avec sursis, 50 000 euros d’amende et trois ans d’inéligibilité avec sursis.",
-            "Les anciens eurodéputés Thierry Cornillet, Bernard Lehideux et Jean-Luc Bennahmias sont condamnés pour détournement de fonds publics à 8 à 15 mois de prison avec sursis, assortis d’amendes et d’inéligibilité avec sursis. Trois anciens cadres, dont l’ex-garde des Sceaux Michel Mercier (20 mois avec sursis), le sont pour complicité.",
-            "Le MoDem et l’UDF sont condamnés pour complicité et recel de détournement de fonds publics à 200 000 et 100 000 euros d’amende.",
-            "François Bayrou parle d’une « victoire qui a un goût amer parce que ça fait dix ans que ça dure » et annonce un pourvoi en cassation contre la condamnation du parti."
-          ],
-          "enjeu": "La décision tombe au lendemain du calendrier fixé par la Cour de cassation pour le pourvoi de Marine Le Pen dans une affaire comparable d’assistants d’eurodéputés. Elle nourrit le débat politique sur l’égalité de traitement judiciaire à quatre mois de la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans ces affaires la preuve que les grands partis ont utilisé l’argent public pour leur propre fonctionnement, et réclame une transparence totale du financement de la vie politique.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une justice ferme sur les atteintes à la probité des élus, tout en dénonçant ce qu’il présente comme une justice indulgente envers les responsables du camp présidentiel.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement son attachement à l’indépendance de la justice et à l’exemplarité des élus, en refusant de commenter les décisions au cas par cas.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un contrôle renforcé de l’usage des fonds publics par les partis et les élus, y compris au Parlement européen.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect des décisions de justice et la présomption d’innocence, et salue la relaxe d’un allié historique du président de la République.",
-              "src": ""
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "François Bayrou (MoDem) qualifie sa relaxe de « victoire » au « goût amer » après dix ans de procédure et annonce un pourvoi en cassation contre la condamnation du parti, qui a selon lui toujours respecté les règles.",
-              "src": "BFMTV et Ouest-France, 17 décembre 2026"
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect des décisions de justice et l’exemplarité des responsables publics, sans commenter les affaires visant ses partenaires.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’indépendance de la justice tout en dénonçant, à l’occasion, ce qu’il juge être des lenteurs ou des incohérences dans le traitement des affaires politiques.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant oppose habituellement le sort judiciaire de Marine Le Pen à celui de François Bayrou dans des affaires comparables, et dénonce ce qu’il qualifie de justice à deux vitesses.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les pratiques des partis de gouvernement et ce qu’il présente comme une justice politisée, plus sévère envers la droite nationale.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Affaire des assistants d’eurodéputés du MoDem : François Bayrou à nouveau relaxé en appel, huit autres prévenus condamnés",
-              "u": "https://www.ouest-france.fr/politique/francois-bayrou/affaire-des-assistants-deurodeputes-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-22960da6-f9fb-11f1-8d3c-6c4c1e8f88a2"
-            },
-            {
-              "t": "France 24 – Affaire des assistants d’eurodéputés MoDem : François Bayrou à nouveau relaxé en appel",
-              "u": "https://www.france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel"
-            },
-            {
-              "t": "ici – Procès des assistants parlementaires du MoDem : François Bayrou à nouveau relaxé en appel",
-              "u": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/pau/proces-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-7785382"
-            },
-            {
-              "t": "franceinfo – François Bayrou à nouveau relaxé en appel dans l’affaire des assistants parlementaires d’eurodéputés du MoDem",
-              "u": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html"
-            }
-          ],
-          "image": {
-            "u": "https://www.ici.fr/pikapi/images/312d7c46-02c8-4ab2-9e03-ac71d851484a/1200x630?webp=false",
-            "credit": "ici",
-            "alt": "Illustration de l'article de ici"
-          }
-        },
-        {
-          "id": "2026-12-18-mobilisation-19-decembre",
-          "rubrique": "Sécurité",
-          "titre": "Mobilisation du 19 décembre contre la vie chère : 70 000 policiers et gendarmes, manifestations interdites en centre-ville",
-          "chapo": "Deux mois après les pillages du 17 octobre, Laurent Nuñez juge la journée de samedi « à risque ». La CGT et les gilets jaunes contestent l’interdiction du défilé parisien.",
-          "faits": [
-            "Le ministre de l’Intérieur, Laurent Nuñez, a annoncé jeudi la mobilisation de 70 000 policiers et gendarmes samedi 19 décembre, avec le GIGN, le RAID et la BRI. Le dispositif sera maintenu dimanche en raison d’autres appels à rassemblement.",
-            "Il a demandé aux préfets d’interdire les manifestations dans les centres-villes et près des centres commerciaux. Il évoque des appels « inquiétants » à « tonalité insurrectionnelle » relayés sur les réseaux sociaux dans 70 villes, certains promettant un « Noël gratuit », et promet que les forces de l’ordre seront « intraitables ».",
-            "À Paris, la préfecture de police a interdit le parcours République-Nation et propose un rassemblement statique cours de Vincennes. La CGT et des organisations lycéennes et étudiantes ont saisi le tribunal administratif ; la coordination des gilets jaunes parle d’une « déclaration de guerre ».",
-            "Le 17 octobre, entre 565 000 et 800 000 personnes avaient manifesté contre la vie chère, avec des destructions et des pillages d’une ampleur rare en marge de certains cortèges."
-          ],
-          "enjeu": "Le gouvernement veut éviter une répétition des violences du 17 octobre en pleine période d’achats de Noël. Les syndicats y voient une atteinte au droit de manifester, alors que la colère contre la vie chère reste vive.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les mobilisations contre la vie chère, dénonce les interdictions de manifester comme une répression du mouvement social et appelle à la grève et à l’augmentation des salaires.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le droit de manifester, juge disproportionnées les interdictions et les dispositifs policiers massifs, et réclame le blocage des prix et la hausse des salaires.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le droit de manifester et la lutte contre la vie chère, tout en condamnant les violences et les pillages en marge des cortèges.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement les libertés publiques et le droit de manifester, s’inquiète des dispositifs de maintien de l’ordre jugés trop durs et plaide pour des mesures sociales contre la vie chère.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la fermeté face aux casseurs pour protéger les commerces et les manifestants pacifiques, tout en rappelant les mesures prises pour le pouvoir d’achat.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le maintien de l’ordre face aux violences, tout en appelant à entendre les inquiétudes sur le pouvoir d’achat et à garantir le droit de manifester.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une ligne de fermeté sur l’ordre public et le soutien aux forces de l’ordre, et juge légitime d’interdire des rassemblements à risque.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une fermeté totale face aux pillages et aux casseurs, le soutien aux forces de l’ordre et la protection des commerçants.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement à la fois la vie chère, qu’il impute à la politique du gouvernement, et les violences urbaines, et réclame une réponse pénale sévère contre les pilleurs.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une répression sévère des émeutes et des pillages, qu’il relie à l’insécurité et à l’immigration, et l’interdiction des rassemblements à risque.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Manifestations du samedi 19 décembre : Laurent Nuñez promet d’être « intraitable » face aux violences, 70 000 forces de l’ordre mobilisées",
-              "u": "https://ouest-france.fr/societe/manifestation/manifestations-du-samedi-19-decembre-laurent-nunez-promet-detre-intraitable-face-aux-violences-70-000-forces-de-lordre-mobilisees-f59172c2-fa23-11f1-8d3c-6c4c1e8f88a2"
-            },
-            {
-              "t": "Public Sénat – « On sera intraitable » : le dispositif policier prévu pour les mobilisations du 19 décembre",
-              "u": "https://www.publicsenat.fr/actualites/societe/on-sera-intraitable-le-dispositif-policier-prevu-pour-les-mobilisations-du-19-decembre"
-            },
-            {
-              "t": "Europe 1 – Manifestation du 19 décembre à Paris : les gilets jaunes dénoncent l’interdiction du parcours entre République et Nation",
-              "u": "https://www.europe1.fr/societe/manifestation-du-19-decembre-a-paris-les-gilets-jaunes-denoncent-linterdiction-du-parcours-entre-republique-et-nation-1260638"
-            },
-            {
-              "t": "Euronews – Manifestations du 19 décembre : le ministère de l’Intérieur annonce un dispositif massif",
-              "u": "https://fr.euronews.com/2026/12/17/manifestations-du-19-decembre-le-ministere-de-linterieur-annonce-un-dispositif-massif"
-            }
-          ],
-          "image": {
-            "u": "https://images.euronews.com/articles/stories/10/03/95/62/1200x675_cmsv2_1bbf92c6-f836-53dd-a5c5-b0a64062f88b-10039562.jpg",
-            "credit": "Euronews",
-            "alt": "Manifestations du 19 décembre : le ministère de l'Intérieur annonce un dispositif massif"
-          }
-        },
-        {
-          "id": "2026-12-18-reseaux-sociaux-moins-15-ans",
-          "rubrique": "Société",
-          "titre": "Réseaux sociaux : un nouveau projet de loi pour les moins de 15 ans, après la censure du Conseil constitutionnel",
-          "chapo": "Le gouvernement remet l’ouvrage sur le métier avec un texte plus ciblé, qui vise les plateformes aux fonctionnalités jugées addictives. Entrée en vigueur visée le 1er avril.",
-          "faits": [
-            "Le gouvernement a présenté jeudi 17 décembre en Conseil des ministres un nouveau projet de loi sur l’accès des mineurs aux réseaux sociaux. La loi adoptée en juillet avait été censurée en août par le Conseil constitutionnel, qui jugeait l’interdiction trop générale et attentatoire à la liberté d’expression.",
-            "Le texte vise les plateformes qui proposent au moins une fonctionnalité jugée addictive : lecture automatique des vidéos, défilement infini, interactions avec des comptes non acceptés, recommandation de comptes non suivis ou notifications non sollicitées. TikTok, Instagram, X et Facebook sont concernés ; les encyclopédies en ligne et les plateformes éducatives sont exclues.",
-            "L’accès serait interdit avant 13 ans et soumis à l’autorisation des parents entre 13 et 15 ans. Le contrôle reviendrait à l’Arcom et à la Commission européenne, avec des amendes pouvant atteindre 6 % du chiffre d’affaires mondial.",
-            "L’Assemblée doit examiner le texte à partir de la semaine du 18 janvier. La Commission européenne a donné son feu vert, en attendant son propre règlement, le « Kids Act ». Emmanuel Macron a commenté sur X : « On ne lâche rien. »"
-          ],
-          "enjeu": "L’exécutif veut faire aboutir avant la présidentielle une mesure populaire, tout en respectant les limites posées par le Conseil constitutionnel et le droit européen. Reste à savoir si le dispositif sera applicable et contrôlable face aux grandes plateformes.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en cause le modèle économique des grandes plateformes et leur captation de l’attention, plutôt que la responsabilité des jeunes et des familles, et se méfie des dispositifs de contrôle d’identité en ligne.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’emprise des grandes plateformes américaines sur les jeunes, tout en s’inquiétant des atteintes aux libertés et à la vie privée liées à la vérification d’âge.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la protection des mineurs face aux écrans et une régulation ferme des plateformes, en insistant sur la prévention et l’éducation au numérique.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’encadrement des fonctionnalités addictives et la régulation des plateformes, tout en restant attentif à la protection des données personnelles.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant porte habituellement l’interdiction des réseaux sociaux avant 15 ans, présentée par Emmanuel Macron comme une priorité de santé publique, et la régulation européenne des plateformes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la protection des enfants en ligne et la responsabilisation des plateformes, en privilégiant une approche européenne coordonnée.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’encadrement de l’usage des écrans par les mineurs et une régulation stricte des plateformes, avec une attention à l’applicabilité des mesures.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’interdiction des réseaux sociaux aux plus jeunes et la protection de l’enfance, tout en insistant sur le rôle et l’autorité des parents.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la protection des enfants face aux écrans, mais se montre réservé sur les dispositifs de contrôle jugés intrusifs et sur le rôle donné à Bruxelles.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant se dit habituellement favorable à la protection des enfants et au rôle des familles, mais méfiant envers une régulation européenne qu’il juge liberticide.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient le texte présenté en Conseil des ministres",
-              "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente"
-            },
-            {
-              "t": "Euronews – La France veut interdire les réseaux sociaux aux moins de 15 ans dès avril",
-              "u": "https://fr.euronews.com/2026/12/17/france-veut-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-des-avril"
-            },
-            {
-              "t": "franceinfo – Un nouveau projet de loi souhaite restreindre les usages des réseaux sociaux pour les moins de 15 ans",
-              "u": "https://www.franceinfo.fr/internet/reseaux-sociaux/un-nouveau-projet-de-loi-souhaite-restreindre-les-usages-des-reseaux-sociaux-pour-les-moins-de-15-ans_8333661.html"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-10/jeune-femme-telephone-cellulaire.jpg?itok=RjRWe5-P",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-18-syrie-casques-bleus",
-          "rubrique": "International",
-          "titre": "Syrie : quatre Casques bleus népalais tués par un obus israélien sur le Golan, Paris demande une enquête",
-          "chapo": "Israël reconnaît une erreur et présente des excuses. La France rappelle que seule la force de l’ONU peut se trouver dans la zone de séparation.",
-          "faits": [
-            "Mercredi 16 décembre, quatre Casques bleus népalais de la Force des Nations unies chargée d’observer le désengagement (FNUOD) ont été tués par un obus d’artillerie israélien tombé sur une installation de l’ONU, dans la province syrienne de Qouneïtra, sur le plateau du Golan. Plusieurs autres ont été blessés.",
-            "L’armée israélienne a présenté des excuses, ce qu’elle fait rarement : selon ses premières conclusions, un obus tiré par une batterie de réservistes a dévié de sa cible. Le Premier ministre Gadi Eisenkot a exprimé de « profonds regrets » et ordonné une enquête.",
-            "Le Népal juge l’attaque « inacceptable », Damas dénonce une « violation flagrante du droit international » et l’Union européenne a salué l’ouverture d’une enquête.",
-            "Jeudi, le Quai d’Orsay a présenté ses condoléances, demandé une enquête et appelé au « strict respect de la souveraineté et de l’intégrité territoriale de la Syrie ». Il rappelle que toute présence militaire autre que celle de la FNUOD dans la zone de séparation viole l’accord de désengagement de 1974."
-          ],
-          "enjeu": "Depuis la chute de Bachar al-Assad en décembre 2024, l’armée israélienne est déployée dans la zone tampon du Golan. L’incident relance la question de la sécurité des Casques bleus, alors que la France est elle-même engagée au Liban voisin au sein de la Finul.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les opérations militaires israéliennes dans la région et l’occupation de territoires syriens, et réclame la fin du soutien occidental à ces opérations.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement les frappes israéliennes hors de ses frontières comme des violations du droit international et réclame des sanctions et la protection des forces de l’ONU.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le multilatéralisme et la protection des Casques bleus, et demande que les responsabilités soient établies par une enquête indépendante.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le droit international et les missions de l’ONU, et appelle au retrait des forces étrangères des zones tampons et à la désescalade.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la ligne du Quai d’Orsay : respect de la souveraineté syrienne, sécurité du personnel de l’ONU et enquête sur les circonstances de l’incident.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le multilatéralisme, le rôle des Nations unies et la sécurité des Casques bleus, en soutenant les appels à la retenue.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la diplomatie française au Proche-Orient, l’attachement aux missions de l’ONU et le droit d’Israël à sa sécurité dans le respect du droit international.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le droit d’Israël à assurer sa sécurité face aux menaces venues de Syrie, tout en demandant la protection des forces de l’ONU.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement l’accent sur la menace islamiste en Syrie et le droit d’Israël à se défendre, tout en défendant la sécurité des soldats engagés sous mandat de l’ONU.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement Israël face aux groupes islamistes et se montre critique envers l’efficacité des missions de l’ONU dans la région.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Yahoo Actualités – Ce que l’on sait de la mort de quatre Casques bleus après des frappes israéliennes en Syrie",
-              "u": "https://fr.news.yahoo.com/sport/l-sait-casques-bleus-tu%C3%A9s-080005590.html"
-            },
-            {
-              "t": "Euronews – Syrie : une frappe israélienne tue deux casques bleus népalais et fait 12 blessés",
-              "u": "https://fr.euronews.com/2026/12/16/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12-blesses"
-            },
-            {
-              "t": "i24NEWS – Quatre Casques bleus tués accidentellement par un obus israélien en Syrie : le Népal réclame une enquête",
-              "u": "https://i24news.tv/fr/actu/international/moyen-orient/artc-quatre-casques-bleus-tues-accidentellement-par-un-obus-israelien-en-syrie-le-nepal-reclame-une-enquete-rapide-et-approfondie"
-            },
-            {
-              "t": "SANA – La France appelle au respect de la souveraineté de la Syrie",
-              "u": "https://sana.sy/fr/syria-and-the-world/2349105/"
-            }
-          ],
-          "image": {
-            "u": "https://s.yimg.com/lo/mysterio/api/66fc468b052f5495ad59bf866f741920c01392f71ef48842d80aee96662acc3d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F69c407a3fb5467a8b8830c3452f35d2a.jpg",
-            "credit": "Yahoo Actualités",
-            "alt": "Illustration de l'article de Yahoo Actualités"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "François Hollande fixe ses conditions à Raphaël Glucksmann",
-          "texte": "Sur BFMTV mercredi soir, François Hollande a indiqué qu’il déciderait fin janvier d’une candidature. Il y renoncerait si Raphaël Glucksmann réussit un « rassemblement large » et progresse nettement au-delà de ses 12 % actuels dans les sondages, estimant qu’il faudra dépasser 20 % pour accéder au second tour.",
-          "src": {
-            "t": "LCP – « Il faut qu’il y ait un rassemblement large » : François Hollande fixe ses conditions",
-            "u": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour"
-          }
-        },
-        {
-          "titre": "Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
-          "texte": "Sur Guadeloupe la 1ère, le candidat insoumis s’est dit surpris du refus de la Cour de cassation de transmettre les QPC de Marine Le Pen et a jugé que le calendrier judiciaire risquait de peser sur le vote, préférant que les questions politiques se règlent par les urnes.",
-          "src": {
-            "t": "LCP – Présidentielle 2027 : Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
-            "u": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au"
-          }
-        },
-        {
-          "titre": "Financement des partis : les surprises du rattachement 2027",
-          "texte": "Chaque parlementaire rattaché rapporte environ 37 400 euros d’aide publique à son parti. Faute d’atteindre les seuils requis, Nouvelle Énergie, le parti de David Lisnard, passe par une autre formation qui lui reverse les fonds de ses 12 élus, soit près de 450 000 euros, selon Public Sénat.",
-          "src": {
-            "t": "Public Sénat – 448 000 euros pour Nouvelle Énergie : les surprises du rattachement politique 2027",
-            "u": "https://www.publicsenat.fr/actualites/parlementaire/448-000-euros-pour-nouvelle-energie-le-parti-de-david-lisnard-renaud-muselier-qui-quitte-renaissance-les-surprises-du-rattachement-politique-2027"
-          }
-        },
-        {
-          "titre": "Ukraine : échange de prisonniers au Bélarus avant les trêves des fêtes",
-          "texte": "Kiev et Moscou ont procédé cette semaine à de nouveaux échanges de prisonniers à la frontière bélarusse, en présence des émissaires américains Steve Witkoff et Jared Kushner. Trois courtes trêves sont prévues : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
-          "src": {
-            "t": "La DH – Guerre en Ukraine : trois courts cessez-le-feu décidés par des représentants ukrainiens, russes et américains",
-            "u": "https://www.dhnet.be/actu/monde/2026/12/16/guerre-en-ukraine-trois-courts-cessez-le-feu-decides-par-des-representants-ukrainiens-russes-et-americains-HE5FMCWQRNAVPB5TWEB2WKCNKU/"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Ven. 18 déc.",
-          "t": "Motions de censure sur la lecture définitive des budgets de l’État et de la Sécurité sociale, adoption définitive attendue"
-        },
-        {
-          "d": "Sam. 19 déc.",
-          "t": "Mobilisations contre la vie chère, rassemblement statique cours de Vincennes à Paris ; échéance initiale de la négociation sur les arrêts maladie"
-        },
-        {
-          "d": "Lun. 21 déc.",
-          "t": "Fin du délai de saisine du Conseil constitutionnel sur le budget"
-        },
-        {
-          "d": "Jeu. 24 déc.",
-          "t": "Début de la trêve de Noël en Ukraine (jusqu’au 26 décembre)"
-        },
-        {
-          "d": "Mer. 13 janv.",
-          "t": "Retour du projet de loi logement au Sénat"
-        },
-        {
-          "d": "Lun. 18 janv.",
-          "t": "Semaine d’examen à l’Assemblée du projet de loi sur les réseaux sociaux et les moins de 15 ans"
         }
       ]
     }
