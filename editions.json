@@ -84,7 +84,12 @@
               "t": "Politique Matin – Andréa Kotarac sur France 2 veut conditionner les subventions",
               "u": "https://www.politiquematin.fr/andrea-kotarac-france-2-subventions-associations-vote-rn-24-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjExNzcwYzZlODhkNzk0YmU1MGMyMzRkY2JkMGQ2MGNkZjg?width=1260&height=708&focuspoint=50%2C54&cropresize=1&client_id=bpeditorial&sign=63008d1b8bc581717c0ba61465d70bd2c3a07b80b97be55a1bcd85c3b6da2463",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-25-candidats-repas-de-noel",
@@ -163,7 +168,12 @@
               "t": "Bourse Direct (AFP) – À Colmar, Le Pen s’en prend à LFI et dénonce des « fatwas » contre les banquets",
               "u": "https://www.boursedirect.fr/fr/actualites/categorie/politique/a-colmar-le-pen-s-en-prend-a-lfi-et-denonce-des-fatwas-contre-les-banquets-afp-ae5fd1d8ad22bb578ef9a4d9389056d091c3cbda"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://images.euronews.com/articles/stories/10/04/49/06/1200x675_cmsv2_dac35a08-1b49-5288-9eb5-e9e70e98e964-10044906.jpg",
+            "credit": "Euronews",
+            "alt": "Présidentielle française : comment les candidats tentent de s'inviter aux repas de famille"
+          }
         },
         {
           "id": "2026-12-25-grippe-urgences-noel",
@@ -246,7 +256,12 @@
               "t": "La Revue du Praticien – Grippe : le pic la semaine de Noël",
               "u": "https://www.larevuedupraticien.fr/article/grippe-le-pic-la-semaine-de-noel"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2024/04/AFP__20240220__HL_PBATARD_2297402__v1__HighRes__FranceHealthMinisterVisitingPsychiat.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-25-ukraine-treve-noel",
@@ -329,7 +344,12 @@
               "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
               "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyN2E5YjY1ZDA1NDQ5ZGI4ZWJiMmNmYWUwMjNmN2NhNWI?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a5457b8cb9397c39203a47d3f9aa0135578213c90a3f8f1f2025ce04a413e093",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         }
       ],
       "breves": [
