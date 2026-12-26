@@ -1,6 +1,399 @@
 {
-  "updated": "2026-12-25T06:27:00+01:00",
+  "updated": "2026-12-26T06:26:31+01:00",
   "editions": [
+    {
+      "date": "2026-12-26",
+      "label": "Samedi 26 décembre 2026",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Au lendemain de Noël, le ministère de l’Intérieur fait face à une nouvelle intrusion informatique, que la DGSI examine sous l’angle d’une ingérence étrangère, pendant qu’un pirate revendique le vol de 2,7 millions de dossiers d’amendes. François Hollande entretient le suspense sur 2027 avec une vidéo de vœux aux allures de clip de campagne. Retraites, gaz, timbre, malus : tour d’horizon de ce qui change au 1er janvier. À l’international, la Russie a frappé Kiev une heure après la fin de la trêve de Noël.",
+      "stories": [
+        {
+          "id": "2026-12-26-cyberattaque-interieur",
+          "rubrique": "Sécurité",
+          "titre": "Cyberattaque au ministère de l’Intérieur : la DGSI enquête sur une possible ingérence étrangère",
+          "chapo": "Des connexions malveillantes ont visé le système qui gère les téléphones professionnels des agents de l’Intérieur et l’accès à leurs messageries. Le même jour, un pirate a revendiqué le vol de plus de 2,7 millions de dossiers d’amendes, sans confirmation officielle.",
+          "faits": [
+            "Le ministère de l’Intérieur a annoncé jeudi 24 décembre que l’Anssi avait repéré des connexions malveillantes vers Hesperis, le système de gestion des téléphones mobiles professionnels, qui donne accès aux boîtes mail. Les appareils concernés appartiennent surtout à des agents administratifs ; les moyens opérationnels des policiers et gendarmes ne sont pas touchés, selon le ministère.",
+            "Moins d’une vingtaine de comptes sur environ 15 000 auraient été atteints, d’après les premiers éléments du ministère. Le système a été coupé par précaution, les certificats de sécurité renouvelés, et la Cnil informée.",
+            "Saisi par le ministère, le parquet de Paris a confié l’enquête à la DGSI pour atteinte en bande organisée à un système de traitement automatisé de données, commise pour servir les intérêts d’une puissance étrangère, et atteinte au secret des correspondances. Aucun État ni auteur n’est désigné à ce stade.",
+            "Le même jour, un pirate a publié sur un forum une archive présentée comme issue d’amendes.gouv.fr : 2 731 067 références d’amendes de 2005 à 2026, dont environ 1,1 million avec des données de carte bancaire partielles, selon le décompte de FrenchBreaches repris par Le Monde Informatique. Ni l’Antai ni la DGFiP n’avaient confirmé la fuite jeudi soir ; le site de l’Antai a été suspendu à titre conservatoire.",
+            "Il y a un an, une intrusion dans les messageries du ministère avait permis de consulter les fichiers TAJ et FPR ; un homme de 22 ans avait été mis en examen."
+          ],
+          "enjeu": "Deuxième attaque contre l’Intérieur en un an, l’affaire relance la question de la protection numérique de l’État, alors que le gouvernement a promis de consacrer dès 2027 5 % des budgets numériques de chaque ministère à la cybersécurité. Il reste à établir l’origine de l’intrusion, les données consultées et la réalité de la fuite revendiquée.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’extension des fichiers de police et de la surveillance numérique, et voit dans ces failles la preuve des risques que fait peser la centralisation des données personnelles par l’État.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le recours de l’État à des prestataires privés et étrangers pour ses outils numériques, et réclame une souveraineté numérique publique ainsi qu’un contrôle parlementaire renforcé.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Lors de l’attaque de l’an dernier, la sénatrice Laurence Harribey (PS) avait jugé qu’il y avait eu « un relâchement en termes de culture de la sécurité » au ministère, ce que Laurent Nuñez avait contesté.",
+              "src": "Public Sénat, 13 janvier 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la protection des données personnelles et des libertés publiques, et demande des garanties fortes sur la sécurité des fichiers sensibles de l’État.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’effort engagé pour la cybersécurité de l’État et la coopération avec l’Anssi, en mettant en avant la menace que font peser des acteurs étrangers.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une montée en puissance des moyens de cyberdéfense de l’État et pour une coordination européenne face aux attaques informatiques.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une modernisation de l’État et un investissement accru dans la sécurité numérique, présentée comme un enjeu de souveraineté.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Après l’attaque de l’an dernier, la présidente LR de la commission des lois du Sénat, Muriel Jourda, avait demandé au ministre si les agents avaient vraiment reçu pour consigne de s’échanger des mots de passe par courriel.",
+              "src": "Public Sénat, 13 janvier 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les défaillances de l’État dans la protection des données des Français et réclame des sanctions contre les responsables, ainsi qu’une fermeté accrue face aux ingérences étrangères.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement ces intrusions comme le signe d’un affaiblissement de l’État régalien et réclame davantage de moyens pour les services de renseignement.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Sud Radio – Un système de messagerie du ministère de l’Intérieur visé par une cyberattaque",
+              "u": "https://www.sudradio.fr/societe/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque"
+            },
+            {
+              "t": "Le Monde Informatique – Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d’amendes et de données bancaires",
+              "u": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
+            },
+            {
+              "t": "La Libre (Belga) – France : le ministère de l’Intérieur cible d’une nouvelle cyberattaque",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/24/france-le-ministere-de-linterieur-cible-dune-nouvelle-cyberattaque-UNU34UHTTVDRTFDXDPJRZXFO4M/"
+            },
+            {
+              "t": "Ministère de l’Intérieur – Découverte de connexions suspectes malveillantes à destination du système d’information de gestion",
+              "u": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
+            },
+            {
+              "t": "Public Sénat – Cyberattaque contre le ministère de l’Intérieur : Laurent Nuñez va généraliser la double identification",
+              "u": "https://www.publicsenat.fr/actualites/politique/cyberattaque-contre-le-ministere-de-linterieur-laurent-nunez-va-generaliser-la-double-identification-pour-lacces-aux-applications"
+            },
+            {
+              "t": "Gouvernement – Cybersécurité : le Premier ministre annonce un plan d’action pour renforcer la protection numérique de l’État",
+              "u": "https://www.info.gouv.fr/actualite/cybersecurite-le-premier-ministre-annonce-un-plan-d-action-pour-renforcer-la-protection-numerique-de-l-etat"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-hollande-video-voeux",
+          "rubrique": "Présidentielle 2027",
+          "titre": "François Hollande publie une vidéo de vœux aux allures de clip de campagne",
+          "chapo": "Inspirée de « Retour vers le futur » et réalisée avec l’intelligence artificielle, la vidéo met en scène l’ancien président revenu de 2026 pour conseiller son double de 2017. Il n’est toujours pas candidat et renvoie sa décision à la fin janvier.",
+          "faits": [
+            "Jeudi 24 décembre au soir, une vidéo d’une minute trente a été publiée sur un compte baptisé « Un meilleur futur », puis relayée par François Hollande sur X et Instagram avec ce message : « En 2027, travaillons ensemble pour un meilleur futur ! »",
+            "Réalisée avec l’intelligence artificielle, elle montre l’ancien président traverser une faille temporelle jalonnée de références au 49.3 et de déclarations de Marine Le Pen et de Jean-Luc Mélenchon, avant d’atterrir à l’Élysée en mai 2017. Il y lance à son double : « Bonjour François, je viens de 2026 et la situation est critique. »",
+            "François Hollande se dit non candidat « à ce stade ». Le 17 décembre, il renvoyait sa décision à « la fin du mois de janvier », dix ans après avoir renoncé à briguer un second mandat.",
+            "Il a dit sur BFMTV ne pas vouloir entraver la dynamique de Raphaël Glucksmann si celui-ci peut accéder au second tour. Dans l’enquête Toluna Harris Interactive publiée le 21 décembre, Raphaël Glucksmann est crédité de 10 %, loin derrière Marine Le Pen (31 %), Jean-Luc Mélenchon (19 %) et David Lisnard (18 %)."
+          ],
+          "enjeu": "La vidéo entretient l’hypothèse d’une seconde candidature issue de la gauche sociale-démocrate, à côté de celle de Raphaël Glucksmann, soutenu par le PS. Elle pose la question d’un espace entre la gauche réformiste et le centre, alors que la décision de l’ancien président est attendue à quelques semaines de l’ouverture de la collecte des parrainages.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans le quinquennat de François Hollande, et notamment la loi travail, le symbole d’une gauche ralliée au libéralisme, et présente sa propre candidature comme une rupture avec cet héritage.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant rejette habituellement l’héritage du quinquennat Hollande, jugé responsable de la défaite de la gauche en 2017, et défend la candidature de Jean-Luc Mélenchon comme seule capable d’atteindre le second tour.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "L’ancien premier secrétaire du PS Jean-Christophe Cambadélis estime que François Hollande « n’est pas le candidat du centre », mais qu’il peut servir de « trait d’union » entre la gauche réformiste et le centre.",
+              "src": "Public Sénat, 17 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant, engagé dans un accord avec LFI, critique habituellement le bilan écologique du quinquennat Hollande et met en garde contre une multiplication des candidatures à gauche.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant rappelle habituellement qu’Emmanuel Macron fut ministre de François Hollande avant de s’en émanciper, et appelle les électeurs de la gauche modérée à rejoindre un rassemblement central face aux extrêmes.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Le député MoDem Erwan Balanant voit un « espace énorme » entre David Lisnard et le PS, surtout si Raphaël Glucksmann ne décolle pas.",
+              "src": "Public Sénat, 17 décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Édouard Philippe comme le candidat capable de rassembler au-delà des clivages, et voit dans la multiplication des candidatures sociales-démocrates une dispersion du vote modéré.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le bilan économique et fiscal du quinquennat Hollande et considère son éventuel retour comme le signe des difficultés de la gauche à se renouveler.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement François Hollande et Emmanuel Macron à un même bilan, qu’il juge responsable de la situation du pays, et se présente comme l’alternance.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le quinquennat Hollande, notamment sur l’immigration et la sécurité, et présente son retour comme celui d’une classe politique qu’il rejette.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – « Il n’a pas besoin que Glucksmann trébuche » : François Hollande lorgne sur le centre pour revenir dans le jeu",
+              "u": "https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu"
+            },
+            {
+              "t": "France Mag – Hollande publie une vidéo de vœux façon clip de campagne",
+              "u": "https://www.francemag.fr/article/4551/francois-hollande-video-voeux-retour-vers-le-futur-clip-campagne"
+            },
+            {
+              "t": "franceinfo – « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
+              "u": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html"
+            },
+            {
+              "t": "Blick – Mélenchon et Lisnard seraient au coude-à-coude",
+              "u": "https://www.blick.ch/fr/monde/france/france-melenchon-et-lisnard-seraient-au-coude-a-coude/0zds8ns"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-ce-qui-change-janvier",
+          "rubrique": "Social",
+          "titre": "Retraites, gaz, timbre, malus : ce qui change au 1er janvier 2027",
+          "chapo": "Les pensions de base augmentent de 1,8 %, le prix repère du gaz de 3,9 %, et plusieurs règles évoluent pour les ménages. Tour d’horizon des changements issus des budgets adoptés en décembre et des décisions réglementaires.",
+          "faits": [
+            "Les retraites de base, versées à environ 17 millions de personnes, seront revalorisées de 1,8 % au 1er janvier, au niveau de l’inflation. Le gouvernement, qui voulait réserver la hausse complète aux pensions jusqu’à 1 260 € par mois, a repris la position du Sénat, comme l’a confirmé le 8 décembre le ministre du Travail Jean-Pierre Farandou. La hausse avait été de 0,9 % en 2026.",
+            "Le prix repère du gaz passe de 206,26 € à 214,37 € le mégawattheure, soit 3,9 % et environ 12 € TTC de plus en moyenne sur les factures, selon Service-Public.fr ; les offres à prix fixe ne sont pas concernées. Le chèque énergie sera envoyé à partir du 14 janvier.",
+            "Le timbre de la lettre verte passe de 1,52 € à 1,67 €. Le malus automobile se déclenchera dès 103 g de CO2 par kilomètre, contre 108 g en 2026, et son plafond passe de 80 000 € à 90 000 €.",
+            "Le budget de MaPrimeRénov’ est ramené à 1,8 milliard d’euros en 2027, en baisse de 30 %. La contribution au fonds de garantie des victimes d’attentats, prélevée sur les contrats d’assurance, passe de 6,50 € à 8,50 € par an."
+          ],
+          "enjeu": "Ces changements traduisent les arbitrages des budgets 2027, adoptés après plusieurs recours au 49.3 et encore soumis au Conseil constitutionnel. Le pouvoir d’achat des retraités et le coût de l’énergie devraient peser dans la campagne présidentielle.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement les revalorisations alignées sur l’inflation insuffisantes face au coût de la vie, et réclame une hausse générale des salaires, des pensions et des minima sociaux.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’indexation de toutes les pensions sur les prix, réclame un blocage des prix de l’énergie et critique les coupes dans les aides à la rénovation.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Rapporteure du budget de la Sécurité sociale pour la branche vieillesse, la députée PS Sandrine Runel a jugé insatisfaisants aussi bien la suppression que le plafonnement de l’abattement fiscal de 10 % des retraités.",
+              "src": "Public Sénat, 8 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la baisse des moyens consacrés à la rénovation énergétique et défend un renforcement des aides pour les ménages modestes et le durcissement du malus pour les véhicules polluants.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la revalorisation des pensions sur l’inflation tout en insistant sur la nécessité de redresser les comptes publics et de maîtriser la dépense sociale.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la protection des petites pensions et plaide pour des efforts répartis équitablement entre générations dans le redressement des finances publiques.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à des réformes structurelles des retraites et de la dépense publique, en jugeant que l’indexation automatique pèse sur l’équilibre des comptes.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "La rapporteure générale LR du budget au Sénat, Christine Lavarde, juge la solution retenue par le Sénat sur les retraites « beaucoup plus protectrice vis-à-vis des petites pensions de retraite ».",
+              "src": "Public Sénat, 8 décembre 2026"
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’indexation intégrale des pensions et une baisse de la fiscalité sur l’énergie, en dénonçant les hausses de prix supportées par les ménages.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le niveau des prélèvements et des taxes, notamment sur l’automobile, et réclame des économies sur d’autres postes de dépense publique.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Public Sénat – Niveau des retraites en 2027 : le gouvernement retient la position adoptée par le Sénat",
+              "u": "https://www.publicsenat.fr/actualites/politique/niveau-des-retraites-en-2027-le-gouvernement-retient-la-position-adoptee-par-le-senat"
+            },
+            {
+              "t": "MoneyVox – Hausse des retraites, nouveau chèque énergie : les 18 changements en janvier 2027 pour votre budget",
+              "u": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
+            },
+            {
+              "t": "MoneyVox – Retraites : c’est officiel, les pensions de base augmentent de 1,8 % au 1er janvier 2027",
+              "u": "https://www.moneyvox.fr/retraite/actualites/111782/retraites-c-est-officiel-les-pensions-de-base-augmentent-de-1-8-au-1er-janvier-2027"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-ukraine-fin-treve-kiev",
+          "rubrique": "International",
+          "titre": "Ukraine : Kiev frappée par des missiles une heure après la fin de la trêve de Noël",
+          "chapo": "Moscou a refusé de prolonger le cessez-le-feu de 48 heures, malgré les appels de Kiev et des Européens. Les deux camps s’accusent de violations, et deux autres trêves restent prévues pour les fêtes.",
+          "faits": [
+            "Vers minuit dans la nuit de vendredi à samedi, soit environ une heure après la fin de la trêve, des journalistes de l’AFP ont entendu au moins deux explosions à Kiev, visée par des missiles balistiques. Le maire Vitali Klitschko a signalé une « infrastructure » touchée ; un immeuble résidentiel a été endommagé, alors que des milliers de foyers étaient déjà privés de chauffage par des températures proches de 0 °C.",
+            "Vendredi, le Kremlin a refusé de prolonger la trêve : son porte-parole Dmitri Peskov a indiqué que seules trois périodes avaient été convenues avec Donald Trump. Volodymyr Zelensky proposait de la maintenir au moins jusqu’au Noël orthodoxe.",
+            "Moscou accuse Kiev d’avoir violé le cessez-le-feu 3 556 fois en 48 heures ; Kiev accuse la Russie de violations. Deux personnes ont été tuées par des drones russes vendredi dans la région de Donetsk, selon les autorités locales.",
+            "Deux nouvelles trêves sont prévues, du 31 décembre au 2 janvier puis du 6 au 8 janvier. Le 23 décembre, le Quai d’Orsay avait jugé que les frappes russes de la veille de la trêve montraient que Moscou n’avait pas l’intention de négocier de bonne foi."
+          ],
+          "enjeu": "La reprise immédiate des frappes affaiblit l’espoir de voir les trêves des fêtes déboucher sur un cessez-le-feu durable, que réclament les Européens. La question de l’aide à l’Ukraine et des sanctions contre la Russie reste un marqueur de la campagne présidentielle française.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’invasion russe tout en s’opposant à l’envoi d’armes et au réarmement de l’Europe, qu’il juge profitables aux industriels de la défense.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) assure qu’il continuerait d’aider l’Ukraine face à la Russie ; l’accord LFI-écologistes condamne l’invasion et défend « l’intangibilité des frontières de l’Ukraine ».",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique) plaide pour la saisie des avoirs russes gelés au profit de l’Ukraine et pour un « grand emprunt collectif européen de 500 milliards » afin de réarmer l’Europe.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Dans leur accord avec LFI, Les Écologistes affirment que « tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine » et que la paix devra être acceptée par le peuple ukrainien.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) défend la poursuite de l’aide, estimant que « soutenir l’Ukraine, c’est investir pour la France », et veut mobiliser les avoirs russes gelés.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’aide à l’Ukraine et une défense européenne plus intégrée, et appuie les initiatives diplomatiques menées par l’exécutif.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) juge que l’Ukraine a vocation à rejoindre l’OTAN, veut l’arrimer à l’Union européenne et estime que la France doit prendre toute sa part dans le soutien à Kiev.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) estime que les négociations ne s’ouvriront que lorsque Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner », et veut maintenir l’aide à son niveau actuel.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) veut mettre fin à l’aide à l’Ukraine, hors aide matérielle ou humanitaire ponctuelle (« Nous n’en avons plus les moyens »), et propose une conférence pour la paix à Paris.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "ed": {
+              "type": "declare",
+              "texte": "Éric Zemmour (Reconquête) juge que « l’Ukraine, ce n’est pas la guerre de la France », tout en voulant maintenir les livraisons d’armes françaises, utiles selon lui à l’industrie nationale.",
+              "src": "LCP, 23 décembre 2026"
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Guerre en Ukraine : fin des 48 heures de trêve de Noël, les tirs de missiles russes reprennent de plus belle",
+              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49"
+            },
+            {
+              "t": "Boursorama (AFP) – Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384"
+            },
+            {
+              "t": "France Diplomatie – Ukraine : attaques meurtrières à la veille de la trêve de Noël",
+              "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/ukraine-attaques-meurtrieres-a-la-veille-de-la-treve-de-noel"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Léon XIV prie pour la paix en Ukraine",
+          "texte": "Dans son message de Noël, le pape Léon XIV a prié pour la paix, notamment en Ukraine, où les victimes civiles « se multiplient ». Les combats ont repris dès la fin de la trêve de 48 heures.",
+          "src": {
+            "t": "Boursorama (AFP) – Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+            "u": "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384"
+          }
+        },
+        {
+          "titre": "La Bourse de Paris en hausse avant la pause de Noël",
+          "texte": "Le CAC 40 a gagné 0,32 % jeudi lors d’une séance écourtée, à 8 382,20 points, sa sixième hausse consécutive. Il affiche une progression de 2,86 % depuis le début de l’année. La place parisienne rouvre lundi.",
+          "src": {
+            "t": "Bourse Direct (AFP) – La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
+            "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Dim. 27 déc.",
+          "t": "Élection présidentielle anticipée en Serbie"
+        },
+        {
+          "d": "Lun. 28 déc.",
+          "t": "Réouverture de la Bourse de Paris"
+        },
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban ; trêve du Nouvel An en Ukraine (jusqu’au 2 janvier)"
+        },
+        {
+          "d": "Ven. 1er janv.",
+          "t": "Revalorisation de 1,8 % des retraites de base, hausse du prix repère du gaz et du timbre"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Début de l’envoi du chèque énergie ; meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Fin janv.",
+          "t": "Décision attendue de François Hollande sur 2027 ; publication du décret de convocation des électeurs et ouverture de la collecte des parrainages"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "label": "Vendredi 25 décembre 2026",
@@ -2953,494 +3346,6 @@
         {
           "d": "Jeu. 14 janv.",
           "t": "Meeting d’Édouard Philippe à Arras"
-        },
-        {
-          "d": "Jeu. 4 mars",
-          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "label": "Samedi 19 décembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Les budgets 2027 de l’État et de la Sécurité sociale sont définitivement adoptés, après le rejet des quatre dernières motions de censure ; le Conseil constitutionnel va être saisi de toutes parts. Le même jour, l’Insee a annoncé une dette publique à 119,6 % du PIB et la Banque de France prévoit un déficit de 5,4 % en 2027, au-dessus de l’objectif de 5 %. Dans la course à 2027, Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann, tandis que Marine Le Pen maintient son pourvoi en cassation au moment où une étude pointe un recul de l’image du RN. En Europe, l’Ukraine et la Moldavie ont ouvert les derniers volets de leurs négociations d’adhésion.",
-      "stories": [
-        {
-          "id": "2026-12-19-budget-adopte-conseil-constitutionnel",
-          "rubrique": "Budget",
-          "titre": "Budgets 2027 définitivement adoptés : la bataille passe au Conseil constitutionnel",
-          "chapo": "Les quatre dernières motions de censure ont été rejetées vendredi. La France aura un budget au 1er janvier, mais plusieurs mesures vont être contestées devant les Sages, y compris par le Premier ministre lui-même.",
-          "faits": [
-            "Vendredi 18 décembre, l’Assemblée nationale a rejeté les quatre motions de censure déposées par la gauche contre les 49.3 engagés en lecture définitive. Sur le budget de la Sécurité sociale, elles ont recueilli 119 et 149 voix ; sur celui de l’État, 120 et 142 voix, loin des 288 nécessaires.",
-            "Le RN n’a voté aucune de ces motions. Leur rejet vaut adoption définitive des deux textes, après sept recours au 49.3 et quatorze motions de censure déposées par la gauche depuis le 11 décembre, selon RFI.",
-            "Le budget vise un déficit public de 5 % du PIB en 2027, avec environ 47 milliards d’euros d’efforts nouveaux, dont deux tiers en hausses d’impôts. Le déficit de la Sécurité sociale doit passer de 22,3 milliards d’euros en 2026 à 13,7 milliards en 2027.",
-            "Les députés insoumis et socialistes ont annoncé saisir le Conseil constitutionnel, notamment sur le délai de carence d’un an pour l’accès des étrangers aux prestations familiales et le gel des APL et de la prime d’activité. La majorité sénatoriale et des députés Renaissance prévoient aussi des recours, et Sébastien Lecornu saisira lui-même les Sages sur la fiscalité rétroactive des indemnités de rupture."
-          ],
-          "enjeu": "Pour la première fois depuis la dissolution, les budgets sont adoptés avant le 1er janvier, ce qui évite une loi spéciale. Mais une censure partielle par le Conseil constitutionnel pourrait faire tomber certaines économies, et chaque camp se sert déjà du texte comme argument pour la présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement des budgets d’austérité adoptés à coups de 49.3, qui font payer les salariés, les chômeurs et les services publics, et appelle à la mobilisation sociale plutôt qu’aux seules motions de censure.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI), président de la commission des Finances, dénonce des « coupes budgétaires » et un budget « fardeau légué au pays », estimant qu’une loi spéciale aurait suffi jusqu’à la présidentielle.",
-              "src": "AFP et RFI, 18 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Sandrine Runel (PS) dénonce un « budget d’austérité » pour la Sécurité sociale ; les députés socialistes saisiront le Conseil constitutionnel, notamment sur le délai de carence imposé aux étrangers.",
-              "src": "AFP et RFI, 18 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Alexis Corbière, député du groupe Écologiste et social, juge le budget « répressif et injuste », vote la censure et accuse l’exécutif de « compromission » avec le RN.",
-              "src": "Ouest-France et AFP, 18 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) défend un budget « sincère, solide », tout en reconnaissant que certaines réformes « peuvent être dures », et annonce saisir lui-même le Conseil constitutionnel sur les dispositions rétroactives.",
-              "src": "RFI et Ouest-France, 18 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’adoption d’un budget pour préserver la stabilité du pays et rassurer les marchés, tout en plaidant pour un effort mieux partagé et une meilleure association du Parlement.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Frédéric Valletoux (Horizons) annonce que son groupe ne censurera pas le gouvernement et laissera passer les deux budgets.",
-              "src": "Ouest-France, 18 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Gérard Larcher (LR), président du Sénat, dénonce une « rupture de confiance » avec le gouvernement ; à l’Assemblée, Nicolas Tryzna (LR) ne vote pas la censure tout en marquant son désaccord.",
-              "src": "RFI et Ouest-France, 18 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Matthias Renault (RN) juge que « c’est un mauvais budget », sans « économie structurelle », mais explique la non-censure par le risque d’une « attaque des marchés financiers » et les concessions obtenues sur les retraites.",
-              "src": "AFP, 18 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des économies sur l’immigration, l’aide au développement et le train de vie de l’État, et rejette les hausses d’impôts sur les ménages et les entreprises.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Le budget de la Sécurité sociale définitivement adopté après le rejet d’ultimes motions de censure",
-              "u": "https://lcp.fr/actualites/le-budget-de-la-securite-sociale-definitivement-adopte-apres-le-rejet-d-ultimes-motions"
-            },
-            {
-              "t": "Ouest-France – Budget 2027 : Sébastien Lecornu survit à toutes les motions de censure, les textes définitivement adoptés",
-              "u": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-face-a-quatre-ultimes-motions-de-censure-avant-de-clore-le-feuilleton-budgetaire-4cddbe4a-1755-4e1c-977a-b703602b34c5"
-            },
-            {
-              "t": "La DH (AFP) – France : les budgets définitivement adoptés",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/france-les-budgets-definitivement-adoptes-UX7C2GLHCVAGVGKTRBBACGKCOI/"
-            },
-            {
-              "t": "RFI – France : le budget 2027 définitivement adopté au terme d’un long marathon",
-              "u": "https://www.shango.media/rfi-france-le-budget-2027-definitivement-adopte-au-terme-dun-long-marathon-12161603"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Lecornu%2C%20Amiel%2C%20Panifous.jpg?itok=AJebDUa_",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-19-dette-publique-deficit",
-          "rubrique": "Économie",
-          "titre": "Dette publique à 119,6 % du PIB : la cible de 5 % de déficit en 2027 jugée fragile",
-          "chapo": "Le jour de l’adoption du budget, l’Insee a publié un nouveau record d’endettement, et la Banque de France a prévu un déficit supérieur à l’objectif du gouvernement.",
-          "faits": [
-            "Selon l’Insee, la dette publique a atteint 3 631,2 milliards d’euros fin septembre, soit 119,6 % du PIB, contre 118,9 % au trimestre précédent. Elle a augmenté de 37,4 milliards d’euros en trois mois, une hausse portée par l’État (+45,2 milliards).",
-            "La France reste le troisième pays le plus endetté de l’Union européenne en part de PIB, derrière la Grèce et l’Italie. Le gouvernement prévoit une dette à 121,7 % du PIB en 2027.",
-            "La Banque de France table sur une croissance de 0,5 % en 2027 et de 0,2 % en 2026, et sur un déficit public de 5,4 % du PIB en 2027, au-dessus des 5 % inscrits dans le budget. Elle relève sa prévision d’inflation pour 2027 à 2,9 % et voit le chômage culminer à 8,4 %.",
-            "Le Haut Conseil des finances publiques, présidé par Amélie de Montchalin, estime de son côté que la cible de 5 % « pourrait être atteinte », mais souligne des risques surtout défavorables."
-          ],
-          "enjeu": "La crédibilité de la trajectoire budgétaire se joue auprès des marchés et des partenaires européens, alors que la croissance ralentit et que l’inflation repart avec le choc énergétique. Le niveau de la dette s’annonce comme un thème central de la campagne présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant juge habituellement que la dette sert de prétexte à l’austérité, dénonce le poids des intérêts versés aux créanciers et réclame de faire payer le capital et les grandes fortunes.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant conteste habituellement le discours alarmiste sur la dette, plaide pour une hausse des recettes par la taxation des plus riches et des superprofits, et refuse les coupes dans les services publics.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un redressement des comptes plus juste, appuyé sur la fiscalité des hauts patrimoines, et reproche au gouvernement des prévisions de croissance trop optimistes.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour distinguer la dette de fonctionnement des investissements dans la transition écologique, et pour une fiscalité accrue sur les plus hauts revenus et les activités polluantes.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Sébastien Lecornu (Renaissance) invite ceux qui contestent les prévisions du budget à lire l’avis « indépendant » du Haut Conseil des finances publiques ; le ministre des Comptes publics David Amiel (Renaissance) assure : « On veut tenir les 5 %. »",
-              "src": "Public Sénat et Ouest-France, 18 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant fait habituellement du désendettement une priorité morale envers les générations futures et appelle à un effort partagé, incluant une contribution des plus aisés.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant juge habituellement la dette insoutenable et réclame une baisse nette et durable de la dépense publique plutôt que des hausses d’impôts.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Christine Lavarde (LR), rapporteure générale du budget au Sénat, juge la cible de 5 % de déficit « d’affichage » et s’interroge sur « sa sincérité ».",
-              "src": "AFP, 17 et 18 décembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant attribue habituellement la dérive de la dette à la politique menée depuis 2017 et propose des économies sur l’immigration, la contribution française à l’Union européenne et les agences de l’État.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des coupes massives dans la dépense publique, notamment sociale et migratoire, et une baisse des impôts pour relancer l’activité.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – La dette publique de la France explose à 119,6 % du PIB au troisième trimestre",
-              "u": "https://www.publicsenat.fr/actualites/economie/la-dette-publique-de-la-france-explose-a-1196-du-pib-au-troisieme-trimestre"
-            },
-            {
-              "t": "La DH (AFP) – La Banque de France prévoit une croissance de 0,5 % en 2027, et un déficit de 5,4 %",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/la-banque-de-france-prevoit-une-croissance-de-05-en-2027-et-un-deficit-de-54-Z24WIGUQIZDSFJBDY7CTIP2ECU/"
-            },
-            {
-              "t": "Public Sénat – Le Haut Conseil des finances publiques estime que la cible de 5 % de déficit en 2027 pourrait être atteinte",
-              "u": "https://www.publicsenat.fr/actualites/politique/le-haut-conseil-des-finances-publiques-estime-que-la-cible-de-5-de-deficit-en-2027-pourrait-etre-atteinte"
-            },
-            {
-              "t": "La DH (AFP) – France : la dette publique a augmenté à 119,6 % du PIB au troisième trimestre",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/france-la-dette-publique-a-augmente-a-1196-du-pib-au-troisieme-trimestre-FPS5C2ID25A3JMHBB6SJ4JFC7A/"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/dette-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-19-cazeneuve-soutient-glucksmann",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Bernard Cazeneuve soutient Raphaël Glucksmann et l’appelle à rassembler au-delà de la gauche",
-          "chapo": "L’ancien Premier ministre de François Hollande s’engage aux côtés du candidat social-démocrate, sans parler de ralliement, et plaide pour une « coalition des engagés » jusqu’à la droite modérée.",
-          "faits": [
-            "Vendredi 18 décembre, lors d’une conférence de presse commune à Paris, Bernard Cazeneuve a officialisé son soutien à Raphaël Glucksmann (Place publique) pour la présidentielle de 2027 : « Je suis là pour vous aider. » Il refuse le mot « ralliement », affirmant défendre cette ligne depuis 2022.",
-            "Il propose une « coalition des engagés », de la gauche réformiste à la droite modérée, pour éviter un affrontement entre le RN et LFI, et met en garde contre un programme qui dénigrerait le bilan de la gauche au pouvoir.",
-            "Raphaël Glucksmann, vainqueur de la primaire de la gauche non mélenchoniste, dit vouloir rassembler « à gauche et avec des personnalités du centre » et affirme que son but « n’est pas d’être premier à gauche mais de gagner ». Le maire de Saint-Ouen Karim Bouamrane s’était retiré en sa faveur le 3 décembre.",
-            "Bernard Cazeneuve a quitté le PS en 2022, au moment de l’accord de la Nupes. Selon Public Sénat, une partie des socialistes lui reproche sa proximité avec le centre droit, alors que François Hollande n’a pas fermé la porte à sa propre candidature."
-          ],
-          "enjeu": "Ce soutien conforte Raphaël Glucksmann comme candidat central de la gauche réformiste, mais l’ancre aussi davantage vers le centre. Reste à savoir si cette stratégie élargit son électorat ou ouvre un espace à François Hollande et à la gauche insoumise.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement toute alliance avec la social-démocratie et le centre, qu’il juge comptables des politiques libérales, et présente ses propres candidatures ouvrières.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Manuel Bompard (LFI) estime que ce rapprochement inscrit la candidature de Raphaël Glucksmann « dans la continuité du naufrage du quinquennat Hollande » et reproche à Bernard Cazeneuve la loi de 2017 qu’il relie à la hausse des morts après des refus d’obtempérer.",
-              "src": "X et AFP, 18 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) salue ce soutien et veut « rassembler le plus largement possible », pour sortir d’une logique « sectaire et clanique » ; il assure que François Hollande participera « à la réussite de ce rassemblement ».",
-              "src": "AFP et Public Sénat, 18 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’union de la gauche et des écologistes autour d’un programme de transition écologique et sociale, et se méfie d’une alliance orientée vers le centre.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement au dépassement du clivage gauche-droite et à un rassemblement des forces modérées face aux extrêmes, en revendiquant ce créneau central.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une coalition des forces modérées et pour le pluralisme, et se montre ouvert aux convergences avec la gauche réformiste.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une offre de centre droit autour de son propre candidat et juge que la gauche reste dépendante de ses divisions avec LFI.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement la gauche réformiste comme héritière du quinquennat Hollande et revendique pour la droite la place de principale alternative au RN.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement dos à dos la gauche socialiste et le macronisme, qu’il présente comme un même « système », et se pose en seule alternative.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la gauche sous toutes ses formes, qu’il associe au laxisme migratoire et sécuritaire, et appelle à l’union des droites.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Présidentielle 2027 : « Je suis là pour vous aider », Bernard Cazeneuve pousse Raphaël Glucksmann au rassemblement au-delà de la gauche",
-              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche"
-            },
-            {
-              "t": "Boursorama (AFP) – Présidentielle : Cazeneuve rejoint Glucksmann, sur une ligne de « rassemblement large »",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large-b96c5ae4d9da5c8bd7906a52dd983c48"
-            },
-            {
-              "t": "La DH (AFP) – Présidentielle : Cazeneuve rejoint Glucksmann, sur une ligne de « rassemblement large »",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/presidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large-QOPJX3R6EZEMXJJZUIB3IWPXFQ/"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01330396_000046-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-19-le-pen-pourvoi-sondage-rn",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Marine Le Pen maintient son pourvoi en cassation, une étude pointe un recul de l’image du RN",
-          "chapo": "La candidate du RN ne voit « aucune raison pour l’instant » de renoncer à son recours, examiné le 4 mars. Le même jour, une étude Verian pour Le Monde relève une première baisse de l’adhésion à ses idées depuis 2018.",
-          "faits": [
-            "Vendredi 18 décembre, en déplacement en Alsace, Marine Le Pen a déclaré ne voir « aucune raison pour l’instant » de retirer son pourvoi dans l’affaire des assistants d’eurodéputés du RN. En appel, sa peine d’inéligibilité a été ramenée de cinq ans à quinze mois, déjà purgés selon l’AFP.",
-            "Le pourvoi doit être examiné le 4 mars, avec une décision attendue début avril, à quelques semaines du premier tour. En cas de cassation, le jugement de première instance et ses cinq ans d’inéligibilité pourraient retrouver leurs effets jusqu’à un nouveau procès, selon une source proche de la Cour citée par l’AFP ; ses avocats vont demander un avis précis à la Cour.",
-            "Selon le baromètre Verian pour Le Monde (1 522 personnes, 11 au 14 décembre), l’adhésion aux idées du RN recule à 39 % (−3 points depuis janvier) et 48 % des Français jugent le parti dangereux pour la démocratie (+7 points).",
-            "Marine Le Pen reste en tête des intentions de vote au premier tour, entre 31,5 % et 35,5 % selon un sondage Ifop-Fiducial du 14 au 16 décembre. Jordan Bardella, qui nie être l’auteur de messages antisémites qui lui sont attribués, a porté plainte, ce qui a conduit à une enquête pour faux et usage de faux."
-          ],
-          "enjeu": "Le calendrier judiciaire pèse sur la candidature de la favorite des sondages jusqu’au printemps. L’étude suggère que les affaires récentes ont entamé l’image du parti, sans pour autant entamer à ce stade son avance dans les intentions de vote.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant considère habituellement le RN comme un ennemi des travailleurs et appelle à le combattre par la mobilisation sociale plutôt que par les tribunaux.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant combat habituellement le RN sur le terrain politique et social, tout en refusant que l’issue de l’élection soit tranchée par le calendrier judiciaire.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement que les élus doivent respecter la loi comme tous les citoyens et défend l’indépendance de la justice face aux critiques du RN.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’indépendance de la justice et la probité des élus, et présente le RN comme une menace pour les libertés et l’État de droit.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’indépendance de la justice et entend battre le RN dans les urnes en dénonçant son programme économique et ses positions européennes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement le respect dû aux décisions de justice et l’égalité de tous devant la loi, tout en souhaitant que le RN soit battu par les électeurs.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect des décisions de justice et cherche à convaincre les électeurs de droite tentés par le RN.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le respect des décisions de justice, tout en contestant l’exécution provisoire des peines d’inéligibilité, et se pose en alternative au RN à droite.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) affirme que son pourvoi « a de grandes chances d’entraîner la cassation » de l’arrêt et note que les juristes sont « en désaccord » sur les effets d’une cassation ; Jordan Bardella (RN) dément être l’auteur des messages qui lui sont prêtés.",
-              "src": "AFP, 18 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement un acharnement judiciaire contre les candidats nationaux, tout en se présentant comme une alternative plus ferme que le RN.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Pour la première fois depuis 2017, « la dynamique du RN s’enraye », pointe une étude d’opinion",
-              "u": "https://www.publicsenat.fr/actualites/politique/pour-la-premiere-fois-depuis-2017-la-dynamique-du-rn-senraye-pointe-une-etude-dopinion"
-            },
-            {
-              "t": "La DH (AFP) – Marine Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/proces-marine-le-pen-marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-HU44XDZOHRB45IKQTICYXES2MA/"
-            },
-            {
-              "t": "Parlons politique – Le RN inquiète sur la démocratie, mais conserve un socle électoral solide avant la présidentielle de 2027",
-              "u": "https://www.parlons-politique.fr/elections/le-rn-inquiete-sur-la-democratie-mais-conserve-un-socle-electoral-solide-avant-la-presidentielle-de-2027_33357/"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/Bardella-1812-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-19-ukraine-moldavie-adhesion-ue",
-          "rubrique": "Europe",
-          "titre": "Adhésion à l’UE : l’Ukraine et la Moldavie ouvrent les derniers volets de négociation, agriculture comprise",
-          "chapo": "Après la levée des vetos hongrois et slovaque, les Vingt-Sept ont ouvert tous les chapitres restants. La France a obtenu des garanties sur la concurrence agricole.",
-          "faits": [
-            "Lors du Conseil européen du 17 décembre à Bruxelles, les Vingt-Sept ont accepté d’ouvrir les deux derniers groupes de chapitres des négociations d’adhésion de l’Ukraine et de la Moldavie, dont celui sur l’agriculture et la cohésion. Les ambassadeurs ont donné leur feu vert vendredi matin, avant une conférence d’adhésion sous présidence irlandaise.",
-            "Les derniers vetos sont tombés : celui de la Hongrie, après le départ de Viktor Orbán, et celui de la Slovaquie, selon l’AFP. Une fois ouverts, les chapitres ne peuvent être refermés qu’à l’unanimité.",
-            "La France, avec la Pologne, la Tchéquie et la Bulgarie, avait exprimé des réserves sur la concurrence agricole ukrainienne ; elle les a levées après l’ajout de garanties renforcées et de mesures transitoires dans le mandat de négociation, selon Euronews.",
-            "Kiev espère clore au moins sept chapitres en 2027 et conclure les négociations en 2027 ou 2028. L’adhésion exigera encore l’unanimité des États membres, l’accord du Parlement européen et des ratifications nationales ; le prêt européen de 45 milliards d’euros prévu pour 2027 reste bloqué par les discussions sur le budget de l’UE."
-          ],
-          "enjeu": "L’étape est surtout politique : elle ancre l’Ukraine dans l’Union malgré la guerre. En France, la concurrence agricole ukrainienne reste un sujet sensible, qui devrait s’inviter dans la campagne présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant s’oppose habituellement à l’élargissement d’une Union qu’il juge au service des multinationales, et dénonce à la fois l’invasion russe et la course aux armements.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant s’oppose habituellement à une adhésion rapide de l’Ukraine, en mettant en avant la concurrence agricole et le dumping social, tout en condamnant l’agression russe et en plaidant pour une issue diplomatique.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la perspective européenne de l’Ukraine face à la Russie, tout en demandant des protections pour les agriculteurs et le respect des critères d’État de droit.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’adhésion de l’Ukraine et de la Moldavie comme un choix géopolitique face à la Russie, en insistant sur la lutte anticorruption et la transition agricole.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’ancrage européen de l’Ukraine et de la Moldavie, en défendant une adhésion fondée sur le mérite et assortie de garanties pour l’agriculture française.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’élargissement comme une réponse stratégique à la Russie, à condition de réformer le fonctionnement de l’Union pour qu’elle reste gouvernable.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine face à la Russie, tout en se montrant prudent sur le calendrier d’adhésion et attentif aux intérêts agricoles français.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement réservé sur une adhésion de l’Ukraine, qu’il juge prématurée, et préfère un partenariat renforcé protégeant les agriculteurs français.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant s’oppose habituellement à l’entrée de l’Ukraine dans l’Union, qu’il juge menaçante pour l’agriculture française, et réclame un référendum sur tout nouvel élargissement.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement tout élargissement de l’Union, et plus encore à l’Ukraine, au nom de la souveraineté nationale et de la protection des agriculteurs.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Euronews – L’Ukraine veut conclure les négociations d’adhésion à l’UE d’ici 2028, selon son ambassadeur",
-              "u": "https://fr.euronews.com/2026/12/18/lukraine-veut-conclure-les-negociations-dadhesion-a-lue-dici-2028-selon-son-ambassadeur"
-            },
-            {
-              "t": "France 24 – Adhésion à l’Union européenne : l’Ukraine et la Moldavie franchissent une étape clé",
-              "u": "https://www.france24.com/fr/europe/20261218-adh%C3%A9sion-ue-union-europ%C3%A9enne-ukraine-moldavie-franchissent-%C3%A9tape-cl%C3%A9"
-            },
-            {
-              "t": "Yahoo Actualités (AFP) – Zelensky à Bruxelles : l’UE ouvre à l’Ukraine les derniers chapitres de ses négociations d’adhésion",
-              "u": "https://fr.news.yahoo.com/zelensky-%C3%A0-bruxelles-lue-ouvre-162741678.html"
-            },
-            {
-              "t": "Agra – Élargissement : l’UE s’apprête à ouvrir les négociations agricoles avec l’Ukraine et la Moldavie",
-              "u": "https://www.agra.fr/articles/elargissement-lue-sapprete-ouvrir-les-negociations-agricoles-avec-lukraine-et-la-moldavie"
-            }
-          ],
-          "image": {
-            "u": "https://images.euronews.com/articles/stories/10/04/00/75/1200x675_cmsv2_33147025-c488-52d9-9d22-9bc432d139b0-10040075.jpg",
-            "credit": "Euronews",
-            "alt": "L'Ukraine veut conclure les négociations d'adhésion à l'UE d'ici 2028, selon son ambassadeur"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Mobilisation du 19 décembre : plus de 500 messages supprimés à la demande du gouvernement",
-          "texte": "À la veille de la journée contre la vie chère classée « à haut risque », plus de 500 messages appelant à l’insurrection ont été retirés par les plateformes à la demande du ministère de l’Intérieur, et certains auteurs sont poursuivis. Laurent Nuñez a écarté toute suspension des réseaux sociaux ; 70 000 policiers et gendarmes sont mobilisés ce samedi et les manifestations sont interdites dans les centres-villes.",
-          "src": {
-            "t": "Public Sénat – Mobilisation du 19 décembre : comment le gouvernement a-t-il pu faire supprimer des messages à caractère insurrectionnel ?",
-            "u": "https://www.publicsenat.fr/actualites/politique/mobilisation-du-19-decembre-comment-le-gouvernement-a-t-il-pu-faire-supprimer-des-messages-a-caractere-insurrectionnel-sur-les-reseaux-sociaux"
-          }
-        },
-        {
-          "titre": "G7 : un plan d’action contre l’infiltration du crime organisé",
-          "texte": "Réunis à Paris vendredi, les ministres de l’Intérieur du G7 ont adopté un plan contre l’infiltration du crime organisé dans les institutions publiques et privées, à mettre en œuvre entre 2027 et 2029. Laurent Nuñez a cité les ports, aéroports et chaînes logistiques parmi les enjeux majeurs.",
-          "src": {
-            "t": "La DH (AFP) – G7 : les ministres de l’Intérieur unis contre l’infiltration du crime organisé",
-            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/18/g7-les-ministres-de-linterieur-unis-contre-linfiltration-du-crime-organise-TKNQPAQKXJGLFC3WUFA3LTEWMY/"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Sam. 19 déc.",
-          "t": "Mobilisations contre la vie chère ; manifestations interdites dans les centres-villes, rassemblement statique cours de Vincennes à Paris"
-        },
-        {
-          "d": "Dim. 20 déc.",
-          "t": "Dispositif de sécurité maintenu face à de nouveaux appels à rassemblement"
-        },
-        {
-          "d": "Lun. 21 déc.",
-          "t": "Fin du délai de saisine du Conseil constitutionnel sur les budgets 2027"
-        },
-        {
-          "d": "Jeu. 24 déc.",
-          "t": "Début de la trêve de Noël en Ukraine (jusqu’au 26 décembre)"
-        },
-        {
-          "d": "Mer. 13 janv.",
-          "t": "Retour du projet de loi logement au Sénat"
-        },
-        {
-          "d": "Lun. 18 janv.",
-          "t": "Semaine d’examen à l’Assemblée du projet de loi sur les réseaux sociaux et les moins de 15 ans"
         },
         {
           "d": "Jeu. 4 mars",
