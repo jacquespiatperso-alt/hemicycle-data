@@ -97,7 +97,12 @@
               "t": "Gouvernement – Cybersécurité : le Premier ministre annonce un plan d’action pour renforcer la protection numérique de l’État",
               "u": "https://www.info.gouv.fr/actualite/cybersecurite-le-premier-ministre-annonce-un-plan-d-action-pour-renforcer-la-protection-numerique-de-l-etat"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/132f6882c1bad0b60291a291f723c8d9ecfb44b1.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2026-12-26-hollande-video-voeux",
@@ -180,7 +185,12 @@
               "t": "Blick – Mélenchon et Lisnard seraient au coude-à-coude",
               "u": "https://www.blick.ch/fr/monde/france/france-melenchon-et-lisnard-seraient-au-coude-a-coude/0zds8ns"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01320405_000033-scaled.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-26-ce-qui-change-janvier",
@@ -259,7 +269,12 @@
               "t": "MoneyVox – Retraites : c’est officiel, les pensions de base augmentent de 1,8 % au 1er janvier 2027",
               "u": "https://www.moneyvox.fr/retraite/actualites/111782/retraites-c-est-officiel-les-pensions-de-base-augmentent-de-1-8-au-1er-janvier-2027"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01313597_000010-1200x630.jpg",
+            "credit": "Public Sénat",
+            "alt": "Illustration de l'article de Public Sénat"
+          }
         },
         {
           "id": "2026-12-26-ukraine-fin-treve-kiev",
@@ -338,7 +353,12 @@
               "t": "France Diplomatie – Ukraine : attaques meurtrières à la veille de la trêve de Noël",
               "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/ukraine-attaques-meurtrieres-a-la-veille-de-la-treve-de-noel"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzJhOTEwYTQ1Y2VhNDZjMWU2YzNhYmVlZDZjNWY1NjQ?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=13541546977dee50debabb6419974209fc82a969d5708d5a5aed6c5cac80cc64",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         }
       ],
       "breves": [
