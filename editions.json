@@ -88,7 +88,12 @@
               "t": "Le Blog de Saint-Denis – « Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite »",
               "u": "https://www.blogsaintdenis.fr/actualites/article/nous-socialistes-n-accepterons-jamais-que-la-gauche-radicale-soit-mise-sur-le-meme-plan-que-l-extreme-droite"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/57880787f5b0eaff60ca700ac36c6722f6464d62dc7e5ffcf39c023c45680c01/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F7dc2f667aa4e1f2e2e3465db9ad24c7e.jpg",
+            "credit": "Yahoo Actualités (HuffPost)",
+            "alt": "Illustration de l'article de Yahoo Actualités (HuffPost)"
+          }
         },
         {
           "id": "2026-12-27-farm-bill-fromages-aop",
@@ -171,7 +176,12 @@
               "t": "RTBF – Une loi américaine vise les appellations européennes protégées",
               "u": "https://www.rtbf.be/article/une-loi-americaine-vise-les-appellations-europeennes-protegees-11834665"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/1/e/e/1eebc37b38b39852357a92c4986ecb11-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "Levée de bouclier en France contre la \"Farm bill\" promulguée le 23 décembre 2026 par Donald Trump et qui s'en prend aux AOP européennes ( AFP / Charly TRIBALLEAU )"
+          }
         },
         {
           "id": "2026-12-27-teddy-riner-guadeloupe",
@@ -254,7 +264,12 @@
               "t": "Outre-mer La 1ère – Présidentielle 2027 : Teddy Riner attendu en Guadeloupe pour son premier meeting de campagne",
               "u": "https://la1ere.franceinfo.fr/presidentielle-2027-teddy-riner-attendu-en-guadeloupe-pour-son-premier-meeting-de-campagne-1770344.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://la1ere.franceinfo.fr/image/Nhkjt8dkxrptEMf3C8j_mkC7hRU/0x0:1920x1080/1200x675/filters:format(webp):quality(80)/outremer%2F2026%2F12%2F27%2F6b309b7578703447916932.jpg",
+            "credit": "Outre-mer La 1ère",
+            "alt": "Illustration de l'article de Outre-mer La 1ère"
+          }
         },
         {
           "id": "2026-12-27-missile-finlande-drone-pologne",
@@ -337,7 +352,12 @@
               "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
               "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.franceinfo.fr/pictures/epr6hopQVSMdxIvPZ0gcPdsBG1I/4x0:1444x810/1500x843/2026/12/26/6b2f727156156464756144.jpg",
+            "credit": "franceinfo",
+            "alt": "Finlande : un missile de croisière russe KH-101 a été abattu en plein cœur du pays"
+          }
         },
         {
           "id": "2026-12-27-liban-hezbollah-aeroport",
@@ -420,7 +440,12 @@
               "t": "La Libre (AFP) – Liban : la mobilisation du Hezbollah s’intensifie, routes bloquées et fumées à Beyrouth",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/liban-la-mobilisation-du-hezbollah-sintensifie-routes-bloquees-et-fumees-a-beyrouth-MG6VF4WP7NF5FKFYDN7OQT7XMM/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.franceinfo.fr/pictures/NDx-GhBdkuX3f1P-ANs6WVQgDcE/0x534:5413x3578/1500x843/2026/12/26/6b2fdeff39b8a119734819.jpg",
+            "credit": "franceinfo",
+            "alt": "Des voyageurs tirent leurs valises alors que des partisans du Hezbollah bloquent l'accès à l'aéroport de Beyrouth, au Liban, le 26 décembre 2026."
+          }
         }
       ],
       "breves": [
