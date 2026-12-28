@@ -88,7 +88,12 @@
               "t": "Paris Dépêches – Le BHV, dernier jour : 650 salariés licenciés",
               "u": "https://www.parisdepeches.fr/2-Societe/128-75_Paris/18554-BHV,_dernier_jour_salaries_licencies.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTZkZjY0NDM5ZmFhOGFmZmU5Y2Y4OWMzNTZhOTI2Y2Q?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ace1837c6611bb515ecf5e4d35a3240d6d269212702f2cc1619d31029ce1e2cc",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-28-remaniement-centre",
@@ -167,7 +172,12 @@
               "t": "Politique Matin – Éléonore Caroit sur CNEWS et Europe 1 veut des retraits au centre",
               "u": "https://www.politiquematin.fr/eleonore-caroit-cnews-europe-1-retraits-centre-27-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://entrevue.fr/wp-content/uploads/2026/12/1e4c2742c8a1858492c3bb5de6db0045-1200x675.jpg?fmt=orig",
+            "credit": "Entrevue",
+            "alt": "Lecornu sonderait ses ministres avant un remaniement : Matignon affirme que rien n’est arrêté"
+          }
         },
         {
           "id": "2026-12-28-macron-derniers-chantiers",
@@ -246,7 +256,12 @@
               "t": "LCP – Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient le texte présenté en Conseil des ministres",
               "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Fafp-news%2Fb44c5778-0326-4673-be32-c73de2507b51.jpg?format=1200x630&facedetect=1&quality=85",
+            "credit": "Orange (AFP)",
+            "alt": "Illustration de l'article de Orange (AFP)"
+          }
         },
         {
           "id": "2026-12-28-glucksmann-russie",
@@ -325,7 +340,12 @@
               "t": "Politique Matin – Éléonore Caroit sur CNEWS et Europe 1 veut des retraits au centre",
               "u": "https://www.politiquematin.fr/eleonore-caroit-cnews-europe-1-retraits-centre-27-decembre-2026"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://image.lessentiel.lu/2026/12/27/b0c5d022-3df5-4180-b66b-9ca613181d5f.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C425%2C6000%2C3375&s=39c252bbe051a3e7ef1b4eb9e2639f41",
+            "credit": "L’essentiel (AFP)",
+            "alt": "Illustration de l'article de L’essentiel (AFP)"
+          }
         },
         {
           "id": "2026-12-28-liban-chef-hezbollah",
@@ -412,7 +432,12 @@
               "t": "Refrance – Liban : Macron chez les soldats de la Finul, le désengagement des Casques bleus commence le 31 décembre",
               "u": "https://refrance.fr/liban-macron-chez-les-soldats-de-la-finul-le-desengagement-des-casques-bleus-commence-le-31-decembre/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/9/c/c/9cc469450dd66f34b3328e6a529b0c60-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "Une femme assiste aux funérailles du haut commandant militaire du Hezbollah Mohammad Ali Sharaf, connu sous le nom d’Abou Issa, lors d’une cérémonie au complexe Sayyed al-Shuhada, dans la banlieue sud de Beyrouth, le 27 décembre 2026 ( AFP / ANWAR AMRO )"
+          }
         },
         {
           "id": "2026-12-28-cuba-menace-trump",
@@ -495,7 +520,12 @@
               "t": "Orange (L’Express) – Donald Trump menace de lancer une intervention militaire à Cuba",
               "u": "https://actu.orange.fr/monde/donald-trump-menace-de-lancer-une-intervention-militaire-a-cuba-l-express-via-6medias-CNT000002uj5Ob.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.boursorama.com/static/i/content/images/5/d/f/5df85a70349b6e967bdeb4eaaafd9496-1200x800.jpg",
+            "credit": "Boursorama (AFP)",
+            "alt": "Les présidents américain Donald Trump et Miguel Diaz-Canel, photographiés respectivement en décembre et en mai 2026  ( AFP / SAUL LOEB )"
+          }
         }
       ],
       "breves": [
