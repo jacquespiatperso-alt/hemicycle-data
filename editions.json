@@ -1,6 +1,568 @@
 {
-  "updated": "2026-12-27T06:29:00+01:00",
+  "updated": "2026-12-28T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-28",
+      "label": "Lundi 28 décembre 2026",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "Le BHV a fermé ses portes dimanche après 170 ans, laissant environ 650 salariés dans l’attente de la liquidation. Sébastien Lecornu prépare un remaniement pour janvier, Emmanuel Macron aborde ses derniers chantiers avant ses ultimes vœux, et Raphaël Glucksmann fait de la menace russe un thème de campagne. À l’international, le chef militaire du Hezbollah a été tué près de Beyrouth, et Donald Trump évoque une intervention à Cuba.",
+      "stories": [
+        {
+          "id": "2026-12-28-bhv-fermeture",
+          "rubrique": "Économie",
+          "titre": "Le BHV ferme ses portes après 170 ans, environ 650 salariés dans l’attente de la liquidation",
+          "chapo": "Faute d’offre de reprise jugée solide, le grand magasin de la rue de Rivoli et celui de Parly 2 ont baissé le rideau dimanche soir. Le tribunal doit se prononcer le 11 janvier.",
+          "faits": [
+            "Le BHV Marais, ouvert en 1856 rue de Rivoli à Paris, et le BHV Parly 2, dans les Yvelines, ont fermé définitivement dimanche 27 décembre ; le magasin parisien a fermé environ deux heures avant les 19 h prévues, selon l’AFP.",
+            "Près de 650 salariés sont concernés. Placée en redressement judiciaire début novembre, l’enseigne n’a reçu lors de l’audience du 18 décembre aucune offre de reprise remplissant les conditions requises ; le tribunal des affaires économiques de Paris doit statuer le 11 janvier sur la liquidation.",
+            "La direction attribue l’échec à un manque de trésorerie lié à un désaccord avec Brookfield, propriétaire des murs, à qui elle reproche des loyers « irréalistes » ; Brookfield conteste et évoque « 26 millions de loyers non encaissés ou de sommes versées au BHV ».",
+            "Racheté en 2023 aux Galeries Lafayette par la Société des grands magasins de Frédéric Merlin, puis revendu en juin 2026, le BHV avait aussi été fragilisé par la polémique autour de son partenariat avec Shein fin 2025. Le 15 décembre, 29 entreprises et la Fédération française du prêt-à-porter féminin ont porté plainte pour abus de confiance, réclamant environ 2,9 millions d’euros d’impayés."
+          ],
+          "enjeu": "La disparition d’un grand magasin historique pose la question du reclassement de ses salariés et de l’avenir d’un bâtiment emblématique du centre de Paris, qui se dessinera avec la Ville selon une source proche de Brookfield. Elle relance aussi le débat sur la fragilité du commerce de centre-ville face à la vente en ligne.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les fermetures décidées au nom de la rentabilité et réclame l’interdiction des licenciements et le maintien des salaires aux frais des actionnaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement un droit de préemption des salariés et des pouvoirs publics sur les entreprises qui ferment, et met en cause le poids des propriétaires immobiliers et des fonds d’investissement.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Emmanuel Grégoire (PS), maire de Paris, a exprimé sa « colère » et son « profond regret », et estime que les « pouvoirs publics doivent se mobiliser pour obtenir des garanties concrètes » pour les salariés.",
+              "src": "AFP via Yahoo Finance, 27 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un commerce de proximité face à la vente en ligne à bas prix, et avait critiqué l’arrivée de Shein dans les grands magasins au nom de la lutte contre la mode jetable.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant l’accompagnement des salariés par le régime de garantie des salaires et les dispositifs de reclassement, tout en laissant aux acteurs privés et au tribunal le règlement des procédures.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la vitalité des centres-villes et sur la nécessité d’adapter la fiscalité et les loyers commerciaux pour soutenir les commerces physiques.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la liberté d’entreprendre et appelle à alléger les charges qui pèsent sur le commerce, tout en souhaitant un accompagnement rapide des salariés.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en cause la politique de circulation de la majorité municipale parisienne, notamment la fermeture de la rue de Rivoli aux voitures, dans les difficultés des commerces du centre.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la concurrence des plateformes étrangères de vente en ligne et la politique de mobilité de la Ville de Paris, accusées de vider le centre de ses commerces.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement les fermetures de commerces historiques comme le signe d’un déclin national et met en cause la gestion de la capitale par la gauche.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Yahoo Finance (AFP) – « En colère et tristes » : le BHV, emblématique grand magasin parisien, a fermé ses portes",
+              "u": "https://fr.finance.yahoo.com/actualites/cest-terrible-vie-quartier-rideau-111416624.html"
+            },
+            {
+              "t": "Ouest-France – Le BHV ferme définitivement ses portes ce dimanche après 170 ans d’histoire",
+              "u": "https://www.ouest-france.fr/economie/commerce/le-bhv-ferme-definitivement-ses-portes-ce-dimanche-apres-170-ans-dhistoire-le-grand-magasin-parisien-disparait-faute-de-repreneur-079053b8-01cb-11f2-a58a-82dd8596aa49"
+            },
+            {
+              "t": "Europe 1 – « Le BHV c’était notre bébé » : entre tristesse et colère, la fermeture ne passe pas du côté des salariés",
+              "u": "https://www.europe1.fr/societe/le-bhv-cetait-notre-bebe-entre-tristesse-et-colere-la-fermeture-du-magasin-parisien-ne-passe-pas-du-cote-des-salaries-1264318"
+            },
+            {
+              "t": "Paris Dépêches – Le BHV, dernier jour : 650 salariés licenciés",
+              "u": "https://www.parisdepeches.fr/2-Societe/128-75_Paris/18554-BHV,_dernier_jour_salaries_licencies.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-remaniement-centre",
+          "rubrique": "Gouvernement",
+          "titre": "Remaniement : Sébastien Lecornu sonde ses ministres, Éléonore Caroit attend des retraits au centre",
+          "chapo": "Le Premier ministre préparerait un gouvernement resserré pour janvier, qui libérerait les ministres désireux de faire campagne. Matignon assure que « rien n’est arrêté ».",
+          "faits": [
+            "Selon le JDD de dimanche, Sébastien Lecornu appelle ses ministres un par un pour connaître leurs intentions avant un remaniement ; Matignon affirme que « rien n’est arrêté » et aucune liste de départs n’est confirmée.",
+            "Le projet avait été présenté début décembre aux directeurs de cabinet par Philippe Gustin, directeur de cabinet du Premier ministre : un gouvernement réduit, pour « la campagne et des économies », les ministres voulant s’engager pour un candidat pouvant quitter l’équipe, selon l’AFP.",
+            "Plusieurs ministres soutiennent déjà Édouard Philippe (Horizons), dont Gérald Darmanin et Maud Bregeon, tandis que Roland Lescure et David Amiel penchent pour Gabriel Attal (Renaissance), selon l’AFP.",
+            "Dimanche, au Grand Rendez-vous de CNews, Europe 1 et Les Échos, la ministre déléguée Éléonore Caroit (Renaissance) a estimé que plusieurs candidats du centre devront se retirer en janvier ou en février pour se rassembler derrière le mieux placé, sans fixer de date pour Gabriel Attal."
+          ],
+          "enjeu": "À trois mois et demi du premier tour, l’exécutif doit concilier la fin du quinquennat et l’engagement de ses membres dans des campagnes rivales. La dispersion des candidatures du bloc central, que ses propres responsables jugent risquée, pèse sur ce calendrier.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant considère habituellement les remaniements comme un jeu de chaises musicales sans effet sur la politique menée, qu’il juge favorable au patronat.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement un gouvernement sans légitimité populaire et réclame que les ministres en campagne quittent leurs fonctions pour ne pas utiliser les moyens de l’État.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement à l’exécutif de se consacrer à ses rivalités internes et demande que l’action gouvernementale reste centrée sur le pouvoir d’achat et les services publics.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l’instabilité gouvernementale et estime que les remaniements successifs se font au détriment des politiques de transition écologique.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Éléonore Caroit (Renaissance), ministre déléguée, juge que la multiplication des candidatures au centre doit prendre fin assez tôt pour négocier un programme commun, et laisse à Gabriel Attal le choix du moment.",
+              "src": "Le Grand Rendez-vous (CNews, Europe 1, Les Échos), via Politique Matin, 27 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour l’unité du bloc central et met en garde contre une division qui ouvrirait la voie aux extrêmes.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Édouard Philippe comme le candidat naturel du rassemblement du centre et de la droite, et voit dans le ralliement de ministres le signe de cette dynamique.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement que le gouvernement est devenu une machine électorale au service des candidats du bloc central, et réclame une séparation claire entre fonctions ministérielles et campagne.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement un gouvernement en fin de course et estime que seul un retour aux urnes permettra de sortir de l’impasse politique.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement le remaniement comme la preuve de l’usure du macronisme et appelle à une alternance complète.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Entrevue – Lecornu sonderait ses ministres avant un remaniement : Matignon affirme que rien n’est arrêté",
+              "u": "https://entrevue.fr/politique/lecornu-sonderait-ses-ministres-avant-un-remaniement-matignon-affirme/"
+            },
+            {
+              "t": "Arab News (AFP) – Lecornu envisage de remanier le gouvernement début janvier, selon des sources concordantes",
+              "u": "https://www.arabnews.fr/france/lecornu-envisage-de-remanier-le-gouvernement-d%C3%A9but-janvier-selon-des-sources-concordantes-3000789"
+            },
+            {
+              "t": "Politique Matin – Éléonore Caroit sur CNEWS et Europe 1 veut des retraits au centre",
+              "u": "https://www.politiquematin.fr/eleonore-caroit-cnews-europe-1-retraits-centre-27-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-macron-derniers-chantiers",
+          "rubrique": "Institutions",
+          "titre": "Réseaux sociaux, Constitution, Europe : les derniers chantiers d’Emmanuel Macron avant ses ultimes vœux",
+          "chapo": "À quatre jours de sa dernière allocution du Nouvel An, le chef de l’État veut faire aboutir l’interdiction des réseaux sociaux avant 15 ans et envisage un dernier Congrès à Versailles.",
+          "faits": [
+            "Le projet de loi interdisant les réseaux sociaux aux moins de 15 ans sera examiné au Parlement à partir du 18 janvier ; l’Élysée espère une application au 1er avril, avant la présidentielle, selon l’AFP.",
+            "Une dernière réunion du Parlement en Congrès est envisagée pour des révisions constitutionnelles : règle d’or budgétaire, qui requiert les trois cinquièmes des parlementaires, réforme du parquet, et peut-être l’autonomie de la Corse, sur laquelle Emmanuel Macron a jusqu’au 15 janvier pour trancher après l’opposition des sénateurs en octobre.",
+            "En Europe, le président doit participer en janvier à un sommet à Bruxelles sur le prochain budget pluriannuel de l’UE et prévoit un discours devant le Parlement européen à Strasbourg en février ; un dernier voyage en Ukraine est à l’étude.",
+            "Il ne devrait soutenir explicitement aucun candidat à la présidentielle, mais pourrait appeler à voter contre les « extrêmes ». Ses vœux aux Français sont attendus jeudi 31 décembre à 20 heures."
+          ],
+          "enjeu": "Privé de majorité et à quatre mois de la fin de son mandat, Emmanuel Macron cherche à laisser quelques réformes abouties. Un Congrès suppose un large accord entre les groupes, alors que la campagne présidentielle durcit les oppositions.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement que le bilan du quinquennat est marqué par les reculs sociaux et rejette les révisions constitutionnelles portées par l’exécutif, comme la règle d’or budgétaire.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement à la règle d’or budgétaire, qu’il assimile à l’austérité, et réclame plutôt une Constitution de VIe République adoptée par référendum.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les députés socialistes souhaitent, comme la présidente de l’Assemblée, ajouter la réforme du parquet, qui aligne la nomination des procureurs sur celle des juges du siège, à un « pack constitutionnel ».",
+              "src": "AFP via Orange, 27 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’indépendance du parquet et une meilleure protection des mineurs en ligne, mais se méfie d’une règle d’or qui contraindrait les investissements pour le climat.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Yaël Braun-Pivet (Renaissance), présidente de l’Assemblée nationale, plaide pour inscrire la réforme du parquet, votée par les deux chambres en 2016 mais jamais entérinée, à l’ordre du jour d’un Congrès.",
+              "src": "AFP via Orange, 27 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la règle d’or budgétaire et la réforme du parquet, et défend de longue date une évolution des institutions par consensus.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une règle d’or pour réduire la dette et soutient la protection des mineurs face aux réseaux sociaux.",
+              "src": ""
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Gérard Larcher (LR), président du Sénat, juge comme les équipes de l’Élysée qu’un « chemin » existe encore pour la réforme sur l’autonomie de la Corse.",
+              "src": "AFP via Orange, 27 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) estime qu’Emmanuel Macron n’a « plus la légitimité » pour engager la France sur le budget européen et promet de « remettre en cause » tout « mauvais accord ».",
+              "src": "AFP via Orange, 27 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement au président de vouloir engager la France à Bruxelles en fin de mandat et défend la primauté du droit national sur le droit européen.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Orange (AFP) – Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron",
+              "u": "https://actu.orange.fr/politique/reseaux-sociaux-constitution-europe-les-derniers-chantiers-de-macron-CNT000002ujkeR.html"
+            },
+            {
+              "t": "Touteleurope.eu – Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite que son projet de loi s’applique dès le 1er avril 2027",
+              "u": "https://www.touteleurope.eu/societe/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-francais-souhaite-que-son-projet-de-loi-s-applique-des-le-1er-avril-2027/"
+            },
+            {
+              "t": "LCP – Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient le texte présenté en Conseil des ministres",
+              "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-glucksmann-russie",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Incursions russes en Finlande : Raphaël Glucksmann vise les candidats qui « soumettront » la France à Poutine",
+          "chapo": "Après un missile probablement russe abattu en Finlande et une violation présumée de l’espace aérien finlandais, la menace russe s’invite dans la campagne présidentielle.",
+          "faits": [
+            "Dimanche 27 décembre, Raphaël Glucksmann a écrit sur X : « Alors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine », visant implicitement Marine Le Pen et Jean-Luc Mélenchon, selon l’AFP.",
+            "Mercredi, un objet abattu dans le centre de la Finlande a été présenté par Helsinki comme « très probablement » un missile de croisière russe chargé d’explosifs ; vendredi soir, un avion militaire russe est soupçonné d’avoir violé l’espace aérien finlandais au large de Porvoo.",
+            "Les Écologistes, ralliés à la candidature de Jean-Luc Mélenchon, ont appelé à renforcer le réarmement européen et proposé un commandement militaire intégré européen, alors que leur accord avec LFI prévoit une « sortie graduelle » de l’Otan, en commençant par son commandement intégré.",
+            "Le même jour, la ministre Éléonore Caroit a invité les électeurs à comparer les positions des candidats sur la protection de l’Ukraine, en citant les incursions de drones."
+          ],
+          "enjeu": "La politique étrangère et la défense deviennent une ligne de clivage entre candidats, à gauche comme entre le centre et le RN. Les divergences sur l’Otan au sein de l’alliance entre LFI et les écologistes sont exposées au moment où les tensions montent sur le flanc est de l’Europe.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement à la fois à la politique du Kremlin et à l’Otan, et rejette le réarmement européen, qu’il juge profitable aux industriels de l’armement.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant récuse habituellement toute accusation de complaisance envers Moscou, condamne l’agression russe contre l’Ukraine et défend une diplomatie non alignée, avec une sortie progressive de l’Otan.",
+              "src": ""
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique), candidat soutenu par le PS, juge que les candidats qui feignent de ne pas voir les attaques russes ne sont pas aptes à diriger le pays, et affirme que « la France ne sera libre que dans une Europe libre ».",
+              "src": "AFP via L’essentiel, 27 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Les Écologistes estiment dans un communiqué que « chaque jour, Moscou teste la détermination des Européens », et appellent à renforcer le réarmement européen et à créer un commandement militaire intégré européen.",
+              "src": "AFP via L’essentiel, 27 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Éléonore Caroit (Renaissance), ministre déléguée, relie la sécurité des Français à l’issue de la guerre en Ukraine et invite à comparer les positions des candidats sur ce sujet, sans en désigner aucun.",
+              "src": "Le Grand Rendez-vous (CNews, Europe 1, Les Échos), via Politique Matin, 27 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une Europe de la défense forte et un soutien constant à l’Ukraine, et s’inquiète des positions jugées ambiguës de certains candidats envers Moscou.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une hausse des dépenses militaires, un soutien ferme à Kiev et l’ancrage de la France dans l’Otan.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine et la dissuasion française, tout en défendant une défense européenne fondée sur la coopération entre États plutôt que sur un commandement intégré.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant récuse habituellement les accusations de proximité avec le Kremlin, affirme son soutien à l’Ukraine face à l’agression et refuse tout commandement militaire européen qui réduirait la souveraineté française.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement à éviter une escalade avec la Russie, rejette l’idée d’une armée européenne et défend une diplomatie fondée sur les seuls intérêts nationaux.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "L’essentiel (AFP) – Raphaël Glucksmann accuse Le Pen et Mélenchon de complaisance envers Poutine",
+              "u": "https://www.lessentiel.lu/fr/story/presidentielle-francaise-menaces-russes-glucksmann-vise-le-pen-et-melenchon-103692369"
+            },
+            {
+              "t": "Orange (AFP) – Menaces russes en Finlande : Glucksmann met en garde contre les candidats qui veulent « soumettre » la France à Poutine",
+              "u": "https://actu.orange.fr/politique/menaces-russes-en-finlande-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-quot-soumettre-quot-la-france-a-poutine-CNT000002ujl6a.html"
+            },
+            {
+              "t": "Politique Matin – Éléonore Caroit sur CNEWS et Europe 1 veut des retraits au centre",
+              "u": "https://www.politiquematin.fr/eleonore-caroit-cnews-europe-1-retraits-centre-27-decembre-2026"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-liban-chef-hezbollah",
+          "rubrique": "International",
+          "titre": "Liban : le chef militaire du Hezbollah tué près de Beyrouth, à trois jours du début du retrait de la Finul",
+          "chapo": "La frappe israélienne de samedi, la première près de la capitale depuis juin, fait craindre une escalade. Le Hezbollah a suspendu dimanche son blocage de l’aéroport pour les funérailles.",
+          "faits": [
+            "Mohammad Ali Sharaf, dit Abou Issa, chef d’état-major du Hezbollah depuis environ un an, a été tué samedi 26 décembre au soir dans une frappe israélienne au sud de Beyrouth qui a fait trois morts, selon l’AFP ; Israël n’avait plus frappé les environs de la capitale depuis le 14 juin.",
+            "Le président Joseph Aoun a dénoncé une « dangereuse escalade » ; le Premier ministre Nawaf Salam a réaffirmé que l’État doit détenir seul le monopole des armes. L’Iran a parlé d’« acte terroriste », et le Hezbollah a averti que cette mort aurait de graves répercussions pour le Liban et la région.",
+            "Dimanche, l’armée israélienne a frappé le village de Nabi Chit, dans la Bekaa, faisant deux blessés selon la défense civile, l’armée libanaise affirmant que des maisons civiles ont été touchées. Le soir, des partisans du Hezbollah ont de nouveau bloqué des routes de Beyrouth, et huit policiers ont été blessés.",
+            "Le désengagement progressif de la Finul, où servent des Casques bleus français, doit commencer le 31 décembre dans le cadre de la résolution 2844 de l’ONU, adoptée à l’initiative de la France."
+          ],
+          "enjeu": "La frappe intervient alors que le gouvernement libanais tente de désarmer le Hezbollah et que la force de l’ONU s’apprête à partir. Paris, qui défend la souveraineté du Liban et le retrait israélien, cherche à éviter un vide sécuritaire au sud du pays.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les frappes israéliennes au Liban et dénonce le soutien des puissances occidentales à Israël, tout en restant à distance du Hezbollah.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement les frappes israéliennes comme des violations de la souveraineté libanaise et du cessez-le-feu, et réclame des sanctions contre le gouvernement israélien.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant appelle habituellement au respect du cessez-le-feu et au retrait israélien du sud du Liban, tout en soutenant le désarmement du Hezbollah par l’État libanais.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’escalade militaire au Liban, demande la protection des civils et défend une solution diplomatique sous l’égide de l’ONU.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la ligne de l’Élysée : souveraineté du Liban, monopole des armes à l’État libanais, retrait israélien et relais de la Finul par une mission multinationale.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, a réclamé à Jérusalem « l’arrêt des bombardements et le retrait des forces israéliennes » du sud du Liban.",
+              "src": "AFP, 20 décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement le désarmement du Hezbollah et l’armée libanaise, tout en appelant Israël à respecter le cessez-le-feu.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la menace que représente le Hezbollah, soutenu par l’Iran, et sur la sécurité des soldats français déployés au Liban.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement le Hezbollah comme une organisation terroriste, reconnaît à Israël le droit de se défendre et s’inquiète de la sécurité des militaires français au Liban.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement les opérations israéliennes contre le Hezbollah et l’Iran, et met en avant la protection des chrétiens du Liban.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (AFP) – Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-f4f95572de5de579b98edd6f2f6c6781"
+            },
+            {
+              "t": "Ouest-France – Le nouveau régime israélien décidé à ne pas ménager le Hezbollah",
+              "u": "https://www.ouest-france.fr/monde/israel/le-nouveau-regime-israelien-decide-a-ne-pas-menager-le-hezbollah-bbf5657c-fe1b-11f1-941a-fad2d65d6924"
+            },
+            {
+              "t": "i24NEWS – Liban : le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne près de Beyrouth",
+              "u": "https://www.i24news.tv/fr/actu/international/moyen-orient/artc-liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-pres-de-beyrouth"
+            },
+            {
+              "t": "blue News (ATS) – Liban : le Hezbollah suspend le blocage de l’aéroport de Beyrouth",
+              "u": "https://www.bluewin.ch/fr/infos/monde/liban-le-hezbollah-suspend-le-blocage-de-l-a-roport-de-beyrouth-li.3729249"
+            },
+            {
+              "t": "Refrance – Liban : Macron chez les soldats de la Finul, le désengagement des Casques bleus commence le 31 décembre",
+              "u": "https://refrance.fr/liban-macron-chez-les-soldats-de-la-finul-le-desengagement-des-casques-bleus-commence-le-31-decembre/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-cuba-menace-trump",
+          "rubrique": "International",
+          "titre": "Cuba : Donald Trump évoque une intervention militaire, la gauche française demande à Paris de réagir",
+          "chapo": "Au moins 22 avions ravitailleurs américains ont été déployés en Floride. Le président américain dit avoir « une chance de libérer Cuba », tandis que des élus du Congrès mettent en garde contre une guerre.",
+          "faits": [
+            "Donald Trump a déclaré le 24 décembre à NBC News qu’une intervention militaire contre Cuba était possible et qu’elle serait décidée « au cours des prochaines semaines » ; dimanche, il a affirmé que les États-Unis avaient « une chance de libérer Cuba », selon un journaliste de Fox News cité par l’AFP.",
+            "Selon une analyse de données de vol de l’AFP, l’armée américaine a déployé ces derniers jours au moins 22 avions ravitailleurs vers des bases en Floride, après des exercices près de Guantanamo. Washington impose depuis le début de l’année un blocus pétrolier et des sanctions qui ont affaibli l’économie cubaine.",
+            "Le chef de la diplomatie cubaine, Bruno Rodriguez, affirme que Cuba « est une nation de paix » qui a « le droit légitime de défendre son peuple ». Le Mexique a exprimé son soutien à La Havane.",
+            "Aux États-Unis, des élus démocrates comme Hakeem Jeffries et Cory Booker, et le républicain Rand Paul, se sont opposés dimanche à une offensive, en soulignant l’absence d’autorisation du Congrès ; l’élu républicain de Floride Carlos Gimenez y est favorable."
+          ],
+          "enjeu": "Après la capture de Nicolás Maduro au Venezuela et les frappes sur l’Iran, une action contre Cuba marquerait une nouvelle intervention américaine sans mandat international. La France, membre permanent du Conseil de sécurité, n’a pas encore réagi publiquement, ce que lui reproche la gauche.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’impérialisme américain et le blocus imposé à Cuba depuis plus de soixante ans, et appelle à la solidarité avec la population cubaine.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) accuse les États-Unis de préparer « une invasion violente et destructrice de l’île » ; Fabien Roussel (PCF) estime que « rien ne justifie cette guerre » et demande s’il faudra des morts « pour que la France réagisse ».",
+              "src": "AFP via Orange, 27 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Boris Vallaud (PS), président du groupe socialiste à l’Assemblée, juge les menaces de Donald Trump « graves et inquiétantes » et estime que les Cubains seraient les premiers à en payer le prix.",
+              "src": "AFP via Orange, 27 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Les Écologistes demandent à l’exécutif de condamner la menace, de réclamer une réunion d’urgence du Conseil de sécurité et de lever l’embargo pour l’aide humanitaire, tout en rappelant la répression du régime : « On ne libère pas un peuple en l’affamant ni en l’envahissant. »",
+              "src": "AFP via Orange, 27 décembre 2026"
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le respect du droit international et de la Charte de l’ONU, tout en critiquant le caractère autoritaire du régime cubain.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant privilégie habituellement le multilatéralisme et la voie diplomatique, et s’oppose aux interventions militaires sans mandat international.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la nécessité pour l’Europe de s’affirmer face aux décisions unilatérales de Washington, sans complaisance envers le régime de La Havane.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement le régime communiste cubain et ses atteintes aux libertés, tout en restant attaché au droit international et à l’indépendance diplomatique de la France.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la non-ingérence et la souveraineté des États, et se montre réservé face aux interventions militaires américaines à l’étranger.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant affiche habituellement une proximité avec la ligne de Donald Trump sur les régimes communistes, tout en défendant une politique étrangère centrée sur les intérêts français.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Boursorama (AFP) – Des élus américains mettent en garde contre une offensive militaire à Cuba",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/des-elus-americains-mettent-en-garde-contre-une-offensive-militaire-a-cuba-1ed762d087532dbe64dd06162e49b4a6"
+            },
+            {
+              "t": "Orange (AFP) – Menace américaine contre Cuba : la gauche appelle la France à réagir",
+              "u": "https://actu.orange.fr/politique/menace-americaine-contre-cuba-la-gauche-appelle-la-france-a-reagir-CNT000002ujl6K.html"
+            },
+            {
+              "t": "Al Jazeera – US lawmakers increasingly warn Trump against taking military action in Cuba",
+              "u": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+            },
+            {
+              "t": "Orange (L’Express) – Donald Trump menace de lancer une intervention militaire à Cuba",
+              "u": "https://actu.orange.fr/monde/donald-trump-menace-de-lancer-une-intervention-militaire-a-cuba-l-express-via-6medias-CNT000002uj5Ob.html"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Serbie : Radomir Saicic élu président dès le premier tour",
+          "texte": "Le professeur de chimie de 65 ans, soutenu par la Liste des étudiants, a obtenu 83,7 % des voix selon les données préliminaires de l’institut Crta, et environ 80 % après dépouillement de 18 % des bureaux selon la Commission électorale. La participation n’a atteint que 33,2 %, le parti d’Aleksandar Vucic ayant boycotté le scrutin.",
+          "src": {
+            "t": "Boursorama (Reuters) – Le Serbe Saicic devrait remporter l’élection présidentielle",
+            "u": "https://www.boursorama.com/actualite-economique/actualites/le-serbe-saicic-devrait-remporter-l-election-presidentielle-e062070c11e721190b3eb725c7084b96"
+          }
+        },
+        {
+          "titre": "Mistral AI signale un incident de sécurité",
+          "texte": "La start-up française d’intelligence artificielle a indiqué dimanche soir qu’un accès non autorisé avait touché certains environnements de test « sandbox » de ses produits Vibe, une très petite partie de son infrastructure selon elle. L’intrusion a été contenue en quelques heures, les clients concernés prévenus et une enquête menée avec les autorités, sur fond de multiplication des cyberattaques en France depuis Noël.",
+          "src": {
+            "t": "Boursorama (Reuters) – Mistral signale un incident de sécurité ayant affecté certaines « sandboxes »",
+            "u": "https://www.boursorama.com/bourse/actualites/mistral-signale-un-incident-de-securite-ayant-affecte-certaines-sandboxes-664ef51f5da3fa69ba2d8a1aac42a5dc"
+          }
+        },
+        {
+          "titre": "Budgets 2027 : la décision des Sages attendue cette semaine",
+          "texte": "Saisi le 21 décembre de la loi de finances et de la loi de financement de la Sécurité sociale, le Conseil constitutionnel doit se prononcer au plus tard le 31 décembre. Les recours, venus de la gauche comme du bloc central et des sénateurs LR, visent notamment l’imposition rétroactive des indemnités de rupture et la fin des anciens contrats solaires.",
+          "src": {
+            "t": "LCP – Budget : et maintenant, la balle revient au Conseil constitutionnel",
+            "u": "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban ; vœux d’Emmanuel Macron à 20 h"
+        },
+        {
+          "d": "Ven. 1er janv.",
+          "t": "Revalorisation de 1,8 % des retraites de base, hausse du prix repère du gaz et du timbre"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines"
+        },
+        {
+          "d": "Jeu. 7 janv.",
+          "t": "Proposition de loi constitutionnelle sur la règle d’or budgétaire à l’Assemblée nationale"
+        },
+        {
+          "d": "Lun. 11 janv.",
+          "t": "Décision du tribunal des affaires économiques de Paris sur la liquidation du BHV"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Début de l’envoi du chèque énergie ; meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Ven. 15 janv.",
+          "t": "Date limite fixée par Emmanuel Macron pour trancher sur la réforme de l’autonomie de la Corse"
+        },
+        {
+          "d": "Lun. 18 janv.",
+          "t": "Début de l’examen au Parlement du projet de loi interdisant les réseaux sociaux aux moins de 15 ans"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "label": "Dimanche 27 décembre 2026",
@@ -2861,535 +3423,6 @@
         {
           "d": "Mer. 6 janv.",
           "t": "Début des soldes d’hiver, prolongés à cinq semaines"
-        },
-        {
-          "d": "Mer. 13 janv.",
-          "t": "Retour du projet de loi logement au Sénat"
-        },
-        {
-          "d": "Jeu. 14 janv.",
-          "t": "Meeting d’Édouard Philippe à Arras"
-        },
-        {
-          "d": "Jeu. 4 mars",
-          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "label": "Lundi 21 décembre 2026",
-      "maj": "Mise à jour à 6 h 30",
-      "intro": "Deux jeunes sont écroués pour un projet d’attentat déjoué en novembre, dont le siège de La France insoumise était l’une des cibles : le mouvement reproche au gouvernement son silence. À Tours, les vidéos du tir qui a éborgné un lycéen obligent Laurent Nuñez à s’expliquer. Un sondage place Jean-Luc Mélenchon et David Lisnard à un point d’écart pour le second tour, tandis que la grippe met les urgences sous pression avant Noël. À l’international, Emmanuel Macron est attendu au Liban auprès des Casques bleus français.",
-      "stories": [
-        {
-          "id": "2026-12-21-projet-attentat-lfi",
-          "rubrique": "Justice",
-          "titre": "Projet d’attentat déjoué : le siège de LFI parmi les cibles, deux jeunes de 17 et 18 ans écroués",
-          "chapo": "L’affaire, révélée dimanche par Le Monde et TF1, remonte à novembre. La France insoumise reproche au gouvernement de ne pas l’avoir prévenue ; le ministre de l’Intérieur répond que les cibles étaient très nombreuses.",
-          "faits": [
-            "Deux jeunes de 17 et 18 ans, domiciliés dans les Bouches-du-Rhône et les Yvelines, ont été interpellés le 18 novembre par la DGSI, puis mis en examen le 21 novembre, notamment pour association de malfaiteurs terroriste, et placés en détention provisoire. Ils contestent les faits et sont présumés innocents.",
-            "Selon Actu17, l’enquête préliminaire du parquet national antiterroriste a été ouverte le 10 septembre, après un signalement du FBI. Une poudre de ricine et un pistolet ont été saisis ; d’après Le Monde, le projet le plus avancé consistait à envoyer des enveloppes contenant ce poison au siège de LFI.",
-            "Sur France 2, Laurent Nuñez a rattaché les suspects au « nihilisme violent », avec pour l’un d’eux des références au nazisme et à l’État islamique. Il a évoqué des cibles diverses : des personnalités de tous bords et des médias proches de l’extrême droite.",
-            "Un volet distinct, sur des menaces de mort visant des responsables politiques, a été transmis le 16 décembre au parquet de Versailles. Selon TF1-LCI, Jean-Luc Mélenchon, Rima Hassan, Sébastien Delogu, Marine Le Pen et Jordan Bardella figurent parmi les personnes menacées."
-          ],
-          "enjeu": "À quatre mois de la présidentielle, l’affaire pose la question de la protection des partis et des candidats, et de l’information due aux personnes visées par une menace. Elle relance aussi le débat sur la violence du climat politique et sur la radicalisation en ligne de très jeunes suspects.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la montée des violences d’extrême droite contre les organisations de gauche et appelle à une riposte collective des travailleurs plutôt qu’à s’en remettre à l’État.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Manuel Bompard (LFI) juge « stupéfiant de ne pas en avoir été directement informé ». Jean-Luc Mélenchon parle d’« une tentative de meurtre contre les insoumis » et met en cause des chaînes d’information.",
-              "src": "L’Express via Orange, 20 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Olivier Faure (PS) exprime sa solidarité avec La France insoumise et estime que « l’ultra droite est une menace permanente ».",
-              "src": "Yahoo Actualités, 20 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) apporte son soutien à LFI, décrit « une société qui se clive et se fragilise » et demande au gouvernement « une réponse à la hauteur ».",
-              "src": "Yahoo Actualités, 20 décembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement toute violence visant des élus, quel que soit leur camp, et défend l’action des services antiterroristes ainsi que le secret des enquêtes en cours.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant condamne habituellement les menaces contre les élus et appelle à l’apaisement du débat public, en insistant sur la protection de toutes les formations politiques.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une réponse pénale ferme aux violences contre les élus et le renforcement des moyens du renseignement et de la justice antiterroriste.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement davantage de moyens pour le renseignement et des sanctions plus lourdes en matière de terrorisme, y compris pour les mineurs, et condamne les menaces contre les élus.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jean-Philippe Tanguy (RN) se dit solidaire de Manuel Bompard et salue le travail des forces de l’ordre, mais regrette l’absence d’alerte : « Il faut prévenir s’il y a des menaces précises ».",
-              "src": "BFMTV, 20 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement une fermeté accrue contre le terrorisme et l’abaissement de l’excuse de minorité, tout en se disant lui aussi régulièrement visé par des menaces.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Deux jeunes de 17 et 18 ans mis en examen pour un projet « terroriste », le siège de La France insoumise parmi les cibles envisagées",
-              "u": "https://www.ouest-france.fr/societe/faits-divers/deux-jeunes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-le-siege-de-la-france-insoumise-parmi-les-cibles-envisagees-f2b617dc-fc72-11f1-a606-fb5dc38b9a4b"
-            },
-            {
-              "t": "Yahoo Actualités – Nihilisme violent, LFI ciblée… Ce que l’on sait de l’attentat déjoué par la DGSI",
-              "u": "https://fr.news.yahoo.com/nihilisme-violent-lfi-cibl%C3%A9e-lon-173245573.html"
-            },
-            {
-              "t": "Actu17 – Un projet d’attaque terroriste visant le siège de LFI déjoué, deux suspects écroués",
-              "u": "https://actu17.fr/faits-divers/un-projet-d-attaque-terroriste-visant-le-siege-de-lfi-dejoue-deux-suspects-de-17-et-18-ans-ecroues.html"
-            },
-            {
-              "t": "L’Express via Orange – Projet d’attentat déjoué contre LFI : les membres du parti réagissent",
-              "u": "https://actu.orange.fr/politique/projet-d-attentat-dejoue-contre-lfi-les-membres-du-parti-reagissent-l-express-via-6medias-CNT000002ui5tH.html"
-            },
-            {
-              "t": "BFMTV via Dailymotion – « Il faut prévenir s’il y a des menaces précises », affirme Jean-Philippe Tanguy",
-              "u": "https://www.dailymotion.com/video/xc703qe"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWJlODM3MzkyNzA0M2U4YTc3NzI1ZjM3YzE0MTM5ZjI?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ddbf1f3a8f242b7241be937e830f2fd6c1de521b07e5baae431ddb6c0c98e22a",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-21-lyceen-tours-lbd",
-          "rubrique": "Sécurité",
-          "titre": "Lycéen éborgné à Tours : Laurent Nuñez juge « inappropriés » les propos des policiers, sans présenter d’excuses",
-          "chapo": "Les images des caméras-piétons publiées par Libération relancent l’affaire de Maël, 16 ans, touché par un tir de LBD le 30 septembre. Un policier est mis en examen et l’enquête se poursuit.",
-          "faits": [
-            "Le 30 septembre, lors du blocage d’un lycée de Tours, Maël, 16 ans, a perdu l’usage d’un œil après un tir de lanceur de balles de défense (LBD). Selon l’enquête de l’IGPN, deux policiers ont tiré à une minute d’intervalle.",
-            "L’un a été mis en examen le 13 octobre pour violences aggravées et placé sous contrôle judiciaire, sans interdiction d’exercer ; l’autre a le statut de témoin assisté. L’avocate du premier affirme que son client n’a pas visé le jeune blessé et n’a rien dit avant ni après son tir.",
-            "Dans les vidéos révélées par Libération, où des jeunes lancent des betteraves, on entend notamment « ça pique hein ! » et « Bien joué ».",
-            "Dimanche sur France 2 et France Inter, Laurent Nuñez a jugé ces propos « inappropriés », invoqué des « moments de décompensation » et dit regretter la blessure. Il a de nouveau refusé de présenter des excuses à la famille et renvoie à la fin de l’enquête sur un éventuel usage disproportionné de la force.",
-            "Selon la direction de l’IGPN, citée par Le Monde, 457 enquêtes judiciaires visant des policiers ont été ouvertes depuis la mi-septembre, dont 39 pour des blessures ayant entraîné une infirmité permanente."
-          ],
-          "enjeu": "L’affaire porte sur l’usage du LBD face à des mineurs et sur le contrôle de l’action policière, après trois mois de mobilisations lycéennes et sociales. La justice devra dire si le tir respectait les règles de légitime défense et de proportionnalité.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la répression policière de la jeunesse mobilisée, demande le retrait de toutes les armes dites intermédiaires et soutient les familles de blessés.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) prévoit dans son programme d’interdire le LBD pour la police du quotidien et la gestion des rassemblements, au profit d’une doctrine de désescalade.",
-              "src": "Programme présidentiel, 6 novembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement une révision de la doctrine du maintien de l’ordre, un encadrement plus strict des LBD et un contrôle indépendant de la police.",
-              "src": ""
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Le député d’Indre-et-Loire Charles Fournier (Les Écologistes) réclame l’interdiction des LBD ; le maire écologiste de Tours, Emmanuel Denis, demande aussi la suspension du policier.",
-              "src": "France 3 Centre-Val de Loire et Les mots ont un sens, décembre 2026"
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les forces de l’ordre et le maintien de leur équipement, tout en demandant que chaque manquement fasse l’objet d’une enquête et, le cas échéant, d’une sanction.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement un équilibre entre l’autorité de l’État et la proportionnalité de la force, et insiste sur la transparence des enquêtes internes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les policiers et la réponse aux débordements lors des blocages, en renvoyant à la justice l’appréciation des cas individuels.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la présomption de légitime usage de la force par les policiers, s’oppose à l’interdiction du LBD et met en avant les violences subies par les forces de l’ordre.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Matthieu Valet (RN), ancien policier, conteste l’expression « violences policières », tout en admettant que des actes illégaux puissent relever des inspections et de la justice ; il insiste sur les policiers blessés.",
-              "src": "franceinfo, 20 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement sans réserve les forces de l’ordre, demande une présomption de légitime défense pour les policiers et réclame la fermeté contre les blocages d’établissements.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Lycéen éborgné à Tours : les propos des policiers « sont inappropriés », estime Laurent Nuñez",
-              "u": "https://www.ouest-france.fr/societe/police/lyceen-eborgne-a-tours-les-propos-des-policiers-enregistres-par-leur-camera-pieton-sont-inappropries-estime-laurent-nunez-23761d20-fc7f-11f1-a606-fb5dc38b9a4b"
-            },
-            {
-              "t": "AFP via Orange – Lycéen éborgné à Tours : les propos d’un policier « inappropriés » selon Laurent Nuñez",
-              "u": "https://actu.orange.fr/france/lyceen-eborgne-a-tours-les-propos-d-un-policier-quot-inappropries-quot-selon-laurent-nunez-CNT000002ui5rh.html"
-            },
-            {
-              "t": "France 3 Centre-Val de Loire – Après la diffusion de la vidéo du tir, le député Charles Fournier réclame l’interdiction des LBD",
-              "u": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre-loire/tours/ah-ca-pique-hein-a-la-votre-apres-la-diffusion-de-la-video-du-tir-qui-a-eborgne-mael-16-ans-le-depute-charles-fournier-reclame-l-interdiction-des-lbd-3468884.html"
-            },
-            {
-              "t": "Politique Matin – Matthieu Valet sur franceinfo, 20 décembre 2026",
-              "u": "https://www.politiquematin.fr/matthieu-valet-franceinfo-laurent-nunez-manifestations-20-decembre-2026"
-            },
-            {
-              "t": "Quizz du Berger – LBD et maintien de l’ordre : les positions des candidats 2027",
-              "u": "https://www.quizz-du-berger.com/question-politique/maintien-ordre-lbd-manifestations-france"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOGIwY2IxY2JiOTM2NTk4ZjE3NmJhOGIwNjYyMjc0NTc?width=1260&height=708&focuspoint=52%2C21&cropresize=1&client_id=bpeditorial&sign=7e7b4e55d8fb7e52fc90de129c42f57a2b1a8e56fae9fd4fe5c02b171a150df9",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-21-sondage-pigasse",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Présidentielle : Mélenchon et Lisnard presque à égalité derrière Le Pen, Matthieu Pigasse renonce",
-          "chapo": "Un sondage Toluna Harris Interactive place un seul point entre les deux prétendants au second tour. À gauche, Matthieu Pigasse renonce à se présenter et appelle à une « coalition » autour de Jean-Luc Mélenchon.",
-          "faits": [
-            "Selon l’enquête Toluna Harris Interactive pour M6, RTL et L’Express, réalisée en ligne du 15 au 17 décembre auprès de 2 059 inscrits, Marine Le Pen recueille 31 à 32 % des intentions de vote au premier tour, Jean-Luc Mélenchon 18 à 19 % et David Lisnard 17 à 18 %. La marge d’erreur va jusqu’à 2,3 points.",
-            "Suivent Raphaël Glucksmann (10 à 11 %), Édouard Philippe (6 à 8 %), Gabriel Attal (5 à 6 %), puis Bruno Retailleau et Éric Zemmour (3 à 4 % chacun).",
-            "Au second tour, Marine Le Pen l’emporterait avec 66 % face à Jean-Luc Mélenchon, contre 69 % début décembre ; elle serait à égalité, 50-50, avec David Lisnard. Ces chiffres mesurent un état de l’opinion, pas une prévision.",
-            "Dimanche sur Sud Radio, Matthieu Pigasse, banquier d’affaires et propriétaire de Radio Nova, a déclaré : « Je ne suis pas candidat. » Il se veut « trait d’union » entre la gauche et les milieux économiques et critique le refus de l’union par Raphaël Glucksmann."
-          ],
-          "enjeu": "La deuxième place se joue dans la marge d’erreur, ce qui accroît la pression au retrait sur les candidats distancés, à droite comme au centre. À gauche, la question reste celle d’un rassemblement autour de LFI, que Raphaël Glucksmann refuse.",
-          "positions": {
-            "eg": {
-              "type": "declare",
-              "texte": "Nathalie Arthaud (LO) se présente « pour le camp des travailleurs », qui n’ont selon elle « pas besoin de promesses électorales, mais de se mettre en ordre de bataille ».",
-              "src": "Travailleur alpin, 11 décembre 2026"
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement Jean-Luc Mélenchon comme le seul candidat de gauche capable d’accéder au second tour et appelle les autres forces à se rassembler autour de son programme.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique), vainqueur de la primaire sociale-démocrate le 11 octobre, refuse une alliance avec LFI et défend une candidature autonome.",
-              "src": "Parlons Politique, 20 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes), dont le parti s’est allié à LFI, estime que « le seul qui peut être au deuxième tour, c’est Jean-Luc Mélenchon ».",
-              "src": "Public Sénat, 13 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Agnès Pannier-Runacher (Renaissance) écarte un retrait de Gabriel Attal au profit de David Lisnard, dont elle critique les propositions sur l’école et la Sécurité sociale et l’ouverture à Éric Zemmour.",
-              "src": "franceinfo, 19 décembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "François Bayrou (MoDem) accuse David Lisnard de vouloir donner le « pouvoir » à « l’argent ».",
-              "src": "AFP, 19 décembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) écarte toute « inimitié personnelle » envers David Lisnard, mais relève de « nombreuses » différences et exige « une totale étanchéité avec l’extrême droite ».",
-              "src": "La Tribune Dimanche, 20 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) assure : « Je continue ma campagne ». Son entourage évoque toutefois un possible ralliement à David Lisnard, pas avant la fin janvier.",
-              "src": "AFP, 16 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jean-Philippe Tanguy (RN) juge David Lisnard habile et le considère comme un adversaire dangereux dans les sondages.",
-              "src": "BFMTV, 20 décembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Sarah Knafo (Reconquête) dément un rapprochement avec David Lisnard : « Je serai toujours loyale à Éric Zemmour ».",
-              "src": "CNews, 20 décembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Yahoo Actualités – Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard tous deux en progression et presque à égalité",
-              "u": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-jean-luc-m%C3%A9lenchon-093623754.html"
-            },
-            {
-              "t": "Ouest-France – Matthieu Pigasse renonce à se présenter et prône une « coalition » à gauche autour de Jean-Luc Mélenchon",
-              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b"
-            },
-            {
-              "t": "PollingForecast – Lisnard revient à un point de Mélenchon pour le second tour",
-              "u": "https://www.pollingforecast.com/fr/news/1796/lisnard-revient-a-un-point-de-melenchon-pour-le-second-tour?lang=fr"
-            },
-            {
-              "t": "AFP via Boursorama – Présidentielle : Lisnard, une porte de sortie « inespérée » pour Retailleau",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-une-porte-de-sortie-inesperee-pour-retailleau-ea1e80177408772a71cf9a54b089a651"
-            },
-            {
-              "t": "CNews – « Je serai toujours loyale à Éric Zemmour » : Sarah Knafo dément un rapprochement avec David Lisnard",
-              "u": "https://www.cnews.fr/france/2026-12-20/je-serai-toujours-loyale-eric-zemmour-sarah-knafo-dement-un-rapprochement-avec"
-            }
-          ],
-          "image": {
-            "u": "https://s.yimg.com/lo/mysterio/api/60d86366194968680ce6b82a4016a5a6edc199ec5baadd528701f4f6a9e50ddd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Farticle.bfmtv.com%2Fff8dc279fad8982b6fb24e47ee4977bf.jpg",
-            "credit": "Yahoo Actualités",
-            "alt": "Illustration de l'article de Yahoo Actualités"
-          }
-        },
-        {
-          "id": "2026-12-21-grippe-urgences-noel",
-          "rubrique": "Santé",
-          "titre": "Grippe : les passages aux urgences bondissent de 64 %, le pic pourrait tomber la semaine de Noël",
-          "chapo": "Grippe, Covid-19 et bronchiolite circulent en même temps à l’approche des fêtes. Le gouvernement mise sur la vaccination, dont l’opposition juge la campagne trop discrète.",
-          "faits": [
-            "Du 7 au 13 décembre, les urgences ont enregistré 8 317 passages pour grippe ou syndrome grippal, soit 64 % de plus en une semaine, selon le réseau Oscour. La hausse atteint 37 % pour les suspicions de Covid-19 et 22 % pour la bronchiolite des moins d’un an.",
-            "Douze régions de l’Hexagone sont en épidémie de grippe ; la Corse était en phase pré-épidémique au dernier bulletin.",
-            "Selon les projections de l’Institut Pasteur et de Santé publique France, la probabilité que le pic soit atteint entre le 21 et le 27 décembre est de 50 %, et de 25 % pour la semaine suivante.",
-            "Au 30 novembre, 46,5 % des assurés du régime général de 65 ans et plus étaient vaccinés contre la grippe, 2,3 points de plus qu’un an plus tôt. L’épidémie de l’hiver dernier a causé environ 115 000 passages aux urgences et plus de 12 000 décès."
-          ],
-          "enjeu": "Les hôpitaux abordent les fêtes avec un manque de lits d’aval signalé par les urgentistes. Santé publique France recommande aux personnes fragiles de se faire vacciner sans attendre ; la protection demande environ deux semaines.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant attribue habituellement l’engorgement des urgences aux suppressions de lits et de postes, et réclame des embauches massives financées par les profits des grandes entreprises.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les budgets hospitaliers jugés insuffisants, demande la réouverture de lits et un plan pluriannuel de recrutement de soignants dans l’hôpital public.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Aurélien Rousseau (Place publique), ancien ministre de la Santé, alerte sur « cette puissante tornade qui va débouler sur les urgences hospitalières » et juge la campagne de vaccination trop peu visible.",
-              "src": "Assemblée nationale, 15 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une politique de prévention renforcée, la qualité de l’air intérieur et des moyens supplémentaires pour l’hôpital public et la médecine de proximité.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Stéphanie Rist (Renaissance), ministre de la Santé, défend une campagne qui a invité 21 millions de personnes à se faire vacciner, avec des ventes de vaccins en hausse de 5 % sur un an.",
-              "src": "Assemblée nationale, 15 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la vaccination des personnes fragiles et des soignants, et plaide pour une meilleure coordination entre médecine de ville et hôpital.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la prévention et la responsabilité individuelle, et défend une meilleure organisation des soins sur les territoires pour soulager les urgences.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la lourdeur administrative de l’hôpital et demande de réorienter les moyens vers les soignants et la permanence des soins en ville.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les fermetures de lits et les déserts médicaux, et propose de financer l’hôpital par des économies sur l’administration et sur l’aide médicale d’État.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement de réserver les moyens de la santé en priorité aux Français, de supprimer l’aide médicale d’État et de réduire la bureaucratie hospitalière.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Pourquoi Docteur – Grippe : l’épidémie s’étend à tout l’Hexagone",
-              "u": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56599-Grippe-l-epidemie-s-etend-l-Hexagone"
-            },
-            {
-              "t": "Caducee.net – Grippe, Covid et bronchiolite : la pression monte aux urgences avant Noël",
-              "u": "https://www.caducee.net/actualite-medicale/17030/grippe-covid-et-bronchiolite-la-pression-monte-aux-urgences-avant-noel.html"
-            },
-            {
-              "t": "What’s up Doc (AFP) – Grippe : Stéphanie Rist pousse la vaccination à l’approche du pic épidémique",
-              "u": "https://www.whatsupdoc-lemag.fr/article/grippe-stephanie-rist-pousse-la-vaccination-lapproche-du-pic-epidemique"
-            },
-            {
-              "t": "Assemblée nationale – Compte rendu de la première séance du mardi 15 décembre 2026",
-              "u": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/premiere-seance-du-mardi-15-decembre-2026"
-            }
-          ],
-          "image": {
-            "u": "https://www.pourquoidocteur.fr/media/article/istock-1916792670-1797502542.jpg",
-            "credit": "Pourquoi Docteur",
-            "alt": "Illustration de l'article de Pourquoi Docteur"
-          }
-        },
-        {
-          "id": "2026-12-21-macron-liban-finul",
-          "rubrique": "International",
-          "titre": "Liban : Emmanuel Macron attendu auprès des Casques bleus français, Jean-Noël Barrot demande à Israël de se retirer du sud",
-          "chapo": "Le président doit partager ce lundi un dîner de Noël avec les soldats français de la Finul, à dix jours du début du retrait de la force de l’ONU. Le déplacement n’a pas été annoncé officiellement par l’Élysée.",
-          "faits": [
-            "Environ 700 militaires français servent au sein de la Finul, selon une source proche du dossier citée par l’AFP. Deux d’entre eux, Anicet Girardin et Florian Montorio, ont été tués en avril dans une embuscade que Paris et l’ONU attribuent au Hezbollah, qui nie.",
-            "Le mandat de la force s’achève le 31 décembre. Une résolution rédigée par la France et adoptée vendredi au Conseil de sécurité, avec l’abstention de la Russie, l’autorise à mener des missions limitées jusqu’à fin 2027. Le Conseil doit se prononcer d’ici au 31 mars sur le soutien futur au Liban.",
-            "En visite à Jérusalem dimanche, Jean-Noël Barrot a demandé « l’arrêt des bombardements et le retrait des forces israéliennes » du sud du Liban. Il a aussi condamné la progression de la colonisation en Cisjordanie, alors que Gadi Eisenkot vient de succéder à Benyamin Netanyahu.",
-            "Le même jour, le Hezbollah a réuni quelque 200 000 personnes à Beyrouth contre son désarmement, selon l’AFP. Un de ses partisans a été tué par des tirs après le rassemblement, d’après l’armée libanaise."
-          ],
-          "enjeu": "L’accord de juin, conclu sous l’égide des États-Unis, lie le retrait israélien au désarmement du Hezbollah, et son application piétine. Les Européens veulent une coalition militaire pour prendre le relais de la Finul ; Washington propose une mission plus limitée de vérification.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les interventions militaires des grandes puissances au Proche-Orient, dont la France, et condamne les bombardements israéliens au nom de la solidarité entre les peuples.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement des sanctions contre Israël, le respect de la souveraineté du Liban et un rôle central de l’ONU dans le règlement du conflit.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la souveraineté du Liban, le maintien d’une présence internationale sous mandat de l’ONU, le retrait israélien et le désarmement du Hezbollah.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le droit international et les missions de l’ONU, demande l’arrêt des frappes israéliennes et des mesures contre la colonisation en Cisjordanie.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la politique d’Emmanuel Macron au Liban : appui à l’armée libanaise, désarmement du Hezbollah et retrait des troupes israéliennes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, réclame « l’arrêt des bombardements et le retrait des forces israéliennes » et voit dans la résolution de l’ONU une « bonne nouvelle pour le Liban ».",
-              "src": "AFP, 20 décembre 2026, et The Times of Israel, 19 décembre 2026"
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’engagement des armées françaises au service de la stabilité du Liban et le monopole de l’État libanais sur les armes.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant les liens historiques entre la France et le Liban, la protection des chrétiens d’Orient et la fermeté à l’égard du Hezbollah et de l’Iran.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant rend habituellement hommage aux soldats français engagés à l’étranger, dénonce le Hezbollah et l’influence iranienne, et défend la sécurité d’Israël et la souveraineté libanaise.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la lutte d’Israël contre le Hezbollah, met l’accent sur la défense des chrétiens du Liban et s’interroge sur l’utilité des missions de l’ONU.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "La Libre (AFP) – Macron attendu au Liban pour fêter Noël avec les troupes",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/21/macron-attendu-au-liban-pour-feter-noel-avec-les-troupes-RSK35IE5PRD2VNXXNJPBTU4BX4/"
-            },
-            {
-              "t": "Boursorama (AFP) – Macron attendu au Liban pour fêter Noël avec les troupes",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/macron-attendu-au-liban-pour-feter-noel-avec-les-troupes-aa4261f952b90778aa47d89d2173232e"
-            },
-            {
-              "t": "RFI via Yahoo – À Jérusalem, Jean-Noël Barrot appelle au retrait des forces israéliennes du Liban",
-              "u": "https://fr.news.yahoo.com/isra%C3%ABl-%C3%A0-j%C3%A9rusalem-jean-no%C3%ABl-160616280.html"
-            },
-            {
-              "t": "The Times of Israël – Le Conseil de sécurité adopte une résolution visant à poursuivre le retrait de la Finul",
-              "u": "https://fr.timesofisrael.com/le-conseil-de-securite-de-lonu-adopte-une-resolution-visant-a-poursuivre-le-retrait-de-la-finul/"
-            }
-          ],
-          "image": {
-            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
-            "credit": "La Libre (AFP)",
-            "alt": "Illustration de l'article de La Libre (AFP)"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Budget 2027 : dernier jour pour saisir le Conseil constitutionnel",
-          "texte": "Le délai de saisine s’achève ce lundi. Dimanche matin, aucun recours n’apparaissait encore parmi les affaires en instance, alors que Sébastien Lecornu, les députés Ensemble pour la République et les sénateurs LR et centristes ont annoncé le leur. Les Sages ont un mois pour statuer, huit jours en cas d’urgence.",
-          "src": {
-            "t": "NosParlementaires – Budget 2027 au Conseil constitutionnel : les mesures contestées",
-            "u": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
-          }
-        },
-        {
-          "titre": "Dates de la présidentielle : décision « dans les jours qui viennent »",
-          "texte": "Laurent Nuñez a indiqué dimanche que le calendrier du scrutin serait fixé très prochainement. Deux options restent sur la table : les 18 avril et 2 mai, comme prévu, ou les 11 et 25 avril. Le choix final reviendra à Emmanuel Macron.",
-          "src": {
-            "t": "L’Indépendant via Titres Presse – Présidentielle 2027 : 11 et 25 avril ou 18 avril et 2 mai, Emmanuel Macron tranchera",
-            "u": "https://www.titrespresse.com/33587822603/emmanuel-macron-interieur"
-          }
-        },
-        {
-          "titre": "Mobilisation du 19 décembre : le bilan monte à 813 interpellations",
-          "texte": "Le ministre de l’Intérieur a relevé dimanche le nombre d’interpellations de samedi, contre 662 annoncées la veille. Le dispositif de sécurité a été prolongé dimanche en raison d’appels en ligne aux pillages.",
-          "src": {
-            "t": "Politique Matin – Laurent Nuñez confirme un projet d’attentat visant notamment LFI",
-            "u": "https://www.politiquematin.fr/laurent-nunez-france-2-france-inter-projet-attentat-lfi-20-decembre-2026"
-          }
-        },
-        {
-          "titre": "Smic : pas de hausse au 1er janvier, sauf à Mayotte",
-          "texte": "Déjà relevé le 1er décembre, le Smic reste à 12,51 euros brut de l’heure au 1er janvier 2027. À Mayotte, il augmente de 3,3 %.",
-          "src": {
-            "t": "MCE TV (Ouest-France) – Le Smic n’augmentera pas au 1er janvier 2027, sauf à Mayotte",
-            "u": "https://mcetv.ouest-france.fr/2026/smic-pas-augmentation-1er-janvier-2027-mayotte"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Lun. 21 déc.",
-          "t": "Fin du délai de saisine du Conseil constitutionnel sur les budgets 2027 ; Emmanuel Macron attendu au Liban"
-        },
-        {
-          "d": "Avant Noël",
-          "t": "Décision attendue sur les dates de la présidentielle (18 avril ou 11 avril)"
-        },
-        {
-          "d": "Jeu. 24 déc.",
-          "t": "Début de la trêve de Noël en Ukraine (jusqu’au 26 décembre)"
-        },
-        {
-          "d": "Dim. 27 déc.",
-          "t": "Élection présidentielle anticipée en Serbie"
-        },
-        {
-          "d": "Jeu. 31 déc.",
-          "t": "Fin du mandat de la Finul au Liban et début de son retrait ; trêve du Nouvel An en Ukraine"
         },
         {
           "d": "Mer. 13 janv.",
