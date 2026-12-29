@@ -84,7 +84,12 @@
               "t": "Stéphane Larue News – Urgences : Samu-Urgences de France signale plus de 40 % d’appels en plus sur un an",
               "u": "https://stephanelarue.com/urgences-samu-urgences-de-france-signale-plus-de-40-d-appels-en-plus-sur-un-an/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://proxymedia.woopic.com/api/v1/images/2275%2Factu%2Farticles6medias%2F839%2Faaf%2F317fe0d73ffa8253799c97529b%2Fpexels-atypeek-38813535-3-scaled-e1798449697608-980x450.jpg?format=1200x630&facedetect=1&quality=85",
+            "credit": "6Médias / L’Express",
+            "alt": "Illustration de l'article de 6Médias / L’Express"
+          }
         },
         {
           "id": "2026-12-29-paracetamol-made-in-france",
@@ -163,7 +168,12 @@
               "t": "Bourse Direct (AFP) – Paracétamol : vers une revalorisation du made in France à l’été",
               "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/paracetamol-vers-une-revalorisation-du-made-in-france-a-l-ete-afp-93119d696f9ba790a4a140babeb1859077675d16"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         },
         {
           "id": "2026-12-29-villepin-120-soutiens",
@@ -246,7 +256,12 @@
               "t": "Public Sénat – Présidentielle : comment fonctionne la règle des 500 parrainages d’élus",
               "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-comment-fonctionne-la-regle-des-500-parrainages-delus-pour-etre-candidat"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/55536e886fcd0c5925b38e7eb59320b24047ff5b3fd6d7642fac9da67fee3f59/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Farticle.bfmtv.com%2F6435af2e8f6fb9802e1f548ecfac54fd.jpg",
+            "credit": "BFMTV (via Yahoo Actualités)",
+            "alt": "Illustration de l'article de BFMTV (via Yahoo Actualités)"
+          }
         },
         {
           "id": "2026-12-29-lecornu-guyane-orpaillage",
@@ -325,7 +340,12 @@
               "t": "Parlons Politique – En Guyane, la lutte contre l’orpaillage illégal doit aussi protéger l’eau, la santé et le quotidien des habitants",
               "u": "https://www.parlons-politique.fr/economie-societe/en-guyane-la-lutte-contre-lorpaillage-illegal-doit-aussi-proteger-leau-la-sante-et-le-quotidien-des-habitants_33736/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://odm360-public-files.s3-eu-west-1.amazonaws.com/wp-media/uploads/thumbnails/2026/12/1200/thumb_1200x630-UNE-OM360-Dec2026-3-6b30e32864894.jpeg",
+            "credit": "Outremers360",
+            "alt": "Illustration de l'article de Outremers360"
+          }
         },
         {
           "id": "2026-12-29-cuba-frappes-americaines",
@@ -420,7 +440,12 @@
               "t": "France Mag – Frappes sur Cuba : les candidats à l’Élysée condamnent",
               "u": "https://www.francemag.fr/article/4591/frappes-americaines-cuba-candidats-presidentielle-condamnent-attaque"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDlkMTVmNDZjNzgyMjcxYzJhMzkxNmQ1ZjUxYmI0MmU?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d3c9bb106bffa716d566e8514ba4a622b469cdafd34c802b58722e2c54d1cf75",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         }
       ],
       "breves": [
