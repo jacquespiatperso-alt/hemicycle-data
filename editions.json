@@ -88,7 +88,12 @@
               "t": "Public Sénat – Le Haut Conseil des finances publiques estime que la cible de 5 % de déficit en 2027 pourrait être atteinte",
               "u": "https://www.publicsenat.fr/actualites/politique/le-haut-conseil-des-finances-publiques-estime-que-la-cible-de-5-de-deficit-en-2027-pourrait-etre-atteinte"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2023-12/1404%20OFF%20conseil%20constitutionnel_frame_59.jpeg?itok=sV_2zUtV",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-30-lisnard-septennat-ordonnances",
@@ -175,7 +180,12 @@
               "t": "Le Club des juristes – Cinq propositions de David Lisnard sous l’œil des juristes",
               "u": "https://www.leclubdesjuristes.com/politique/cinq-propositions-de-david-lisnard-sous-loeil-des-juristes-19116/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-09/David%20Lisnard_1.jpg?itok=1YLBMpM1",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-30-parrainages-presidentielle",
@@ -258,7 +268,12 @@
               "t": "Public Sénat – « Nous les aurons à date » : Bally Bagayoko (LFI) se montre confiant sur les 500 parrainages",
               "u": "https://www.publicsenat.fr/actualites/politique/nous-les-aurons-a-date-bally-bagayoko-lfi-se-montre-confiant-sur-les-500-parrainages-pour-la-presidentielle"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://entrevue.fr/wp-content/uploads/2026/12/19bbcd1ca69ff0303bc2ab2ae61986d9-1200x675.jpg?fmt=orig",
+            "credit": "Entrevue",
+            "alt": "Présidentielle 2027 : le camp Glucksmann revendique plus de 1 000 promesses de parrainage"
+          }
         },
         {
           "id": "2026-12-30-ukraine-kiev-treve-prisonniers",
@@ -341,7 +356,12 @@
               "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
               "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1280/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+            "credit": "France 24",
+            "alt": "Illustration de l'article de France 24"
+          }
         }
       ],
       "breves": [
