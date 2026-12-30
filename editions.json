@@ -1,6 +1,422 @@
 {
-  "updated": "2026-12-29T06:26:30+01:00",
+  "updated": "2026-12-30T06:34:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-30",
+      "label": "Mercredi 30 décembre 2026",
+      "maj": "Mise à jour à 6 h 34",
+      "intro": "Le Conseil constitutionnel rend aujourd’hui sa décision sur les budgets 2027, avec onze saisines et une mesure très discutée sur les indemnités de licenciement. David Lisnard veut rétablir le septennat et gouverner par ordonnances, tandis que Raphaël Glucksmann revendique déjà 1 000 promesses de parrainage. À l’international, Kiev a été frappée dans la nuit, à quelques heures d’une trêve de 48 heures et d’un vaste échange de prisonniers.",
+      "stories": [
+        {
+          "id": "2026-12-30-budgets-conseil-constitutionnel",
+          "rubrique": "Budget",
+          "titre": "Budgets 2027 : le Conseil constitutionnel rend sa décision ce mercredi, onze saisines sur la table",
+          "chapo": "Indemnités de licenciement, contrats solaires, « taxe lapin » : les Sages se prononcent aujourd’hui sur les deux budgets adoptés par 49.3, à deux jours de leur entrée en vigueur.",
+          "faits": [
+            "Le Conseil constitutionnel doit se prononcer ce mercredi 30 décembre sur la loi de finances et la loi de financement de la Sécurité sociale pour 2027, définitivement adoptées le 18 décembre après sept recours au 49.3 et quatorze motions de censure rejetées.",
+            "Il a reçu onze saisines, sept sur le budget de l’État et quatre sur celui de la Sécurité sociale, venues de la gauche, de la droite, du RN, de députés du camp gouvernemental et du Premier ministre Sébastien Lecornu lui-même, « en vue d’assurer la plus grande sécurité juridique ».",
+            "La mesure la plus discutée impose la part des indemnités de rupture au-delà de 48 060 euros, dès les sommes versées en 2026, ce qui pose la question de la rétroactivité ; sont aussi contestés la résiliation anticipée de contrats photovoltaïques signés entre 2006 et 2010, la « taxe lapin » sur les rendez-vous médicaux non honorés, un délai de carence d’un an pour les prestations familiales des étrangers en situation régulière et un prélèvement de 40 % sur les comptes en déshérence.",
+            "Le budget vise un déficit public de 5 % du PIB en 2027 ; une censure partielle n’empêcherait pas, en principe, la promulgation du reste des textes avant le 1er janvier."
+          ],
+          "enjeu": "Une censure de la mesure sur les indemnités ou des contrats solaires obligerait le gouvernement à chercher ailleurs des recettes, en pleine précampagne présidentielle. La décision dira aussi jusqu’où un budget peut revenir sur des engagements passés au nom du redressement des comptes.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement des budgets d’austérité qui font payer les salariés, les malades et les chômeurs, et se montre sceptique sur la capacité du Conseil constitutionnel à protéger les travailleurs.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Les députés LFI, avec Mathilde Panot (LFI) et Stéphane Peu (PCF) parmi les signataires, demandent la censure de la « taxe lapin », une « rupture d’égalité manifeste en matière d’accès aux soins », ainsi que des mesures sur les arrêts maladie et le gel des APL.",
+              "src": "LCP, 29 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les députés socialistes menés par Boris Vallaud (PS) contestent l’imposition des indemnités de rupture, les coupes dans les aides au logement, la résiliation des contrats solaires et le délai de carence imposé aux familles étrangères.",
+              "src": "LCP, 29 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Cyrielle Chatelain (Les Écologistes) cosigne la saisine de gauche contre la « taxe lapin », les mesures sur les arrêts maladie, le gel des APL et le prélèvement sur les comptes en déshérence.",
+              "src": "NosParlementaires, 28 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Les députés EPR emmenés par Gabriel Attal (Renaissance) ont saisi le Conseil sur le caractère rétroactif de l’imposition des indemnités de rupture et sur la résiliation anticipée des contrats solaires.",
+              "src": "NosParlementaires, 28 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’effort de réduction du déficit porté par le gouvernement, tout en insistant sur la sécurité juridique des mesures et sur la stabilité des règles pour les contribuables.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Le député Thomas Lam (Horizons) estimait qu’en appliquant rétroactivement le nouveau régime fiscal des indemnités, « on contreviendrait à l’accord conclu avec l’entreprise ».",
+              "src": "NosParlementaires, propos du 15 octobre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Les sénateurs LR de Mathieu Darnaud demandent la censure de la résiliation des contrats solaires, au nom du respect des engagements légalement conclus, ainsi que de mesures sur les collectivités, les indemnités et les locations meublées.",
+              "src": "NosParlementaires, 28 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Au nom de 75 députés, Sébastien Chenu (RN) vise notamment les indemnités de rupture, la hausse de la CSG des demandeurs d’emploi et la sincérité du déficit ; le RN et l’UDR jugent ces mesures « injustes, absurdes ».",
+              "src": "NosParlementaires, 28 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement une hausse de la pression fiscale et réclame des économies sur les dépenses publiques, l’immigration et les aides sociales plutôt que de nouvelles taxes.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Fiscalité sur les indemnités de licenciement, énergie solaire, « taxe lapin »… Le Conseil constitutionnel se prononcera ce mercredi sur le budget",
+              "u": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil"
+            },
+            {
+              "t": "NosParlementaires – Budget 2027 au Conseil constitutionnel : le RN dépose un recours",
+              "u": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+            },
+            {
+              "t": "Echos Plus – Budgets 2027 : les mesures dans le viseur du Conseil constitutionnel",
+              "u": "https://echosplus.com/2026/12/29/budgets-2027-les-mesures-dans-le-viseur-du-conseil-constitutionnel/"
+            },
+            {
+              "t": "Public Sénat – Le Haut Conseil des finances publiques estime que la cible de 5 % de déficit en 2027 pourrait être atteinte",
+              "u": "https://www.publicsenat.fr/actualites/politique/le-haut-conseil-des-finances-publiques-estime-que-la-cible-de-5-de-deficit-en-2027-pourrait-etre-atteinte"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-lisnard-septennat-ordonnances",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Septennat, ordonnances, Syndicat de la magistrature : David Lisnard détaille sa pratique du pouvoir",
+          "chapo": "Dans un entretien au Grand Continent, le maire de Cannes promet de gouverner « largement par ordonnances » dès l’été 2027 et de rétablir un mandat de sept ans.",
+          "faits": [
+            "Dans un entretien publié lundi 28 décembre par Le Grand Continent, David Lisnard, candidat de Nouvelle Énergie, propose un septennat « renouvelable une fois », soit quatorze ans au plus, en jugeant que « le quinquennat a dénaturé la présidence » ; adopté par référendum le 24 septembre 2000, celui-ci avait recueilli 73,21 % des suffrages exprimés.",
+            "Il passerait par l’article 89 de la Constitution et, faute d’accord du Sénat, par l’article 11, comme le général de Gaulle en 1962 ; il veut aussi que toute loi puisse être soumise à référendum et n’exclut aucun outil, 49.3 compris.",
+            "Il annonce gouverner « largement par ordonnances » dès l’été 2027, notamment sur les comptes publics et la réglementation des entreprises, veut dissoudre le Syndicat de la magistrature et interdire le voile aux « petites filles dans l’espace public ».",
+            "Sans majorité à l’Assemblée, il en tirerait « toutes les conséquences, dans un esprit gaullien », sans dire s’il démissionnerait ; un sondage Toluna Harris Interactive réalisé du 15 au 17 décembre le place à 17-18 % au premier tour, au coude-à-coude avec Jean-Luc Mélenchon (18-19 %)."
+          ],
+          "enjeu": "En revendiquant une présidence forte et un recours massif aux ordonnances, Lisnard cherche à incarner la rupture à droite face au RN. Ses adversaires y voient un affaiblissement du Parlement, et des juristes rappellent que la liberté syndicale des magistrats est protégée par la Constitution.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la concentration des pouvoirs sous la Ve République et voit dans le programme libéral de David Lisnard une offensive contre les services publics et les droits des salariés.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) présente un tandem « Le Pen-Lisnard » comme l’adversaire à battre, et Manuel Bompard (LFI) a lancé qu’« il fallait commencer à s’en occuper un peu ».",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Olivier Faure (PS) met en garde contre un projet qui détruirait « une par une » les conquêtes sociales du Front populaire et de François Mitterrand.",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une démocratie plus parlementaire, la proportionnelle et l’indépendance de la justice, et s’oppose à un pouvoir exercé par ordonnances.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant, qui a longtemps défendu le quinquennat et l’alignement des élections présidentielle et législatives, met habituellement en avant la stabilité des institutions plutôt qu’une nouvelle réforme du mandat.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) doute que David Lisnard « puisse l’emporter », juge que sa candidature conduirait la France sur des « chemins de désordre » et rejette l’ultralibéralisme.",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) a lui-même proposé en novembre d’interdire l’adhésion des magistrats à un syndicat, une mesure plus large que la dissolution du seul Syndicat de la magistrature.",
+              "src": "Médi@terranée, 28 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) reconnaît « des différences » avec David Lisnard et refuse de « privatiser la Sécurité sociale ».",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) relativise la percée de David Lisnard en rappelant celle d’Éric Zemmour en 2021 : « On a vu ce que ça a donné ».",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant partage habituellement la critique d’une justice jugée politisée et défend le recours au référendum, notamment sur l’immigration, tout en revendiquant d’avoir porté ces thèmes avant les autres.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – « Moins de lois », recours « large » aux ordonnances : David Lisnard précise sa vision de l’exercice du pouvoir",
+              "u": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l"
+            },
+            {
+              "t": "L’Express via Orange – Présidentielle 2027 : septennat, Syndicat de la magistrature, démission… les grandes annonces de David Lisnard",
+              "u": "https://actu.orange.fr/politique/presidentielle-2027-septennat-syndicat-de-la-magistrature-demission-les-grandes-annonces-de-david-lisnard-l-express-via-6medias-CNT000002ujrv5.html"
+            },
+            {
+              "t": "Médi@terranée – David Lisnard veut qu’un président puisse être élu deux fois pour sept ans",
+              "u": "https://www.mediaterranee.com/2812026-david-lisnard-veut-quun-president-puisse-etre-elu-deux-fois-pour-sept-ans.html"
+            },
+            {
+              "t": "DH (AFP) – Présidentielle : haro sur le libéral Lisnard, propulsé troisième homme",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
+            },
+            {
+              "t": "Le Club des juristes – Cinq propositions de David Lisnard sous l’œil des juristes",
+              "u": "https://www.leclubdesjuristes.com/politique/cinq-propositions-de-david-lisnard-sous-loeil-des-juristes-19116/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-parrainages-presidentielle",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Parrainages : Raphaël Glucksmann revendique 1 000 promesses, la collecte officielle s’ouvrira fin janvier",
+          "chapo": "Le candidat soutenu par le PS affirme avoir doublé le seuil requis. Mais les promesses ne valent pas signatures, et les élus pourront cette fois parrainer en ligne.",
+          "faits": [
+            "L’équipe de Raphaël Glucksmann (Place publique), soutenu par le PS, revendique plus de 1 000 promesses de parrainage, selon Le Parisien du 28 décembre ; la collecte est pilotée par Patrick Mennucci, et David Lisnard affirme de son côté avoir déjà réuni 500 promesses.",
+            "Ces promesses ne sont pas comptées : la collecte officielle s’ouvre au lendemain du décret de convocation des électeurs, attendu fin janvier, et les présentations devront être reçues par le Conseil constitutionnel au plus tard le vendredi 5 mars 2027 à 18 h.",
+            "Il faut 500 signatures venant d’au moins 30 départements ou collectivités d’outre-mer, sans dépasser 50 pour un même territoire ; environ 42 000 élus peuvent parrainer un seul candidat, et en 2017 environ 34 % d’entre eux l’avaient fait.",
+            "Nouveauté de ce scrutin : un décret du 9 décembre 2026 permet aux élus de transmettre leur parrainage par un téléservice du Conseil constitutionnel, avec une identité numérique certifiée, le Conseil appelant à la « précaution » face aux risques de fraude."
+          ],
+          "enjeu": "Avec une élection avancée au 11 avril, la fenêtre de collecte est courte, et plusieurs candidats devront convaincre des maires souvent réticents à afficher une étiquette. L’annonce de Raphaël Glucksmann vise aussi à installer sa candidature face à celles de Jean-Luc Mélenchon et des autres prétendants à gauche.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement un système de parrainages qui entrave les petites candidatures et fait dépendre l’accès au scrutin du bon vouloir des élus, tout en parvenant le plus souvent à réunir les signatures.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Bally Bagayoko (LFI), maire de Saint-Denis, s’est dit confiant pour Jean-Luc Mélenchon : « Nous les aurons à date », en laissant entendre que l’annonce viendrait au moment choisi par la campagne.",
+              "src": "Public Sénat, 24 novembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Patrick Mennucci, qui pilote la collecte pour Raphaël Glucksmann (Place publique), décrit « un travail de mobilisation, de discussion avec chaque élu sur les territoires ».",
+              "src": "Entrevue, d’après Le Parisien, 29 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant, qui s’appuie sur un réseau d’élus locaux renforcé aux municipales, plaide habituellement pour une réforme vers un parrainage citoyen afin d’élargir l’accès au scrutin.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le système actuel de parrainages comme un filtre utile contre la multiplication des candidatures, tout en se disant ouvert à sa modernisation.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour réformer le système, par exemple avec une banque publique de parrainages ou leur anonymat, qu’il juge trop exposé aux pressions sur les maires.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant, appuyé sur de nombreux maires, défend habituellement le rôle des élus locaux dans la sélection des candidats et la transparence des parrainages.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant, fort de son implantation locale, défend habituellement le système des 500 signatures comme un gage de sérieux des candidatures.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la publication des noms des parrains, qui dissuaderait selon lui les maires de signer pour ses candidats, et réclame de longue date leur anonymat.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement un système qu’il juge verrouillé par les partis installés et soumis aux pressions sur les maires, et réclame l’anonymat des parrainages.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Entrevue – Présidentielle 2027 : le camp Glucksmann revendique plus de 1 000 promesses de parrainage",
+              "u": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-le-camp-glucksmann-revendique-plus-de-1-000-promesses/"
+            },
+            {
+              "t": "Public Sénat – Présidentielle : comment fonctionne la règle des 500 parrainages d’élus pour être candidat",
+              "u": "https://www.publicsenat.fr/actualites/politique/presidentielle-comment-fonctionne-la-regle-des-500-parrainages-delus-pour-etre-candidat"
+            },
+            {
+              "t": "Landot avocats – Parrainages 2027 : la chasse aux 500 signatures sera bientôt ouverte, avec un nouveau mode d’emploi",
+              "u": "https://blog.landot-avocats.net/2026/12/23/parrainages-2027-la-chasse-aux-500-signatures-sera-bientot-ouverte-avec-un-nouveau-mode-demploi-mise-a-jour-des-nouvelles-dates-de-la-presidentielle/"
+            },
+            {
+              "t": "Public Sénat – « Nous les aurons à date » : Bally Bagayoko (LFI) se montre confiant sur les 500 parrainages",
+              "u": "https://www.publicsenat.fr/actualites/politique/nous-les-aurons-a-date-bally-bagayoko-lfi-se-montre-confiant-sur-les-500-parrainages-pour-la-presidentielle"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-ukraine-kiev-treve-prisonniers",
+          "rubrique": "International",
+          "titre": "Ukraine : Kiev frappée dans la nuit, avant une trêve de 48 heures et un échange de 1 400 prisonniers",
+          "chapo": "Des explosions ont secoué la capitale ukrainienne peu après minuit, quelques heures avant l’entrée en vigueur ce soir de la deuxième trêve des fêtes négociée par Washington.",
+          "faits": [
+            "Au moins quatre fortes explosions ont été entendues à Kiev peu après minuit, dans la nuit de mardi à mercredi ; le maire Vitali Klitschko fait état de frappes sur deux sites de la rive est du Dniepr, et l’administration militaire de la ville compte trois blessés.",
+            "Mardi, Volodymyr Zelensky avait mis en garde contre une « attaque massive », affirmant que Moscou avait préparé « environ 70 missiles » ; des drones ont touché des installations énergétiques à Jytomyr, en Volhynie, à Odessa et à Kharkiv, et cinq personnes ont été tuées dans la région de Zaporijia.",
+            "Une trêve de 48 heures, la deuxième des trois négociées par les États-Unis pour les fêtes, doit entrer en vigueur ce mercredi à 22 h 01, heure de Paris ; une troisième est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+            "Le négociateur russe Vladimir Medinski annonce un échange de 1 400 prisonniers de guerre les 30 et 31 décembre, dernière étape d’un échange de 3 400 prisonniers, le plus important depuis février 2022 ; aucun progrès n’est signalé vers un cessez-le-feu durable."
+          ],
+          "enjeu": "Les trêves ponctuelles et les échanges de prisonniers sont les seuls résultats concrets des pourparlers menés sous l’égide de Washington. En France, l’aide à l’Ukraine divise les candidats à la présidentielle, entre maintien du soutien militaire et volonté d’y mettre fin.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une guerre où s’affrontent des intérêts impérialistes, condamne l’invasion russe comme l’engagement de l’OTAN et s’oppose aux livraisons d’armes et à la hausse des budgets militaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) assure qu’il continuerait d’aider l’Ukraine ; l’accord de LFI avec ses partenaires précise : « Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine ».",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique), candidat soutenu par le PS, veut saisir les avoirs russes gelés au profit de l’Ukraine et appelle à un emprunt européen de 500 milliards d’euros.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien ferme à l’Ukraine, le renforcement des sanctions contre Moscou et la fin des dépendances européennes au gaz et au pétrole russes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) estime qu’une défaite ukrainienne aurait des conséquences pour les Français et veut mobiliser les avoirs russes gelés : « Soutenir l’Ukraine, c’est investir pour la France. »",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’aide à l’Ukraine dans un cadre européen, une défense européenne commune et une paix négociée qui respecte la souveraineté ukrainienne.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) juge que l’Ukraine a vocation à rejoindre l’OTAN, veut l’arrimer à l’Union européenne et estime que la France doit prendre toute sa part dans son soutien.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) veut maintenir l’aide à son niveau actuel jusqu’à ce que Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner », condition préalable selon lui à toute négociation.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) veut mettre fin à l’aide, hors soutien matériel ou humanitaire ponctuel, et s’oppose à l’adhésion de l’Ukraine à l’OTAN : « Nous n’en avons plus les moyens ».",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "ed": {
+              "type": "declare",
+              "texte": "Éric Zemmour (Reconquête) veut maintenir les livraisons d’armes françaises, utiles selon lui à l’industrie nationale, tout en affirmant que « l’Ukraine, ce n’est pas la guerre de la France ».",
+              "src": "LCP, 23 décembre 2026"
+            }
+          },
+          "sources": [
+            {
+              "t": "France 24 – La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel An",
+              "u": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions"
+            },
+            {
+              "t": "Ouest-France – Guerre en Ukraine : frappes sur Kiev, crainte d’une attaque massive, cinq morts à Zaporijia… Le point sur la nuit",
+              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-sur-kiev-crainte-dune-attaque-massive-cinq-morts-a-zaporijia-le-point-sur-la-nuit-b8c9a130-024c-11f2-a58a-82dd8596aa49"
+            },
+            {
+              "t": "Boursorama (Reuters) – Nouvel échange de prisonniers prévu entre la Russie et l’Ukraine les 30 et 31 décembre",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/nouvel-echange-de-prisonniers-prevu-entre-la-russie-et-l-ukraine-les-30-et-31-decembre-cf9d1600390a2d3eabe04eb3374adb76"
+            },
+            {
+              "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
+              "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Cuba : le Conseil de sécurité se sépare sans résolution",
+          "texte": "Réuni en urgence mardi à New York, le Conseil de sécurité de l’ONU n’a adopté aucun texte après les frappes américaines sur La Havane. L’ambassadeur français Jérôme Bonnafont a répété que Washington avait violé le droit international, le Royaume-Uni a refusé de soutenir l’opération, et Donald Trump n’exclut pas de nouvelles frappes.",
+          "src": {
+            "t": "Entrevue – Cuba : Washington isolé à l’ONU, Paris et Londres refusent de soutenir les frappes américaines",
+            "u": "https://entrevue.fr/monde/cuba-washington-isole-a-lonu-paris-et-londres-refusent-de-soutenir/"
+          }
+        },
+        {
+          "titre": "Météo : un coup de vent, voire une tempête, possible le 1er janvier",
+          "texte": "Après une journée pluvieuse ce mercredi du Nord-Ouest à la région parisienne, Météo-France envisage pour le jour de l’An le passage d’une dépression creuse, avec des rafales supérieures à 100 km/h dans le Nord-Ouest. Sa trajectoire reste incertaine ; de fortes chutes de neige sont attendues dans les Alpes dès jeudi.",
+          "src": {
+            "t": "Météo-France – Météo très venteuse et pluvieuse pour le changement d’année",
+            "u": "https://meteofrance.com/actualites/meteo-tres-venteuse-et-pluvieuse-pour-le-changement-dannee"
+          }
+        },
+        {
+          "titre": "RN : Marion Maréchal veut peser dans la campagne de Marine Le Pen",
+          "texte": "Selon La Dépêche, reprise par L’Express, l’eurodéputée d’Identité-Libertés compte tenir ses propres réunions et multiplier les contacts avec LR et Reconquête. Jordan Bardella, qui chercherait à limiter son rôle selon Libération, dément toute tension et dit la soutenir « à 2 000 % ».",
+          "src": {
+            "t": "L’Express via Orange – Présidentielle 2027 : Marion Maréchal veut peser dans la campagne de Marine Le Pen, malgré les réticences de Jordan Bardella",
+            "u": "https://actu.orange.fr/politique/presidentielle-2027-marion-marechal-veut-peser-dans-la-campagne-de-marine-le-pen-malgre-les-reticences-de-jordan-bardella-l-express-via-6medias-CNT000002ujDze.html"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Mer. 30 déc.",
+          "t": "Décision du Conseil constitutionnel sur les budgets 2027 ; début de l’échange de 1 400 prisonniers entre la Russie et l’Ukraine ; trêve de 48 heures en Ukraine à partir de 22 h 01"
+        },
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Sébastien Lecornu en Guyane ; début du retrait de la Finul au Liban ; derniers vœux d’Emmanuel Macron à 20 h"
+        },
+        {
+          "d": "Ven. 1er janv.",
+          "t": "Revalorisation de 1,8 % des retraites de base, hausse du prix repère du gaz et du timbre ; risque de tempête dans le Nord-Ouest"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; troisième trêve en Ukraine, jusqu’au 8 janvier"
+        },
+        {
+          "d": "Jeu. 7 janv.",
+          "t": "Proposition de loi constitutionnelle sur la règle d’or budgétaire à l’Assemblée nationale"
+        },
+        {
+          "d": "Lun. 11 janv.",
+          "t": "Décision du tribunal des affaires économiques de Paris sur la liquidation du BHV"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Début de l’envoi du chèque énergie ; meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Ven. 15 janv.",
+          "t": "Date limite fixée par Emmanuel Macron pour trancher sur la réforme de l’autonomie de la Corse"
+        },
+        {
+          "d": "Lun. 18 janv.",
+          "t": "Début de l’examen au Parlement du projet de loi interdisant les réseaux sociaux aux moins de 15 ans"
+        },
+        {
+          "d": "Ven. 5 mars",
+          "t": "Date limite de réception des parrainages par le Conseil constitutionnel, à 18 h"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "label": "Mardi 29 décembre 2026",
@@ -2968,498 +3384,6 @@
         {
           "d": "Dim. 11 avr.",
           "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "label": "Mercredi 23 décembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Amine Kessaci, figure marseillaise de la lutte contre le narcotrafic, quitte Les Écologistes pour Raphaël Glucksmann. L’Office antistupéfiants parle de « crise » de la cocaïne, le directeur de RSF accuse Jean-Luc Mélenchon de faire la guerre aux médias, et Canal+ menace de rompre ses accords avec le cinéma. À l’international, l’Ukraine est frappée à quelques heures de la trêve de Noël.",
-      "stories": [
-        {
-          "id": "2026-12-23-kessaci-glucksmann",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Amine Kessaci quitte Les Écologistes et rallie Raphaël Glucksmann",
-          "chapo": "Opposé à l’accord passé avec La France insoumise, l’adjoint au maire de Marseille, figure de la lutte contre le narcotrafic, rejoint le candidat soutenu par le PS et Place publique. La trésorière du parti écologiste démissionne elle aussi.",
-          "faits": [
-            "Amine Kessaci, 23 ans, quatrième adjoint au maire de Marseille et président de Marseille Habitat, a annoncé lundi soir sur X son départ des Écologistes, dont il était porte-parole national.",
-            "Il conteste l’accord de coalition avec La France insoumise pour la présidentielle, approuvé le 13 décembre par 67 % des adhérents écologistes. Il dit ne pouvoir « ni la partager, ni l’incarner », en invoquant notamment l’Europe et les engagements internationaux.",
-            "Mardi, il a fait visiter la cité de la Paternelle, dans les quartiers Nord de Marseille, à Raphaël Glucksmann, avant d’annoncer son soutien au candidat social-démocrate.",
-            "La trésorière nationale des Écologistes, Samia Lakehal, a aussi démissionné pour rejoindre la campagne de Raphaël Glucksmann. L’ancien candidat écologiste Yannick Jadot l’avait déjà fait en quittant le parti."
-          ],
-          "enjeu": "Le ralliement fragilise l’accord entre Les Écologistes et LFI, déjà contesté par un tiers des adhérents. Raphaël Glucksmann, qui a reçu le soutien de Bernard Cazeneuve la semaine dernière, cherche à se poser en recours d’une gauche non insoumise.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant considère habituellement les recompositions entre partis de gauche comme des jeux d’appareil électoraux et présente sa propre candidature comme une alternative de classe.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’union autour de Jean-Luc Mélenchon comme la seule voie pour qualifier la gauche au second tour, et voit dans ces départs des choix individuels minoritaires.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) salue un « cadeau de Noël pour les Français » et un soutien qui montre selon lui la force d’une « ligne claire, sans compromission ».",
-              "src": "AFP, 22 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "La direction du parti défend habituellement l’accord avec LFI comme un choix collectif validé par les adhérents, qui permet de peser dans un rassemblement large de la gauche.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement les divisions de la gauche comme la preuve de son incapacité à gouverner et met en garde contre l’alliance avec LFI.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à un rassemblement central et voit dans les tensions à gauche autour de LFI le signe d’une recomposition au profit des modérés.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les alliances avec LFI et se pose en rempart contre les extrêmes, en appelant les électeurs modérés de gauche à le rejoindre.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’accord entre écologistes et insoumis comme une dérive radicale de la gauche et en souligne les contradictions.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement les querelles de la gauche comme des luttes de pouvoir et se pose en seule alternative crédible aux macronistes.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant décrit habituellement la gauche comme divisée et en perte de repères, et appelle à l’union des droites face à elle.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
-              "u": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la"
-            },
-            {
-              "t": "Le Singulier (AFP) – Amine Kessaci claque la porte des Écologistes et rallie Glucksmann",
-              "u": "https://lesinguliersete.fr/amine-kessaci-claque-la-porte-des-ecologistes-et-rallie-glucksmann/"
-            },
-            {
-              "t": "LCP – Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
-              "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
-            },
-            {
-              "t": "La DH (AFP) – Amine Kessaci (ex-Les Écologistes) annonce son soutien à Raphaël Glucksmann",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-ZKUVL2BRKFCDNIO4BH75VIDEGU/"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-12/Amine%20Kessaci%2C%20Image%20d%27Illustration%20-%20AFP%20JL%20Gazzoti.jpg?itok=_J1Mv94_",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-23-cocaine-ofast",
-          "rubrique": "Sécurité",
-          "titre": "Cocaïne : l’Office antistupéfiants parle de « crise » après une nouvelle année record",
-          "chapo": "Les saisies ont plus que triplé en deux ans et le niveau de 2025 se maintient en 2026. Selon l’Ofast, moins de dix réseaux contrôlent la quasi-totalité des arrivages en France.",
-          "faits": [
-            "Dimitri Zoulas, chef de l’Office antistupéfiants (Ofast), a présenté mardi son rapport annuel sur l’état de la menace : « Ce n’est pas une augmentation, c’est une crise. »",
-            "Les saisies de cocaïne sont passées d’environ 24 tonnes en 2023 à 54 tonnes en 2024 puis 84 tonnes en 2025. Les chiffres provisoires de 2026 indiquent un niveau comparable, avec moins de saisies en mer et davantage à terre.",
-            "Selon l’Ofast, le nombre de consommateurs de cocaïne est passé de 600 000 en 2017 à 1,1 million en 2023, et le marché des drogues de 2,3 milliards d’euros en 2010 à 7 milliards en 2023. Le prix de gros est tombé de 25 000 à 15 000 euros le kilo entre juin et septembre 2025.",
-            "Plus de 200 000 personnes participeraient au trafic. L’Ofast décrit des « super-importateurs », majoritairement français et souvent installés à l’étranger, liés aux cartels sud-américains."
-          ],
-          "enjeu": "Le rapport relance le débat sur l’efficacité de la loi narcotrafic de juin 2025 et du parquet national anticriminalité organisée, en place depuis janvier 2026. La question des moyens et de la prévention devrait peser dans la campagne présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans le trafic un produit de la misère sociale et de l’abandon des quartiers populaires, et critique les réponses uniquement répressives.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une approche centrée sur les gros trafiquants, le blanchiment et la présence des services publics dans les quartiers, et débat de la légalisation du cannabis.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour davantage de moyens d’enquête, la lutte contre le blanchiment et une politique de prévention et de santé publique.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la prévention, la réduction des risques et la lutte contre l’argent sale, et soutient la légalisation encadrée du cannabis.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la loi narcotrafic, le nouveau parquet spécialisé et les saisies record comme preuves d’une action de l’État qui s’intensifie.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement le renforcement des moyens judiciaires et la coopération internationale contre les réseaux d’importation.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une réponse pénale plus ferme et des moyens accrus pour la police et la justice face à la criminalité organisée.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement une « submersion » par le narcotrafic et réclame des peines alourdies, des prisons de haute sécurité et la fermeté contre les consommateurs.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant lie habituellement le trafic à l’insécurité et à l’immigration, et réclame des moyens massifs pour les forces de l’ordre et des peines plus lourdes.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant décrit habituellement la situation comme une perte de contrôle du territoire et réclame une politique répressive maximale, y compris contre les consommateurs.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Politique Matin – Cocaïne : moins de dix réseaux tiennent tête à l’État français",
-              "u": "https://www.politiquematin.fr/cocaine-reseaux-importation-france-ofast"
-            },
-            {
-              "t": "Outremers 360 – Narcotrafic : 84,3 tonnes de cocaïne saisies en France en 2025, contre 53,5 tonnes en 2024",
-              "u": "https://outremers360.com/bassin-atlantique-appli/narcotrafic-84-3-tonnes-de-cocaine-saisies-en-france-en-2025-contre-53-5-tonnes-en-2024"
-            },
-            {
-              "t": "La DH (AFP) – La France traverse « une crise » de la cocaïne avec une nouvelle année record de saisies",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/la-france-traverse-une-crise-de-la-cocaine-avec-une-nouvelle-annee-record-de-saisies-6PQHLFNDJBEOLG6PR6WJMK2BYY/"
-            }
-          ],
-          "image": {
-            "u": "https://www.politiquematin.fr/wp-content/uploads/2026/12/6be13f9f-port-havre-terminal-conteneurs-1600x1066-1.jpg",
-            "credit": "Politique Matin",
-            "alt": "Terminal à conteneurs de Port 2000 au Havre, en Seine-Maritime."
-          }
-        },
-        {
-          "id": "2026-12-23-rsf-melenchon-medias",
-          "rubrique": "Médias",
-          "titre": "Le directeur de RSF accuse Jean-Luc Mélenchon d’avoir « déclaré la guerre aux médias »",
-          "chapo": "Dans une tribune au Figaro, Thibaut Bruttin recense plus de quarante messages du candidat insoumis visant des journalistes et des médias en deux mois. Jean-Luc Mélenchon revendique, lui, un droit de critique.",
-          "faits": [
-            "Thibaut Bruttin, directeur général de Reporters sans frontières, estime mardi dans une tribune publiée sur le site du Figaro que Jean-Luc Mélenchon « a manifestement déclaré la guerre aux médias ».",
-            "Il a recensé « plus de 40 » messages du candidat LFI sur X visant des médias en deux mois, notamment Libération, Le Monde, BFMTV et Le Courrier picard, et lui reproche de « remettre en cause la probité de la presse ».",
-            "Le responsable de RSF s’inquiète surtout de l’accumulation de ces attaques au moment où des reporters sont pris à partie lors de manifestations, et lance : « halte au feu ! ».",
-            "Interrogé début décembre, Jean-Luc Mélenchon avait parlé d’un « dialogue » et affirmé qu’« il n’y a pas d’autorité dans la République qu’on ne puisse critiquer »."
-          ],
-          "enjeu": "La relation entre candidats et presse devient un thème de campagne, alors que la sécurité des journalistes sur le terrain inquiète les rédactions. Pour LFI, la critique des médias fait partie du débat démocratique ; pour ses détracteurs, elle expose les journalistes.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la concentration des médias entre les mains de grands groupes privés, tout en défendant la liberté de la presse.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) parle d’un « dialogue » avec les médias et affirme qu’« il n’y a pas d’autorité dans la République qu’on ne puisse critiquer ». Au grand oral de la presse présidentielle, il a proposé de « briser les monopoles culturalo-journalistiques » et de créer un conseil de déontologie.",
-              "src": "AFP et LCP, 7 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) promet d’être un président qui « respecte scrupuleusement les libertés publiques », cite la liberté de la presse parmi ses priorités et critique l’attitude de Jean-Luc Mélenchon.",
-              "src": "LCP, 7 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pluralisme et l’indépendance des rédactions face aux grands actionnaires, et la protection des journalistes.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) estime que « la communication ne peut pas remplacer l’information » et refuse de considérer les influenceurs comme des journalistes.",
-              "src": "LCP, 7 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement au respect du travail journalistique et à l’apaisement du débat public.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) décrit une relation « institutionnelle » entre le président et la presse et juge les journalistes « indispensables » au débat public.",
-              "src": "LCP, 7 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) qualifie Jean-Luc Mélenchon de « candidat qui menace le plus la liberté de la presse ».",
-              "src": "LCP, 7 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) promet aux journalistes « une liberté totale » et deux conférences de presse présidentielles par an, en estimant que le président ne doit pas « choisir ses journalistes ».",
-              "src": "LCP, 7 décembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Éric Zemmour (Reconquête) réclame « la privatisation totale » de l’audiovisuel public, qu’il qualifie de « machine de propagande de la gauche », et veut donner aux influenceurs les mêmes droits que les journalistes.",
-              "src": "LCP, 7 décembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Boursorama (AFP) – Selon le directeur général de RSF, Mélenchon a « déclaré la guerre aux médias »",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/selon-le-directeur-general-de-rsf-melenchon-a-declare-la-guerre-aux-medias-37ee6a362b48dae6797de74628075dfa"
-            },
-            {
-              "t": "La Gazette France – Selon le directeur général de RSF, Mélenchon a « déclaré la guerre aux médias »",
-              "u": "https://www.lagazettefrance.fr/article/selon-le-directeur-general-de-rsf-melenchon-a-declare-la-guerre-aux-medias"
-            },
-            {
-              "t": "LCP – Presse présidentielle : ce qu’il faut retenir du grand oral des candidats à l’Élysée",
-              "u": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee"
-            }
-          ],
-          "image": {
-            "u": "https://www.boursorama.com/static/i/content/images/3/7/a/37abad16103223b21ea1896c293f4207-1200x800.jpg",
-            "credit": "Boursorama (AFP)",
-            "alt": "Le candidat LFI à la présidentielle Jean-Luc Mélenchon à Paris le 7 décembre 2026 ( AFP / LOU BENOIST )"
-          }
-        },
-        {
-          "id": "2026-12-23-canal-cinema-tva",
-          "rubrique": "Culture",
-          "titre": "Hausse de la TVA : Canal+ menace de rompre ses accords de financement du cinéma",
-          "chapo": "Le premier financeur du cinéma français réagit au doublement de la TVA sur la télévision payante inscrit dans le budget 2027. L’accord signé en juillet prévoyait près d’un milliard d’euros sur cinq ans.",
-          "faits": [
-            "Canal+ a annoncé lundi par courrier aux organisations du cinéma qu’il envisage de faire jouer l’article 21 de ses accords de financement, qui permet leur résiliation en cas de hausse de la TVA sur la télévision payante. La procédure prévoit trente jours de concertation ; le groupe propose une rencontre dans la seconde quinzaine de janvier.",
-            "Le budget 2027, adopté par 49.3, porte la TVA applicable aux chaînes payantes de 10 % à 20 %, le taux des plateformes comme Netflix, à compter du 1er janvier, pour un gain attendu d’environ 300 millions d’euros par an. Députés et sénateurs avaient rejeté la mesure, rétablie par le gouvernement. Canal+ en estime le coût à 200 millions d’euros par an pour lui.",
-            "L’accord en vigueur jusqu’en 2027 engage Canal+ jusqu’à 170 millions d’euros par an ; celui signé en juillet prévoit en moyenne 196 millions par an de 2028 à 2032.",
-            "Le 14 décembre, le groupe dirigé par Maxime Saada, dont Vincent Bolloré est le premier actionnaire, dénonçait « l’hostilité persistante » du gouvernement."
-          ],
-          "enjeu": "Le financement du cinéma français dépend largement de Canal+. Le bras de fer avec le gouvernement, sur fond de débats sur l’influence de Vincent Bolloré dans les médias, pourrait peser sur la production dès 2027.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’emprise des grands groupes privés sur la culture et défend un financement public de la création.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement l’influence de Vincent Bolloré sur les médias et la culture, et voit dans cette menace un chantage d’un groupe privé envers l’État.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’exception culturelle et le système de financement du cinéma, et s’inquiète de la dépendance du secteur à un seul acteur privé.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le pluralisme et la diversité culturelle, et appelle à réduire la dépendance du cinéma aux grands groupes.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la hausse de TVA comme une mesure d’équité fiscale avec les plateformes, tout en affirmant son attachement au modèle de financement du cinéma.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement au dialogue entre l’État et les diffuseurs pour préserver l’exception culturelle française.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en garde contre les hausses d’impôts qui fragilisent les entreprises et plaide pour une sortie négociée.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les hausses de fiscalité et leurs conséquences sur les abonnés et l’emploi dans la filière.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Laurent Jacobelli (RN), chargé de la création culturelle dans la campagne, promet de revenir sur la hausse de TVA sur les abonnements aux chaînes payantes et de maintenir le soutien à la production française.",
-              "src": "France Inter, via Politique Matin, 22 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant s’oppose habituellement aux hausses d’impôts et défend les médias privés face à ce qu’il présente comme l’hostilité du pouvoir.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Résiliation de ses accords de financement par le groupe Canal+ : le cinéma français menacé ?",
-              "u": "https://lcp.fr/actualites/resiliation-de-ses-accords-de-financement-par-le-groupe-canal-le-cinema-francais-menace"
-            },
-            {
-              "t": "Puremédias (AFP) – Maxime Saada menace de résilier les accords de financement du cinéma français après la hausse de la TVA",
-              "u": "https://www.ozap.com/actu/un-impact-financier-estime-a-200-millions-deuros-par-an-maxime-saada-menace-de-resilier-les-accords-de-financement-du-cinema-francais-apres-la-hausse-de-la-tva/658582"
-            },
-            {
-              "t": "Politique Matin – TVA sur Canal+ : le gouvernement passe outre le Parlement et fragilise le financement du cinéma",
-              "u": "https://www.politiquematin.fr/tva-canal-plus-gouvernement-parlement-budget-cinema"
-            },
-            {
-              "t": "Politique Matin – Interviews politiques du 22 décembre 2026 : les faits marquants",
-              "u": "https://www.politiquematin.fr/invites-politiques-22-decembre-2026"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-02/Maxime%20Saada%20nie%20toute%20intervention%20de%20Vincent%20Bollor%C3%A9%20sur%20les%20programmes.jpg?itok=PK8Ll1Nj",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-23-ukraine-treve-noel",
-          "rubrique": "International",
-          "titre": "Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
-          "chapo": "Kiev et Zaporijjia ont été visées dans la nuit, avant la première des trois trêves négociées sous médiation américaine. Elle doit débuter ce mercredi soir pour 48 heures.",
-          "faits": [
-            "À Kiev, une « attaque balistique » a fait au moins une morte et onze blessés selon les secours, et perturbé l’électricité, le chauffage et l’eau dans certains quartiers, selon le maire Vitali Klitschko.",
-            "À Zaporijjia, au moins six personnes ont été tuées et neuf blessées, dont un enfant, selon le Service ukrainien des situations d’urgence. Volodymyr Zelensky accuse Moscou de vouloir couper la ville en deux.",
-            "Après une médiation américaine, Kiev et Moscou ont convenu de trêves à Noël, au Nouvel An et du 6 au 8 janvier pour le Noël orthodoxe. La première doit commencer mercredi à 22 h 01, heure de Paris, et durer 48 heures.",
-            "Le maire de Moscou affirme de son côté que 27 drones ukrainiens ont été abattus à l’approche de la capitale russe depuis minuit."
-          ],
-          "enjeu": "Ces trêves sont un test de la volonté russe de négocier. Pour la France, qui pousse pour un cessez-le-feu durable et des garanties de sécurité pour l’Ukraine, leur respect conditionne la suite des discussions.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement une guerre entre puissances impérialistes, s’oppose aux livraisons d’armes et réclame la paix par l’action des peuples.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) a estimé que la population du Donbass « a le droit de savoir si elle veut être Ukrainienne ou Russe », tout en affirmant n’avoir jamais voulu « envisager une cession territoriale en Ukraine ».",
-              "src": "LCP, 10 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) accuse Jean-Luc Mélenchon d’avoir validé la propagande de Vladimir Poutine sur le Donbass, et la socialiste Chloé Ridel juge un référendum « une erreur ».",
-              "src": "LCP, 10 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine, réclame des sanctions renforcées contre la Russie et une défense européenne commune.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Emmanuel Macron (Renaissance) a rapporté que Volodymyr Zelensky était « prêt » à une trêve à Noël et jugé qu’une confirmation russe serait « une formidable avancée ».",
-              "src": "AFP, 11 décembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, a reproché à Jean-Luc Mélenchon de s’être « fait le porte-parole du Kremlin » sur l’Ukraine.",
-              "src": "RTL, cité par LCP, 10 novembre 2026"
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’effort d’aide militaire à l’Ukraine et le renforcement de la défense européenne.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’Ukraine face à l’agression russe, tout en insistant sur la priorité donnée aux capacités de défense françaises.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à un cessez-le-feu négocié, refuse l’envoi de troupes françaises et met en avant le coût de la guerre pour les Français.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à la fin rapide du conflit par la négociation et s’oppose à toute implication militaire accrue de la France.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Accusé de se faire le « porte-parole du Kremlin », Jean-Luc Mélenchon réplique sur l’Ukraine",
-              "u": "https://lcp.fr/actualites/accuse-de-se-faire-le-porte-parole-du-kremlin-jean-luc-melenchon-replique-sur-l-ukraine"
-            },
-            {
-              "t": "La DH (AFP) – Bombardements russes meurtriers en Ukraine à quelques heures de la trêve de Noël",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/bombardements-russes-meurtriers-en-ukraine-a-quelques-heures-de-la-treve-de-noel-3ICTG4HEWNBEVF7PFPMI2CAUB4/"
-            },
-            {
-              "t": "La DH (AFP) – Volodymyr Zelensky « prêt » à respecter une trêve à Noël, selon Macron",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/invasion-de-lukraine-volodymyr-zelensky-pret-a-respecter-une-treve-a-noel-selon-macron-ARUKI7OCZBGGPBYQGOLJ7LOJP4/"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2026-11/jlm%20bourget%207%2011%2026.jpg?itok=RAthrkfr",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Liban : les adieux de Macron, « sans regret »",
-          "texte": "Au terme de sa quatrième visite officielle au Liban, Emmanuel Macron a dit mardi n’avoir « aucun regret » sur sa politique libanaise. Reçu par Joseph Aoun, il a plaidé pour une nouvelle mission multinationale afin d’éviter un « vide sécuritaire » après le départ de la Finul, qui commence le 31 décembre.",
-          "src": {
-            "t": "La DH (AFP) – Macron fait ses adieux au Liban, sans « regret »",
-            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-2LM375AKFNAR7IX744Q4XOVI2Q/"
-          }
-        },
-        {
-          "titre": "Serbie : le bilan de l’explosion de Baric passe à 20 morts",
-          "texte": "L’explosion du 12 décembre à l’usine d’explosifs Prva Iskra, près de Belgrade, a fait au moins 20 morts et quelque 1 800 blessés. Selon le New York Times, des drones lancés sur ordre de la Russie pourraient être en cause, ce que dément le Kremlin. L’UE se dit « profondément préoccupée ».",
-          "src": {
-            "t": "La DH (AFP) – Explosions en Serbie : le bilan passe à 20 morts, la Russie nie toute implication",
-            "u": "https://www.dhnet.be/dernieres-depeches/2026/12/22/explosions-en-serbie-le-bilan-passe-a-20-morts-la-russie-nie-toute-implication-2656SQU3UNEMLCVH4F2DSLCYDU/"
-          }
-        },
-        {
-          "titre": "Énergie : le RN promet une TVA à 5,5 %",
-          "texte": "Le porte-parole du RN Andréa Kotarac a redit mardi vouloir ramener la TVA sur l’énergie de 20 % à 5,5 %, financée selon lui par environ 7 milliards d’euros d’économies sur les agences de l’État, les régions et le soutien à l’éolien. Le ministre des Comptes publics David Amiel maintient l’objectif de 5 % de déficit en 2027.",
-          "src": {
-            "t": "Politique Matin – Interviews politiques du 22 décembre 2026 : les faits marquants",
-            "u": "https://www.politiquematin.fr/invites-politiques-22-decembre-2026"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Mer. 23 déc.",
-          "t": "Ukraine : début de la trêve de Noël à 22 h 01 (heure de Paris), pour 48 heures"
-        },
-        {
-          "d": "Dim. 27 déc.",
-          "t": "Élection présidentielle anticipée en Serbie"
-        },
-        {
-          "d": "Jeu. 31 déc.",
-          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban"
-        },
-        {
-          "d": "Mer. 6 janv.",
-          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
-        },
-        {
-          "d": "Mer. 13 janv.",
-          "t": "Retour du projet de loi logement au Sénat"
-        },
-        {
-          "d": "Jeu. 14 janv.",
-          "t": "Meeting d’Édouard Philippe à Arras"
-        },
-        {
-          "d": "Jeu. 4 mars",
-          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
         }
       ]
     }
