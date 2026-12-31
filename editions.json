@@ -1,6 +1,581 @@
 {
-  "updated": "2026-12-30T06:34:00+01:00",
+  "updated": "2026-12-31T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-31",
+      "label": "Jeudi 31 décembre 2026",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "Le Conseil constitutionnel a validé l’essentiel des budgets 2027, imposition rétroactive des indemnités de rupture comprise, mais censuré la « taxe lapin ». Emmanuel Macron prononce ce soir ses derniers vœux, à la veille d’un 1er janvier qui apporte hausse des retraites, du gaz et du timbre, et baisse de plusieurs remboursements de santé. À droite, le camp Retailleau se dit prêt à s’effacer devant David Lisnard, sous conditions. À l’international, la trêve du Nouvel An tient en Ukraine après des frappes massives, et la Finul achève son mandat au Liban.",
+      "stories": [
+        {
+          "id": "2026-12-31-budgets-valides-conseil-constitutionnel",
+          "rubrique": "Budget",
+          "titre": "Budgets 2027 : le Conseil constitutionnel valide l’essentiel, la « taxe lapin » censurée",
+          "chapo": "L’imposition rétroactive des indemnités de rupture et la résiliation des vieux contrats solaires passent le filtre des Sages. La France aura ses deux budgets au 1er janvier.",
+          "faits": [
+            "Saisi à onze reprises, un record, le Conseil constitutionnel a validé mercredi 30 décembre l’essentiel de la loi de finances et de la loi de financement de la Sécurité sociale pour 2027, adoptées le 18 décembre après plusieurs recours au 49.3. Seules quelques dispositions ont été écartées.",
+            "Il valide le plafonnement à 48 060 euros de l’exonération d’impôt sur le revenu des indemnités de licenciement et de rupture conventionnelle, applicable dès les sommes perçues en 2026. La mesure doit rapporter environ 800 millions d’euros en 2027.",
+            "La résiliation anticipée des contrats d’achat d’électricité solaire conclus entre 2006 et 2010, que le Sénat avait supprimée à l’unanimité, est également validée.",
+            "La « taxe lapin », qui devait permettre de faire payer les patients absents à un rendez-vous médical, est censurée : le Conseil reconnaît un objectif d’intérêt général mais juge le dispositif trop peu encadré. C’est la deuxième censure de cette mesure, après celle de 2025.",
+            "Les budgets visent un déficit public de 5 % du PIB en 2027, contre 5,4 % en 2026, et un déficit de la Sécurité sociale de 13,7 milliards d’euros, contre 22,3 milliards."
+          ],
+          "enjeu": "Le gouvernement évite une loi spéciale et garde ses recettes, mais la validation de la mesure sur les indemnités relance le débat sur la stabilité des règles fiscales. Pour la gauche, la censure de la « taxe lapin » est une victoire sur l’accès aux soins.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement des budgets d’austérité qui font payer les salariés licenciés, les malades et les chômeurs, et ne compte pas sur le Conseil constitutionnel pour défendre les travailleurs.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Les députés LFI, avec Mathilde Panot (LFI), et le groupe GDR de Stéphane Peu (PCF) avaient demandé la censure de la « taxe lapin », une « rupture d’égalité manifeste en matière d’accès aux soins », qu’ils ont obtenue.",
+              "src": "LCP, 29 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Les députés socialistes menés par Boris Vallaud (PS) contestaient l’imposition des indemnités de rupture, la résiliation des contrats solaires et le délai de carence imposé aux familles étrangères ; le Conseil a validé les deux premières mesures.",
+              "src": "LCP, 29 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Cyrielle Chatelain (Les Écologistes) avait cosigné la saisine de gauche contre la « taxe lapin », les mesures sur les arrêts maladie, le gel des APL et le prélèvement sur les comptes en déshérence.",
+              "src": "NosParlementaires, 28 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance) se félicite que, « pour la première fois depuis la dissolution, la France aura ses deux budgets au 1er janvier », et dit avoir dû « tenir bon » face aux « pressions des lobbies » et aux « calculs électoraux ».",
+              "src": "LCP, 30 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Des députés MoDem figuraient parmi les 83 élus, avec Gabriel Attal, qui contestaient l’imposition rétroactive des indemnités, estimant que des salariés n’auraient pas accepté une rupture conventionnelle en connaissant ces règles.",
+              "src": "Ouest-France, 30 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Le député Thomas Lam (Horizons) estimait qu’en appliquant rétroactivement le nouveau régime fiscal des indemnités, « on contreviendrait à l’accord conclu avec l’entreprise ».",
+              "src": "NosParlementaires, propos du 15 octobre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Les sénateurs LR de Mathieu Darnaud demandaient la censure de la résiliation des contrats solaires, au nom du respect des engagements légalement conclus, ainsi que de mesures sur les indemnités ; le Conseil ne les a pas suivis.",
+              "src": "NosParlementaires, 28 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Au nom de 75 députés, Sébastien Chenu (RN) visait notamment les indemnités de rupture, la hausse de la CSG des demandeurs d’emploi et la sincérité du déficit, des mesures jugées « injustes, absurdes » par le RN et l’UDR.",
+              "src": "NosParlementaires, 28 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la hausse de la pression fiscale et réclame des économies sur les dépenses publiques, l’immigration et les aides sociales plutôt que de nouvelles taxes.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "LCP – Budgets de l’État et de la Sécu : le Conseil constitutionnel valide l’essentiel des deux textes, la « taxe lapin » censurée",
+              "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+            },
+            {
+              "t": "Ouest-France – Le Conseil constitutionnel valide l’essentiel des budgets de l’État et de la Sécu, en censurant plusieurs mesures dont la « taxe lapin »",
+              "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/le-conseil-constitutionnel-valide-lessentiel-des-budgets-de-letat-et-de-la-secu-en-censurant-plusieurs-mesures-dont-la-taxe-lapin-18be48c4-0433-11f2-a857-f1736a6d7287"
+            },
+            {
+              "t": "L’Express via Orange – Budgets 2027 : le Conseil constitutionnel valide l’essentiel des mesures, mais censure la « taxe lapin »",
+              "u": "https://actu.orange.fr/politique/budgets-2027-le-conseil-constitutionnel-valide-l-essentiel-des-mesures-mais-censure-la-taxe-lapin-sur-les-rendez-vous-medicaux-manques-l-express-via-6medias-CNT000002ujTK1.html"
+            },
+            {
+              "t": "Ouest-France – Budget 2027 : qu’est-ce que la « taxe lapin », censurée par le Conseil constitutionnel ?",
+              "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-quest-ce-que-la-taxe-lapin-censuree-par-le-conseil-constitutionnel-522c0e86-0481-11f2-9efb-48a3d252f214"
+            },
+            {
+              "t": "NosParlementaires – Budget 2027 au Conseil constitutionnel : le RN dépose un recours",
+              "u": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-derniers-voeux-macron",
+          "rubrique": "Institutions",
+          "titre": "Derniers vœux d’Emmanuel Macron ce soir : un discours de projection à cent jours de la présidentielle",
+          "chapo": "À 20 heures, le chef de l’État s’adresse aux Français pour la dernière fois en fin d’année avant de quitter l’Élysée en mai.",
+          "faits": [
+            "Emmanuel Macron prononce ce jeudi 31 décembre à 20 heures ses derniers vœux du Nouvel An, diffusés à la télévision, à la radio et sur les sites de l’Élysée. Après deux mandats consécutifs, il ne peut pas se représenter.",
+            "Selon l’AFP, il prévoit un discours concis, d’une dizaine de minutes, tourné vers les « grands défis » des années à venir, avec en toile de fond ses « boussoles » : l’Europe, l’Ukraine, l’économie de marché et l’universalisme.",
+            "Il devrait évoquer les chantiers en cours, dont l’interdiction des réseaux sociaux aux moins de 15 ans, prévue au 1er avril, et la négociation du budget pluriannuel de l’Union européenne, qu’il espère conclure en janvier.",
+            "Seuls François Mitterrand et Jacques Chirac avaient présenté des vœux au terme de deux mandats. Interrogé sur son avenir, Emmanuel Macron a déclaré à Variety : « Je n’exclus rien ». Le premier tour de la présidentielle aura lieu le 11 avril."
+          ],
+          "enjeu": "Le président veut défendre son bilan et peser sur le débat de la présidentielle sans paraître s’en mêler. Pour les oppositions, ces vœux sont l’occasion de dresser le bilan de dix ans de pouvoir.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dresse habituellement un bilan sévère des deux quinquennats, marqués selon lui par la réforme des retraites, la répression des mouvements sociaux et les cadeaux fiscaux aux plus riches.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement Emmanuel Macron comme le président des riches et réclame une rupture avec sa politique économique et sa pratique jugée verticale du pouvoir.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement au chef de l’État d’avoir abandonné l’équilibre de 2017, l’injustice fiscale et la dissolution de 2024, tout en partageant son engagement européen.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement insuffisant le bilan climatique des deux quinquennats et dénonce des renoncements sur l’agriculture, les transports et la rénovation des logements.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le bilan du président : baisse du chômage, attractivité économique, réindustrialisation et engagement européen, tout en préparant l’après-Macron.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant, allié du président depuis 2017, défend habituellement l’héritage européen et la stabilité institutionnelle, tout en plaidant pour un dépassement des clivages.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) juge que le second quinquennat d’Emmanuel Macron sera « le plus raté de la Ve République », reprochant d’avoir laissé les dépenses filer après le Covid.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement l’aggravation de la dette, la logique du en même temps et le manque de fermeté sur l’immigration et la sécurité sous les deux quinquennats.",
+              "src": ""
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN), en tête des sondages, s’oppose à un budget européen conclu rapidement, qui priverait le prochain président de ses « coudées franches ».",
+              "src": "AFP, 31 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dresse habituellement un bilan très négatif des deux quinquennats, notamment sur l’immigration, l’insécurité et la souveraineté nationale face à l’Union européenne.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Emmanuel Macron présentera ses derniers vœux aux Français en tant que président, jeudi 31 décembre : mais que pourrait-il annoncer ?",
+              "u": "https://www.ouest-france.fr/politique/emmanuel-macron/emmanuel-macron-presentera-ses-derniers-vux-aux-francais-en-tant-que-president-jeudi-31-decembre-mais-que-pourrait-il-annoncer-a7898c52-0286-11f2-a58a-82dd8596aa49"
+            },
+            {
+              "t": "Boursorama (AFP) – Entre bilan et défis à venir, Macron prononce des derniers vœux du Nouvel An",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an-ac286644d5238c4c07595fbdaceb3268"
+            },
+            {
+              "t": "LCP – « Le plus raté de la Ve République » : le jugement sévère d’Édouard Philippe sur le second quinquennat d’Emmanuel Macron",
+              "u": "https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second"
+            },
+            {
+              "t": "Sud Radio (AFP) – La promesse déçue d’Emmanuel Macron, président d’une France en crises",
+              "u": "https://www.sudradio.fr/societe/la-promesse-decue-demmanuel-macron-president-dune-france-en-crises"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-ce-qui-change-1er-janvier",
+          "rubrique": "Social",
+          "titre": "Retraites, gaz, timbre, soins : ce qui change au 1er janvier",
+          "chapo": "Les pensions de base sont revalorisées de 1,8 %, mais plusieurs remboursements de santé baissent et les prix du gaz, du timbre et des transports franciliens augmentent.",
+          "faits": [
+            "Les pensions de retraite de base augmentent de 1,8 % au 1er janvier, une hausse visible sur le versement du 9 février ; le gel partiel un temps envisagé a été écarté. Le plafond de l’abattement fiscal de 10 % sur les pensions passe en revanche à 1 000 euros par foyer, contre 4 439 euros, sauf pour les retraités non imposables en 2026.",
+            "Le prix repère du gaz augmente de 3,9 %, à 214,37 euros le MWh, soit environ 12 euros de plus sur les factures concernées. La lettre verte passe de 1,52 à 1,67 euro, et le passe Navigo mensuel de 90,80 à 93,40 euros.",
+            "Le remboursement des soins dentaires par l’Assurance maladie passe de 60 % à 50 %, celui des transports sanitaires de 55 % à 50 %, et celui des médicaments à service médical rendu modéré de 30 % à 15 %.",
+            "Le chèque énergie sera envoyé dès le 14 janvier, contre avril l’an dernier, et le seuil du malus automobile descend à 103 g de CO2 par kilomètre. Ces chiffres sont ceux recensés par La finance pour tous."
+          ],
+          "enjeu": "Ces mesures, issues pour l’essentiel des budgets validés la veille, pèsent sur le pouvoir d’achat des ménages en pleine précampagne présidentielle. Les baisses de remboursement relancent le débat sur le reste à charge en santé.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les hausses de prix et les baisses de remboursement comme une attaque contre le niveau de vie des travailleurs et des retraités, et réclame l’indexation des salaires sur les prix.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les déremboursements et la hausse des tarifs de l’énergie, et réclame le blocage des prix des produits de première nécessité et une hausse des pensions.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le transfert de dépenses de santé vers les complémentaires et les patients, et défend une fiscalité plus juste plutôt que des économies sur les retraités.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le durcissement du malus automobile et la sortie des énergies fossiles, mais critique le recentrage de MaPrimeRénov’ et les déremboursements.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "David Amiel (Renaissance), ministre des Comptes publics, estime que les budgets validés montrent que « la France n’est pas destinée à une crise budgétaire sans fin ».",
+              "src": "LCP, 30 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’effort de redressement des comptes, tout en demandant que les retraités modestes et les classes moyennes soient protégés.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement nécessaires les économies sur les dépenses sociales et plaide pour des réformes structurelles plutôt que des hausses d’impôts.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la hausse de la fiscalité et défend la revalorisation des pensions, tout en réclamant des économies sur l’assistanat et le fonctionnement de l’État.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les hausses des prix de l’énergie et les baisses de remboursement, et réclame une baisse de la TVA sur l’énergie et l’indexation des retraites.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement la hausse des prélèvements et des tarifs publics, et propose de financer le pouvoir d’achat par des économies sur l’immigration et les aides sociales.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La finance pour tous – Retraites, gaz, DPE, timbres, transports, immobilier, frais de santé… Ce qui change au 1er janvier 2027",
+              "u": "https://www.lafinancepourtous.com/2026/12/30/retraites-gaz-dpe-timbres-transports-immobilier-frais-de-sante-ce-qui-change-au-1er-janvier-2027/"
+            },
+            {
+              "t": "LCP – Budgets de l’État et de la Sécu : le Conseil constitutionnel valide l’essentiel des deux textes, la « taxe lapin » censurée",
+              "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-retailleau-lisnard-droite",
+          "rubrique": "Présidentielle 2027",
+          "titre": "Droite : le camp Retailleau prêt à s’effacer devant Lisnard, à deux conditions",
+          "chapo": "Le porte-parole de Bruno Retailleau assure que le président de LR et David Lisnard ne s’affronteront pas au premier tour.",
+          "faits": [
+            "Invité de franceinfo mercredi 30 décembre, Pierre-Henri Dumont, porte-parole de Bruno Retailleau, a affirmé que le président de LR et David Lisnard ne seraient pas candidats l’un contre l’autre en 2027.",
+            "Il pose deux conditions à un retrait de Bruno Retailleau : que David Lisnard reste devant dans les sondages une fois les programmes présentés, et que son projet convainque le camp Retailleau. « Nous prendrons acte et nous ferons en sorte de ne pas diviser la droite », a-t-il dit, sans fixer de calendrier.",
+            "Le maire de Cannes, qui a quitté LR pour se présenter sous l’étiquette de son mouvement Nouvelle Énergie, est crédité de 14,5 % des intentions de vote dans un sondage Elabe du 12 décembre, contre 6,5 % pour Édouard Philippe, 3 % pour Gabriel Attal et 2,5 % pour Bruno Retailleau.",
+            "Gérard Larcher maintient son soutien à Bruno Retailleau mais renvoie à janvier la question du rassemblement, selon Entrevue."
+          ],
+          "enjeu": "Un retrait de Bruno Retailleau ferait de David Lisnard le principal candidat de la droite face à Marine Le Pen et à Édouard Philippe. Reste à savoir quels sondages feront foi et si LR acceptera de soutenir un candidat qui a quitté le parti.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant renvoie habituellement dos à dos les candidats de droite, dont il juge les programmes libéraux hostiles aux salariés et aux services publics.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) présente un tandem « Le Pen-Lisnard » comme l’adversaire à battre, et Manuel Bompard (LFI) a lancé qu’« il fallait commencer à s’en occuper un peu ».",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Olivier Faure (PS) met en garde contre un projet de David Lisnard qui détruirait « une par une » les conquêtes sociales du Front populaire et de François Mitterrand.",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant critique habituellement le programme libéral de la droite, notamment sur la protection sociale et l’écologie, et appelle la gauche à se rassembler face à elle.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) a reconnu le 14 décembre qu’aucune primaire ne pourrait être organisée, confirmé qu’il restait candidat et exclu de se ranger derrière Édouard Philippe.",
+              "src": "Parlons Politique, 15 décembre 2026"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "François Bayrou (MoDem) doute que David Lisnard « puisse l’emporter » et juge que sa candidature conduirait la France sur des « chemins de désordre ».",
+              "src": "AFP via DH, 7 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) refuse toute primaire, se dit « parfaitement conscient » de son retard dans les sondages et veut « rassembler la droite et le centre ».",
+              "src": "Parlons Politique, 15 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Pierre-Henri Dumont (LR), porte-parole de Bruno Retailleau, assure que celui-ci et David Lisnard ne s’affronteront pas et que leur camp fera « en sorte de ne pas diviser la droite ».",
+              "src": "franceinfo, 30 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) accuse David Lisnard de proposer « la liberté du renard dans le poulailler » et de vouloir privatiser en partie la Sécurité sociale.",
+              "src": "AFP, 15 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une union des droites dès le premier tour et reproche à LR de refuser toute alliance avec les autres forces de droite.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Entrevue – Bruno Retailleau prêt à s’effacer devant David Lisnard ? Son porte-parole pose deux conditions",
+              "u": "https://entrevue.fr/presidentielle-2027/bruno-retailleau-pret-a-seffacer-devant-david-lisnard-son-porte-parole-pose/"
+            },
+            {
+              "t": "Parlons Politique – Présidentielle : la bataille des candidatures à droite peut-elle encore offrir un choix lisible aux électeurs ?",
+              "u": "https://www.parlons-politique.fr/elections/presidentielle-la-bataille-des-candidatures-a-droite-peut-elle-encore-offrir-un-choix-lisible-aux-electeurs_33188/"
+            },
+            {
+              "t": "La Gazette France (AFP) – « Un renard dans un poulailler » : Le Pen attaque Lisnard et sa « radicalité »",
+              "u": "https://www.lagazettefrance.fr/article/un-renard-dans-un-poulailler-le-pen-attaque-lisnard-et-sa-radicalite"
+            },
+            {
+              "t": "DH (AFP) – Présidentielle : haro sur le libéral Lisnard, propulsé troisième homme",
+              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
+            },
+            {
+              "t": "LCP – « Je suis candidat » : David Lisnard quitte LR et relance le débat sur une primaire à droite",
+              "u": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-ukraine-treve-nouvel-an",
+          "rubrique": "International",
+          "titre": "Ukraine : la trêve du Nouvel An est entrée en vigueur après des frappes massives, 700 prisonniers échangés",
+          "chapo": "Le cessez-le-feu de 48 heures court jusqu’à vendredi soir. Un nouvel échange de prisonniers est prévu ce jeudi et des pourparlers sont annoncés à Abou Dhabi en janvier.",
+          "faits": [
+            "La deuxième des trois trêves de fin d’année négociées sous médiation américaine est entrée en vigueur mercredi 30 décembre à 22 h 01, heure de Paris, pour 48 heures, jusqu’à vendredi 1er janvier à 22 h 01.",
+            "Juste avant, la Russie a tiré 55 missiles et 350 drones, selon Volodymyr Zelensky, provoquant des coupures d’électricité à Kiev et dans neuf régions ; à Kryvyï Rih, 223 mineurs ont été bloqués sous terre. Côté russe, des frappes ukrainiennes ont fait 18 morts à Lgov, dans la région de Koursk, selon le gouverneur.",
+            "En Biélorussie, chaque camp a remis mercredi 350 prisonniers, et un échange de même ampleur est prévu ce jeudi ; le négociateur ukrainien David Arakhamia annonce un nouvel échange d’environ 500 personnes par camp vers le 7 janvier.",
+            "Donald Trump dit avoir parlé à Vladimir Poutine, qu’il juge désireux de mettre fin à la guerre. Selon le Kremlin, Steve Witkoff et Jared Kushner organiseront un nouveau cycle de pourparlers à Abou Dhabi dès janvier."
+          ],
+          "enjeu": "Ces trêves courtes et ces échanges de prisonniers sont les premiers gestes concrets depuis des mois, mais aucun cessez-le-feu durable n’est en vue. La place des Européens, dont la France, dans les négociations reste à définir.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une guerre où s’affrontent des intérêts impérialistes, condamne l’invasion russe comme l’engagement de l’OTAN et s’oppose aux livraisons d’armes.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) assure qu’il continuerait d’aider l’Ukraine ; l’accord de LFI avec ses partenaires précise : « Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine ».",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique), candidat soutenu par le PS, veut saisir les avoirs russes gelés au profit de l’Ukraine et appelle à un emprunt européen de 500 milliards d’euros.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien ferme à l’Ukraine, le renforcement des sanctions contre Moscou et la fin des dépendances européennes aux hydrocarbures russes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) estime qu’une défaite ukrainienne aurait des conséquences pour les Français et veut mobiliser les avoirs russes gelés : « Soutenir l’Ukraine, c’est investir pour la France. »",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’aide à l’Ukraine dans un cadre européen, une défense européenne commune et une paix négociée qui respecte la souveraineté ukrainienne.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) juge que l’Ukraine a vocation à rejoindre l’OTAN, veut l’arrimer à l’Union européenne et estime que la France doit prendre toute sa part dans son soutien.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) veut maintenir l’aide jusqu’à ce que Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner », condition préalable selon lui à toute négociation.",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) veut mettre fin à l’aide, hors soutien matériel ou humanitaire ponctuel, et s’oppose à l’adhésion de l’Ukraine à l’OTAN : « Nous n’en avons plus les moyens ».",
+              "src": "LCP, 23 décembre 2026"
+            },
+            "ed": {
+              "type": "declare",
+              "texte": "Éric Zemmour (Reconquête) veut maintenir les livraisons d’armes françaises, utiles selon lui à l’industrie nationale, tout en affirmant que « l’Ukraine, ce n’est pas la guerre de la France ».",
+              "src": "LCP, 23 décembre 2026"
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Guerre en Ukraine : début de la deuxième trêve, frappes dans les deux camps juste avant le cessez-le-feu… Le point sur la nuit",
+              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-deuxieme-treve-frappes-dans-les-deux-camps-juste-avant-le-cessez-le-feu-le-point-sur-la-nuit-37be51c6-0413-11f2-a857-f1736a6d7287"
+            },
+            {
+              "t": "Boursorama (AFP) – Échange de prisonniers entre l’Ukraine et la Russie avant la trêve du Nouvel An",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/echange-de-prisonniers-entre-ukraine-et-la-russie-avant-la-treve-du-nouvel-an-def081057fd93e5bf69396745ffd8893"
+            },
+            {
+              "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
+              "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-finul-fin-de-mandat",
+          "rubrique": "International",
+          "titre": "Liban : la Finul achève son mandat ce jeudi, les Casques bleus entament un an de retrait",
+          "chapo": "Après près d’un demi-siècle au Sud-Liban, la force de l’ONU, où servent environ 700 militaires français, entre dans une phase de désengagement encadrée par une résolution française.",
+          "faits": [
+            "Le mandat de la Force intérimaire des Nations unies au Liban (Finul) expire ce jeudi 31 décembre, conformément à la résolution 2790 adoptée en août 2025 sous la pression des États-Unis et d’Israël. La force compte environ 7 500 militaires.",
+            "Le 18 décembre, le Conseil de sécurité a adopté par 13 voix et deux abstentions (Chine, Russie) un texte présenté par la France : pendant son retrait en 2027, la Finul pourra encore appuyer l’armée libanaise pour le déminage et le génie, renforcer sa marine et servir de liaison avec l’armée israélienne. Sa liquidation devra commencer au plus tard le 31 décembre 2027.",
+            "Le Conseil s’est donné jusqu’au 31 mars 2027 pour définir le futur soutien international au Liban. L’ambassadeur français Jérôme Bonnafont y voit « la première étape » d’une nouvelle architecture ; le représentant libanais s’inquiète d’une frontière sans « aucun mécanisme impartial » de surveillance.",
+            "En visite auprès des soldats français les 21 et 22 décembre, Emmanuel Macron a plaidé pour une mission multinationale d’accompagnement de l’armée libanaise, en plus de la mission européenne de formation décidée en octobre."
+          ],
+          "enjeu": "Le départ des Casques bleus fait craindre un vide sécuritaire au sud du Litani, alors que les frappes israéliennes et les tensions autour du Hezbollah se poursuivent. Pour la France, il s’agit de garder un rôle au Liban sans le cadre de l’ONU.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement les interventions des grandes puissances au Proche-Orient, dont la France, et condamne les bombardements israéliens au Liban au nom de la solidarité entre les peuples.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant demande habituellement le respect de la souveraineté du Liban, l’arrêt des frappes israéliennes et un rôle central de l’ONU, et se montre réservé sur une mission militaire hors de ce cadre.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la souveraineté du Liban, une présence internationale sous mandat de l’ONU, le retrait israélien et le désarmement du Hezbollah.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le droit international et les missions de l’ONU, demande l’arrêt des frappes israéliennes et une solution diplomatique régionale.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la ligne de l’Élysée : souveraineté du Liban, monopole des armes à l’État libanais, retrait israélien et relais de la Finul par une mission multinationale.",
+              "src": ""
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, a réclamé à Jérusalem « l’arrêt des bombardements et le retrait des forces israéliennes » du sud du Liban.",
+              "src": "AFP, 20 décembre 2026"
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement l’engagement des armées françaises pour la stabilité du Liban et le monopole de l’État libanais sur les armes.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant les liens historiques entre la France et le Liban, la sécurité des soldats français et la fermeté à l’égard du Hezbollah et de l’Iran.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement le Hezbollah et l’influence iranienne, rend hommage aux soldats français engagés au Liban et défend la souveraineté libanaise.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement la lutte contre le Hezbollah, insiste sur la défense des chrétiens du Liban et s’interroge sur l’utilité des missions de l’ONU.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "France 24 – Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+              "u": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france"
+            },
+            {
+              "t": "ONU Info – Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-Finul",
+              "u": "https://news.un.org/fr/story/2026/12/1160041"
+            },
+            {
+              "t": "Armees.com – Finul au Liban : ce que les Casques bleus pourront encore faire après décembre 2026",
+              "u": "https://armees.com/finul-liban-mandat-decembre-2026-retrait-2027-missions-20261110-0555/"
+            },
+            {
+              "t": "Refrance – Liban : Macron chez les soldats de la Finul, le désengagement des Casques bleus commence le 31 décembre",
+              "u": "https://refrance.fr/liban-macron-chez-les-soldats-de-la-finul-le-desengagement-des-casques-bleus-commence-le-31-decembre/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Tempête Éric attendue le jour de l’An",
+          "texte": "Météo-France a baptisé Éric la tempête attendue vendredi 1er janvier, avec des rafales de 100 à 120 km/h sur les côtes de la Manche, localement 130 km/h entre la Bretagne et le Cotentin, et jusqu’à 110 km/h dans les terres au nord d’une ligne Bordeaux-Lyon. SNCF Réseau annonce de fortes perturbations ferroviaires, notamment en Pays de la Loire.",
+          "src": {
+            "t": "L’Express via Orange – Des rafales de vent allant jusqu’à 130 km/h : le 1er janvier, la tempête Éric balayera la France",
+            "u": "https://actu.orange.fr/france/des-rafales-de-vent-allant-jusqu-a-130-km-h-le-1er-janvier-la-tempete-eric-balayera-la-france-l-express-via-6medias-CNT000002ujS3g.html"
+          }
+        },
+        {
+          "titre": "Essais nucléaires : l’indemnisation élargie validée",
+          "texte": "Le Conseil constitutionnel a aussi validé mercredi l’essentiel de la loi élargissant l’indemnisation des victimes des essais nucléaires français menés en Algérie et en Polynésie entre 1960 et 1996, dont une présomption d’exposition pour certaines zones et périodes.",
+          "src": {
+            "t": "LCP – Budgets de l’État et de la Sécu : le Conseil constitutionnel valide l’essentiel des deux textes, la « taxe lapin » censurée",
+            "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+          }
+        },
+        {
+          "titre": "Sébastien Lecornu réveillonne en Guyane",
+          "texte": "Le Premier ministre passe la Saint-Sylvestre auprès des militaires et des gendarmes de l’opération Harpie, engagés contre l’orpaillage illégal en Guyane.",
+          "src": {
+            "t": "Outre-mer La 1ère – Sébastien Lecornu passera le réveillon du Nouvel An en Guyane auprès des militaires qui luttent contre l’orpaillage illégal",
+            "u": "https://la1ere.franceinfo.fr/sebastien-lecornu-passera-le-reveillon-du-nouvel-an-en-guyane-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-1771052.html"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Jeu. 31 déc.",
+          "t": "Fin du mandat de la Finul au Liban ; nouvel échange de prisonniers entre la Russie et l’Ukraine ; Sébastien Lecornu en Guyane ; derniers vœux d’Emmanuel Macron à 20 h"
+        },
+        {
+          "d": "Ven. 1er janv.",
+          "t": "Tempête Éric dans le Nord-Ouest ; revalorisation de 1,8 % des retraites de base, hausse du prix repère du gaz et du timbre ; fin de la trêve en Ukraine à 22 h 01"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; troisième trêve en Ukraine, jusqu’au 8 janvier"
+        },
+        {
+          "d": "Jeu. 7 janv.",
+          "t": "Proposition de loi constitutionnelle sur la règle d’or budgétaire à l’Assemblée nationale ; échange d’environ 500 prisonniers par camp annoncé entre la Russie et l’Ukraine"
+        },
+        {
+          "d": "Lun. 11 janv.",
+          "t": "Décision du tribunal des affaires économiques de Paris sur la liquidation du BHV"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Début de l’envoi du chèque énergie ; meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Ven. 15 janv.",
+          "t": "Date limite fixée par Emmanuel Macron pour trancher sur la réforme de l’autonomie de la Corse"
+        },
+        {
+          "d": "Lun. 18 janv.",
+          "t": "Début de l’examen au Parlement du projet de loi interdisant les réseaux sociaux aux moins de 15 ans"
+        },
+        {
+          "d": "Ven. 5 mars",
+          "t": "Date limite de réception des parrainages par le Conseil constitutionnel, à 18 h"
+        },
+        {
+          "d": "Mer. 31 mars",
+          "t": "Date limite fixée par le Conseil de sécurité de l’ONU pour définir le soutien international au Liban après la Finul"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "label": "Mercredi 30 décembre 2026",
@@ -2840,531 +3415,6 @@
           "src": {
             "t": "La Libre (Belga) – Liban : le Hezbollah annonce la suspension des manifestations pour Noël",
             "u": "https://www.lalibre.be/dernieres-depeches/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel-RTQUQ5FUSZERNG27QCPFJRUX34/"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Ven. 25 déc.",
-          "t": "Ukraine : fin de la trêve de Noël à 22 h (heure de Paris)"
-        },
-        {
-          "d": "Dim. 27 déc.",
-          "t": "Élection présidentielle anticipée en Serbie"
-        },
-        {
-          "d": "Jeu. 31 déc.",
-          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban ; trêve du Nouvel An en Ukraine (jusqu’au 2 janvier)"
-        },
-        {
-          "d": "Mer. 6 janv.",
-          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
-        },
-        {
-          "d": "Mer. 13 janv.",
-          "t": "Retour du projet de loi logement au Sénat"
-        },
-        {
-          "d": "Jeu. 14 janv.",
-          "t": "Meeting d’Édouard Philippe à Arras"
-        },
-        {
-          "d": "Fin janv.",
-          "t": "Publication du décret de convocation des électeurs et ouverture de la collecte des parrainages"
-        },
-        {
-          "d": "Jeu. 4 mars",
-          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
-        },
-        {
-          "d": "Dim. 11 avr.",
-          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "label": "Jeudi 24 décembre 2026",
-      "maj": "Mise à jour à 6 h 29",
-      "intro": "L’Élysée avance la présidentielle d’une semaine : le premier tour aura lieu le 11 avril et le second le 25 avril, au grand dam de LFI et des écologistes. Bercy gèle 10,9 milliards d’euros de crédits pour 2027, Stellantis met son usine de Rennes à l’arrêt tout le mois de février, et Laurent Nuñez renforce la sécurité des fêtes face à une menace terroriste jugée très élevée. À l’international, la France évacue 43 Palestiniens de Gaza, sur fond de controverse autour de la visite de Jean-Noël Barrot.",
-      "stories": [
-        {
-          "id": "2026-12-24-presidentielle-dates-avancees",
-          "rubrique": "Présidentielle 2027",
-          "titre": "La présidentielle avancée d’une semaine : premier tour le 11 avril, second tour le 25 avril",
-          "chapo": "Après une nouvelle consultation des partis, l’Élysée renonce au calendrier du 18 avril et du 2 mai, jugé trop proche du 1er-Mai. La droite et le centre saluent la décision, La France insoumise et les écologistes dénoncent un changement en cours de partie.",
-          "faits": [
-            "Dans un communiqué publié mercredi 23 décembre vers 16 heures, l’Élysée a fixé le premier tour de l’élection présidentielle au dimanche 11 avril 2027 et le second au dimanche 25 avril, au lieu des 18 avril et 2 mai arrêtés en Conseil des ministres le 1er juillet.",
-            "Dans plusieurs territoires d’outre-mer (Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française), le vote aura lieu les samedis 10 et 24 avril, en raison du décalage horaire.",
-            "La décision fait suite à de nouvelles consultations des forces politiques menées par le ministre de l’Intérieur, Laurent Nuñez. Selon Ouest-France, un second tour le 2 mai aurait imposé de mobiliser les agents municipaux le 1er-Mai et compliqué le respect du silence électoral.",
-            "Le décret de convocation des électeurs doit paraître fin janvier 2027. La collecte des parrainages commencera le lendemain de sa publication.",
-            "Selon Ouest-France, le ministère a refusé la demande de La France insoumise de relever le plafond des dépenses de campagne."
-          ],
-          "enjeu": "Avancer le scrutin d’une semaine raccourcit d’autant la campagne et la collecte des parrainages, ce que les petits candidats et LFI jugent pénalisant. Le gouvernement assure que ces dates ne bougeront plus, mais le décret de janvier reste l’acte qui fixera officiellement le calendrier.",
-          "positions": {
-            "eg": {
-              "type": "declare",
-              "texte": "Nathalie Arthaud (LO) ironise sur la crainte du 1er-Mai et appelle à manifester ce jour-là quelle que soit la date du scrutin. Anasse Kazib (Révolution permanente) y voit « un obstacle de plus à la participation des petits candidats ».",
-              "src": "Ouest-France, 23 décembre 2026"
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) dénonce une « situation insupportable » et s’interroge sur les parrainages et les frais déjà engagés. Manuel Bompard (LFI) parle d’« un mépris pour nos règles démocratiques » et réclame une campagne nationale d’information.",
-              "src": "Ouest-France, 23 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "L’équipe de Raphaël Glucksmann (Place publique) prend acte d’un « ajustement pertinent ». Le Parti socialiste reproche de son côté à l’exécutif d’improviser sur le calendrier.",
-              "src": "Ouest-France, 23 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Marine Tondelier (Les Écologistes) dénonce un « bricolage » et un second tour en pleines vacances scolaires de la zone B. Elle affirme que l’exécutif « devra assumer » son « amateurisme ».",
-              "src": "Ouest-France, 23 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "À la veille de l’annonce, le porte-parole du gouvernement Mathieu Lefèvre (Renaissance) estimait qu’« il n’y a pas de bonne date » et relevait l’absence d’unanimité entre les forces politiques consultées.",
-              "src": "LCP, 22 décembre 2026"
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Erwan Balanant (MoDem) jugeait « assez dérangeant » que des électeurs d’outre-mer et du continent américain aient à voter dès le 1er mai avec l’ancien calendrier, en pleine journée de manifestations.",
-              "src": "MCE TV (Ouest-France), 23 décembre 2026"
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "L’entourage d’Édouard Philippe (Horizons) juge la décision « bonne » et rappelle que le candidat plaidait pour ce changement « depuis le début ».",
-              "src": "Ouest-France, 23 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR), qui réclamait ce changement depuis des mois, salue la décision : « Mieux vaut tard que jamais ». François-Xavier Bellamy (LR) rappelle que l’interdiction de s’exprimer la veille du scrutin aurait coïncidé avec le 1er-Mai.",
-              "src": "MCE TV (Ouest-France), 23 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Jean-Philippe Tanguy (RN) se dit favorable au changement, tout en indiquant avoir déjà réservé des salles pour l’ancien calendrier. Yoann Gillet (RN) dénonce l’« amateurisme » de l’exécutif.",
-              "src": "Ouest-France et MCE TV, 23 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la gestion du calendrier électoral par l’exécutif et dit vouloir garantir l’accès des candidats hors des grands partis au scrutin.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Présidentielle 2027 : l’Élysée a avancé les dates du scrutin aux 11 et 25 avril, Jean-Luc Mélenchon dénonce « une situation insupportable »",
-              "u": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lelysee-a-avance-les-dates-du-scrutin-aux-11-et-25-avril-jean-luc-melenchon-denonce-une-situation-insupportable-8393151d-a7db-45e3-9e4b-7c72cbc202e8"
-            },
-            {
-              "t": "La Libre (AFP) – Les dates de la présidentielle avancées aux 11 et 25 avril",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-GPBLL5U66FCJBDKKLQN23QELHQ/"
-            },
-            {
-              "t": "MCE TV – Présidentielle 2027 avancée au 11 avril : Mélenchon dénonce une situation « insupportable »",
-              "u": "https://mcetv.ouest-france.fr/2026/presidentielle-2027-avancee-11-avril-reactions/"
-            },
-            {
-              "t": "LCP – Les dates définitives de l’élection présidentielle connues dans les prochains jours",
-              "u": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours"
-            },
-            {
-              "t": "info.gouv.fr – Présidentielle 2027 : les dates officielles",
-              "u": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles"
-            },
-            {
-              "t": "AMF – L’élection présidentielle se déroulera finalement les 11 et 25 avril",
-              "u": "https://www.amf.asso.fr/documents-election-presidentielle-se-deroulera-finalement-les-11-25-avril/43470"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzY1NWJmMTI3MzJkOGU5ZjMyMWViNjljYzQyZjM3OWQ?width=1260&height=708&focuspoint=50%2C50&cropresize=1&client_id=bpeditorial&sign=fd7186537d0cc3cab9c74a3ef2a9a2c2cef46fa69ae9d8dce2698b7b156bc36a",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-24-budget-gel-credits",
-          "rubrique": "Budget",
-          "titre": "Budget 2027 : Bercy gèle 10,9 milliards d’euros de crédits avant la présidentielle",
-          "chapo": "Une circulaire porte le taux de mise en réserve des crédits des ministères à 6,5 % et reporte les grands engagements après l’élection. Le président LFI de la commission des finances dénonce une modification du budget « en catimini ».",
-          "faits": [
-            "Une circulaire de la direction du budget datée du lundi 21 décembre, envoyée au nom du ministre de l’Action et des Comptes publics David Amiel, porte le taux de mise en réserve des crédits hors dépenses de personnel de 5,5 % en 2026 à 6,5 % en 2027.",
-            "La réserve initiale atteindrait 10,9 milliards d’euros, contre environ 9 milliards en 2026, selon Bercy. D’autres gels restent possibles en cours d’année.",
-            "Les ministères doivent reporter après la présidentielle leurs engagements structurants. Les programmes d’armement en sont exemptés si ce report présente « un risque majeur pour la défense nationale » ; l’aide publique au développement et le soutien au nouveau nucléaire ne sont pas concernés, et les prestations sociales bénéficient d’un taux réduit de 0,5 %.",
-            "Le taux reste inférieur aux 8 % fixés fin 2016 pour le budget 2017, autre année d’élection présidentielle. Le budget 2027 vise un déficit public de 5 % du PIB, une cible que le Haut Conseil des finances publiques juge « affectée de risques surtout défavorables »."
-          ],
-          "enjeu": "Le gouvernement veut laisser des marges au futur exécutif et sécuriser la cible de déficit. L’opposition y voit une manière de modifier après coup un budget adopté par le 49.3, alors que le Conseil constitutionnel doit encore se prononcer sur ce texte d’ici au 31 décembre.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les gels et annulations de crédits comme une austérité qui frappe d’abord les services publics et leurs agents.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Éric Coquerel (LFI), président de la commission des finances de l’Assemblée, dénonce une « annonce en catimini qui modifie sensiblement le budget » et parle d’un « rabot conservatoire » qui s’ajoute aux coupes déjà votées.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement les gels de crédits décidés sans débat parlementaire et réclame que les économies ne pèsent pas sur l’école, l’hôpital et les collectivités.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant s’inquiète habituellement des gels de crédits qui touchent la transition écologique et demande de protéger les dépenses pour le climat.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "La circulaire envoyée au nom de David Amiel (Renaissance) justifie la réserve par les imprévus et la volonté de laisser au gouvernement issu de l’élection « les marges de manœuvre utiles » ; Bercy parle de « rendre des comptes bien tenus ».",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la maîtrise des comptes publics et la prudence budgétaire, tout en demandant que le Parlement soit associé aux décisions qui modifient le budget voté.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant juge habituellement nécessaire de tenir les dépenses de l’État et plaide pour des économies plus fortes que celles décidées jusqu’ici.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une baisse plus nette des dépenses publiques et soutient les mesures qui sécurisent la trajectoire de déficit.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement une gestion budgétaire qu’il juge insincère et réclame des économies sur d’autres postes que les services publics du quotidien.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à réduire fortement les dépenses de l’État, en ciblant notamment l’immigration et les aides qu’il juge inutiles.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "LCP – Budget 2027 : le gouvernement renforce le gel des crédits des ministères avant l’élection présidentielle",
-              "u": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election"
-            },
-            {
-              "t": "Europe 1 – Budget 2027 : le gouvernement renforce le gel de crédits avant la présidentielle",
-              "u": "https://www.europe1.fr/economie/budget-2027-le-gouvernement-renforce-le-gel-de-credits-avant-la-presidentielle-1263185"
-            },
-            {
-              "t": "Econostrum (Yahoo Actualités) – « Coup de rabot dans le dos » : Bercy bloque 11 milliards d’euros supplémentaires pour les ministères pour 2027",
-              "u": "https://fr.news.yahoo.com/coup-rabot-dos-bercy-bloque-130800270.html"
-            }
-          ],
-          "image": {
-            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2024-09/Bercy.jpg?itok=eHgCE419",
-            "credit": "LCP",
-            "alt": "Illustration de l'article de LCP"
-          }
-        },
-        {
-          "id": "2026-12-24-stellantis-rennes-sochaux",
-          "rubrique": "Industrie",
-          "titre": "Stellantis arrête son usine de Rennes tout le mois de février, Sochaux aussi touché",
-          "chapo": "Le constructeur prolonge les arrêts de production dans deux de ses cinq usines françaises d’assemblage. Les syndicats parlent d’un « coup de massue » et s’inquiètent pour l’emploi.",
-          "faits": [
-            "L’usine de Rennes-La Janais, qui assemble le Citroën C5 Aircross, sera fermée du 1er au 28 février 2027. Elle est déjà à l’arrêt du 15 décembre au 18 janvier. L’annonce a été faite mardi en CSE extraordinaire et confirmée mercredi par la direction.",
-            "À Sochaux (Doubs), qui produit les Peugeot 3008 et 5008, la fermeture de fin d’année va du 18 décembre au 11 janvier, et un arrêt de huit jours est ajouté en février. Mulhouse, Poissy et Hordain reprennent début janvier.",
-            "Les salariés sont indemnisés à 84 % du salaire net dans le cadre d’un accord d’activité partielle de longue durée. Stellantis invoque un marché européen en mutation et une concurrence intense ; son action a perdu près de 70 % depuis le début de l’année.",
-            "Le ministre délégué à l’Industrie, Sébastien Martin, indique que le groupe lui a confirmé vouloir développer trois nouveaux modèles Peugeot électriques à Mulhouse."
-          ],
-          "enjeu": "Ces arrêts relancent les inquiétudes sur l’avenir du site rennais, alors que Stellantis discute avec le chinois Dongfeng d’une coentreprise qui pourrait y produire à partir de 2028. Ils interrogent aussi la capacité de la politique industrielle française et européenne à protéger les usines automobiles.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les arrêts de production comme le prix payé par les salariés pour préserver les profits des actionnaires, et défend l’interdiction des licenciements.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement que l’État conditionne ses aides aux constructeurs au maintien de l’emploi et envisage des prises de participation publiques dans les sites menacés.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Sébastien Sémeril (PS), vice-président de Rennes Métropole, et Laurence Fortin, vice-présidente de la Région Bretagne, s’inquiètent pour l’emploi intérimaire et les sous-traitants et demandent la mise en œuvre rapide de la préférence industrielle européenne.",
-              "src": "7 Jours, 23 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une reconversion accompagnée de l’industrie automobile vers l’électrique et des véhicules plus petits produits en Europe.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant les investissements obtenus pour l’électrification des usines françaises et la stratégie européenne de soutien à l’industrie.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à une politique industrielle européenne plus protectrice et au dialogue social pour préserver les sites français.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la compétitivité des sites français par la baisse des charges de production et une stratégie industrielle européenne assumée.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la fin programmée du moteur thermique en 2035 et réclame plus de souplesse dans les règles européennes sur l’automobile.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’interdiction des moteurs thermiques en 2035 et la concurrence chinoise, et réclame un protectionnisme national pour l’automobile.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant attribue habituellement les difficultés de l’automobile aux normes européennes et appelle à revenir sur la fin du moteur thermique.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "7 Jours – Stellantis à Rennes : six semaines d’arrêt sur les deux premiers mois de 2027",
-              "u": "https://www.7jours.fr/actualites/stellantis-pause-usine/"
-            },
-            {
-              "t": "Rennes Infos Autrement – Stellantis Rennes : l’usine à l’arrêt durant tout le mois de février",
-              "u": "https://www.rennes-infos-autrement.fr/stellantis-rennes-lusine-a-larret-durant-tout-le-mois-de-fevrier/"
-            },
-            {
-              "t": "Le Singulier – Stellantis gèle deux usines françaises en février et les salariés voient rouge",
-              "u": "https://lesinguliersete.fr/stellantis-gele-deux-usines-francaises-en-fevrier-et-les-salaries-voient-rouge/"
-            },
-            {
-              "t": "La DH (AFP) – Stellantis suspend la production dans deux usines françaises en février, inquiétude des syndicats",
-              "u": "https://www.dhnet.be/dernieres-depeches/2026/12/23/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-MSENE6XEHZCRNDJVKAHFPKJP7E/"
-            }
-          ],
-          "image": {
-            "u": "https://www.7jours.fr/app/uploads/sites/9/2026/12/usine-stellantis-rennes-la-janais-C5-aircross-gris.jpg",
-            "credit": "7 Jours",
-            "alt": "Un Citroën C5 Aircross produit à La Janais."
-          }
-        },
-        {
-          "id": "2026-12-24-securite-fetes-menace",
-          "rubrique": "Sécurité",
-          "titre": "Menace terroriste « particulièrement élevée » : Laurent Nuñez renforce la sécurité des fêtes",
-          "chapo": "Dans un télégramme aux préfets, le ministre de l’Intérieur demande de mieux protéger les églises et les rassemblements de Noël, et réclame la « plus grande fermeté » pour la nuit du Nouvel An.",
-          "faits": [
-            "Mardi 22 décembre, Laurent Nuñez a demandé aux préfets de renforcer les mesures de sécurité pour les fêtes, en invoquant un « niveau particulièrement élevé et actuel de la menace terroriste », selon un télégramme consulté par l’AFP.",
-            "Il cite l’attentat raciste commis dans les Yvelines le 23 octobre, de récents appels d’organisations terroristes à des attaques isolées en France pendant les fêtes et les tensions internationales. Il demande de sécuriser en priorité les lieux de culte chrétiens et les rassemblements de Noël.",
-            "Le ministre rappelle que 843 faits antichrétiens ont été recensés en France en 2025, soit 9 % de plus qu’en 2024.",
-            "Pour le réveillon du Nouvel An, il souligne que les mouvements de contestation sociale, en recul depuis plusieurs semaines, « conservent néanmoins une réelle capacité de mobilisation ». Dans un ajout manuscrit, il demande de ne « tolérer aucun débordement » face aux violences urbaines."
-          ],
-          "enjeu": "Le gouvernement doit concilier la protection des célébrations religieuses et festives avec le maintien de l’ordre, alors que la contestation sociale de l’automne n’est pas éteinte. La consigne de fermeté pour le 31 décembre risque de raviver le débat sur l’usage de la force par la police.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’usage de la menace terroriste pour justifier un durcissement du maintien de l’ordre face aux mouvements sociaux.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant reconnaît habituellement la nécessité de protéger les lieux de culte, mais critique l’amalgame entre menace terroriste et contestation sociale et réclame un encadrement plus strict des forces de l’ordre.",
-              "src": ""
-            },
-            "soc": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la protection des lieux de culte et des rassemblements, tout en demandant un maintien de l’ordre proportionné lors des manifestations.",
-              "src": ""
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant appuie habituellement la sécurisation des célébrations mais s’inquiète des restrictions aux libertés publiques et des tensions entre police et jeunesse.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les consignes de vigilance de l’Intérieur et met en avant les moyens supplémentaires accordés aux forces de l’ordre.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement les mesures de vigilance face au terrorisme et insiste sur la protection égale de tous les cultes.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une ligne d’ordre et de fermeté face aux violences urbaines et soutient le renforcement des moyens de sécurité.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement plus de fermeté contre le terrorisme islamiste et les violences urbaines, et alerte régulièrement sur la hausse des actes antichrétiens.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant lie habituellement la menace terroriste à l’islamisme et à l’immigration, et dénonce la hausse des actes antichrétiens comme insuffisamment prise en compte.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la protection des églises et du patrimoine chrétien et réclame des mesures d’expulsion et de fermeture de lieux jugés radicaux.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio (AFP) – Mesures de sécurité renforcées pour les fêtes de fin d’année",
-              "u": "https://www.sudradio.fr/societe/mesures-de-securite-renforcees-pour-les-fetes-de-fin-dannee"
-            },
-            {
-              "t": "Bourse Direct (AFP) – Mesures de sécurité renforcées pour les fêtes de fin d’année",
-              "u": "https://www.boursedirect.fr/fr/actualites/categorie/politique/mesures-de-securite-renforcees-pour-les-fetes-de-fin-d-annee-afp-e4636b449b2e8ff91253055a27ed9d56bf1c505c"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/184523a2682c7ce1ed81934b551a0a441fce1568.jpg",
-            "credit": "Sud Radio (AFP)",
-            "alt": "Illustration de l'article de Sud Radio (AFP)"
-          }
-        },
-        {
-          "id": "2026-12-24-gaza-barrot-evacuation",
-          "rubrique": "International",
-          "titre": "Gaza : la France évacue 43 Palestiniens, l’entrée « symbolique » de Jean-Noël Barrot contestée",
-          "chapo": "Deux jours après son court passage au point de Kerem Shalom avec un convoi humanitaire, le chef de la diplomatie française annonce l’évacuation de 43 Palestiniens liés à la France. À gauche, plusieurs élus contestent le récit de sa visite.",
-          "faits": [
-            "Lundi 21 décembre, Jean-Noël Barrot a accompagné sept camions de tentes au point de passage de Kerem Shalom et dit être entré de quelques mètres dans la bande de Gaza, une première pour un ministre étranger des Affaires étrangères depuis octobre 2023. Des sources israéliennes affirment qu’il est resté du côté israélien du terminal ; le Quai d’Orsay et l’ambassadeur d’Israël en France maintiennent qu’il est bien entré.",
-            "Mercredi sur France Inter, il a annoncé l’évacuation de 43 Palestiniens ayant des liens avec la France, dont 16 mineurs et un journaliste de Radio France. Ils s’ajoutent à 773 personnes évacuées lors de quatre opérations précédentes avec l’appui de la France.",
-            "Il a aussi annoncé d’autres convois, avec près de 90 tonnes d’aide française et des ambulances, et démenti toute levée des sanctions envisagées contre Israël.",
-            "Selon l’AFP, l’accès de la bande de Gaza reste interdit aux journalistes étrangers, et Israël dément avoir bloqué l’aide humanitaire."
-          ],
-          "enjeu": "Paris tente de renouer avec le nouveau gouvernement israélien de Gadi Eisenkot pour obtenir un meilleur accès humanitaire, sans renoncer à la pression sur la colonisation en Cisjordanie. La controverse sur la réalité de la visite fragilise ce pari diplomatique.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le soutien des gouvernements occidentaux à Israël et réclame la fin de toute coopération militaire et diplomatique avec lui.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Danièle Obono (LFI) accuse sur X le ministre d’avoir menti sur son entrée à Gaza, et Rima Hassan (LFI) relaie une publication selon laquelle il aurait été « humilié » par Israël.",
-              "src": "HuffPost, 22 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "L’eurodéputée Chloé Ridel (PS) qualifie l’épisode de « mascarade ».",
-              "src": "HuffPost, 22 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement des sanctions contre le gouvernement israélien, la suspension de l’accord d’association UE-Israël et un accès humanitaire sans entrave à Gaza.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la ligne diplomatique de l’exécutif, qui associe aide humanitaire, reconnaissance de l’État palestinien et dialogue avec Israël.",
-              "src": ""
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Jean-Noël Barrot (MoDem), ministre des Affaires étrangères, dit avoir facilité l’évacuation de 43 Palestiniens, assure n’avoir « pas parlé de levée de sanctions » et lie les décisions françaises aux actes du gouvernement israélien.",
-              "src": "France Inter, 23 décembre 2026"
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’action diplomatique de la France pour l’aide humanitaire à Gaza, en insistant sur le désarmement du Hamas et la sécurité d’Israël.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la libération des otages et le désarmement du Hamas, et critique la reconnaissance de l’État palestinien jugée prématurée.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement l’accent sur la lutte contre le Hamas et sur le risque de voir le conflit importer des tensions en France.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant affiche habituellement son soutien à Israël face au Hamas et critique les initiatives diplomatiques françaises en faveur des Palestiniens.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Le Petit Journal (AFP) – Barrot dit être entré à Gaza, une première pour un chef de la diplomatie depuis 2023",
-              "u": "https://lepetitjournal.com/expat-politique/actualites/barrot-dit-etre-entre-gaza-une-premiere-pour-un-chef-de-la-diplomatie-depuis-2023-463236"
-            },
-            {
-              "t": "The Times of Israel – Jean-Noël Barrot entre « symboliquement » à Gaza, une première depuis le 7-Octobre",
-              "u": "https://fr.timesofisrael.com/jean-noel-barrot-entre-symboliquement-a-gaza-une-premiere-depuis-le-7-octobre/amp/"
-            },
-            {
-              "t": "HuffPost (Yahoo Actualités) – Jean-Noël Barrot a-t-il vraiment été à Gaza ? Voici ce que l’on sait",
-              "u": "https://fr.news.yahoo.com/sport/jean-no%C3%ABl-barrot-t-vraiment-150100821.html"
-            },
-            {
-              "t": "i24NEWS – « Je n’ai pas parlé de levée de sanctions » : Jean-Noël Barrot met en garde le gouvernement Eisenkot",
-              "u": "https://www.i24news.tv/fr/actu/france/artc-je-n-ai-pas-parle-de-levee-de-sanctions-jean-noel-barrot-met-en-garde-le-gouvernement-eisenkot"
-            },
-            {
-              "t": "Diplomatie.gouv.fr – « France Inter » : entretien de Jean-Noël Barrot (extraits)",
-              "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/france-inter-entretien-de-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-extraits"
-            },
-            {
-              "t": "La Libre (AFP) – Gaza : 43 Palestiniens évacués avec l’aide de la France",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/conflit-israelo-palestinien-gaza-43-palestiniens-evacues-avec-laide-de-la-france-TAJJX6KAVZFPDFTHP2AFSWARII/"
-            }
-          ],
-          "image": {
-            "u": "https://s.yimg.com/lo/mysterio/api/faa27e1c0635e0a183e28eb94663c5b4771b120a1dc9417d2b723cdec4fc33a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F2a5e215f45e7abebca575c06f3215d5d.jpg",
-            "credit": "HuffPost (Yahoo Actualités)",
-            "alt": "Illustration de l'article de HuffPost (Yahoo Actualités)"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Ukraine : la trêve de Noël est entrée en vigueur",
-          "texte": "Le cessez-le-feu de 48 heures négocié sous l’égide des États-Unis a commencé mercredi à 22 heures (heure de Paris), après une journée de frappes russes qui ont fait au moins douze morts et privé 330 000 foyers de Kiev d’électricité. Il doit durer jusqu’à vendredi soir ; deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe.",
-          "src": {
-            "t": "Swissinfo (AFP) – Ukraine : début d’une trêve après une journée de frappes massives",
-            "u": "https://swissinfo.ch/fre/ukraine:-d%C3%A9but-d'une-tr%C3%AAve-apr%C3%A8s-une-journ%C3%A9e-de-frappes-massives/92586955"
-          }
-        },
-        {
-          "titre": "Carte de presse : un suspect de 19 ans interpellé après le vol de données",
-          "texte": "Un jeune homme de 19 ans a été interpellé mardi à Tours dans l’enquête sur la cyberattaque visant la Commission de la carte d’identité des journalistes professionnels. Les données personnelles de 156 839 comptes (identité, coordonnées, photos) ont été dérobées ; le SNJ parle d’une fuite « sans précédent dans la profession ».",
-          "src": {
-            "t": "La Libre (AFP) – Un suspect interpellé pour la cyberattaque de la Commission de la carte de presse",
-            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-AW3566IFCJELDPLHAUFYRY3SLU/"
-          }
-        },
-        {
-          "titre": "Mélenchon veut une police « profondément rééduquée »",
-          "texte": "Dans un entretien au Grand Continent, le candidat insoumis estime que la police doit être « profondément rééduquée et réorganisée », dénonce des « abus impunis » et qualifie de « loi permis de tuer » le texte sur la présomption d’usage légal des armes, tout en jugeant que « la loi est impuissante sans la force qui la protège ».",
-          "src": {
-            "t": "LCP – État de droit : Jean-Luc Mélenchon estime que la police « doit être profondément rééduquée »",
-            "u": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee"
-          }
-        },
-        {
-          "titre": "Liban : la mobilisation du Hezbollah s’intensifie",
-          "texte": "Les partisans du Hezbollah ont bloqué mercredi plusieurs axes de Beyrouth, dont la route de l’aéroport, pour protester contre la décision du gouvernement de saisir une juridiction spéciale après une saisie d’explosifs. Le Premier ministre Nawaf Salam accuse ces actions de « semer les germes de la discorde ».",
-          "src": {
-            "t": "La Libre (AFP) – Liban : la mobilisation du Hezbollah s’intensifie, routes bloquées et fumées à Beyrouth",
-            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/23/liban-la-mobilisation-du-hezbollah-sintensifie-routes-bloquees-et-fumees-a-beyrouth-MG6VF4WP7NF5FKFYDN7OQT7XMM/"
           }
         }
       ],
