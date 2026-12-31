@@ -93,7 +93,12 @@
               "t": "NosParlementaires – Budget 2027 au Conseil constitutionnel : le RN dépose un recours",
               "u": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://lcp.fr/sites/lcp.fr/files/styles/max_650x650/public/2025-08/IMG_4947.jpg?itok=JPUYkEt2",
+            "credit": "LCP",
+            "alt": "Illustration de l'article de LCP"
+          }
         },
         {
           "id": "2026-12-31-derniers-voeux-macron",
@@ -176,7 +181,12 @@
               "t": "Sud Radio (AFP) – La promesse déçue d’Emmanuel Macron, président d’une France en crises",
               "u": "https://www.sudradio.fr/societe/la-promesse-decue-demmanuel-macron-president-dune-france-en-crises"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDVjMDNkNzg1NTJhNDI1MzA0MTNmYzM0YTM2NzFjYjI?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=4116045eae4a07c8e0f109d5e8493c74db16651a5c2a946d435b0dac4c1482d4",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-31-ce-qui-change-1er-janvier",
@@ -251,7 +261,12 @@
               "t": "LCP – Budgets de l’État et de la Sécu : le Conseil constitutionnel valide l’essentiel des deux textes, la « taxe lapin » censurée",
               "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lafinancepourtous.com/wp-content/thumbnails/uploads/2026/12/ce_qui_change_janvier460-tt-width-460-height-630-fill-0-crop-1-bgcolor-ffffff.png",
+            "credit": "La finance pour tous",
+            "alt": "Illustration de l'article de La finance pour tous"
+          }
         },
         {
           "id": "2026-12-31-retailleau-lisnard-droite",
@@ -338,7 +353,12 @@
               "t": "LCP – « Je suis candidat » : David Lisnard quitte LR et relance le débat sur une primaire à droite",
               "u": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://entrevue.fr/wp-content/uploads/2026/12/6add9add171508749f7ac6d1e2d2cd1dcbbbb964-1200x675.jpg?fmt=orig",
+            "credit": "Entrevue",
+            "alt": "Bruno Retailleau prêt à s’effacer devant David Lisnard ? Son porte-parole pose deux conditions"
+          }
         },
         {
           "id": "2026-12-31-ukraine-treve-nouvel-an",
@@ -417,7 +437,12 @@
               "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
               "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTQyODM2NzViNmZlZmJlZTBkYTNmMGY2NGI3MDU4OWI?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=01b44836ea7e27f93999c5dc1dc06e487e3af46e18971bf48a786e6afcfa6378",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2026-12-31-finul-fin-de-mandat",
@@ -500,7 +525,12 @@
               "t": "Refrance – Liban : Macron chez les soldats de la Finul, le désengagement des Casques bleus commence le 31 décembre",
               "u": "https://refrance.fr/liban-macron-chez-les-soldats-de-la-finul-le-desengagement-des-casques-bleus-commence-le-31-decembre/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.france24.com/media/display/d8b184d6-fb08-11f1-89ac-c96e65c7c051/w:1280/p:16x9/AP26328632031430.jpg",
+            "credit": "France 24",
+            "alt": "Illustration de l'article de France 24"
+          }
         }
       ],
       "breves": [
