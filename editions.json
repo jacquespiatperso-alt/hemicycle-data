@@ -92,7 +92,12 @@
               "t": "LCP – « Le plus raté de la Ve République » : le jugement sévère d’Édouard Philippe sur le second quinquennat d’Emmanuel Macron",
               "u": "https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/31700593252af5ffe9937f91cf0bdb8afd9dff48a1da2c78a247f95be3a7b622/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fafp.fr%2F2f5926bc28b642e2d75f24812d9418f2.jpg_up.jpg",
+            "credit": "Yahoo Actualités (AFP)",
+            "alt": "Illustration de l'article de Yahoo Actualités (AFP)"
+          }
         },
         {
           "id": "2027-01-01-voeux-candidats-presidentielle",
@@ -175,7 +180,12 @@
               "t": "Shango Media (BFMTV) – Jean-Luc Mélenchon « en avait marre avant même » le début des vœux d’Emmanuel Macron",
               "u": "https://www.shango.media/bfm-tv-jean-luc-melenchon-en-avait-marre-avant-meme-le-debut-des-voeux-demmanuel-macron-12197715"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/93f594f9bad1107c4b17bff6618c60ad12f33d70.jpg",
+            "credit": "Sud Radio",
+            "alt": "Illustration de l'article de Sud Radio"
+          }
         },
         {
           "id": "2027-01-01-cyberattaques-services-publics",
@@ -262,7 +272,12 @@
               "t": "Jean-Marc Morandini – Lecornu : « la France fait face à une vague de cyberattaques d’une ampleur et d’une intensité sans précédent »",
               "u": "https://www.jeanmarcmorandini.com/article-661298-en-direct-le-premier-ministre-sebastien-lecornu-indique-que-la-france-fait-face-a-une-vague-de-cyberattaques-d-une-ampleur-et-d-une-intensite-sans-precedent.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/3e865fa10f37e771984b2422dcbbceb9442aedc2b4b66e2500f5f99e77429aff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2F9671e877ae7237776e758281a6723c53.jpg",
+            "credit": "Yahoo Actualités",
+            "alt": "Illustration de l'article de Yahoo Actualités"
+          }
         },
         {
           "id": "2027-01-01-tempete-eric",
@@ -345,7 +360,12 @@
               "t": "ICI – Tempête Éric : la SNCF interrompt la circulation des trains le 1er janvier en Normandie",
               "u": "https://www.ici.fr/normandie/tempete-eric-la-sncf-interrompt-la-circulation-des-trains-le-1er-janvier-en-normandie-6333979"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTNiZjYyOTNhZjM0YjNjNjdiN2QxY2RjMjllMTYyNTk?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=481bb3786226eb7647216aebf999588de7b8c41b07ff199dd2133b4918e48652",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2027-01-01-ukraine-treve-violations",
@@ -424,7 +444,12 @@
               "t": "La Libre (Belga/AFP) – La Russie et l’Ukraine échangent 350 prisonniers de guerre de chaque camp",
               "u": "https://www.lalibre.be/dernieres-depeches/2026/12/30/la-russie-et-lukraine-echangent-350-prisonniers-de-guerre-de-chaque-camp-VNYBT7AZ55AXNKBYGV2TY2VBRE/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxYjRhYjUzNjUyNTA5MGVmOTBjMGY4ODUwMWRmY2VmNDE?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=254815d2cf08750b7ea0df9287cd8376e8a95cb171a0868bb38e927c8a291a4a",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         }
       ],
       "breves": [
