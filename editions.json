@@ -1,6 +1,501 @@
 {
-  "updated": "2026-12-31T06:27:00+01:00",
+  "updated": "2027-01-01T06:26:00+01:00",
   "editions": [
+    {
+      "date": "2027-01-01",
+      "label": "Vendredi 1er janvier 2027",
+      "maj": "Mise à jour à 6 h 26",
+      "intro": "Emmanuel Macron a prononcé ses derniers vœux en reconnaissant n’avoir « pas tout réussi », une autocritique que les oppositions jugent insuffisante, pendant que les candidats lançaient leur propre campagne de vœux à cent jours du premier tour. Le parquet de Paris attribue à un seul pirate la vague de cyberattaques contre les services publics, et Sébastien Lecornu réunit une cellule de crise lundi. La tempête Éric place 63 départements en vigilance orange pour ce jour de l’An. À l’international, la trêve du Nouvel An tient en Ukraine malgré des accusations de violations.",
+      "stories": [
+        {
+          "id": "2027-01-01-derniers-voeux-macron-reactions",
+          "rubrique": "Institutions",
+          "titre": "Derniers vœux d’Emmanuel Macron : « Nous n’avons pas tout réussi », les oppositions dénoncent un bilan en trompe-l’œil",
+          "chapo": "Dans une allocution d’onze minutes, le chef de l’État a défendu dix ans de pouvoir tout en reconnaissant des échecs, et appelé les Français à voter en 2027.",
+          "faits": [
+            "Emmanuel Macron a prononcé jeudi 31 décembre à 20 heures ses derniers vœux de président, une allocution d’environ onze minutes enregistrée dans son bureau de l’Élysée, selon l’AFP. Son mandat s’achève le 13 mai.",
+            "« Nous n’avons pas tout réussi. J’en prends ma part », a-t-il déclaré, en citant notamment l’échec à convaincre de travailler plus longtemps et le redressement des comptes publics. « Le temps passera, l’histoire jugera », a-t-il ajouté.",
+            "Il a mis en avant plus de 2,5 millions d’emplois créés, plus de 6 millions de contrats d’apprentissage et une réindustrialisation qu’il juge fragile, appelé à poursuivre le soutien à l’Ukraine et confirmé l’interdiction des réseaux sociaux aux moins de 15 ans, visée au 1er avril.",
+            "Il a présenté le vote d’avril comme un « acte de résistance », sans citer de candidat, et s’est dit « garant » du scrutin face aux ingérences. Il n’exclut pas un retour en 2032, la Constitution n’interdisant que deux mandats consécutifs."
+          ],
+          "enjeu": "À cent jours du premier tour, le président sortant tente de fixer le récit de ses deux quinquennats avant que la campagne ne s’en empare. Son camp, divisé entre plusieurs candidatures, doit assumer ce bilan sans en porter seul le poids.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement les vœux présidentiels comme un exercice de communication et dresse un bilan sévère de dix ans de réformes favorables, selon lui, au patronat.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Fabien Roussel (PCF), candidat à la présidentielle, a répondu sur X : « Trop vu. Trop entendu. Trop menti. Trop pour la finance. Trop de mea-culpa. Trop comédien ».",
+              "src": "AFP, 1er janvier 2027"
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant reproche habituellement au président d’avoir tourné le dos à l’équilibre promis en 2017, sur la justice fiscale comme sur les retraites, tout en partageant son engagement européen.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant juge habituellement le bilan climatique des deux quinquennats insuffisant et dénonce des reculs sur l’agriculture, la rénovation des logements et les transports.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Le Premier ministre Sébastien Lecornu (Renaissance) a défendu le chef de l’État depuis la Guyane : « On sait ce qu’on perd et on ne sait pas ce qu’on gagne », jugeant possible que le pire quinquennat soit « le prochain ».",
+              "src": "AFP, 1er janvier 2027"
+            },
+            "modem": {
+              "type": "declare",
+              "texte": "Marc Fesneau (MoDem), président du groupe Les Démocrates à l’Assemblée, a remercié le président sur X : « Mais nous avons été avec vous, Monsieur le Président ».",
+              "src": "BFMTV, 31 décembre 2026"
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) avait jugé que le second quinquennat serait « le plus raté de la Ve République », reprochant au pouvoir d’avoir laissé filer les dépenses après le Covid.",
+              "src": "LCP, 3 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "François-Xavier Bellamy (LR), vice-président du parti, a réagi sur X : « Vivement la fin du déni de réalité au sommet du pouvoir ».",
+              "src": "BFMTV, 31 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Éric Ciotti (UDR), allié du RN, a estimé dans une vidéo sur X que la France avait besoin de trouver « un chef, une cheffe ».",
+              "src": "BFMTV, 31 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dresse habituellement un bilan très négatif des deux quinquennats, en particulier sur l’immigration, l’insécurité et la souveraineté face à l’Union européenne.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Yahoo Actualités (AFP) – Macron concède n’avoir pas « tout réussi » mais proclame sa « fidélité » à la France",
+              "u": "https://fr.news.yahoo.com/entre-bilan-d%C3%A9fis-%C3%A0-venir-011835967.html"
+            },
+            {
+              "t": "RTN (ATS/AFP) – Emmanuel Macron concède n’avoir pas « tout réussi »",
+              "u": "https://www.rtn.ch/rtn/Actualite/Monde/20270101-Emmanuel-Macron-concede-n-avoir-pas-tout-reussi.html"
+            },
+            {
+              "t": "Blue News – Macron a prononcé ses derniers vœux de Nouvel An : ce qu’il faut retenir",
+              "u": "https://www.bluewin.ch/fr/infos/monde/macron-a-prononce-ses-derniers-voeux-de-nouvel-an-ce-qu-il-faut-retenir-li.3736068"
+            },
+            {
+              "t": "Shango Media (BFMTV) – Jean-Luc Mélenchon « en avait marre avant même » le début des vœux d’Emmanuel Macron",
+              "u": "https://www.shango.media/bfm-tv-jean-luc-melenchon-en-avait-marre-avant-meme-le-debut-des-voeux-demmanuel-macron-12197715"
+            },
+            {
+              "t": "LCP – « Le plus raté de la Ve République » : le jugement sévère d’Édouard Philippe sur le second quinquennat d’Emmanuel Macron",
+              "u": "https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-voeux-candidats-presidentielle",
+          "rubrique": "Présidentielle 2027",
+          "titre": "À cent jours du premier tour, les candidats présentent leurs vœux en lançant la dernière ligne droite",
+          "chapo": "Marine Le Pen, Jordan Bardella, Édouard Philippe, Jean-Luc Mélenchon ou François Hollande ont profité du passage à 2027 pour poser les termes de la campagne.",
+          "faits": [
+            "Dans une vidéo diffusée jeudi soir sur ses réseaux sociaux, Marine Le Pen (RN) estime que « le moment des choix arrive » et souhaite que 2027 soit « cette année de renouveau », en donnant rendez-vous aux électeurs les 11 et 25 avril, selon Europe 1 et l’AFP.",
+            "Jordan Bardella, président du RN, juge que le scrutin sera « l’un des plus importants de toute notre histoire » et que « le plus grand péril » serait de « continuer comme avant ». Il fixe comme priorité de « rétablir l’ordre et la sécurité », rapporte Sud Radio.",
+            "Édouard Philippe (Horizons) résume son projet par « l’ordre et le progrès ». Jean-Luc Mélenchon (LFI) a lancé : « Dans trois mois on change d’histoire ». François Hollande, qui ne s’est pas déclaré, dit vouloir « préparer un meilleur futur » à « la place qui sera la mienne ».",
+            "Le premier tour de la présidentielle est fixé au 11 avril et le second au 25 avril. Les parrainages doivent parvenir au Conseil constitutionnel avant le 5 mars à 18 heures."
+          ],
+          "enjeu": "Les vœux servent de premier test des slogans de campagne, entre promesse de rupture et appel à la stabilité. Les candidats qui ne se sont pas encore déclarés doivent clarifier leur position avant la course aux parrainages.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement l’élection comme un moment de dénonciation du système et appelle à prolonger le combat dans les luttes sociales plutôt que dans les urnes seules.",
+              "src": ""
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI), candidat, a lancé : « Vous en avez marre d’en avoir marre ? Alors il faut tout changer. C’est le bon moment. Dans trois mois on change d’histoire ».",
+              "src": "AFP, 1er janvier 2027"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "François Hollande (PS), non déclaré, évoque une année 2027 de crises, de « récession » et d’« inflation », et dit vouloir « préparer un meilleur futur » à « la place qui sera la mienne ».",
+              "src": "Sud Radio, 31 décembre 2026"
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant inscrit habituellement la présidentielle sous le signe de l’urgence climatique et de la justice sociale, et plaide pour un rassemblement de la gauche et des écologistes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la continuité du cap réformateur et européen, et présente le scrutin comme un choix entre stabilité et aventure.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour le dépassement des clivages, l’apaisement du débat public et le redressement des finances publiques dans la durée.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons), maire du Havre et candidat, résume son programme par une formule : « l’ordre et le progrès ».",
+              "src": "Sud Radio, 31 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "David Lisnard (Nouvelle Énergie), candidat de droite et maire de Cannes, a souhaité sur Instagram que les Français retrouvent la prospérité après les élections du printemps.",
+              "src": "BFMTV, 31 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) affirme que « le moment des choix arrive » pour « sortir du déni coupable et de l’inertie exaspérante », et appelle à rendre à la France « sa puissance, sa grandeur et son rayonnement ».",
+              "src": "Europe 1, 31 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement la présidentielle comme celle de la dernière chance pour la France, centrée sur l’immigration, l’identité et la sécurité.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Europe 1 – « Le moment des choix arrive » : Marine Le Pen forme des vœux « d’espérance » à 100 jours de la présidentielle",
+              "u": "https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850"
+            },
+            {
+              "t": "Sud Radio – « Hâte de 2027 » avec Mélenchon ? Hollande dans la place ? Les vœux des candidats en vue de la présidentielle",
+              "u": "https://www.sudradio.fr/sud-radio/hate-de-2027-avec-melenchon-hollande-dans-la-place-les-voeux-des-candidats-en-vue-de-la-presidentielle"
+            },
+            {
+              "t": "Yahoo Actualités (AFP) – Macron concède n’avoir pas « tout réussi » mais proclame sa « fidélité » à la France",
+              "u": "https://fr.news.yahoo.com/entre-bilan-d%C3%A9fis-%C3%A0-venir-011835967.html"
+            },
+            {
+              "t": "Shango Media (BFMTV) – Jean-Luc Mélenchon « en avait marre avant même » le début des vœux d’Emmanuel Macron",
+              "u": "https://www.shango.media/bfm-tv-jean-luc-melenchon-en-avait-marre-avant-meme-le-debut-des-voeux-demmanuel-macron-12197715"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-cyberattaques-services-publics",
+          "rubrique": "Sécurité",
+          "titre": "Vague de cyberattaques : le parquet soupçonne un seul pirate, Lecornu réunit une cellule de crise lundi",
+          "chapo": "Après l’Assemblée nationale et le cadastre, Parcoursup et le site des titres sécurisés ont été touchés. Le site des impôts est fermé par précaution jusqu’au 4 janvier.",
+          "faits": [
+            "Le parquet de Paris a indiqué jeudi 31 décembre que les enquêteurs avaient « confirmé » qu’un « même acteur malveillant » était derrière les attaques visant Parcoursup, l’Assemblée nationale, l’Agence nationale des titres sécurisés (ANTS) et le cadastre. Un pirate se présentant comme « 0xRuby » les a revendiquées.",
+            "Le site de l’Assemblée a été défiguré dans la nuit du 29 au 30 décembre. Sur Parcoursup, le pirate a publié une base du site d’information, sans dossiers de candidats selon le ministère et le média Next ; la plateforme de candidature ouvre le 18 janvier. Le site France Titres a été suspendu après un vol de données.",
+            "Les services en ligne d’impots.gouv sont suspendus à titre préventif jusqu’au lundi 4 janvier. Le 30 décembre, Sébastien Lecornu a évoqué une vague d’attaques « d’une ampleur et d’une intensité sans précédent ».",
+            "Le Premier ministre présidera lundi en fin de matinée une cellule interministérielle de crise et a demandé à l’Anssi de réévaluer « dans les meilleurs délais » la sécurité du vote électronique avant la présidentielle, selon l’AFP."
+          ],
+          "enjeu": "La série d’intrusions interroge la protection des données des Français et la capacité de l’État à garder ses services en ligne ouverts. À trois mois d’un scrutin, la question de la sécurité du vote par internet devient politique.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant attribue habituellement la fragilité des services publics numériques au manque de moyens et au recours massif à des prestataires privés.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une souveraineté numérique publique, des logiciels libres et des moyens accrus pour l’Anssi plutôt que la sous-traitance aux géants américains.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des comptes au gouvernement sur la protection des données personnelles et un plan d’investissement dans la cybersécurité des services publics.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour la sobriété numérique, la maîtrise publique des infrastructures et une protection renforcée des libertés et des données.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Yaël Braun-Pivet (Renaissance), présidente de l’Assemblée nationale, a indiqué que des mesures de précaution avaient été prises, que les services travaillaient avec l’Anssi et qu’une plainte serait déposée.",
+              "src": "X, 30 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une approche européenne de la cybersécurité et la coopération entre l’État, les collectivités et les entreprises.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la modernisation de l’État et une réponse régalienne ferme face aux menaces numériques, y compris étrangères.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement davantage de fermeté pénale contre les cybercriminels et reproche au gouvernement un retard dans la protection des infrastructures.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’impréparation de l’État et la dépendance aux entreprises étrangères, et plaide pour une souveraineté numérique nationale.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement la défaillance de l’État dans ses missions régaliennes et présente ces attaques comme le signe d’un déclassement du pays.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Yahoo Actualités – Parcoursup visé par une cyberattaque, le pirate du site de l’Assemblée nationale revendique un vol de données",
+              "u": "https://fr.news.yahoo.com/sport/parcoursup-vis%C3%A9-cyberattaque-pirate-site-150658865.html"
+            },
+            {
+              "t": "Next – Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
+              "u": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+            },
+            {
+              "t": "McInformactions (RFI) – France : un « même acteur malveillant » soupçonné derrière les cyberattaques contre les sites des services publics",
+              "u": "https://www.mcinformactions.net/spip.php?article234962=&lang=fr"
+            },
+            {
+              "t": "Boursorama (AFP) – Lecornu réveillonne en Guyane avant de préparer les premiers mois de 2027",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/lecornu-reveillonne-en-guyane-avant-de-preparer-les-premiers-mois-de-2027-425e145d3a22b2c68e443661191ffa01"
+            },
+            {
+              "t": "Jean-Marc Morandini – Lecornu : « la France fait face à une vague de cyberattaques d’une ampleur et d’une intensité sans précédent »",
+              "u": "https://www.jeanmarcmorandini.com/article-661298-en-direct-le-premier-ministre-sebastien-lecornu-indique-que-la-france-fait-face-a-une-vague-de-cyberattaques-d-une-ampleur-et-d-une-intensite-sans-precedent.html"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-tempete-eric",
+          "rubrique": "Société",
+          "titre": "Tempête Éric : 63 départements en vigilance orange, trains arrêtés en Bretagne et en Normandie",
+          "chapo": "La dépression traverse le pays ce vendredi 1er janvier avec des rafales jusqu’à 130 km/h sur les côtes de la Manche, de fortes pluies et de la neige en montagne.",
+          "faits": [
+            "Météo-France a placé 63 départements en vigilance orange pour vendredi 1er janvier, selon son bulletin de jeudi 16 heures : 52 pour le vent, 6 pour les pluies et inondations et 5 pour la neige et le verglas.",
+            "Les rafales sont attendues à 100 à 120 km/h sur les côtes, localement 130 km/h entre la Bretagne et le Cotentin, et à 90 à 110 km/h dans les terres au nord d’une ligne Bordeaux-Lyon. Des cumuls de pluie de 40 à 60 mm sont possibles localement et la neige sera abondante sur les massifs de l’Est.",
+            "SNCF Réseau a suspendu toute circulation ferroviaire en Bretagne pour la journée, sans solution de substitution, avec une reprise espérée samedi matin. Les trains sont aussi arrêtés en Normandie et très perturbés en Pays de la Loire. Les liaisons vers Sein, Molène et Ouessant sont annulées.",
+            "Météo-France prévoit un temps encore très perturbé samedi 2 et dimanche 3 janvier."
+          ],
+          "enjeu": "Le premier jour de l’année coïncide avec de nombreux retours de réveillon : la tempête teste les dispositifs de prévention et la résilience des réseaux électriques et ferroviaires. Elle relance aussi le débat sur l’adaptation au changement climatique et l’indemnisation des sinistrés.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant relie habituellement les intempéries aux choix du capitalisme fossile et dénonce le sous-investissement dans les services publics de transport et d’énergie.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une planification écologique et des services publics renforcés, du rail à l’énergie, pour protéger la population face aux catastrophes.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la solidarité nationale envers les sinistrés, le rôle des collectivités et une reconnaissance rapide de l’état de catastrophe naturelle.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans la multiplication des tempêtes un effet du dérèglement climatique et réclame un plan d’adaptation ambitieux des territoires.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant la mobilisation de l’État et des secours, et l’adaptation progressive du pays au changement climatique.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une prévention des risques menée avec les élus locaux et un soutien aux territoires ruraux et littoraux exposés.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur l’efficacité de l’action publique en situation de crise et la coordination entre l’État, les maires et les opérateurs.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement les élus locaux et les agriculteurs touchés, et réclame une indemnisation rapide des dégâts par l’État et les assureurs.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une indemnisation rapide des sinistrés et critique le délabrement des réseaux, en particulier dans les territoires ruraux.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l’accent sur l’entretien des infrastructures nationales et se montre critique envers les politiques climatiques jugées punitives.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – « Pas de solution de substitution » : aucune circulation des trains en Bretagne le 1er janvier 2027",
+              "u": "https://ouest-france.fr/meteo/tempete/pas-de-solution-de-substitution-avec-le-passage-de-la-tempete-eric-la-plupart-des-trains-supprimes-en-bretagne-le-1er-janvier-2027-49f0e5fe-0470-11f2-9efb-48a3d252f214"
+            },
+            {
+              "t": "Orange Actu (6Medias) – Une « bombe météorologique » : 63 départements placés en vigilance orange à l’approche de la tempête Éric",
+              "u": "https://actu.orange.fr/france/une-bombe-meteorologique-63-departements-places-en-vigilance-orange-a-l-approche-de-la-tempete-eric-6medias-CNT000002ujZQH.html"
+            },
+            {
+              "t": "Météo-France – Météo du Nouvel An : la tempête Éric traverse le pays",
+              "u": "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays"
+            },
+            {
+              "t": "ICI – Tempête Éric : la SNCF interrompt la circulation des trains le 1er janvier en Normandie",
+              "u": "https://www.ici.fr/normandie/tempete-eric-la-sncf-interrompt-la-circulation-des-trains-le-1er-janvier-en-normandie-6333979"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-ukraine-treve-violations",
+          "rubrique": "International",
+          "titre": "Ukraine : la trêve du Nouvel An tient, mais Kiev et Moscou s’accusent de milliers de violations",
+          "chapo": "Le cessez-le-feu de 48 heures doit s’achever ce vendredi soir. Un enfant a été tué à Kharkiv et 350 prisonniers ont été échangés de chaque côté.",
+          "faits": [
+            "La deuxième trêve des fêtes, entrée en vigueur mercredi 30 décembre au soir, doit durer jusqu’à vendredi soir. L’état-major ukrainien recense 3 142 attaques de drones, 750 bombardements d’artillerie et 48 assauts russes, avec trois civils tués et onze blessés, mais ni missile ni bombe aérienne.",
+            "Le ministère russe de la Défense reconnaît une baisse des tirs et accuse Kiev de 420 violations. À Kharkiv, deux frappes de drones ont tué un enfant dans une voiture, selon le maire Igor Terekhov. Les autorités russes font état de 23 morts à Lgov, dans la région de Koursk, après des frappes ukrainiennes mercredi, avant la trêve.",
+            "La Russie et l’Ukraine ont échangé jeudi 350 prisonniers de guerre chacune. Kiev annonce un nouvel échange d’environ 500 prisonniers par camp vers le 7 janvier, et une troisième trêve est prévue du 6 au 8 janvier pour le Noël orthodoxe.",
+            "Dans ses vœux, Volodymyr Zelensky a comparé l’Ukraine à une « lionne blessée » qui « se bat ». Il a par ailleurs révoqué Valeri Zaloujny, rival politique potentiel, de son poste d’ambassadeur au Royaume-Uni, selon l’AFP."
+          ],
+          "enjeu": "Ces trêves successives, négociées sous médiation américaine, servent de test avant d’éventuelles discussions plus larges. Pour Paris, qui plaide pour un armistice sans abandon de Kiev, leur tenue conditionne la suite du soutien européen.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement à la guerre et aux livraisons d’armes, dénonce l’impérialisme russe comme celui de l’Otan et appelle à la solidarité entre travailleurs des deux pays.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un cessez-le-feu durable et une conférence de paix sous l’égide de l’ONU, tout en condamnant l’invasion russe.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien ferme à l’Ukraine, militaire et financier, et se méfie d’un accord qui récompenserait l’agression russe.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine et des sanctions renforcées contre Moscou, en insistant sur la sortie de la dépendance aux énergies fossiles russes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la ligne présidentielle : soutien durable à Kiev, garanties de sécurité européennes et paix juste sans capitulation ukrainienne.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine dans un cadre européen et plaide pour une défense commune renforcée de l’Union.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’effort militaire en faveur de l’Ukraine et appelle à réarmer la France et l’Europe face à la menace russe.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine tout en insistant sur les intérêts nationaux français et la souveraineté de la décision en matière de défense.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement l’invasion tout en s’opposant à une escalade, à l’envoi de troupes et à l’entrée de l’Ukraine dans l’UE et l’Otan.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une sortie rapide du conflit par la négociation et critique l’engagement financier de la France en faveur de Kiev.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Guerre en Ukraine : accusations de violations du cessez-le-feu, un enfant tué à Kharkiv… Le point sur la nuit",
+              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-accusations-de-violations-du-cessez-le-feu-un-enfant-tue-a-kharkiv-le-point-sur-la-nuit-02153cc6-04d9-11f2-9efb-48a3d252f214"
+            },
+            {
+              "t": "Boursorama (AFP) – Fragile trêve de Nouvel An entre l’Ukraine et la Russie",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/fragile-treve-de-nouvel-an-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde"
+            },
+            {
+              "t": "La Libre (Belga/AFP) – La Russie et l’Ukraine échangent 350 prisonniers de guerre de chaque camp",
+              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/30/la-russie-et-lukraine-echangent-350-prisonniers-de-guerre-de-chaque-camp-VNYBT7AZ55AXNKBYGV2TY2VBRE/"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Les budgets 2027 publiés au Journal officiel",
+          "texte": "Les lois de finances et de financement de la Sécurité sociale pour 2027 ont été publiées jeudi 31 décembre au Journal officiel, au lendemain de leur validation quasi totale par le Conseil constitutionnel. La France dispose ainsi d’un budget au 1er janvier, une première depuis 2024, avec un déficit public visé à 5 % du PIB.",
+          "src": {
+            "t": "Ouest-France – Loi de finances 2027 publiée au Journal officiel : la France aura un budget au 1er janvier",
+            "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/loi-de-finances-2027-publiee-au-journal-officiel-la-france-aura-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-deux-ans-99f94a7a-04e1-11f2-9efb-48a3d252f214"
+          }
+        },
+        {
+          "titre": "Explosion lors d’un feu de joie à Montataire",
+          "texte": "Une explosion s’est produite vers 23 h 55 jeudi lors de l’allumage d’un feu de joie du Nouvel An à Montataire (Oise), près de Creil. La préfecture fait état d’une vingtaine de blessés, dont six en urgence absolue évacués vers Lille et Paris, sans pronostic vital engagé. L’origine de l’explosion reste inconnue.",
+          "src": {
+            "t": "Ouest-France – Au moins 20 blessés, dont six graves, dans l’Oise après l’allumage d’un feu de joie à Montataire",
+            "u": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214"
+          }
+        },
+        {
+          "titre": "Sabrina Roubache quitte le gouvernement",
+          "texte": "La ministre déléguée chargée de l’Enseignement professionnel et de l’Apprentissage, proche d’Emmanuel Macron, a démissionné jeudi 31 décembre pour revenir à « la vie civile » et à son métier de cheffe d’entreprise. Son remplacement n’a pas été annoncé ; un remaniement est évoqué pour fin février.",
+          "src": {
+            "t": "Blick – La ministre française Sabrina Roubache démissionne",
+            "u": "https://www.blick.ch/fr/monde/france/paris-la-ministre-francaise-sabrina-roubache-demissionne/05nrglj"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Ven. 1er janv.",
+          "t": "Tempête Éric, 63 départements en vigilance orange ; revalorisation de 1,8 % des retraites de base, hausse du timbre et du prix repère du gaz ; fin de la trêve en Ukraine dans la soirée"
+        },
+        {
+          "d": "Lun. 4 janv.",
+          "t": "Cellule interministérielle de crise sur les cyberattaques présidée par Sébastien Lecornu ; réouverture prévue des services en ligne d’impots.gouv"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; troisième trêve en Ukraine, jusqu’au 8 janvier"
+        },
+        {
+          "d": "Jeu. 7 janv.",
+          "t": "Proposition de loi constitutionnelle sur la règle d’or budgétaire à l’Assemblée nationale ; échange d’environ 500 prisonniers par camp annoncé entre la Russie et l’Ukraine"
+        },
+        {
+          "d": "Lun. 11 janv.",
+          "t": "Décision du tribunal des affaires économiques de Paris sur la liquidation du BHV"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Début de l’envoi du chèque énergie ; meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Ven. 15 janv.",
+          "t": "Date limite fixée par Emmanuel Macron pour trancher sur la réforme de l’autonomie de la Corse"
+        },
+        {
+          "d": "Lun. 18 janv.",
+          "t": "Début de l’examen au Parlement du projet de loi interdisant les réseaux sociaux aux moins de 15 ans ; ouverture de la plateforme Parcoursup"
+        },
+        {
+          "d": "Ven. 5 mars",
+          "t": "Date limite de réception des parrainages par le Conseil constitutionnel, à 18 h"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "label": "Jeudi 31 décembre 2026",
@@ -3064,422 +3559,6 @@
         {
           "d": "Fin janv.",
           "t": "Décision attendue de François Hollande sur 2027 ; publication du décret de convocation des électeurs et ouverture de la collecte des parrainages"
-        },
-        {
-          "d": "Dim. 11 avr.",
-          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "label": "Vendredi 25 décembre 2026",
-      "maj": "Mise à jour à 6 h 27",
-      "intro": "Journée de Noël calme sur le front politique, mais la campagne ne prend pas de vacances. Le RN propose de priver de subventions les associations qui donnent une consigne de vote, pendant que les candidats rivalisent de jeux et d’applications pour s’inviter aux repas de famille. La grippe met les urgences sous pression, avec un pic attendu pendant les fêtes. À l’international, la trêve de Noël tient globalement en Ukraine et les Européens réclament un cessez-le-feu jusqu’au 8 janvier.",
-      "stories": [
-        {
-          "id": "2026-12-25-rn-subventions-associations",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Le RN veut priver de subventions les associations qui donnent une consigne de vote",
-          "chapo": "Sur France 2, le porte-parole de la campagne de Marine Le Pen propose de couper les aides publiques aux associations qui appellent à voter pour ou contre le Rassemblement national. Il demande aussi à l’État de rembourser les frais causés aux candidats par le changement de calendrier.",
-          "faits": [
-            "Jeudi 24 décembre, sur France 2, Andréa Kotarac, porte-parole de la campagne de Marine Le Pen, a estimé qu’une association appelant à voter pour ou contre le RN devrait perdre ses subventions publiques, tout en restant libre de poursuivre son activité.",
-            "Il a assuré que le financement de la lutte contre la pauvreté et de l’aide au logement serait maintenu. Selon Politique Matin, il n’a précisé ni qui jugerait ces appels, ni pour combien de temps une association serait privée d’aides.",
-            "La proposition prolonge celle de Marine Le Pen, qui avait déclaré le 16 novembre sur LCI : « Nous voulons arrêter de subventionner les associations politisées », en qualifiant la Ligue des droits de l’homme de « ramassis de gauchistes » et en excluant de toucher aux Restos du cœur.",
-            "Le même jour, Andréa Kotarac a demandé que l’État prenne en charge les frais supplémentaires des candidats liés à l’avancée de la présidentielle aux 11 et 25 avril (salles réservées, acomptes versés), sans avancer de montant."
-          ],
-          "enjeu": "La question du financement public des associations engagées dans le débat électoral s’installe dans la campagne, alors que de nombreux acteurs associatifs s’inquiètent des intentions du RN. Reste à savoir comment une telle règle serait définie et contrôlée, et si elle résisterait au principe de liberté d’association.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la liberté d’expression et d’action des associations et des collectifs militants, et considère que leur financement ne doit pas dépendre de leurs prises de position politiques.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) s’était opposé en novembre au projet de Marine Le Pen de ne plus subventionner les associations qu’elle qualifie de « politisées ».",
-              "src": "Ouest-France, 17 novembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) avait répliqué à Marine Le Pen en lui demandant « Quelles associations ? », pour qu’elle précise lesquelles seraient visées par la suppression des subventions.",
-              "src": "Ouest-France, 17 novembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement le soutien public aux associations environnementales et de défense des droits, qu’il présente comme des contre-pouvoirs indispensables à la vie démocratique.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) avait lui aussi interpellé Marine Le Pen : « Quelles associations ? », en lui demandant de nommer les structures dont elle entend couper les financements.",
-              "src": "Ouest-France, 17 novembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant se montre habituellement attaché à la liberté associative et au rôle des corps intermédiaires, tout en défendant une évaluation de l’usage des fonds publics.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour un contrôle de l’efficacité de la dépense publique, y compris des subventions, sans remettre en cause la liberté d’association.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement un contrôle plus strict des subventions versées aux associations, notamment au regard du respect des principes républicains, tout en défendant la liberté associative.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Andréa Kotarac, porte-parole de la campagne de Marine Le Pen (RN), juge qu’une association appelant à voter pour ou contre le RN doit perdre ses subventions, et veut que l’État paie les frais causés par le nouveau calendrier.",
-              "src": "France 2, 24 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant demande habituellement la suppression des subventions aux associations qu’il juge militantes, en particulier dans le domaine de l’immigration, et une réduction générale de ces financements.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Marine Le Pen veut couper les subventions des associations « politisées » : le projet polémique du RN jugé « dangereux »",
-              "u": "https://www.ouest-france.fr/politique/marine-le-pen/marine-le-pen-veut-couper-les-subventions-des-associations-politisees-le-projet-polemique-du-rn-juge-dangereux-81a66486-e25d-11f1-a3b1-0c6de532ce7d"
-            },
-            {
-              "t": "Entrevue – Présidentielle avancée : Andréa Kotarac veut que l’État paie les frais supplémentaires des candidats",
-              "u": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-avancee-andrea-kotarac-veut-que-letat-paie-les-frais/"
-            },
-            {
-              "t": "Politique Matin – Andréa Kotarac sur France 2 veut conditionner les subventions",
-              "u": "https://www.politiquematin.fr/andrea-kotarac-france-2-subventions-associations-vote-rn-24-decembre-2026"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjExNzcwYzZlODhkNzk0YmU1MGMyMzRkY2JkMGQ2MGNkZjg?width=1260&height=708&focuspoint=50%2C54&cropresize=1&client_id=bpeditorial&sign=63008d1b8bc581717c0ba61465d70bd2c3a07b80b97be55a1bcd85c3b6da2463",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        },
-        {
-          "id": "2026-12-25-candidats-repas-de-noel",
-          "rubrique": "Présidentielle 2027",
-          "titre": "Cahier de jeux, chatbot, banquet : les candidats s’invitent aux repas de Noël",
-          "chapo": "À moins de quatre mois du premier tour, les équipes de campagne transforment les fêtes en terrain de conquête. Jeux de cartes, applications et intelligence artificielle doivent aider les militants à défendre leur candidat à table.",
-          "faits": [
-            "L’équipe de Raphaël Glucksmann diffuse un « cahier de Noël » de 24 pages (mots croisés, bingo des repas de famille, quiz, horoscope militant), chaque jeu étant accompagné de propositions du candidat sur l’école, l’Europe, les salaires ou l’écologie.",
-            "La France insoumise propose en PDF gratuit un jeu des sept familles, « Convainquez vos parents ! », avec 42 cartes d’arguments et de données. Gabriel Attal lance un chatbot baptisé « Joël » et un jeu sur téléphone, « Le Noël du futur », où le joueur prend dix décisions sur quatre Noëls, de 2026 à 2029.",
-            "L’équipe d’Édouard Philippe a conçu l’application « À table ! », dans laquelle l’utilisateur défend le programme d’Horizons face à des profils caricaturaux comme « le tonton sceptique ».",
-            "Le RN a misé sur un banquet de Noël à Colmar, le 18 décembre, avec quelque 2 000 participants selon l’AFP. Une centaine de personnes ont manifesté à l’appel du collectif « Colmar Résistance »."
-          ],
-          "enjeu": "Avec un premier tour avancé au 11 avril, la campagne officielle sera courte et les fêtes offrent un rare moment de discussions politiques en famille. Ces outils visent surtout à mobiliser les militants et à toucher des électeurs encore indécis.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant privilégie habituellement le militantisme de terrain, dans les entreprises et les quartiers, et se montre critique envers les campagnes centrées sur la communication et les outils numériques.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Mathilde Panot (LFI) avait appelé début décembre les jeunes à « convaincre leurs parents et leurs grands-parents », avant de préciser qu’il ne s’agissait pas de boycotter les repas de famille.",
-              "src": "Euronews, 22 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) avait lancé lors de son meeting du 6 décembre : « Pendant les fêtes de Noël, surtout n’annulez pas vos dîners de famille. Ne les pourrissez pas non plus. »",
-              "src": "Euronews, 22 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la mobilisation citoyenne et les campagnes de proximité, en insistant sur les thèmes du climat et de la justice sociale dans le débat public.",
-              "src": ""
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "L’équipe de Gabriel Attal (Renaissance) présente son chatbot en affirmant que « Joël a réponse à tout ce qui revient chaque année autour de la table ».",
-              "src": "Euronews, 22 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une campagne fondée sur le débat apaisé et le rassemblement au-delà des clivages, et valorise le dialogue plutôt que l’affrontement.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "L’équipe d’Édouard Philippe (Horizons) explique que son application « À table ! » doit permettre de « prendre un peu de recul et faciliter la discussion » pendant les fêtes.",
-              "src": "Euronews, 22 décembre 2026"
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant mise habituellement sur les réunions publiques et l’implantation locale de ses élus pour faire campagne, en mettant en avant l’ordre et le travail.",
-              "src": ""
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "À Colmar, Marine Le Pen (RN) a dénoncé des « fatwas imbéciles contre la fête et l’amitié » et jugé que « la joie est une chose trop sérieuse pour être confiée aux pisse-vinaigre de l’extrême gauche ».",
-              "src": "AFP (Bourse Direct), 18 décembre 2026"
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant les traditions de Noël comme marqueur d’identité nationale et s’appuie largement sur les réseaux sociaux pour mobiliser ses soutiens.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Euronews – Présidentielle française : comment les candidats tentent de s’inviter aux repas de famille",
-              "u": "https://fr.euronews.com/2026/12/22/presidentielle-francaise-comment-les-candidats-tentent-de-sinviter-aux-repas-de-famille"
-            },
-            {
-              "t": "France 24 – Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël",
-              "u": "https://www.france24.com/fr/france/20261224-pr%C3%A9sidentielle-candidats-sortent-grand-jeu-pour-convaincre-no%C3%ABl-7-familles-ia-lfi"
-            },
-            {
-              "t": "Bourse Direct (AFP) – À Colmar, Le Pen s’en prend à LFI et dénonce des « fatwas » contre les banquets",
-              "u": "https://www.boursedirect.fr/fr/actualites/categorie/politique/a-colmar-le-pen-s-en-prend-a-lfi-et-denonce-des-fatwas-contre-les-banquets-afp-ae5fd1d8ad22bb578ef9a4d9389056d091c3cbda"
-            }
-          ],
-          "image": {
-            "u": "https://images.euronews.com/articles/stories/10/04/49/06/1200x675_cmsv2_dac35a08-1b49-5288-9eb5-e9e70e98e964-10044906.jpg",
-            "credit": "Euronews",
-            "alt": "Présidentielle française : comment les candidats tentent de s'inviter aux repas de famille"
-          }
-        },
-        {
-          "id": "2026-12-25-grippe-urgences-noel",
-          "rubrique": "Santé",
-          "titre": "Grippe : les urgences sous pression, le pic attendu pendant les fêtes",
-          "chapo": "Les passages aux urgences pour grippe ont encore augmenté de 32 % la semaine dernière. Santé publique France et l’Institut Pasteur situent le pic le plus probable entre Noël et le Nouvel An.",
-          "faits": [
-            "Selon Santé publique France (bulletin du 23 décembre), les passages aux urgences pour grippe ou syndrome grippal ont augmenté de 32 % entre le 14 et le 20 décembre, soit 2 718 de plus que la semaine précédente, après une hausse de 64 % du 7 au 13 décembre.",
-            "Au 16 décembre, douze des treize régions de l’Hexagone étaient en phase épidémique, la Corse en pré-épidémie ; Mayotte est en épidémie depuis la mi-octobre. Le virus dominant est le A(H1N1).",
-            "Les projections de l’Institut Pasteur et de Santé publique France donnent 50 % de probabilité au pic national dans la semaine du 21 au 27 décembre, et 25 % dans la suivante. Au 30 novembre, 46,5 % des 65 ans et plus du régime général étaient vaccinés contre la grippe.",
-            "Les recours aux urgences pour Covid-19 n’augmentent plus, et la bronchiolite se stabilise. Santé publique France juge les niveaux globaux comparables ou inférieurs à ceux des trois saisons précédentes, mais des services signalent de fortes tensions, comme à Rodez, selon le syndicat AMUF."
-          ],
-          "enjeu": "La période des fêtes, avec moins de médecins de ville disponibles et des services en effectifs réduits, est la plus délicate pour l’hôpital. Le manque de lits d’aval, souligné par les urgentistes, relance le débat sur les moyens de l’hôpital public.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les fermetures de lits et le manque de personnel à l’hôpital public, qu’il attribue aux politiques d’économies, et réclame des embauches massives.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Marie Mesmeur (LFI) attribuait en janvier la saturation des urgences aux coupes budgétaires dans la santé et à la fermeture de 43 000 lits en dix ans, plutôt qu’à la seule grippe hivernale.",
-              "src": "Ouest-France, 21 janvier 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Le député Aurélien Rousseau (apparenté socialiste), ancien ministre de la Santé, jugeait mi-décembre la campagne de vaccination contre la grippe trop peu visible à la télévision et à la radio.",
-              "src": "Caducée, 17 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la prévention et la santé environnementale, et réclame davantage de moyens et de lits pour l’hôpital public face aux épidémies hivernales.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant met habituellement en avant la vaccination des publics fragiles, le recours au médecin traitant ou au 15 avant les urgences, et les moyens déjà engagés pour l’hôpital.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une meilleure organisation territoriale des soins et une coopération renforcée entre la médecine de ville et l’hôpital.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement une réorganisation du système de santé et une meilleure efficacité de la dépense, avec davantage d’autonomie pour les établissements.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la bureaucratie hospitalière et réclame de redéployer les moyens vers les soignants, tout en encourageant la vaccination des plus fragiles.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement la dégradation de l’hôpital et les déserts médicaux, et promet un plan d’urgence pour l’hôpital financé par d’autres économies.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la gestion du système de santé et met en avant la réduction de la bureaucratie et des dépenses qu’il juge non prioritaires.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio – Grippe, Covid, bronchiolite : les urgences au bord de la saturation avant les fêtes",
-              "u": "https://www.sudradio.fr/societe/grippe-covid-bronchiolite-les-urgences-au-bord-de-la-saturation-avant-les-fetes"
-            },
-            {
-              "t": "SantéMatin – Grippe : 2 718 passages aux urgences supplémentaires en une semaine, à la veille de Noël",
-              "u": "https://www.santematin.fr/grippe-urgences-hausse-semaine-51-noel-2026"
-            },
-            {
-              "t": "Caducée – Grippe, Covid et bronchiolite : la pression monte aux urgences avant Noël",
-              "u": "https://www.caducee.net/actualite-medicale/17030/grippe-covid-et-bronchiolite-la-pression-monte-aux-urgences-avant-noel.html"
-            },
-            {
-              "t": "La Revue du Praticien – Grippe : le pic la semaine de Noël",
-              "u": "https://www.larevuedupraticien.fr/article/grippe-le-pic-la-semaine-de-noel"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2024/04/AFP__20240220__HL_PBATARD_2297402__v1__HighRes__FranceHealthMinisterVisitingPsychiat.jpg",
-            "credit": "Sud Radio",
-            "alt": "Illustration de l'article de Sud Radio"
-          }
-        },
-        {
-          "id": "2026-12-25-ukraine-treve-noel",
-          "rubrique": "International",
-          "titre": "Ukraine : la trêve de Noël globalement respectée, les Européens réclament un cessez-le-feu jusqu’au 8 janvier",
-          "chapo": "Kiev et Moscou s’accusent de violations, mais le cessez-le-feu de 48 heures tient pour l’essentiel. Les dirigeants européens, dont Emmanuel Macron, y voient une « opportunité unique » d’aller vers une paix durable.",
-          "faits": [
-            "Entrée en vigueur mercredi 23 décembre à 22 heures (heure de Paris), la trêve doit s’achever ce vendredi à la même heure. Selon Kiev comme Moscou, elle tient globalement : la Défense russe accuse l’Ukraine de 346 violations, l’armée ukrainienne en recense une centaine côté russe.",
-            "Volodymyr Zelensky propose de la prolonger au moins jusqu’au Noël orthodoxe, le 7 janvier. Le Kremlin indique qu’une extension n’a pas été discutée ; deux autres trêves de 48 heures sont prévues, du 31 décembre au 2 janvier et du 6 au 8 janvier.",
-            "Jeudi, les présidents de la Commission et du Conseil européens et les dirigeants de la France, de l’Allemagne, du Royaume-Uni, de l’Italie et de la Pologne ont appelé à « un cessez-le-feu total et continu, sur terre, dans les airs et en mer » jusqu’au 8 janvier, et se sont dits prêts à participer à des négociations avec les États-Unis, l’Ukraine et la Russie.",
-            "La veille, des frappes russes sur Kiev avaient fait une dizaine de morts et touché le bâtiment du CICR. « Le cynisme de la Russie n’a aucune limite », avait réagi Emmanuel Macron. La Belgique a par ailleurs transféré jeudi à l’Ukraine la propriété de dix F-16."
-          ],
-          "enjeu": "Ces trêves successives servent de test à une désescalade plus durable, alors que les négociations sous égide américaine n’ont pas progressé. Les Européens veulent s’assurer d’une place à la table des discussions.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’invasion russe tout en s’opposant à l’envoi d’armes et au réarmement de l’Europe, qu’il juge profitables aux industriels de la défense.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) assure qu’il continuerait d’aider l’Ukraine face à la Russie ; l’accord LFI-écologistes condamne l’invasion et défend « l’intangibilité des frontières de l’Ukraine ».",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) plaide pour la saisie des avoirs russes gelés au profit de l’Ukraine et pour un « grand emprunt collectif européen de 500 milliards » afin de réarmer l’Europe.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Dans leur accord avec LFI, Les Écologistes affirment que « tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine » et que la paix devra être acceptée par le peuple ukrainien.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) défend la poursuite de l’aide, estimant que « soutenir l’Ukraine, c’est investir pour la France », et veut mobiliser les avoirs russes gelés.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’aide à l’Ukraine et une défense européenne plus intégrée, et appuie les initiatives diplomatiques menées par l’exécutif.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) juge que l’Ukraine a vocation à rejoindre l’OTAN, veut l’arrimer à l’Union européenne et estime que la France doit prendre toute sa part dans le soutien à Kiev.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) estime que les négociations ne s’ouvriront que lorsque Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner », et veut maintenir l’aide à son niveau actuel.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) veut mettre fin à l’aide à l’Ukraine, hors aide matérielle ou humanitaire ponctuelle (« Nous n’en avons plus les moyens »), et propose une conférence pour la paix à Paris.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Éric Zemmour (Reconquête) juge que « l’Ukraine, ce n’est pas la guerre de la France », tout en voulant maintenir les livraisons d’armes françaises, utiles selon lui à l’industrie nationale.",
-              "src": "LCP, 23 décembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Guerre en Ukraine : le cessez-le-feu de Noël plutôt respecté, Zelensky souhaite prolonger cette trêve",
-              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-plutot-respecte-zelensky-souhaite-prolonger-cette-treve-le-point-sur-la-nuit-2f3db12a-0005-11f2-83ca-55352d6cd7ec"
-            },
-            {
-              "t": "Boursorama (AFP) – Guerre en Ukraine : la trêve de Noël est une « occasion unique » d’aller vers « un cessez-le-feu total et continu »",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/guerre-en-ukraine-la-treve-de-noel-est-une-occasion-unique-d-aller-vers-un-cessez-le-feu-total-et-continu-plaident-les-grands-pays-europeens-1386583e7ff7d05a535508bdc673e99d"
-            },
-            {
-              "t": "Ouest-France – Guerre en Ukraine : début de la trêve de Noël, Macron dénonce « le cynisme » russe",
-              "u": "https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924"
-            },
-            {
-              "t": "LCP – La France doit-elle continuer à aider l’Ukraine ? Ce qu’en pensent les candidats à la présidentielle",
-              "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyN2E5YjY1ZDA1NDQ5ZGI4ZWJiMmNmYWUwMjNmN2NhNWI?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a5457b8cb9397c39203a47d3f9aa0135578213c90a3f8f1f2025ce04a413e093",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Hervé Marseille demande à David Lisnard de préciser ses alliés",
-          "texte": "Sur France Inter, le président de l’UDI a demandé au maire de Cannes avec quels alliés il gouvernerait et comment il obtiendrait une majorité à l’Assemblée. Il souhaite une, au plus deux candidatures entre Marine Le Pen et Jean-Luc Mélenchon, et dit qu’il se décidera fin janvier ou début février.",
-          "src": {
-            "t": "Politique Matin – Hervé Marseille sur France Inter demande des précisions à Lisnard",
-            "u": "https://www.politiquematin.fr/herve-marseille-france-inter-lisnard-majorite-24-decembre-2026"
-          }
-        },
-        {
-          "titre": "Grève à Noël sur la ligne Marseille-Nice",
-          "texte": "Un mouvement social chez Transdev, qui exploite depuis 2025 les TER ZOU! entre Marseille et Nice, perturbe le trafic les 24 et 25 décembre : 13 trains sur 31 supprimés jeudi selon SUD-Rail, qui dénonce des mois de négociations infructueuses sur les salaires et les conditions de travail.",
-          "src": {
-            "t": "franceinfo – Une grève chez Transdev perturbe les trains de la ligne Marseille-Nice les 24 et 25 décembre",
-            "u": "https://www.franceinfo.fr/economie/transports/sncf/greve-a-la-sncf/une-greve-a-la-sncf-perturbe-les-trains-de-la-ligne-marseille-nice-les-24-et-25-decembre_8342495.html"
-          }
-        },
-        {
-          "titre": "Liban : le Hezbollah suspend ses manifestations pour Noël",
-          "texte": "Le mouvement chiite a annoncé une pause dans sa mobilisation les 24 et 25 décembre, « par égard » pour ses concitoyens, et prévenu qu’elle reprendrait après la fête. La veille, des blocages de plus de six heures avaient paralysé de grands axes de Beyrouth, où le principal sapin du centre-ville a été incendié.",
-          "src": {
-            "t": "La Libre (Belga) – Liban : le Hezbollah annonce la suspension des manifestations pour Noël",
-            "u": "https://www.lalibre.be/dernieres-depeches/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel-RTQUQ5FUSZERNG27QCPFJRUX34/"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Ven. 25 déc.",
-          "t": "Ukraine : fin de la trêve de Noël à 22 h (heure de Paris)"
-        },
-        {
-          "d": "Dim. 27 déc.",
-          "t": "Élection présidentielle anticipée en Serbie"
-        },
-        {
-          "d": "Jeu. 31 déc.",
-          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban ; trêve du Nouvel An en Ukraine (jusqu’au 2 janvier)"
-        },
-        {
-          "d": "Mer. 6 janv.",
-          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
-        },
-        {
-          "d": "Mer. 13 janv.",
-          "t": "Retour du projet de loi logement au Sénat"
-        },
-        {
-          "d": "Jeu. 14 janv.",
-          "t": "Meeting d’Édouard Philippe à Arras"
-        },
-        {
-          "d": "Fin janv.",
-          "t": "Publication du décret de convocation des électeurs et ouverture de la collecte des parrainages"
-        },
-        {
-          "d": "Jeu. 4 mars",
-          "t": "Examen par la Cour de cassation du pourvoi de Marine Le Pen"
         },
         {
           "d": "Dim. 11 avr.",
