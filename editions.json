@@ -84,7 +84,12 @@
               "t": "Boursorama (AFP) – Tempête Éric : nuit en vigilance rouge dans les Landes et en Gironde, cinq blessés",
               "u": "https://www.boursorama.com/actualite-economique/actualites/tempete-eric-nuit-en-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-2ea575742f30ee956aebe5d8f80ceb45"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNzAxMTg2MTU2OTFkZTRhNjk2Y2U1YjQxOWJlYjlmZDBlYWE?width=1260&height=708&focuspoint=50%2C69&cropresize=1&client_id=bpeditorial&sign=e8249624c8a1fbe8cbc3f6339e509c9091c66f5ce1181023548e3ffa6515aded",
+            "credit": "Ouest-France",
+            "alt": "Illustration de l'article de Ouest-France"
+          }
         },
         {
           "id": "2027-01-02-saint-sylvestre-bilan",
@@ -163,7 +168,12 @@
               "t": "Anadolu – France : 821 véhicules incendiés et 552 interpellations lors de la nuit de la Saint-Sylvestre",
               "u": "https://www.aa.com.tr/fr/france/france-821-v%C3%A9hicules-incendi%C3%A9s-et-552-interpellations-lors-de-la-nuit-de-la-saint-sylvestre/4178302"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lappelfrance.fr/wp-content/uploads/2027/01/Intervention-des-pompiers-en-pleine-nuit.webp",
+            "credit": "L’Appel",
+            "alt": "Saint-Sylvestre 2027 : moins de voitures brûlées"
+          }
         },
         {
           "id": "2027-01-02-cyberattaques-bourges-nunez",
@@ -242,7 +252,12 @@
               "t": "Next – Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
               "u": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://s.yimg.com/lo/mysterio/api/b10f4e43ca73d0b4fd7b750768c919ecd48a3ec4204f50bd0b7c49bb783ecda8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Ffr%2Fhuffingtonpost%2Fe41d3c4924b2ac4d801c5ac6293ccc90.jpg",
+            "credit": "Yahoo Actualités (HuffPost)",
+            "alt": "Illustration de l'article de Yahoo Actualités (HuffPost)"
+          }
         },
         {
           "id": "2027-01-02-cuba-menace-nouvelles-frappes",
@@ -333,7 +348,12 @@
               "t": "France Mag – Frappes sur Cuba : les candidats à l’Élysée condamnent",
               "u": "https://www.francemag.fr/article/4591/frappes-americaines-cuba-candidats-presidentielle-condamnent-attaque"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&width=1200&height=630&quality=85&smart=true",
+            "credit": "La Libre (AFP)",
+            "alt": "Illustration de l'article de La Libre (AFP)"
+          }
         },
         {
           "id": "2027-01-02-ukraine-fin-treve",
@@ -412,7 +432,12 @@
               "t": "Yahoo Actualités (AFP) – Ukraine-Russie : fin d’une fragile trêve de Nouvel An",
               "u": "https://fr.news.yahoo.com/tr%C3%AAve-nouvel-an-vigueur-entre-125642679.html"
             }
-          ]
+          ],
+          "image": {
+            "u": "https://www.lalibre.be/resizer/v2/ONLLMUOGP5B35MFA7G4YGEQHQU.jpg?auth=7d6f9efb1eb5bb3612442f9f25ef156da15ba088b43a37e083ffd14b309a91cf&width=1200&height=630&quality=85&focal=2254%2C1502",
+            "credit": "La Libre",
+            "alt": "Illustration de l'article de La Libre"
+          }
         }
       ],
       "breves": [
