@@ -1,6 +1,493 @@
 {
-  "updated": "2027-01-01T06:26:00+01:00",
+  "updated": "2027-01-02T06:27:00+01:00",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "label": "Samedi 2 janvier 2027",
+      "maj": "Mise à jour à 6 h 27",
+      "intro": "La tempête Éric a privé 550 000 foyers d’électricité vendredi et maintenu la Gironde et les Landes en vigilance rouge pour pluie-inondation jusqu’à ce samedi matin. Le ministère de l’Intérieur publie le bilan de la Saint-Sylvestre : moins de voitures brûlées qu’il y a un an, mais deux fois plus de policiers et gendarmes blessés. Le pirate 0xRuby a visé la ville natale de Laurent Nuñez, qui se dit confiant dans l’enquête. À l’international, Cuba redoute une deuxième vague de frappes américaines et la trêve du Nouvel An a pris fin en Ukraine.",
+      "stories": [
+        {
+          "id": "2027-01-02-tempete-eric-vigilance-rouge",
+          "rubrique": "Société",
+          "titre": "Tempête Éric : 550 000 foyers privés d’électricité, la Gironde et les Landes en vigilance rouge",
+          "chapo": "Après une journée de vents violents sur la moitié nord, les pluies diluviennes ont pris le relais dans le Sud-Ouest, où la préfecture de Gironde juge « inédite » la combinaison de pluie, de vent et de submersion.",
+          "faits": [
+            "Vendredi soir, Sébastien Lecornu a indiqué sur X que 550 000 foyers étaient privés d’électricité. À 19 h, Enedis en comptait 118 000 en Bourgogne-Franche-Comté, 67 000 en Centre-Val de Loire, 66 000 en Normandie, 63 000 en Bretagne et 58 000 dans le Grand Est, selon l’AFP.",
+            "La Gironde et les Landes sont passées en vigilance rouge pluie-inondation vendredi à 18 h, jusqu’à ce samedi matin, avec 100 à 120 mm de pluie attendus, localement 150 mm, soit plus d’un mois de précipitations selon Météo-France. Onze départements restent en vigilance orange samedi, pour la neige, les avalanches ou les pluies.",
+            "L’AFP recense cinq blessés, dont deux graves : un homme de 55 ans tombé d’un toit dans la Manche et une personne touchée par un arbre tombé sur sa caravane en Gironde. Aucun décès n’a été signalé.",
+            "SNCF Réseau fait état de 500 à 700 chutes d’arbres sur les voies. Le trafic a été interrompu en Bretagne et sur toutes les lignes normandes vendredi, avec une reprise progressive annoncée samedi après-midi en Normandie, selon Ouest-France."
+          ],
+          "enjeu": "La rapidité du rétablissement du courant et des trains sera scrutée ce week-end, tout comme l’ampleur des inondations en Gironde et dans les Landes. La question de la reconnaissance de l’état de catastrophe naturelle et de l’adaptation des réseaux aux tempêtes va se poser aux élus locaux comme aux candidats.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant relie habituellement ces catastrophes au sous-investissement dans les services publics et dénonce la course à la rentabilité dans la gestion des réseaux électriques et ferroviaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une planification écologique, un service public de l’énergie renforcé et des moyens accrus pour le rail afin de protéger la population.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur la solidarité nationale envers les sinistrés, le rôle des collectivités et une reconnaissance rapide de l’état de catastrophe naturelle.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant voit habituellement dans la répétition des tempêtes et des inondations un effet du dérèglement climatique et réclame un plan d’adaptation des territoires.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Sébastien Lecornu (Renaissance), Premier ministre, a appelé à « la plus grande prudence » et fait le point sur X sur le nombre de foyers privés d’électricité.",
+              "src": "AFP via Orange Actu, 1er janvier 2027"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une prévention des risques construite avec les élus locaux et un soutien aux territoires ruraux et littoraux les plus exposés.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur l’efficacité de l’action publique en situation de crise et la coordination entre l’État, les maires et les opérateurs de réseaux.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement les élus locaux et les agriculteurs touchés, et réclame une indemnisation rapide des dégâts par l’État et les assureurs.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement une indemnisation rapide des sinistrés et critique l’état des réseaux, en particulier dans les territoires ruraux.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement l’accent sur l’entretien des infrastructures nationales et se montre critique envers les politiques climatiques qu’il juge punitives.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Ouest-France – Tempête Éric : 550 000 foyers privés d’électricité en France, la Gironde et les Landes toujours en vigilance rouge",
+              "u": "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-400-000-foyers-prives-delectricite-les-landes-et-de-la-gironde-en-vigilance-rouge-a-partir-de-18-h-21612583-3439-4c02-a407-820a53c73227"
+            },
+            {
+              "t": "Orange Actu (AFP) – Tempête Éric : nuit en vigilance rouge dans les Landes et en Gironde",
+              "u": "https://actu.orange.fr/economie/tempete-eric-nuit-en-vigilance-rouge-dans-les-landes-et-en-gironde-trois-blesses-CNT000002uk8dW.html"
+            },
+            {
+              "t": "Boursorama (AFP) – Tempête Éric : nuit en vigilance rouge dans les Landes et en Gironde, cinq blessés",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/tempete-eric-nuit-en-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-2ea575742f30ee956aebe5d8f80ceb45"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-saint-sylvestre-bilan",
+          "rubrique": "Sécurité",
+          "titre": "Saint-Sylvestre : 821 véhicules incendiés et 50 policiers et gendarmes blessés, selon l’Intérieur",
+          "chapo": "Le ministère de l’Intérieur décrit une nuit « moins agitée dans les quartiers » qu’il y a un an, mais relève davantage d’interpellations, de blessés parmi les forces de l’ordre et de tirs de mortiers.",
+          "faits": [
+            "Selon le bilan publié vendredi par le ministère de l’Intérieur, 821 véhicules ont été incendiés dans la nuit du 31 décembre au 1er janvier, contre 1 173 l’an dernier, soit une baisse d’environ 30 %. Le ministère dit revenir au niveau de 2022, qu’il chiffre aujourd’hui à 811 véhicules.",
+            "Les forces de l’ordre ont procédé à 552 interpellations (505 l’an dernier) et 408 gardes à vue (403). Cinquante policiers et gendarmes ont été blessés, contre 26 un an plus tôt.",
+            "Plus de 1 100 tirs de mortiers d’artifice ont été recensés, une « augmentation significative » selon le ministère, et plus de 43 000 engins ont été saisis. Le ministère cite des scènes de violences urbaines graves à Nice, Strasbourg, dans le Haut-Rhin et dans l’agglomération lyonnaise.",
+            "93 000 policiers et gendarmes avaient été mobilisés, contre 90 000 l’an dernier, un dispositif renforcé en raison de la contestation sociale entamée à la mi-septembre, selon Europe 1."
+          ],
+          "enjeu": "Ce bilan contrasté nourrit le débat récurrent sur la violence contre les forces de l’ordre et l’usage des mortiers d’artifice. À cent jours de la présidentielle, la sécurité reste un thème central de campagne, et la façon de compter les véhicules brûlés fait elle-même l’objet de controverses.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une lecture uniquement policière de ces violences et met en cause la relégation sociale des quartiers populaires.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des moyens pour la prévention, l’éducation et les services publics dans les quartiers, et critique les stratégies de maintien de l’ordre jugées répressives.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une réponse à la fois ferme sur les violences et fondée sur la police de proximité, la prévention et le rôle des maires.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une désescalade du maintien de l’ordre, des politiques de prévention et un encadrement plus strict des artifices.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant met habituellement en avant le renforcement des effectifs mobilisés et la fermeté de la réponse judiciaire contre les violences visant les forces de l’ordre.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant insiste habituellement sur l’équilibre entre sanction et prévention, et sur le travail commun entre l’État, les élus locaux et les associations.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une autorité de l’État assumée et des sanctions rapides et certaines contre les auteurs de violences.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une banalisation des violences urbaines et réclame des peines plus sévères, notamment contre les agresseurs de policiers et de gendarmes.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant présente habituellement ces nuits comme le signe d’une perte de contrôle de l’État et réclame une politique pénale beaucoup plus dure.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant lie habituellement ces violences à l’immigration et à ce qu’il décrit comme un effondrement de l’autorité, et réclame des mesures d’exception.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Europe 1 – Véhicules incendiés, tirs de mortiers, interpellations : le bilan de la nuit du Nouvel An",
+              "u": "https://www.europe1.fr/societe/vehicules-incendies-tirs-de-mortiers-interpellations-le-bilan-de-la-nuit-du-nouvel-an-1267378"
+            },
+            {
+              "t": "L’Appel – Saint-Sylvestre 2027 : moins de voitures brûlées, mais près de deux fois plus d’agents blessés",
+              "u": "https://www.lappelfrance.fr/2027/01/01/saint-sylvestre-2027-moins-de-voitures-brulees-mais-pres-de-deux-fois-plus-dagents-blesses/"
+            },
+            {
+              "t": "Anadolu – France : 821 véhicules incendiés et 552 interpellations lors de la nuit de la Saint-Sylvestre",
+              "u": "https://www.aa.com.tr/fr/france/france-821-v%C3%A9hicules-incendi%C3%A9s-et-552-interpellations-lors-de-la-nuit-de-la-saint-sylvestre/4178302"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-cyberattaques-bourges-nunez",
+          "rubrique": "Sécurité",
+          "titre": "Cyberattaques : le pirate 0xRuby vise Bourges, ville natale de Laurent Nuñez, qui promet de le retrouver",
+          "chapo": "Le site de la mairie de Bourges a été défiguré le soir du réveillon par le pirate soupçonné d’être derrière la vague d’attaques contre les services publics, à trois jours de la cellule de crise réunie par Matignon.",
+          "faits": [
+            "Jeudi 31 décembre au soir, la page d’accueil du site de la mairie de Bourges a été remplacée par un message signé 0xRuby : « Salut Laurent Nuñez, c’est ici que tu as grandi ? ». Le pirate affirme qu’il ne divulguera ni ne vendra les données. Le site était encore inaccessible vendredi matin, selon le HuffPost.",
+            "Le parquet de Paris soupçonne un « même acteur malveillant » derrière les attaques visant l’Assemblée nationale, Parcoursup, France Titres (ex-ANTS) et le cadastre. Le pirate revendique des volumes de données que les autorités n’ont pas confirmés.",
+            "Laurent Nuñez, ministre de l’Intérieur, a répondu que « les cyberattaques, ce n’est pas un jeu, ce n’est pas un challenge », ajoutant que « la plupart du temps, on retrouve les assaillants ». Aucune interpellation n’a été annoncée.",
+            "Les services en ligne d’impots.gouv restent suspendus par précaution jusqu’à lundi 4 janvier au matin, jour où Sébastien Lecornu préside une cellule interministérielle de crise en fin de matinée."
+          ],
+          "enjeu": "En ciblant nommément le ministre de l’Intérieur, le pirate transforme une affaire technique en défi politique pour l’État. La capacité à identifier l’auteur et à rouvrir les services en toute sécurité sera jugée dès lundi, alors que la sécurité du vote électronique avant la présidentielle a été mise en réexamen.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant attribue habituellement la fragilité des services publics numériques au manque de moyens humains et au recours massif à des prestataires privés.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une souveraineté numérique publique, le logiciel libre et des moyens accrus pour l’Anssi plutôt que la sous-traitance aux grands groupes américains.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement des comptes au gouvernement sur la protection des données personnelles et un plan d’investissement dans la cybersécurité des services publics.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour la maîtrise publique des infrastructures numériques et une protection renforcée des libertés et des données des usagers.",
+              "src": ""
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Yaël Braun-Pivet (Renaissance), présidente de l’Assemblée nationale, a indiqué après l’attaque du site de l’Assemblée que des mesures de précaution avaient été prises avec l’Anssi et qu’une plainte serait déposée.",
+              "src": "X, 30 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement une approche européenne de la cybersécurité et la coopération entre l’État, les collectivités et les entreprises.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Anne Le Hénanff (Horizons), ministre chargée du Numérique, conteste l’idée d’un État dépassé et prévient que les attaques vont s’intensifier.",
+              "src": "Sud Radio, 1er janvier 2027"
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant réclame habituellement davantage de fermeté pénale contre les cybercriminels et reproche au gouvernement un retard dans la protection des infrastructures.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement l’impréparation de l’État et la dépendance aux entreprises étrangères, et plaide pour une souveraineté numérique nationale.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant dénonce habituellement une défaillance de l’État dans ses missions régaliennes et présente ces attaques comme un signe de déclassement du pays.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "Yahoo Actualités (HuffPost) – Ciblé via une cyberattaque contre la mairie de Bourges, Laurent Nuñez répond aux hackeurs",
+              "u": "https://fr.news.yahoo.com/sport/cibl%C3%A9-via-cyberattaque-contre-mairie-103206095.html"
+            },
+            {
+              "t": "Sud Radio – 0xRuby : ce que l’on sait du hacker qui défie l’État",
+              "u": "https://www.sudradio.fr/politique/0xruby-ce-que-lon-sait-du-hacker-qui-defie-letat-et-laurent-nunez"
+            },
+            {
+              "t": "Next – Parcoursup et ANTS (encore) piratés : nous avons analysé les données publiées",
+              "u": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-cuba-menace-nouvelles-frappes",
+          "rubrique": "International",
+          "titre": "Cuba : Donald Trump s’attend au départ des Castro et n’exclut pas une deuxième vague de frappes",
+          "chapo": "Cinq jours après le bombardement d’un site militaire à La Havane, l’île a fêté l’anniversaire de la révolution sous la menace de nouvelles attaques américaines, condamnées en France dans presque toute la classe politique.",
+          "faits": [
+            "Le 28 décembre, les États-Unis ont bombardé le site de l’entreprise militaire industrielle Granma, à La Havane. Son directeur affirme que 16 bombes ont détruit deux entrepôts et presque détruit deux autres, et reconnaît que 20 à 30 drones aériens et une cinquantaine de drones navals y étaient en développement, à des fins selon lui « défensives ».",
+            "Jeudi soir, Donald Trump a dit s’attendre à ce que la famille Castro quitte Cuba et a déclaré que « toutes les options sont sur la table ». Selon le Wall Street Journal, Washington prépare du matériel pour une éventuelle deuxième série de frappes ; le Pentagone n’a pas commenté.",
+            "Une lettre du renseignement américain au Congrès, citée par l’AFP, ne signale pas de menace directe pour les États-Unis. Dans leurs messages du Nouvel An, Miguel Díaz-Canel et Raúl Castro, 95 ans, ont appelé à l’unité.",
+            "Après l’attaque, le pouvoir cubain a arrêté au moins sept opposants, puis en a libéré deux, dont Manuel Cuesta, assigné à résidence. L’île subit un embargo pétrolier américain depuis janvier 2026 et des pénuries d’électricité, d’eau et de médicaments."
+          ],
+          "enjeu": "Une nouvelle frappe placerait la France face au choix entre condamnation verbale et initiative diplomatique, alors qu’Emmanuel Macron a déjà été pris à partie par Donald Trump sur ce dossier. Pour les candidats, Cuba est devenu un test de leur rapport aux États-Unis et au droit international.",
+          "positions": {
+            "eg": {
+              "type": "declare",
+              "texte": "Nathalie Arthaud (LO) accuse l’impérialisme américain d’avoir affamé les Cubains par l’embargo avant de les bombarder.",
+              "src": "Médi@terranée, 28 décembre 2026"
+            },
+            "gr": {
+              "type": "declare",
+              "texte": "Jean-Luc Mélenchon (LFI) a dénoncé un « crime » et demandé que la France « s’avance à l’ONU » ; Fabien Roussel (PCF) a parlé de « folie meurtrière ».",
+              "src": "LCP, 28 décembre 2026"
+            },
+            "soc": {
+              "type": "declare",
+              "texte": "Raphaël Glucksmann (Place publique), soutenu par le PS, a dénoncé « la politique de la canonnière », jugeant la dictature cubaine détestable mais l’attaque inacceptable.",
+              "src": "AFP via Boursorama, 28 décembre 2026"
+            },
+            "eco": {
+              "type": "declare",
+              "texte": "Marine Tondelier (Les Écologistes) a estimé que la France « ne peut pas se taire » et doit « le nommer, le condamner, et agir ».",
+              "src": "LCP, 28 décembre 2026"
+            },
+            "ren": {
+              "type": "declare",
+              "texte": "Gabriel Attal (Renaissance) a jugé que « déplorer ne suffit pas » et souhaité que l’Union européenne puisse menacer de suspendre l’accès américain à son marché.",
+              "src": "Médi@terranée, 28 décembre 2026"
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement le multilatéralisme et le respect du droit international, et privilégie une réponse européenne coordonnée et le dialogue avec Washington.",
+              "src": ""
+            },
+            "hor": {
+              "type": "declare",
+              "texte": "Édouard Philippe (Horizons) a qualifié la frappe de « violation flagrante du droit international » et demandé la saisine du Conseil de sécurité de l’ONU.",
+              "src": "AFP via Boursorama, 28 décembre 2026"
+            },
+            "d": {
+              "type": "declare",
+              "texte": "Bruno Retailleau (LR) a affirmé qu’on ne frappe pas un pays sans menace imminente démontrée et jugé illusoire de libérer un peuple par des frappes aériennes.",
+              "src": "France Mag, 28 décembre 2026"
+            },
+            "dn": {
+              "type": "declare",
+              "texte": "Marine Le Pen (RN) a demandé à la France de « condamner les frappes américaines » et de protéger ses ressortissants et les Antilles, sans absoudre le régime cubain.",
+              "src": "LCP, 28 décembre 2026"
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant se montre habituellement hostile au régime communiste cubain et réservé envers les condamnations de Washington, tout en défendant la souveraineté des nations.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre (AFP) – Cuba tourne la page de 2026 avec la crainte de nouvelles frappes des États-Unis",
+              "u": "https://www.lalibre.be/dernieres-depeches/2027/01/01/cuba-tourne-la-page-de-2026-avec-la-crainte-de-nouvelles-frappes-des-etats-unis-6F2CAB4PBFCH3PDXE25QGGIFZQ/"
+            },
+            {
+              "t": "Boursorama (AFP) – Cuba : Díaz-Canel et Raúl Castro appellent à l’unité dans leur message de Nouvel An",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/cuba-diaz-canel-et-raul-castro-appellent-a-l-unite-dans-leur-message-de-nouvel-an-21a7674525e332866e1933b9bae8d380"
+            },
+            {
+              "t": "LCP – « Frappe unilatérale », « folie meurtrière », « crime » : la classe politique française condamne l’attaque américaine contre Cuba",
+              "u": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l"
+            },
+            {
+              "t": "Médi@terranée – Frappe sur Cuba : Macron déplore, Villepin et Mélenchon réclament des actes",
+              "u": "https://www.mediaterranee.com/2812026-frappe-sur-cuba-macron-deplore-villepin-et-melenchon-reclament-des-actes.html"
+            },
+            {
+              "t": "Boursorama (AFP) – Principales réactions aux frappes américaines sur Cuba",
+              "u": "https://www.boursorama.com/actualite-economique/actualites/principales-reactions-aux-frappes-americaines-sur-cuba-fc98fa8f0e81db2ae1b5a26e6f0ce87e"
+            },
+            {
+              "t": "France Mag – Frappes sur Cuba : les candidats à l’Élysée condamnent",
+              "u": "https://www.francemag.fr/article/4591/frappes-americaines-cuba-candidats-presidentielle-condamnent-attaque"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-ukraine-fin-treve",
+          "rubrique": "International",
+          "titre": "Ukraine : la trêve du Nouvel An a pris fin, alerte aux missiles à Kiev",
+          "chapo": "La deuxième pause des fêtes s’est achevée vendredi soir sous les sirènes, après deux jours d’accusations croisées de violations, avant une troisième trêve prévue pour le Noël orthodoxe.",
+          "faits": [
+            "La trêve de 48 heures entrée en vigueur mercredi soir s’est achevée vendredi 1er janvier à 22 h 01, heure de Paris. Quelques secondes avant, une alerte aérienne rouge signalant un risque de frappes de missiles russes a retenti à Kiev, selon des journalistes de l’AFP.",
+            "Selon Reuters, beaucoup des alertes déclenchées dans le pays ont été levées en moins d’une demi-heure ; aucun bilan de frappes postérieures à la fin de la trêve n’avait été communiqué dans la nuit.",
+            "Le ministère russe de la Défense et l’état-major ukrainien s’accusent mutuellement de plusieurs milliers de violations sur les deux jours. Selon l’armée ukrainienne, elles ont tué six civils et en ont blessé quinze.",
+            "Une troisième trêve est prévue du 6 au 8 janvier pour le Noël orthodoxe, et Kiev annonce un nouvel échange d’environ 500 prisonniers par camp vers le 7 janvier."
+          ],
+          "enjeu": "La série de trêves des fêtes sert de test à la volonté des deux camps d’aller vers un cessez-le-feu durable. Pour Paris et les Européens, l’enjeu est de peser dans des négociations largement conduites par Washington et de préparer des garanties de sécurité pour l’Ukraine.",
+          "positions": {
+            "eg": {
+              "type": "lecture",
+              "texte": "Le courant s’oppose habituellement à la guerre et aux livraisons d’armes, dénonce à la fois l’impérialisme russe et celui de l’Otan, et appelle à la solidarité des travailleurs des deux pays.",
+              "src": ""
+            },
+            "gr": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour un cessez-le-feu durable et une conférence de paix sous l’égide de l’ONU, tout en condamnant l’invasion russe.",
+              "src": ""
+            },
+            "soc": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement un soutien ferme à l’Ukraine, militaire et financier, et se méfie de tout accord qui récompenserait l’agression russe.",
+              "src": ""
+            },
+            "eco": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine et des sanctions renforcées contre Moscou, en insistant sur la fin de la dépendance aux hydrocarbures russes.",
+              "src": ""
+            },
+            "ren": {
+              "type": "lecture",
+              "texte": "Le courant défend habituellement la ligne présidentielle : soutien durable à Kiev, garanties de sécurité européennes et paix juste sans capitulation ukrainienne.",
+              "src": ""
+            },
+            "modem": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine dans un cadre européen et plaide pour une défense commune renforcée de l’Union.",
+              "src": ""
+            },
+            "hor": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’effort militaire en faveur de l’Ukraine et appelle à réarmer la France et l’Europe face à la menace russe.",
+              "src": ""
+            },
+            "d": {
+              "type": "lecture",
+              "texte": "Le courant soutient habituellement l’Ukraine tout en insistant sur les intérêts nationaux français et la souveraineté des décisions de défense.",
+              "src": ""
+            },
+            "dn": {
+              "type": "lecture",
+              "texte": "Le courant condamne habituellement l’invasion tout en s’opposant à une escalade, à l’envoi de troupes et à l’entrée de l’Ukraine dans l’UE et l’Otan.",
+              "src": ""
+            },
+            "ed": {
+              "type": "lecture",
+              "texte": "Le courant plaide habituellement pour une sortie rapide du conflit par la négociation et critique l’engagement financier de la France en faveur de Kiev.",
+              "src": ""
+            }
+          },
+          "sources": [
+            {
+              "t": "La Libre – Guerre en Ukraine : la trêve de Nouvel An est terminée, alerte aux missiles à Kiev",
+              "u": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2027/01/01/guerre-en-ukraine-la-treve-de-nouvel-an-est-terminee-alerte-aux-missiles-a-kiev-AGAIRWLNCJDSPHO2HELHSXWPWQ/"
+            },
+            {
+              "t": "La Libre (AFP) – La trêve de Nouvel An entre l’Ukraine et la Russie terminée, alerte aux missiles à Kiev",
+              "u": "https://www.lalibre.be/dernieres-depeches/2027/01/01/invasion-de-lukraine-la-treve-de-nouvel-an-entre-lukraine-et-la-russie-terminee-alerte-aux-missiles-a-kiev-THAQPADGKRDCHCW5VTMVKRIP7A/"
+            },
+            {
+              "t": "Yahoo Actualités (AFP) – Ukraine-Russie : fin d’une fragile trêve de Nouvel An",
+              "u": "https://fr.news.yahoo.com/tr%C3%AAve-nouvel-an-vigueur-entre-125642679.html"
+            }
+          ]
+        }
+      ],
+      "breves": [
+        {
+          "titre": "Montataire : le bilan de l’explosion revu à la hausse",
+          "texte": "La préfecture de l’Oise compte désormais 36 blessés, dont six graves, après l’explosion survenue pendant les festivités du Nouvel An à Montataire ; le ministère de l’Intérieur en recensait 20. Le parquet de Senlis a ouvert une enquête.",
+          "src": {
+            "t": "L’Appel – Saint-Sylvestre 2027 : moins de voitures brûlées, mais près de deux fois plus d’agents blessés",
+            "u": "https://www.lappelfrance.fr/2027/01/01/saint-sylvestre-2027-moins-de-voitures-brulees-mais-pres-de-deux-fois-plus-dagents-blesses/"
+          }
+        },
+        {
+          "titre": "Plus d’un million de personnes sur les Champs-Élysées",
+          "texte": "Plus d’un million de personnes ont assisté au passage à la nouvelle année sur les Champs-Élysées, selon le ministère de l’Intérieur. La préfecture de police avait décrit avant minuit une situation globalement calme à Paris.",
+          "src": {
+            "t": "Europe 1 – Véhicules incendiés, tirs de mortiers, interpellations : le bilan de la nuit du Nouvel An",
+            "u": "https://www.europe1.fr/societe/vehicules-incendies-tirs-de-mortiers-interpellations-le-bilan-de-la-nuit-du-nouvel-an-1267378"
+          }
+        },
+        {
+          "titre": "Journée de deuil à Lgov, en Russie",
+          "texte": "Les autorités russes ont décrété une journée de deuil ce samedi à Lgov, dans la région de Koursk, où elles font état de 23 morts lors de frappes ukrainiennes mercredi, avant l’entrée en vigueur de la trêve.",
+          "src": {
+            "t": "Yahoo Actualités (AFP) – Ukraine-Russie : fin d’une fragile trêve de Nouvel An",
+            "u": "https://fr.news.yahoo.com/tr%C3%AAve-nouvel-an-vigueur-entre-125642679.html"
+          }
+        }
+      ],
+      "agenda": [
+        {
+          "d": "Sam. 2 janv.",
+          "t": "Fin de la vigilance rouge pluie-inondation en Gironde et dans les Landes dans la matinée ; reprise progressive des trains en Normandie l’après-midi"
+        },
+        {
+          "d": "Lun. 4 janv.",
+          "t": "Cellule interministérielle de crise sur les cyberattaques présidée par Sébastien Lecornu ; réouverture prévue des services en ligne d’impots.gouv"
+        },
+        {
+          "d": "Mer. 6 janv.",
+          "t": "Début des soldes d’hiver ; troisième trêve en Ukraine, jusqu’au 8 janvier"
+        },
+        {
+          "d": "Jeu. 7 janv.",
+          "t": "Proposition de loi constitutionnelle sur la règle d’or budgétaire à l’Assemblée nationale ; échange d’environ 500 prisonniers par camp annoncé entre la Russie et l’Ukraine"
+        },
+        {
+          "d": "Lun. 11 janv.",
+          "t": "Décision du tribunal des affaires économiques de Paris sur la liquidation du BHV"
+        },
+        {
+          "d": "Jeu. 14 janv.",
+          "t": "Début de l’envoi du chèque énergie ; meeting d’Édouard Philippe à Arras"
+        },
+        {
+          "d": "Ven. 15 janv.",
+          "t": "Date limite fixée par Emmanuel Macron pour trancher sur la réforme de l’autonomie de la Corse"
+        },
+        {
+          "d": "Sam. 16 janv.",
+          "t": "Meeting de Marine Le Pen à Vannes"
+        },
+        {
+          "d": "Lun. 18 janv.",
+          "t": "Début de l’examen au Parlement du projet de loi interdisant les réseaux sociaux aux moins de 15 ans ; ouverture de la plateforme Parcoursup"
+        },
+        {
+          "d": "Ven. 5 mars",
+          "t": "Date limite de réception des parrainages par le Conseil constitutionnel, à 18 h"
+        },
+        {
+          "d": "Dim. 11 avr.",
+          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "label": "Vendredi 1er janvier 2027",
@@ -3151,419 +3638,6 @@
         {
           "d": "Lun. 28 déc.",
           "t": "Réouverture de la Bourse de Paris ; Teddy Riner en Martinique"
-        },
-        {
-          "d": "Jeu. 31 déc.",
-          "t": "Date limite de la décision du Conseil constitutionnel sur les budgets 2027 ; début du retrait de la Finul au Liban ; trêve du Nouvel An en Ukraine (jusqu’au 2 janvier)"
-        },
-        {
-          "d": "Ven. 1er janv.",
-          "t": "Revalorisation de 1,8 % des retraites de base, hausse du prix repère du gaz et du timbre"
-        },
-        {
-          "d": "Mer. 6 janv.",
-          "t": "Début des soldes d’hiver, prolongés à cinq semaines ; trêve du Noël orthodoxe en Ukraine (jusqu’au 8 janvier)"
-        },
-        {
-          "d": "Jeu. 14 janv.",
-          "t": "Début de l’envoi du chèque énergie ; meeting d’Édouard Philippe à Arras"
-        },
-        {
-          "d": "Fin janv.",
-          "t": "Décision attendue de François Hollande sur 2027 ; publication du décret de convocation des électeurs et ouverture de la collecte des parrainages"
-        },
-        {
-          "d": "Dim. 11 avr.",
-          "t": "Premier tour de l’élection présidentielle (second tour le 25 avril)"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "label": "Samedi 26 décembre 2026",
-      "maj": "Mise à jour à 6 h 26",
-      "intro": "Au lendemain de Noël, le ministère de l’Intérieur fait face à une nouvelle intrusion informatique, que la DGSI examine sous l’angle d’une ingérence étrangère, pendant qu’un pirate revendique le vol de 2,7 millions de dossiers d’amendes. François Hollande entretient le suspense sur 2027 avec une vidéo de vœux aux allures de clip de campagne. Retraites, gaz, timbre, malus : tour d’horizon de ce qui change au 1er janvier. À l’international, la Russie a frappé Kiev une heure après la fin de la trêve de Noël.",
-      "stories": [
-        {
-          "id": "2026-12-26-cyberattaque-interieur",
-          "rubrique": "Sécurité",
-          "titre": "Cyberattaque au ministère de l’Intérieur : la DGSI enquête sur une possible ingérence étrangère",
-          "chapo": "Des connexions malveillantes ont visé le système qui gère les téléphones professionnels des agents de l’Intérieur et l’accès à leurs messageries. Le même jour, un pirate a revendiqué le vol de plus de 2,7 millions de dossiers d’amendes, sans confirmation officielle.",
-          "faits": [
-            "Le ministère de l’Intérieur a annoncé jeudi 24 décembre que l’Anssi avait repéré des connexions malveillantes vers Hesperis, le système de gestion des téléphones mobiles professionnels, qui donne accès aux boîtes mail. Les appareils concernés appartiennent surtout à des agents administratifs ; les moyens opérationnels des policiers et gendarmes ne sont pas touchés, selon le ministère.",
-            "Moins d’une vingtaine de comptes sur environ 15 000 auraient été atteints, d’après les premiers éléments du ministère. Le système a été coupé par précaution, les certificats de sécurité renouvelés, et la Cnil informée.",
-            "Saisi par le ministère, le parquet de Paris a confié l’enquête à la DGSI pour atteinte en bande organisée à un système de traitement automatisé de données, commise pour servir les intérêts d’une puissance étrangère, et atteinte au secret des correspondances. Aucun État ni auteur n’est désigné à ce stade.",
-            "Le même jour, un pirate a publié sur un forum une archive présentée comme issue d’amendes.gouv.fr : 2 731 067 références d’amendes de 2005 à 2026, dont environ 1,1 million avec des données de carte bancaire partielles, selon le décompte de FrenchBreaches repris par Le Monde Informatique. Ni l’Antai ni la DGFiP n’avaient confirmé la fuite jeudi soir ; le site de l’Antai a été suspendu à titre conservatoire.",
-            "Il y a un an, une intrusion dans les messageries du ministère avait permis de consulter les fichiers TAJ et FPR ; un homme de 22 ans avait été mis en examen."
-          ],
-          "enjeu": "Deuxième attaque contre l’Intérieur en un an, l’affaire relance la question de la protection numérique de l’État, alors que le gouvernement a promis de consacrer dès 2027 5 % des budgets numériques de chaque ministère à la cybersécurité. Il reste à établir l’origine de l’intrusion, les données consultées et la réalité de la fuite revendiquée.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’extension des fichiers de police et de la surveillance numérique, et voit dans ces failles la preuve des risques que fait peser la centralisation des données personnelles par l’État.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement le recours de l’État à des prestataires privés et étrangers pour ses outils numériques, et réclame une souveraineté numérique publique ainsi qu’un contrôle parlementaire renforcé.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Lors de l’attaque de l’an dernier, la sénatrice Laurence Harribey (PS) avait jugé qu’il y avait eu « un relâchement en termes de culture de la sécurité » au ministère, ce que Laurent Nuñez avait contesté.",
-              "src": "Public Sénat, 13 janvier 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant insiste habituellement sur la protection des données personnelles et des libertés publiques, et demande des garanties fortes sur la sécurité des fichiers sensibles de l’État.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’effort engagé pour la cybersécurité de l’État et la coopération avec l’Anssi, en mettant en avant la menace que font peser des acteurs étrangers.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant plaide habituellement pour une montée en puissance des moyens de cyberdéfense de l’État et pour une coordination européenne face aux attaques informatiques.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant réclame habituellement une modernisation de l’État et un investissement accru dans la sécurité numérique, présentée comme un enjeu de souveraineté.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Après l’attaque de l’an dernier, la présidente LR de la commission des lois du Sénat, Muriel Jourda, avait demandé au ministre si les agents avaient vraiment reçu pour consigne de s’échanger des mots de passe par courriel.",
-              "src": "Public Sénat, 13 janvier 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement les défaillances de l’État dans la protection des données des Français et réclame des sanctions contre les responsables, ainsi qu’une fermeté accrue face aux ingérences étrangères.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement ces intrusions comme le signe d’un affaiblissement de l’État régalien et réclame davantage de moyens pour les services de renseignement.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Sud Radio – Un système de messagerie du ministère de l’Intérieur visé par une cyberattaque",
-              "u": "https://www.sudradio.fr/societe/un-systeme-de-messagerie-du-ministere-de-linterieur-vise-par-une-cyberattaque"
-            },
-            {
-              "t": "Le Monde Informatique – Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d’amendes et de données bancaires",
-              "u": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires"
-            },
-            {
-              "t": "La Libre (Belga) – France : le ministère de l’Intérieur cible d’une nouvelle cyberattaque",
-              "u": "https://www.lalibre.be/dernieres-depeches/2026/12/24/france-le-ministere-de-linterieur-cible-dune-nouvelle-cyberattaque-UNU34UHTTVDRTFDXDPJRZXFO4M/"
-            },
-            {
-              "t": "Ministère de l’Intérieur – Découverte de connexions suspectes malveillantes à destination du système d’information de gestion",
-              "u": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion"
-            },
-            {
-              "t": "Public Sénat – Cyberattaque contre le ministère de l’Intérieur : Laurent Nuñez va généraliser la double identification",
-              "u": "https://www.publicsenat.fr/actualites/politique/cyberattaque-contre-le-ministere-de-linterieur-laurent-nunez-va-generaliser-la-double-identification-pour-lacces-aux-applications"
-            },
-            {
-              "t": "Gouvernement – Cybersécurité : le Premier ministre annonce un plan d’action pour renforcer la protection numérique de l’État",
-              "u": "https://www.info.gouv.fr/actualite/cybersecurite-le-premier-ministre-annonce-un-plan-d-action-pour-renforcer-la-protection-numerique-de-l-etat"
-            }
-          ],
-          "image": {
-            "u": "https://www.sudradio.fr/wp-content/uploads/2026/12/132f6882c1bad0b60291a291f723c8d9ecfb44b1.jpg",
-            "credit": "Sud Radio",
-            "alt": "Illustration de l'article de Sud Radio"
-          }
-        },
-        {
-          "id": "2026-12-26-hollande-video-voeux",
-          "rubrique": "Présidentielle 2027",
-          "titre": "François Hollande publie une vidéo de vœux aux allures de clip de campagne",
-          "chapo": "Inspirée de « Retour vers le futur » et réalisée avec l’intelligence artificielle, la vidéo met en scène l’ancien président revenu de 2026 pour conseiller son double de 2017. Il n’est toujours pas candidat et renvoie sa décision à la fin janvier.",
-          "faits": [
-            "Jeudi 24 décembre au soir, une vidéo d’une minute trente a été publiée sur un compte baptisé « Un meilleur futur », puis relayée par François Hollande sur X et Instagram avec ce message : « En 2027, travaillons ensemble pour un meilleur futur ! »",
-            "Réalisée avec l’intelligence artificielle, elle montre l’ancien président traverser une faille temporelle jalonnée de références au 49.3 et de déclarations de Marine Le Pen et de Jean-Luc Mélenchon, avant d’atterrir à l’Élysée en mai 2017. Il y lance à son double : « Bonjour François, je viens de 2026 et la situation est critique. »",
-            "François Hollande se dit non candidat « à ce stade ». Le 17 décembre, il renvoyait sa décision à « la fin du mois de janvier », dix ans après avoir renoncé à briguer un second mandat.",
-            "Il a dit sur BFMTV ne pas vouloir entraver la dynamique de Raphaël Glucksmann si celui-ci peut accéder au second tour. Dans l’enquête Toluna Harris Interactive publiée le 21 décembre, Raphaël Glucksmann est crédité de 10 %, loin derrière Marine Le Pen (31 %), Jean-Luc Mélenchon (19 %) et David Lisnard (18 %)."
-          ],
-          "enjeu": "La vidéo entretient l’hypothèse d’une seconde candidature issue de la gauche sociale-démocrate, à côté de celle de Raphaël Glucksmann, soutenu par le PS. Elle pose la question d’un espace entre la gauche réformiste et le centre, alors que la décision de l’ancien président est attendue à quelques semaines de l’ouverture de la collecte des parrainages.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant voit habituellement dans le quinquennat de François Hollande, et notamment la loi travail, le symbole d’une gauche ralliée au libéralisme, et présente sa propre candidature comme une rupture avec cet héritage.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant rejette habituellement l’héritage du quinquennat Hollande, jugé responsable de la défaite de la gauche en 2017, et défend la candidature de Jean-Luc Mélenchon comme seule capable d’atteindre le second tour.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "L’ancien premier secrétaire du PS Jean-Christophe Cambadélis estime que François Hollande « n’est pas le candidat du centre », mais qu’il peut servir de « trait d’union » entre la gauche réformiste et le centre.",
-              "src": "Public Sénat, 17 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant, engagé dans un accord avec LFI, critique habituellement le bilan écologique du quinquennat Hollande et met en garde contre une multiplication des candidatures à gauche.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant rappelle habituellement qu’Emmanuel Macron fut ministre de François Hollande avant de s’en émanciper, et appelle les électeurs de la gauche modérée à rejoindre un rassemblement central face aux extrêmes.",
-              "src": ""
-            },
-            "modem": {
-              "type": "declare",
-              "texte": "Le député MoDem Erwan Balanant voit un « espace énorme » entre David Lisnard et le PS, surtout si Raphaël Glucksmann ne décolle pas.",
-              "src": "Public Sénat, 17 décembre 2026"
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant présente habituellement Édouard Philippe comme le candidat capable de rassembler au-delà des clivages, et voit dans la multiplication des candidatures sociales-démocrates une dispersion du vote modéré.",
-              "src": ""
-            },
-            "d": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement le bilan économique et fiscal du quinquennat Hollande et considère son éventuel retour comme le signe des difficultés de la gauche à se renouveler.",
-              "src": ""
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant renvoie habituellement François Hollande et Emmanuel Macron à un même bilan, qu’il juge responsable de la situation du pays, et se présente comme l’alternance.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le quinquennat Hollande, notamment sur l’immigration et la sécurité, et présente son retour comme celui d’une classe politique qu’il rejette.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – « Il n’a pas besoin que Glucksmann trébuche » : François Hollande lorgne sur le centre pour revenir dans le jeu",
-              "u": "https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu"
-            },
-            {
-              "t": "France Mag – Hollande publie une vidéo de vœux façon clip de campagne",
-              "u": "https://www.francemag.fr/article/4551/francois-hollande-video-voeux-retour-vers-le-futur-clip-campagne"
-            },
-            {
-              "t": "franceinfo – « Je viens de 2026 et la situation est critique » : François Hollande partage une vidéo de vœux aux allures de clip de campagne",
-              "u": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html"
-            },
-            {
-              "t": "Blick – Mélenchon et Lisnard seraient au coude-à-coude",
-              "u": "https://www.blick.ch/fr/monde/france/france-melenchon-et-lisnard-seraient-au-coude-a-coude/0zds8ns"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01320405_000033-scaled.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-26-ce-qui-change-janvier",
-          "rubrique": "Social",
-          "titre": "Retraites, gaz, timbre, malus : ce qui change au 1er janvier 2027",
-          "chapo": "Les pensions de base augmentent de 1,8 %, le prix repère du gaz de 3,9 %, et plusieurs règles évoluent pour les ménages. Tour d’horizon des changements issus des budgets adoptés en décembre et des décisions réglementaires.",
-          "faits": [
-            "Les retraites de base, versées à environ 17 millions de personnes, seront revalorisées de 1,8 % au 1er janvier, au niveau de l’inflation. Le gouvernement, qui voulait réserver la hausse complète aux pensions jusqu’à 1 260 € par mois, a repris la position du Sénat, comme l’a confirmé le 8 décembre le ministre du Travail Jean-Pierre Farandou. La hausse avait été de 0,9 % en 2026.",
-            "Le prix repère du gaz passe de 206,26 € à 214,37 € le mégawattheure, soit 3,9 % et environ 12 € TTC de plus en moyenne sur les factures, selon Service-Public.fr ; les offres à prix fixe ne sont pas concernées. Le chèque énergie sera envoyé à partir du 14 janvier.",
-            "Le timbre de la lettre verte passe de 1,52 € à 1,67 €. Le malus automobile se déclenchera dès 103 g de CO2 par kilomètre, contre 108 g en 2026, et son plafond passe de 80 000 € à 90 000 €.",
-            "Le budget de MaPrimeRénov’ est ramené à 1,8 milliard d’euros en 2027, en baisse de 30 %. La contribution au fonds de garantie des victimes d’attentats, prélevée sur les contrats d’assurance, passe de 6,50 € à 8,50 € par an."
-          ],
-          "enjeu": "Ces changements traduisent les arbitrages des budgets 2027, adoptés après plusieurs recours au 49.3 et encore soumis au Conseil constitutionnel. Le pouvoir d’achat des retraités et le coût de l’énergie devraient peser dans la campagne présidentielle.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant juge habituellement les revalorisations alignées sur l’inflation insuffisantes face au coût de la vie, et réclame une hausse générale des salaires, des pensions et des minima sociaux.",
-              "src": ""
-            },
-            "gr": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’indexation de toutes les pensions sur les prix, réclame un blocage des prix de l’énergie et critique les coupes dans les aides à la rénovation.",
-              "src": ""
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Rapporteure du budget de la Sécurité sociale pour la branche vieillesse, la députée PS Sandrine Runel a jugé insatisfaisants aussi bien la suppression que le plafonnement de l’abattement fiscal de 10 % des retraités.",
-              "src": "Public Sénat, 8 décembre 2026"
-            },
-            "eco": {
-              "type": "lecture",
-              "texte": "Le courant critique habituellement la baisse des moyens consacrés à la rénovation énergétique et défend un renforcement des aides pour les ménages modestes et le durcissement du malus pour les véhicules polluants.",
-              "src": ""
-            },
-            "ren": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement la revalorisation des pensions sur l’inflation tout en insistant sur la nécessité de redresser les comptes publics et de maîtriser la dépense sociale.",
-              "src": ""
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement la protection des petites pensions et plaide pour des efforts répartis équitablement entre générations dans le redressement des finances publiques.",
-              "src": ""
-            },
-            "hor": {
-              "type": "lecture",
-              "texte": "Le courant appelle habituellement à des réformes structurelles des retraites et de la dépense publique, en jugeant que l’indexation automatique pèse sur l’équilibre des comptes.",
-              "src": ""
-            },
-            "d": {
-              "type": "declare",
-              "texte": "La rapporteure générale LR du budget au Sénat, Christine Lavarde, juge la solution retenue par le Sénat sur les retraites « beaucoup plus protectrice vis-à-vis des petites pensions de retraite ».",
-              "src": "Public Sénat, 8 décembre 2026"
-            },
-            "dn": {
-              "type": "lecture",
-              "texte": "Le courant défend habituellement l’indexation intégrale des pensions et une baisse de la fiscalité sur l’énergie, en dénonçant les hausses de prix supportées par les ménages.",
-              "src": ""
-            },
-            "ed": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement le niveau des prélèvements et des taxes, notamment sur l’automobile, et réclame des économies sur d’autres postes de dépense publique.",
-              "src": ""
-            }
-          },
-          "sources": [
-            {
-              "t": "Public Sénat – Niveau des retraites en 2027 : le gouvernement retient la position adoptée par le Sénat",
-              "u": "https://www.publicsenat.fr/actualites/politique/niveau-des-retraites-en-2027-le-gouvernement-retient-la-position-adoptee-par-le-senat"
-            },
-            {
-              "t": "MoneyVox – Hausse des retraites, nouveau chèque énergie : les 18 changements en janvier 2027 pour votre budget",
-              "u": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
-            },
-            {
-              "t": "MoneyVox – Retraites : c’est officiel, les pensions de base augmentent de 1,8 % au 1er janvier 2027",
-              "u": "https://www.moneyvox.fr/retraite/actualites/111782/retraites-c-est-officiel-les-pensions-de-base-augmentent-de-1-8-au-1er-janvier-2027"
-            }
-          ],
-          "image": {
-            "u": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01313597_000010-1200x630.jpg",
-            "credit": "Public Sénat",
-            "alt": "Illustration de l'article de Public Sénat"
-          }
-        },
-        {
-          "id": "2026-12-26-ukraine-fin-treve-kiev",
-          "rubrique": "International",
-          "titre": "Ukraine : Kiev frappée par des missiles une heure après la fin de la trêve de Noël",
-          "chapo": "Moscou a refusé de prolonger le cessez-le-feu de 48 heures, malgré les appels de Kiev et des Européens. Les deux camps s’accusent de violations, et deux autres trêves restent prévues pour les fêtes.",
-          "faits": [
-            "Vers minuit dans la nuit de vendredi à samedi, soit environ une heure après la fin de la trêve, des journalistes de l’AFP ont entendu au moins deux explosions à Kiev, visée par des missiles balistiques. Le maire Vitali Klitschko a signalé une « infrastructure » touchée ; un immeuble résidentiel a été endommagé, alors que des milliers de foyers étaient déjà privés de chauffage par des températures proches de 0 °C.",
-            "Vendredi, le Kremlin a refusé de prolonger la trêve : son porte-parole Dmitri Peskov a indiqué que seules trois périodes avaient été convenues avec Donald Trump. Volodymyr Zelensky proposait de la maintenir au moins jusqu’au Noël orthodoxe.",
-            "Moscou accuse Kiev d’avoir violé le cessez-le-feu 3 556 fois en 48 heures ; Kiev accuse la Russie de violations. Deux personnes ont été tuées par des drones russes vendredi dans la région de Donetsk, selon les autorités locales.",
-            "Deux nouvelles trêves sont prévues, du 31 décembre au 2 janvier puis du 6 au 8 janvier. Le 23 décembre, le Quai d’Orsay avait jugé que les frappes russes de la veille de la trêve montraient que Moscou n’avait pas l’intention de négocier de bonne foi."
-          ],
-          "enjeu": "La reprise immédiate des frappes affaiblit l’espoir de voir les trêves des fêtes déboucher sur un cessez-le-feu durable, que réclament les Européens. La question de l’aide à l’Ukraine et des sanctions contre la Russie reste un marqueur de la campagne présidentielle française.",
-          "positions": {
-            "eg": {
-              "type": "lecture",
-              "texte": "Le courant dénonce habituellement l’invasion russe tout en s’opposant à l’envoi d’armes et au réarmement de l’Europe, qu’il juge profitables aux industriels de la défense.",
-              "src": ""
-            },
-            "gr": {
-              "type": "declare",
-              "texte": "Jean-Luc Mélenchon (LFI) assure qu’il continuerait d’aider l’Ukraine face à la Russie ; l’accord LFI-écologistes condamne l’invasion et défend « l’intangibilité des frontières de l’Ukraine ».",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "soc": {
-              "type": "declare",
-              "texte": "Raphaël Glucksmann (Place publique) plaide pour la saisie des avoirs russes gelés au profit de l’Ukraine et pour un « grand emprunt collectif européen de 500 milliards » afin de réarmer l’Europe.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "eco": {
-              "type": "declare",
-              "texte": "Dans leur accord avec LFI, Les Écologistes affirment que « tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine » et que la paix devra être acceptée par le peuple ukrainien.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "ren": {
-              "type": "declare",
-              "texte": "Gabriel Attal (Renaissance) défend la poursuite de l’aide, estimant que « soutenir l’Ukraine, c’est investir pour la France », et veut mobiliser les avoirs russes gelés.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "modem": {
-              "type": "lecture",
-              "texte": "Le courant soutient habituellement l’aide à l’Ukraine et une défense européenne plus intégrée, et appuie les initiatives diplomatiques menées par l’exécutif.",
-              "src": ""
-            },
-            "hor": {
-              "type": "declare",
-              "texte": "Édouard Philippe (Horizons) juge que l’Ukraine a vocation à rejoindre l’OTAN, veut l’arrimer à l’Union européenne et estime que la France doit prendre toute sa part dans le soutien à Kiev.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "d": {
-              "type": "declare",
-              "texte": "Bruno Retailleau (LR) estime que les négociations ne s’ouvriront que lorsque Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner », et veut maintenir l’aide à son niveau actuel.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "dn": {
-              "type": "declare",
-              "texte": "Marine Le Pen (RN) veut mettre fin à l’aide à l’Ukraine, hors aide matérielle ou humanitaire ponctuelle (« Nous n’en avons plus les moyens »), et propose une conférence pour la paix à Paris.",
-              "src": "LCP, 23 décembre 2026"
-            },
-            "ed": {
-              "type": "declare",
-              "texte": "Éric Zemmour (Reconquête) juge que « l’Ukraine, ce n’est pas la guerre de la France », tout en voulant maintenir les livraisons d’armes françaises, utiles selon lui à l’industrie nationale.",
-              "src": "LCP, 23 décembre 2026"
-            }
-          },
-          "sources": [
-            {
-              "t": "Ouest-France – Guerre en Ukraine : fin des 48 heures de trêve de Noël, les tirs de missiles russes reprennent de plus belle",
-              "u": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49"
-            },
-            {
-              "t": "Boursorama (AFP) – Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
-              "u": "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384"
-            },
-            {
-              "t": "France Diplomatie – Ukraine : attaques meurtrières à la veille de la trêve de Noël",
-              "u": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/ukraine-attaques-meurtrieres-a-la-veille-de-la-treve-de-noel"
-            }
-          ],
-          "image": {
-            "u": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzJhOTEwYTQ1Y2VhNDZjMWU2YzNhYmVlZDZjNWY1NjQ?width=1260&height=708&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=13541546977dee50debabb6419974209fc82a969d5708d5a5aed6c5cac80cc64",
-            "credit": "Ouest-France",
-            "alt": "Illustration de l'article de Ouest-France"
-          }
-        }
-      ],
-      "breves": [
-        {
-          "titre": "Léon XIV prie pour la paix en Ukraine",
-          "texte": "Dans son message de Noël, le pape Léon XIV a prié pour la paix, notamment en Ukraine, où les victimes civiles « se multiplient ». Les combats ont repris dès la fin de la trêve de 48 heures.",
-          "src": {
-            "t": "Boursorama (AFP) – Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
-            "u": "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384"
-          }
-        },
-        {
-          "titre": "La Bourse de Paris en hausse avant la pause de Noël",
-          "texte": "Le CAC 40 a gagné 0,32 % jeudi lors d’une séance écourtée, à 8 382,20 points, sa sixième hausse consécutive. Il affiche une progression de 2,86 % depuis le début de l’année. La place parisienne rouvre lundi.",
-          "src": {
-            "t": "Bourse Direct (AFP) – La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
-            "u": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-afp-f79d594d16d9933b831a8d18d95bb931b2a3fa75"
-          }
-        }
-      ],
-      "agenda": [
-        {
-          "d": "Dim. 27 déc.",
-          "t": "Élection présidentielle anticipée en Serbie"
-        },
-        {
-          "d": "Lun. 28 déc.",
-          "t": "Réouverture de la Bourse de Paris"
         },
         {
           "d": "Jeu. 31 déc.",
